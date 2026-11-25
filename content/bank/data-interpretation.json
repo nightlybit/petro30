@@ -1,0 +1,1290 @@
+{
+ "category": "data-interpretation",
+ "title": "Data interpretation",
+ "group": "Aptitude",
+ "about": "SHL/Kenexa-style numerical data interpretation: read tables and figures, pick out the right numbers and do multi-step calculations (percentages, ratios, weighted averages, currency, growth). Used in most graduate and experienced-hire assessments.",
+ "tips": [
+  "Read the table title, units and footnotes first (thousands? millions? per 100 km?).",
+  "Write down only the numbers the question needs before calculating.",
+  "Overall rates and averages must be weighted: total ÷ total, never the average of percentages.",
+  "Percentage change = (new − old) ÷ old. Percentage share = part ÷ whole.",
+  "For 'which is largest' questions, estimate first; only calculate the close ones precisely.",
+  "Compound growth: multiply by the growth factor each period rather than adding the same amount.",
+  "Use the calculator, but sense-check the size of the answer against the options."
+ ],
+ "seconds": 90,
+ "questions": [
+  {
+   "id": "dat-001",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Quarterly sales by region, last year (£ thousands)\nRegion   Q1   Q2   Q3   Q4\n--------------------------\nNorth   420  455  510  495\nSouth   380  362  401  447\nEast    295  318  344  371\nWest    510  488  463  522",
+   "q": "By what percentage did North's sales increase from Q1 to Q4?",
+   "options": [
+    "75%",
+    "17.9%",
+    "15%",
+    "21.4%",
+    "15.2%"
+   ],
+   "answer": 1,
+   "why": "(495 − 420) ÷ 420 × 100 = 75 ÷ 420 × 100 = 17.9%. Divide by the starting (Q1) figure."
+  },
+  {
+   "id": "dat-002",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Quarterly sales by region, last year (£ thousands)\nRegion   Q1   Q2   Q3   Q4\n--------------------------\nNorth   420  455  510  495\nSouth   380  362  401  447\nEast    295  318  344  371\nWest    510  488  463  522",
+   "q": "What percentage of total Q4 sales came from the West region?",
+   "options": [
+    "30.8%",
+    "31.2%",
+    "28.4%",
+    "39.8%",
+    "25%"
+   ],
+   "answer": 2,
+   "why": "Q4 total = 495 + 447 + 371 + 522 = 1835. West share = 522 ÷ 1835 × 100 = 28.4%. Shortcut: 522/1,835 is a bit under 30% (0.3 × 1,835 = 550.5)."
+  },
+  {
+   "id": "dat-003",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Quarterly sales by region, last year (£ thousands)\nRegion   Q1   Q2   Q3   Q4\n--------------------------\nNorth   420  455  510  495\nSouth   380  362  401  447\nEast    295  318  344  371\nWest    510  488  463  522",
+   "q": "Which region had the greatest percentage growth in sales from Q1 to Q4?",
+   "options": [
+    "North",
+    "South",
+    "West",
+    "East"
+   ],
+   "answer": 3,
+   "why": "Growth Q1→Q4: North 17.9%; South 17.6%; East 25.8%; West 2.4%. East is highest Always compare percentage growth, not raw changes, when asked about growth rates."
+  },
+  {
+   "id": "dat-004",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Quarterly sales by region, last year (£ thousands)\nRegion   Q1   Q2   Q3   Q4\n--------------------------\nNorth   420  455  510  495\nSouth   380  362  401  447\nEast    295  318  344  371\nWest    510  488  463  522",
+   "q": "If East's sales grow from Q4 to the next Q1 by the same percentage as they grew from Q3 to Q4, what will East's next Q1 sales be (to the nearest £ thousand)?",
+   "options": [
+    "£360k",
+    "£440k",
+    "£398k",
+    "£408k",
+    "£400k"
+   ],
+   "answer": 4,
+   "why": "Q3→Q4 growth = 371 ÷ 344 = 1.0785 (+7.85%). Next Q1 = 371 × 1.0785 = 400.1 ≈ £400k. Trap: adding the same absolute increase (27) gives £398k."
+  },
+  {
+   "id": "dat-005",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Staff numbers and average salary by department\nDepartment   Male  Female  Average salary ($)\n---------------------------------------------\nEngineering    84      36              68,500\nFinance        22      28              61,200\nSales          45      55              54,800\nHR              8      17              49,600\nOperations     96      39              47,300",
+   "q": "What percentage of the company's staff are female?",
+   "options": [
+    "40.7%",
+    "50%",
+    "68.6%",
+    "59.3%",
+    "45.7%"
+   ],
+   "answer": 0,
+   "why": "Female = 36 + 28 + 55 + 17 + 39 = 175. Total staff = 430. 175 ÷ 430 × 100 = 40.7%. Trap: dividing by males (255) instead of the total."
+  },
+  {
+   "id": "dat-006",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Staff numbers and average salary by department\nDepartment   Male  Female  Average salary ($)\n---------------------------------------------\nEngineering    84      36              68,500\nFinance        22      28              61,200\nSales          45      55              54,800\nHR              8      17              49,600\nOperations     96      39              47,300",
+   "q": "What is the total annual salary bill for the Finance department?",
+   "options": [
+    "$306,000",
+    "$3,060,000",
+    "$2,740,000",
+    "$1,713,600",
+    "$1,346,400"
+   ],
+   "answer": 1,
+   "why": "Finance staff = 22 + 28 = 50. Bill = 50 × $61,200 = $3,060,000."
+  },
+  {
+   "id": "dat-007",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Staff numbers and average salary by department\nDepartment   Male  Female  Average salary ($)\n---------------------------------------------\nEngineering    84      36              68,500\nFinance        22      28              61,200\nSales          45      55              54,800\nHR              8      17              49,600\nOperations     96      39              47,300",
+   "q": "What is the ratio of male to female staff in Engineering, in its simplest form?",
+   "options": [
+    "3:7",
+    "2:1",
+    "7:3",
+    "12:5",
+    "21:8"
+   ],
+   "answer": 2,
+   "why": "84:36. Divide both by the highest common factor 12: 7:3."
+  },
+  {
+   "id": "dat-008",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Staff numbers and average salary by department\nDepartment   Male  Female  Average salary ($)\n---------------------------------------------\nEngineering    84      36              68,500\nFinance        22      28              61,200\nSales          45      55              54,800\nHR              8      17              49,600\nOperations     96      39              47,300",
+   "q": "What is the average salary across the whole company (to the nearest dollar)?",
+   "options": [
+    "$56,280",
+    "$54,800",
+    "$56,000",
+    "$56,710",
+    "$57,780"
+   ],
+   "answer": 3,
+   "why": "Weight each department's average by its headcount: 120×68,500 + 50×61,200 + 100×54,800 + 25×49,600 + 135×47,300 = $24,385,500. ÷ 430 staff = $56,710. Trap: the simple average of the five department averages ($56,280) ignores department size."
+  },
+  {
+   "id": "dat-009",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Electricity generation by source (TWh)\nSource   2020  2024\n-------------------\nGas       142   128\nCoal       38    12\nNuclear    51    47\nWind       75   109\nSolar      13    26\nHydro       9     8\nOther      12    14",
+   "q": "What percentage of 2024 generation came from wind, solar and hydro combined?",
+   "options": [
+    "39.2%",
+    "42.1%",
+    "47.4%",
+    "28.5%",
+    "41.6%"
+   ],
+   "answer": 4,
+   "why": "Renewables 2024 = 109 + 26 + 8 = 143 TWh. Total 2024 = 344 TWh. 143 ÷ 344 × 100 = 41.6%."
+  },
+  {
+   "id": "dat-010",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Electricity generation by source (TWh)\nSource   2020  2024\n-------------------\nGas       142   128\nCoal       38    12\nNuclear    51    47\nWind       75   109\nSolar      13    26\nHydro       9     8\nOther      12    14",
+   "q": "By what percentage did total electricity generation change from 2020 to 2024?",
+   "options": [
+    "+1.2%",
+    "-1.2%",
+    "+4%",
+    "0%",
+    "+11.8%"
+   ],
+   "answer": 0,
+   "why": "Total 2020 = 340; total 2024 = 344. Change = 4 ÷ 340 × 100 = +1.2%."
+  },
+  {
+   "id": "dat-011",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Electricity generation by source (TWh)\nSource   2020  2024\n-------------------\nGas       142   128\nCoal       38    12\nNuclear    51    47\nWind       75   109\nSolar      13    26\nHydro       9     8\nOther      12    14",
+   "q": "Which source showed the largest absolute change (up or down) in generation between 2020 and 2024?",
+   "options": [
+    "Solar",
+    "Wind",
+    "Gas",
+    "Coal",
+    "Nuclear"
+   ],
+   "answer": 1,
+   "why": "Absolute changes: Gas -14, Coal -26, Nuclear -4, Wind +34, Solar +13, Hydro -1, Other +2. Largest = Wind (34 TWh). Solar had the biggest percentage change (doubling) but not the biggest absolute change."
+  },
+  {
+   "id": "dat-012",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Electricity generation by source (TWh)\nSource   2020  2024\n-------------------\nGas       142   128\nCoal       38    12\nNuclear    51    47\nWind       75   109\nSolar      13    26\nHydro       9     8\nOther      12    14",
+   "q": "If wind generation grows by the same percentage from 2024 to 2028 as it did from 2020 to 2024, what will it be in 2028 (to the nearest TWh)?",
+   "options": [
+    "218 TWh",
+    "143 TWh",
+    "158 TWh",
+    "148 TWh",
+    "150 TWh"
+   ],
+   "answer": 2,
+   "why": "Growth factor 2020→2024 = 109 ÷ 75 = 1.4533 (+45.3%). 2028 = 109 × 1.4533 = 158.4 ≈ 158 TWh. Trap: adding the same 34 TWh gives 143."
+  },
+  {
+   "id": "dat-013",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Units of each currency per 1 US dollar\nCurrency               1 March  1 September\n-------------------------------------------\nEuro (EUR)                0.92         0.88\nPound (GBP)               0.79         0.76\nYen (JPY)               148.20       155.60\nCanadian dollar (CAD)     1.36         1.39\nSwiss franc (CHF)         0.88         0.85",
+   "q": "On 1 March, how many US dollars would €5,000 buy?",
+   "options": [
+    "$5,882.35",
+    "$5,681.82",
+    "$5,400.00",
+    "$5,434.78",
+    "$4,600.00"
+   ],
+   "answer": 3,
+   "why": "0.92 EUR = $1, so €5,000 = 5,000 ÷ 0.92 = $5,434.78. Sense check: fewer euros than dollars per unit, so you get MORE dollars."
+  },
+  {
+   "id": "dat-014",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Units of each currency per 1 US dollar\nCurrency               1 March  1 September\n-------------------------------------------\nEuro (EUR)                0.92         0.88\nPound (GBP)               0.79         0.76\nYen (JPY)               148.20       155.60\nCanadian dollar (CAD)     1.36         1.39\nSwiss franc (CHF)         0.88         0.85",
+   "q": "By what percentage did the value of the euro, measured in US dollars, change between 1 March and 1 September?",
+   "options": [
+    "+5.05%",
+    "-4.35%",
+    "+4%",
+    "-4%",
+    "+4.55%"
+   ],
+   "answer": 4,
+   "why": "Dollars per euro: March 1/0.92 = 1.087; September 1/0.88 = 1.1364. Change = 0.92/0.88 − 1 = +4.55%. A FALL in euros per dollar means the euro STRENGTHENED. Shortcut: old rate ÷ new rate − 1."
+  },
+  {
+   "id": "dat-015",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Units of each currency per 1 US dollar\nCurrency               1 March  1 September\n-------------------------------------------\nEuro (EUR)                0.92         0.88\nPound (GBP)               0.79         0.76\nYen (JPY)               148.20       155.60\nCanadian dollar (CAD)     1.36         1.39\nSwiss franc (CHF)         0.88         0.85",
+   "q": "Using the 1 September rates, how many yen would £1 buy?",
+   "options": [
+    "¥204.74",
+    "¥156.36",
+    "¥196.96",
+    "¥118.26",
+    "¥187.59"
+   ],
+   "answer": 0,
+   "why": "£0.76 = $1 = ¥155.60, so £1 = 155.60 ÷ 0.76 = ¥204.74."
+  },
+  {
+   "id": "dat-016",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Units of each currency per 1 US dollar\nCurrency               1 March  1 September\n-------------------------------------------\nEuro (EUR)                0.92         0.88\nPound (GBP)               0.79         0.76\nYen (JPY)               148.20       155.60\nCanadian dollar (CAD)     1.36         1.39\nSwiss franc (CHF)         0.88         0.85",
+   "q": "A US exporter receives a payment of ¥3,000,000. How many fewer dollars is it worth on 1 September than on 1 March?",
+   "options": [
+    "$22.20",
+    "$962.71",
+    "$1,426.74",
+    "$740.00",
+    "$1,002.71"
+   ],
+   "answer": 1,
+   "why": "March: 3,000,000 ÷ 148.2 = $20,242.91. September: 3,000,000 ÷ 155.6 = $19,280.21. Difference = $962.71."
+  },
+  {
+   "id": "dat-017",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Online shop: visits and sales by traffic channel, March\nChannel         Visits  Conversion rate (%)  Avg order value (€)\n----------------------------------------------------------------\nOrganic search  48,000                  2.5                   64\nPaid search     22,500                  3.2                   58\nSocial          31,000                  1.4                   45\nEmail            9,600                  4.5                   72\nReferral         6,400                  3.0                   81",
+   "q": "How many orders came from paid search?",
+   "options": [
+    "72",
+    "703",
+    "720",
+    "7,200",
+    "562"
+   ],
+   "answer": 2,
+   "why": "Orders = visits × conversion rate = 22,500 × 3.2% = 22,500 × 0.032 = 720."
+  },
+  {
+   "id": "dat-018",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Online shop: visits and sales by traffic channel, March\nChannel         Visits  Conversion rate (%)  Avg order value (€)\n----------------------------------------------------------------\nOrganic search  48,000                  2.5                   64\nPaid search     22,500                  3.2                   58\nSocial          31,000                  1.4                   45\nEmail            9,600                  4.5                   72\nReferral         6,400                  3.0                   81",
+   "q": "What revenue did the email channel generate?",
+   "options": [
+    "€27,994",
+    "€27,648",
+    "€691,200",
+    "€31,104",
+    "€311,040"
+   ],
+   "answer": 3,
+   "why": "Orders = 9,600 × 0.045 = 432. Revenue = 432 × €72 = €31,104."
+  },
+  {
+   "id": "dat-019",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Online shop: visits and sales by traffic channel, March\nChannel         Visits  Conversion rate (%)  Avg order value (€)\n----------------------------------------------------------------\nOrganic search  48,000                  2.5                   64\nPaid search     22,500                  3.2                   58\nSocial          31,000                  1.4                   45\nEmail            9,600                  4.5                   72\nReferral         6,400                  3.0                   81",
+   "q": "Which channel generated the most revenue?",
+   "options": [
+    "Email",
+    "Paid search",
+    "Referral",
+    "Social",
+    "Organic search"
+   ],
+   "answer": 4,
+   "why": "Revenue = visits × conversion × order value: Organic search €76,800; Paid search €41,760; Social €19,530; Email €31,104; Referral €15,552. Highest: Organic search."
+  },
+  {
+   "id": "dat-020",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Online shop: visits and sales by traffic channel, March\nChannel         Visits  Conversion rate (%)  Avg order value (€)\n----------------------------------------------------------------\nOrganic search  48,000                  2.5                   64\nPaid search     22,500                  3.2                   58\nSocial          31,000                  1.4                   45\nEmail            9,600                  4.5                   72\nReferral         6,400                  3.0                   81",
+   "q": "What was the overall conversion rate across all channels?",
+   "options": [
+    "2.53%",
+    "2.92%",
+    "2.9%",
+    "3%",
+    "2.83%"
+   ],
+   "answer": 0,
+   "why": "Total orders = 1,200 + 720 + 434 + 432 + 192 = 2,978. Total visits = 117,500. 2,978 ÷ 117,500 = 2.53%. The simple average of the five rates (2.92%) is wrong because channels have very different visit numbers."
+  },
+  {
+   "id": "dat-021",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Units produced per month and average defect rate (Q1)\nPlant    January  February   March  Defect rate\n-----------------------------------------------\nPlant A   12,400    13,100  12,850         2.0%\nPlant B    9,750    10,200  11,020         2.6%\nPlant C   15,300    14,900  15,600         1.2%",
+   "q": "What was the total output of all three plants in Q1?",
+   "options": [
+    "112,350",
+    "115,120",
+    "102,270",
+    "116,120",
+    "118,410"
+   ],
+   "answer": 1,
+   "why": "A: 38,350; B: 30,970; C: 45,800. Total = 115,120 units."
+  },
+  {
+   "id": "dat-022",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Units produced per month and average defect rate (Q1)\nPlant    January  February   March  Defect rate\n-----------------------------------------------\nPlant A   12,400    13,100  12,850         2.0%\nPlant B    9,750    10,200  11,020         2.6%\nPlant C   15,300    14,900  15,600         1.2%",
+   "q": "By what percentage did Plant B's output rise from January to March?",
+   "options": [
+    "11.5%",
+    "12.7%",
+    "13%",
+    "4.6%",
+    "1.3%"
+   ],
+   "answer": 2,
+   "why": "(11,020 − 9,750) ÷ 9,750 × 100 = 1,270 ÷ 9,750 × 100 = 13%."
+  },
+  {
+   "id": "dat-023",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Units produced per month and average defect rate (Q1)\nPlant    January  February   March  Defect rate\n-----------------------------------------------\nPlant A   12,400    13,100  12,850         2.0%\nPlant B    9,750    10,200  11,020         2.6%\nPlant C   15,300    14,900  15,600         1.2%",
+   "q": "Assuming each plant's defect rate applied in March, which plant produced the most defective units in March?",
+   "options": [
+    "Plant C",
+    "All the same",
+    "Plant A",
+    "Plant B"
+   ],
+   "answer": 3,
+   "why": "March defects: Plant A: 257; Plant B: 286.5; Plant C: 187.2. Plant B is highest — a higher defect rate outweighs its lower output."
+  },
+  {
+   "id": "dat-024",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Units produced per month and average defect rate (Q1)\nPlant    January  February   March  Defect rate\n-----------------------------------------------\nPlant A   12,400    13,100  12,850         2.0%\nPlant B    9,750    10,200  11,020         2.6%\nPlant C   15,300    14,900  15,600         1.2%",
+   "q": "What was the average monthly output for the three plants combined?",
+   "options": [
+    "39,141",
+    "39,470",
+    "12,791",
+    "37,450",
+    "38,373"
+   ],
+   "answer": 4,
+   "why": "Q1 total = 115,120. Average per month = 115,120 ÷ 3 = 38,373. Trap: ÷ 9 gives the average per plant per month."
+  },
+  {
+   "id": "dat-025",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Preferred way of commuting, by age group (1,600 respondents)\nAge group  Respondents  Car %  Bus %  Train %  Cycle %  Walk %\n--------------------------------------------------------------\n18-29              400     30     25       20       15      10\n30-44              520     45     15       20       10      10\n45-59              440     55     10       20        5      10\n60+                240     50     20       10        5      15",
+   "q": "How many respondents aged 30-44 prefer to cycle?",
+   "options": [
+    "52",
+    "60",
+    "78",
+    "104",
+    "16"
+   ],
+   "answer": 0,
+   "why": "10% of 520 = 52."
+  },
+  {
+   "id": "dat-026",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Preferred way of commuting, by age group (1,600 respondents)\nAge group  Respondents  Car %  Bus %  Train %  Cycle %  Walk %\n--------------------------------------------------------------\n18-29              400     30     25       20       15      10\n30-44              520     45     15       20       10      10\n45-59              440     55     10       20        5      10\n60+                240     50     20       10        5      15",
+   "q": "How many respondents in total prefer the train?",
+   "options": [
+    "280",
+    "296",
+    "326",
+    "272",
+    "320"
+   ],
+   "answer": 1,
+   "why": "18-29: 80; 30-44: 104; 45-59: 88; 60+: 24. Total = 296. Trap: averaging the four percentages (17.5%) and applying it to 1,600 gives 280."
+  },
+  {
+   "id": "dat-027",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Preferred way of commuting, by age group (1,600 respondents)\nAge group  Respondents  Car %  Bus %  Train %  Cycle %  Walk %\n--------------------------------------------------------------\n18-29              400     30     25       20       15      10\n30-44              520     45     15       20       10      10\n45-59              440     55     10       20        5      10\n60+                240     50     20       10        5      15",
+   "q": "What percentage of ALL respondents prefer to commute by car?",
+   "options": [
+    "50%",
+    "46.75%",
+    "44.75%",
+    "45%",
+    "41.5%"
+   ],
+   "answer": 2,
+   "why": "Car users: 120 + 234 + 242 + 120 = 716. 716 ÷ 1,600 × 100 = 44.75%."
+  },
+  {
+   "id": "dat-028",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Preferred way of commuting, by age group (1,600 respondents)\nAge group  Respondents  Car %  Bus %  Train %  Cycle %  Walk %\n--------------------------------------------------------------\n18-29              400     30     25       20       15      10\n30-44              520     45     15       20       10      10\n45-59              440     55     10       20        5      10\n60+                240     50     20       10        5      15",
+   "q": "Of all respondents who prefer to cycle, what percentage are aged 18-29?",
+   "options": [
+    "30%",
+    "25%",
+    "3.8%",
+    "41.1%",
+    "15%"
+   ],
+   "answer": 3,
+   "why": "Cyclists: 60 + 52 + 22 + 12 = 146. 18-29 cyclists = 60. 60 ÷ 146 × 100 = 41.1%. Trap: 15% is the share of 18-29s who cycle, not the share of cyclists who are 18-29."
+  },
+  {
+   "id": "dat-029",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Department spending, last year ($ thousands)\nCost item   Budget  Actual\n--------------------------\nSalaries       420     436\nTravel          35      28\nSoftware        60      71\nTraining        25      19\nMarketing       90     104\nFacilities      70      68",
+   "q": "By how much did total actual spending exceed the total budget?",
+   "options": [
+    "$41,000",
+    "$2,600",
+    "$39,000",
+    "$13,000",
+    "$26,000"
+   ],
+   "answer": 4,
+   "why": "Budget total = 700k; actual total = 726k. Overspend = 26k = $26,000. Remember to net off the underspends (travel, training, facilities)."
+  },
+  {
+   "id": "dat-030",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Department spending, last year ($ thousands)\nCost item   Budget  Actual\n--------------------------\nSalaries       420     436\nTravel          35      28\nSoftware        60      71\nTraining        25      19\nMarketing       90     104\nFacilities      70      68",
+   "q": "Which cost item had the largest percentage overspend?",
+   "options": [
+    "Software",
+    "Marketing",
+    "Training",
+    "Facilities",
+    "Salaries"
+   ],
+   "answer": 0,
+   "why": "Overspend %: Salaries 3.8%; Travel -20%; Software 18.3%; Training -24%; Marketing 15.6%; Facilities -2.9%. Software is highest; Marketing has the larger dollar overspend but a smaller percentage."
+  },
+  {
+   "id": "dat-031",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Department spending, last year ($ thousands)\nCost item   Budget  Actual\n--------------------------\nSalaries       420     436\nTravel          35      28\nSoftware        60      71\nTraining        25      19\nMarketing       90     104\nFacilities      70      68",
+   "q": "By what percentage was Travel under budget?",
+   "options": [
+    "15%",
+    "20%",
+    "80%",
+    "7%",
+    "25%"
+   ],
+   "answer": 1,
+   "why": "(35 − 28) ÷ 35 × 100 = 20%. Compare with the budget (the reference figure)."
+  },
+  {
+   "id": "dat-032",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Department spending, last year ($ thousands)\nCost item   Budget  Actual\n--------------------------\nSalaries       420     436\nTravel          35      28\nSoftware        60      71\nTraining        25      19\nMarketing       90     104\nFacilities      70      68",
+   "q": "Next year each item's budget will be set at last year's ACTUAL spend plus 5%. What will the total budget be?",
+   "options": [
+    "$767,300",
+    "$731,000",
+    "$762,300",
+    "$735,000",
+    "$1,089,000"
+   ],
+   "answer": 2,
+   "why": "Actual total = $726k. × 1.05 = $762.3k = $762,300. Increasing every item by 5% is the same as increasing the total by 5%."
+  },
+  {
+   "id": "dat-033",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Passengers carried by route (thousands)\nRoute             2021   2022   2023\n------------------------------------\nCity A – City B    820  1,150  1,310\nCity A – City C    460    590    655\nCity A – City D  1,240  1,480  1,520\nCity A – City E    310    395    468",
+   "q": "Which route had the highest percentage growth in passengers from 2021 to 2023?",
+   "options": [
+    "City A – City C",
+    "City A – City E",
+    "City A – City D",
+    "City A – City B"
+   ],
+   "answer": 3,
+   "why": "Growth 2021→2023: City B 59.8%; City C 42.4%; City D 22.6%; City E 51%. Highest: City A – City B."
+  },
+  {
+   "id": "dat-034",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Passengers carried by route (thousands)\nRoute             2021   2022   2023\n------------------------------------\nCity A – City B    820  1,150  1,310\nCity A – City C    460    590    655\nCity A – City D  1,240  1,480  1,520\nCity A – City E    310    395    468",
+   "q": "How many passengers were carried across all four routes in 2023?",
+   "options": [
+    "3,615,000",
+    "3,853,000",
+    "39,530,000",
+    "395,300",
+    "3,953,000"
+   ],
+   "answer": 4,
+   "why": "1,310 + 655 + 1,520 + 468 = 3,953 thousand = 3,953,000 passengers. Watch the units: the table is in thousands."
+  },
+  {
+   "id": "dat-035",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Passengers carried by route (thousands)\nRoute             2021   2022   2023\n------------------------------------\nCity A – City B    820  1,150  1,310\nCity A – City C    460    590    655\nCity A – City D  1,240  1,480  1,520\nCity A – City E    310    395    468",
+   "q": "What was the average annual (compound) growth rate in passengers on the City A – City E route between 2021 and 2023?",
+   "options": [
+    "22.9%",
+    "25.5%",
+    "18.5%",
+    "27.4%",
+    "51%"
+   ],
+   "answer": 0,
+   "why": "Two years of growth: 468 ÷ 310 = 1.5097. Annual factor = √1.5097 = 1.2287, i.e. 22.9% a year. Halving the total growth (25.5%) ignores compounding."
+  },
+  {
+   "id": "dat-036",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Passengers carried by route (thousands)\nRoute             2021   2022   2023\n------------------------------------\nCity A – City B    820  1,150  1,310\nCity A – City C    460    590    655\nCity A – City D  1,240  1,480  1,520\nCity A – City E    310    395    468",
+   "q": "What share of all 2021 passengers flew on the City A – City D route?",
+   "options": [
+    "78%",
+    "43.8%",
+    "25%",
+    "38.5%",
+    "40.9%"
+   ],
+   "answer": 1,
+   "why": "2021 total = 820 + 460 + 1,240 + 310 = 2,830. 1,240 ÷ 2,830 × 100 = 43.8%."
+  },
+  {
+   "id": "dat-037",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Supplier price list\nProduct  Unit price (£)  Discount on 50+ units  Delivery per unit (£)\n---------------------------------------------------------------------\nItem A             4.80                    10%                   0.30\nItem B            12.50                    15%                   0.55\nItem C             7.20                     8%                   0.40\nItem D            22.00                    12%                   0.90\nDiscounts apply to the unit price only (not delivery), on orders of 50 or more units of that product.",
+   "q": "What is the total cost, including delivery, of 30 units of Item B?",
+   "options": [
+    "£375.00",
+    "£332.77",
+    "£391.50",
+    "£318.75",
+    "£335.25"
+   ],
+   "answer": 2,
+   "why": "30 units is below the 50-unit threshold, so no discount. 30 × (12.50 + 0.55) = 30 × 13.05 = £391.5."
+  },
+  {
+   "id": "dat-038",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Supplier price list\nProduct  Unit price (£)  Discount on 50+ units  Delivery per unit (£)\n---------------------------------------------------------------------\nItem A             4.80                    10%                   0.30\nItem B            12.50                    15%                   0.55\nItem C             7.20                     8%                   0.40\nItem D            22.00                    12%                   0.90\nDiscounts apply to the unit price only (not delivery), on orders of 50 or more units of that product.",
+   "q": "What is the total cost, including delivery, of 60 units of Item A?",
+   "options": [
+    "£259.20",
+    "£295.20",
+    "£275.40",
+    "£277.20",
+    "£306.00"
+   ],
+   "answer": 3,
+   "why": "Discounted price = 4.80 × 0.9 = £4.32. Plus delivery £0.30 = £4.62 per unit. 60 × 4.62 = £277.2. Trap: discounting the delivery too gives £275.40."
+  },
+  {
+   "id": "dat-039",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Supplier price list\nProduct  Unit price (£)  Discount on 50+ units  Delivery per unit (£)\n---------------------------------------------------------------------\nItem A             4.80                    10%                   0.30\nItem B            12.50                    15%                   0.55\nItem C             7.20                     8%                   0.40\nItem D            22.00                    12%                   0.90\nDiscounts apply to the unit price only (not delivery), on orders of 50 or more units of that product.",
+   "q": "An order is placed for 40 units of Item C and 80 units of Item D. What is the total cost including delivery?",
+   "options": [
+    "£1,901.76",
+    "£1,879.68",
+    "£1,852.80",
+    "£2,136.00",
+    "£1,924.80"
+   ],
+   "answer": 4,
+   "why": "Item C (40 units, no discount): 40 × (7.20 + 0.40) = £304.00. Item D (80 units, 12% off): 22.00 × 0.88 = £19.36 + £0.90 = £20.26; × 80 = £1,620.80. Total = £1,924.8. The discount is per product, so the 40 units of C don't qualify even though the whole order is 120 units."
+  },
+  {
+   "id": "dat-040",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Supplier price list\nProduct  Unit price (£)  Discount on 50+ units  Delivery per unit (£)\n---------------------------------------------------------------------\nItem A             4.80                    10%                   0.30\nItem B            12.50                    15%                   0.55\nItem C             7.20                     8%                   0.40\nItem D            22.00                    12%                   0.90\nDiscounts apply to the unit price only (not delivery), on orders of 50 or more units of that product.",
+   "q": "How much cheaper is it to order 50 units of Item D than 49 units?",
+   "options": [
+    "£109.10",
+    "£2.64",
+    "£64.10",
+    "£132.00",
+    "£154.10"
+   ],
+   "answer": 0,
+   "why": "49 units: 49 × 22.90 = £1,122.10. 50 units: 50 × 20.26 = £1,013.00. 50 units is £109.10 cheaper, because the discount then applies to every unit."
+  },
+  {
+   "id": "dat-041",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Customer helpline performance, last month\nWeek    Calls received  Calls answered  Avg handling time (min)  Staff\n----------------------------------------------------------------------\nWeek 1           4,820           4,531                      6.4     24\nWeek 2           5,150           4,738                      6.8     24\nWeek 3           4,640           4,501                      6.1     22\nWeek 4           5,480           4,932                      7.0     26",
+   "q": "What percentage of calls received in Week 2 were answered?",
+   "options": [
+    "98.7%",
+    "92%",
+    "8%",
+    "86.5%",
+    "94%"
+   ],
+   "answer": 1,
+   "why": "4,738 ÷ 5,150 × 100 = 92%."
+  },
+  {
+   "id": "dat-042",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Customer helpline performance, last month\nWeek    Calls received  Calls answered  Avg handling time (min)  Staff\n----------------------------------------------------------------------\nWeek 1           4,820           4,531                      6.4     24\nWeek 2           5,150           4,738                      6.8     24\nWeek 3           4,640           4,501                      6.1     22\nWeek 4           5,480           4,932                      7.0     26",
+   "q": "Which week had the highest percentage of calls NOT answered?",
+   "options": [
+    "Week 2",
+    "Week 1",
+    "Week 4",
+    "Week 3"
+   ],
+   "answer": 2,
+   "why": "Unanswered %: Week 1 6%; Week 2 8%; Week 3 3%; Week 4 10%. Highest: Week 4."
+  },
+  {
+   "id": "dat-043",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Customer helpline performance, last month\nWeek    Calls received  Calls answered  Avg handling time (min)  Staff\n----------------------------------------------------------------------\nWeek 1           4,820           4,531                      6.4     24\nWeek 2           5,150           4,738                      6.8     24\nWeek 3           4,640           4,501                      6.1     22\nWeek 4           5,480           4,932                      7.0     26",
+   "q": "In Week 4, how many staff hours were spent handling answered calls (to 1 decimal place)?",
+   "options": [
+    "22.1 hours",
+    "345.2 hours",
+    "639.3 hours",
+    "575.4 hours",
+    "704.6 hours"
+   ],
+   "answer": 3,
+   "why": "4,932 calls × 7.0 min = 34,524 min. ÷ 60 = 575.4 hours. Use calls ANSWERED, not received."
+  },
+  {
+   "id": "dat-044",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Customer helpline performance, last month\nWeek    Calls received  Calls answered  Avg handling time (min)  Staff\n----------------------------------------------------------------------\nWeek 1           4,820           4,531                      6.4     24\nWeek 2           5,150           4,738                      6.8     24\nWeek 3           4,640           4,501                      6.1     22\nWeek 4           5,480           4,932                      7.0     26",
+   "q": "In Week 3, how many calls were answered per member of staff (to 1 decimal place)?",
+   "options": [
+    "210.9 calls",
+    "201.2 calls",
+    "173.1 calls",
+    "187.5 calls",
+    "204.6 calls"
+   ],
+   "answer": 4,
+   "why": "4,501 ÷ 22 = 204.6 calls per person."
+  },
+  {
+   "id": "dat-045",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Exam results by subject, one exam centre group\nSubject    Candidates  Pass rate (%)  Average score (%)\n-------------------------------------------------------\nMaths           1,250             72               61.5\nEnglish         1,400             81               64.2\nPhysics           625             68               58.9\nChemistry         550             74               60.3\nBiology           800             79               63.8",
+   "q": "How many English candidates failed?",
+   "options": [
+    "266",
+    "501",
+    "350",
+    "253",
+    "1,134"
+   ],
+   "answer": 0,
+   "why": "Fail rate = 100% − 81% = 19%. 19% of 1,400 = 266."
+  },
+  {
+   "id": "dat-046",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Exam results by subject, one exam centre group\nSubject    Candidates  Pass rate (%)  Average score (%)\n-------------------------------------------------------\nMaths           1,250             72               61.5\nEnglish         1,400             81               64.2\nPhysics           625             68               58.9\nChemistry         550             74               60.3\nBiology           800             79               63.8",
+   "q": "Which subject had the greatest NUMBER of candidates who failed?",
+   "options": [
+    "Chemistry",
+    "Maths",
+    "English",
+    "Biology",
+    "Physics"
+   ],
+   "answer": 1,
+   "why": "Failures: Maths 350; English 266; Physics 200; Chemistry 143; Biology 168. Maths has most — Physics has the lowest pass rate but far fewer candidates."
+  },
+  {
+   "id": "dat-047",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Exam results by subject, one exam centre group\nSubject    Candidates  Pass rate (%)  Average score (%)\n-------------------------------------------------------\nMaths           1,250             72               61.5\nEnglish         1,400             81               64.2\nPhysics           625             68               58.9\nChemistry         550             74               60.3\nBiology           800             79               63.8",
+   "q": "How many passes were there in total across all five subjects?",
+   "options": [
+    "3,232",
+    "3,700",
+    "3,498",
+    "3,598",
+    "3,460"
+   ],
+   "answer": 2,
+   "why": "Maths 900 + English 1,134 + Physics 425 + Chemistry 407 + Biology 632 = 3,498."
+  },
+  {
+   "id": "dat-048",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Exam results by subject, one exam centre group\nSubject    Candidates  Pass rate (%)  Average score (%)\n-------------------------------------------------------\nMaths           1,250             72               61.5\nEnglish         1,400             81               64.2\nPhysics           625             68               58.9\nChemistry         550             74               60.3\nBiology           800             79               63.8",
+   "q": "What was the overall pass rate across all candidates in all five subjects?",
+   "options": [
+    "74.8%",
+    "76%",
+    "77.1%",
+    "75.6%",
+    "75%"
+   ],
+   "answer": 3,
+   "why": "Total passes 3,498 ÷ total candidates 4,625 × 100 = 75.6%. The simple average of the five pass rates (74.8%) gives small subjects too much weight."
+  },
+  {
+   "id": "dat-049",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Weather station records, January–June\nMonth  Rainfall (mm)  Mean temp (°C)  Sunshine (hours)\n------------------------------------------------------\nJan               84             4.2                55\nFeb               61             5.1                78\nMar               58             7.6               115\nApr               47            10.3               160\nMay               52            13.8               198\nJun               39            16.9               205",
+   "q": "What was the mean monthly rainfall from January to June (to 1 decimal place)?",
+   "options": [
+    "55 mm",
+    "56 mm",
+    "68.2 mm",
+    "61.5 mm",
+    "56.8 mm"
+   ],
+   "answer": 4,
+   "why": "Total = 84 + 61 + 58 + 47 + 52 + 39 = 341 mm. ÷ 6 = 56.8 mm."
+  },
+  {
+   "id": "dat-050",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Weather station records, January–June\nMonth  Rainfall (mm)  Mean temp (°C)  Sunshine (hours)\n------------------------------------------------------\nJan               84             4.2                55\nFeb               61             5.1                78\nMar               58             7.6               115\nApr               47            10.3               160\nMay               52            13.8               198\nJun               39            16.9               205",
+   "q": "What percentage of the January–June rainfall fell in January?",
+   "options": [
+    "24.6%",
+    "32.7%",
+    "16.7%",
+    "21.5%",
+    "30%"
+   ],
+   "answer": 0,
+   "why": "84 ÷ 341 × 100 = 24.6%."
+  },
+  {
+   "id": "dat-051",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Weather station records, January–June\nMonth  Rainfall (mm)  Mean temp (°C)  Sunshine (hours)\n------------------------------------------------------\nJan               84             4.2                55\nFeb               61             5.1                78\nMar               58             7.6               115\nApr               47            10.3               160\nMay               52            13.8               198\nJun               39            16.9               205",
+   "q": "Between which two consecutive months did the mean temperature rise the most?",
+   "options": [
+    "Feb to Mar",
+    "Apr to May",
+    "Mar to Apr",
+    "May to Jun",
+    "Jan to Feb"
+   ],
+   "answer": 1,
+   "why": "Rises: Jan to Feb 0.9 °C; Feb to Mar 2.5 °C; Mar to Apr 2.7 °C; Apr to May 3.5 °C; May to Jun 3.1 °C. Largest: Apr to May."
+  },
+  {
+   "id": "dat-052",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Weather station records, January–June\nMonth  Rainfall (mm)  Mean temp (°C)  Sunshine (hours)\n------------------------------------------------------\nJan               84             4.2                55\nFeb               61             5.1                78\nMar               58             7.6               115\nApr               47            10.3               160\nMay               52            13.8               198\nJun               39            16.9               205",
+   "q": "By what percentage did monthly sunshine hours increase from January to June?",
+   "options": [
+    "260%",
+    "372.7%",
+    "272.7%",
+    "150%",
+    "73.2%"
+   ],
+   "answer": 2,
+   "why": "(205 − 55) ÷ 55 × 100 = 150 ÷ 55 × 100 = 272.7%. Note 205/55 = 3.73 means the June figure is 373% OF January's, a 273% INCREASE."
+  },
+  {
+   "id": "dat-053",
+   "type": "mcq",
+   "level": 1,
+   "passage": "An investor's share portfolio\nCompany  Shares held  Buy price ($)  Current price ($)  Annual dividend/share ($)\n---------------------------------------------------------------------------------\nAlpha            400          12.50              15.20                       0.48\nBeta             250          38.00              34.20                       1.10\nGamma          1,200           4.75               5.60                       0.12\nDelta            150          62.40              71.76                       2.05",
+   "q": "What is the current value of the Gamma holding?",
+   "options": [
+    "$5,700.00",
+    "$672.00",
+    "$7,392.00",
+    "$6,720.00",
+    "$1,020.00"
+   ],
+   "answer": 3,
+   "why": "1,200 × $5.60 = $6,720."
+  },
+  {
+   "id": "dat-054",
+   "type": "mcq",
+   "level": 2,
+   "passage": "An investor's share portfolio\nCompany  Shares held  Buy price ($)  Current price ($)  Annual dividend/share ($)\n---------------------------------------------------------------------------------\nAlpha            400          12.50              15.20                       0.48\nBeta             250          38.00              34.20                       1.10\nGamma          1,200           4.75               5.60                       0.12\nDelta            150          62.40              71.76                       2.05",
+   "q": "Which share has risen the most in percentage terms since it was bought?",
+   "options": [
+    "Alpha",
+    "Delta",
+    "Gamma",
+    "Beta"
+   ],
+   "answer": 0,
+   "why": "Price change: Alpha 21.6%; Beta -10%; Gamma 17.9%; Delta 15%. Alpha is highest; Delta has the largest dollar rise per share but a smaller percentage."
+  },
+  {
+   "id": "dat-055",
+   "type": "mcq",
+   "level": 3,
+   "passage": "An investor's share portfolio\nCompany  Shares held  Buy price ($)  Current price ($)  Annual dividend/share ($)\n---------------------------------------------------------------------------------\nAlpha            400          12.50              15.20                       0.48\nBeta             250          38.00              34.20                       1.10\nGamma          1,200           4.75               5.60                       0.12\nDelta            150          62.40              71.76                       2.05",
+   "q": "What is the percentage gain on the whole portfolio (current value against purchase cost, ignoring dividends)?",
+   "options": [
+    "2.6%",
+    "11.1%",
+    "10.6%",
+    "8%",
+    "8.6%"
+   ],
+   "answer": 4,
+   "why": "Cost = 5,000 + 9,500 + 5,700 + 9,360 = $29,560. Value = 6,080 + 8,550 + 6,720 + 10,764 = $32,114. Gain = $2,554 ÷ $29,560 = 8.6%. Averaging the four percentage changes (11.1%) ignores how much is invested in each."
+  },
+  {
+   "id": "dat-056",
+   "type": "mcq",
+   "level": 2,
+   "passage": "An investor's share portfolio\nCompany  Shares held  Buy price ($)  Current price ($)  Annual dividend/share ($)\n---------------------------------------------------------------------------------\nAlpha            400          12.50              15.20                       0.48\nBeta             250          38.00              34.20                       1.10\nGamma          1,200           4.75               5.60                       0.12\nDelta            150          62.40              71.76                       2.05",
+   "q": "What is Beta's dividend yield based on its CURRENT price?",
+   "options": [
+    "11%",
+    "3.22%",
+    "3%",
+    "31.09%",
+    "2.89%"
+   ],
+   "answer": 1,
+   "why": "Yield = dividend ÷ price = 1.10 ÷ 34.20 × 100 = 3.22%. Using the buy price gives 2.89%."
+  },
+  {
+   "id": "dat-057",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Exports by product group (€ million)\nProduct group   2022   2023\n---------------------------\nMachinery      4,820  5,130\nChemicals      2,940  3,010\nFood & drink   1,760  1,980\nVehicles       3,510  3,260\nTextiles         880    850\nElectronics    2,150  2,620",
+   "q": "What was the total value of exports in 2023?",
+   "options": [
+    "€16.6 billion",
+    "€17.14 billion",
+    "€16.85 billion",
+    "€1.69 billion",
+    "€16.06 billion"
+   ],
+   "answer": 2,
+   "why": "5,130 + 3,010 + 1,980 + 3,260 + 850 + 2,620 = €16,850 million = €16.85 billion."
+  },
+  {
+   "id": "dat-058",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Exports by product group (€ million)\nProduct group   2022   2023\n---------------------------\nMachinery      4,820  5,130\nChemicals      2,940  3,010\nFood & drink   1,760  1,980\nVehicles       3,510  3,260\nTextiles         880    850\nElectronics    2,150  2,620",
+   "q": "By what percentage did electronics exports grow from 2022 to 2023?",
+   "options": [
+    "12.5%",
+    "47%",
+    "17.9%",
+    "21.9%",
+    "121.9%"
+   ],
+   "answer": 3,
+   "why": "(2,620 − 2,150) ÷ 2,150 × 100 = 470 ÷ 2,150 × 100 = 21.9%."
+  },
+  {
+   "id": "dat-059",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Exports by product group (€ million)\nProduct group   2022   2023\n---------------------------\nMachinery      4,820  5,130\nChemicals      2,940  3,010\nFood & drink   1,760  1,980\nVehicles       3,510  3,260\nTextiles         880    850\nElectronics    2,150  2,620",
+   "q": "What percentage of total 2023 exports was machinery?",
+   "options": [
+    "33.4%",
+    "43.8%",
+    "16.7%",
+    "30%",
+    "30.4%"
+   ],
+   "answer": 4,
+   "why": "5,130 ÷ 16,850 × 100 = 30.4%."
+  },
+  {
+   "id": "dat-060",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Exports by product group (€ million)\nProduct group   2022   2023\n---------------------------\nMachinery      4,820  5,130\nChemicals      2,940  3,010\nFood & drink   1,760  1,980\nVehicles       3,510  3,260\nTextiles         880    850\nElectronics    2,150  2,620",
+   "q": "If electronics exports keep growing at the same annual percentage rate as 2022→2023, what will they be in 2025 (to the nearest €10 million)?",
+   "options": [
+    "€3,890 million",
+    "€3,560 million",
+    "€3,765 million",
+    "€4,279 million",
+    "€3,193 million"
+   ],
+   "answer": 0,
+   "why": "Growth factor = 2,620 ÷ 2,150 = 1.2186. 2025 = 2,620 × 1.2186² = 3,891 ≈ €3,890 million. Adding 470 twice (€3,560m) assumes linear growth."
+  },
+  {
+   "id": "dat-061",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Household waste and recycling by council\nCouncil  Households  Waste per household (kg/yr)  Recycling rate (%)\n--------------------------------------------------------------------\nNorth        42,000                          480                  46\nCentral      58,500                          455                  38\nCoastal      31,200                          510                  52\nValley       24,800                          530                  41",
+   "q": "How many tonnes of household waste does Coastal produce per year? (1 tonne = 1,000 kg)",
+   "options": [
+    "8,274 tonnes",
+    "15,912 tonnes",
+    "15,912,000 tonnes",
+    "1,591 tonnes",
+    "159,120 tonnes"
+   ],
+   "answer": 1,
+   "why": "31,200 × 510 kg = 15,912,000 kg = 15,912 tonnes."
+  },
+  {
+   "id": "dat-062",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Household waste and recycling by council\nCouncil  Households  Waste per household (kg/yr)  Recycling rate (%)\n--------------------------------------------------------------------\nNorth        42,000                          480                  46\nCentral      58,500                          455                  38\nCoastal      31,200                          510                  52\nValley       24,800                          530                  41",
+   "q": "Which council recycles the greatest weight of waste?",
+   "options": [
+    "Coastal",
+    "North",
+    "Central",
+    "Valley"
+   ],
+   "answer": 2,
+   "why": "Recycled tonnes = households × kg × rate ÷ 1,000: North 9,274 t; Central 10,115 t; Coastal 8,274 t; Valley 5,389 t. Central recycles most despite the lowest rate, because it has the most households."
+  },
+  {
+   "id": "dat-063",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Household waste and recycling by council\nCouncil  Households  Waste per household (kg/yr)  Recycling rate (%)\n--------------------------------------------------------------------\nNorth        42,000                          480                  46\nCentral      58,500                          455                  38\nCoastal      31,200                          510                  52\nValley       24,800                          530                  41",
+   "q": "Approximately how many tonnes does Central recycle per year?",
+   "options": [
+    "22,230 tonnes",
+    "16,503 tonnes",
+    "101,146 tonnes",
+    "10,115 tonnes",
+    "12,138 tonnes"
+   ],
+   "answer": 3,
+   "why": "Waste = 58,500 × 455 = 26,617,500 kg = 26,617.5 t. × 0.38 = 10,114.6 ≈ 10,115 tonnes."
+  },
+  {
+   "id": "dat-064",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Household waste and recycling by council\nCouncil  Households  Waste per household (kg/yr)  Recycling rate (%)\n--------------------------------------------------------------------\nNorth        42,000                          480                  46\nCentral      58,500                          455                  38\nCoastal      31,200                          510                  52\nValley       24,800                          530                  41",
+   "q": "What is the combined recycling rate across all four councils (by weight)?",
+   "options": [
+    "42.1%",
+    "44.2%",
+    "46%",
+    "41%",
+    "43.6%"
+   ],
+   "answer": 4,
+   "why": "Total waste = 75,833.5 t; total recycled = 33,051.5 t. Rate = 43.6%. The plain average of the four rates is 44.25% — wrong because councils produce different amounts of waste."
+  },
+  {
+   "id": "dat-065",
+   "type": "mcq",
+   "level": 1,
+   "passage": "IT project: planned versus actual effort\nPhase   Planned days  Actual days  Day rate (£)\n-----------------------------------------------\nDesign            20           24           650\nBuild             45           52           540\nTest              15           13           480\nDeploy             6            8           720",
+   "q": "What was the total PLANNED cost of the project?",
+   "options": [
+    "£48,820",
+    "£51,385",
+    "£50,820",
+    "£55,680",
+    "£44,500"
+   ],
+   "answer": 0,
+   "why": "20 × 650 + 45 × 540 + 15 × 480 + 6 × 720 = 13,000 + 24,300 + 7,200 + 4,320 = £48,820."
+  },
+  {
+   "id": "dat-066",
+   "type": "mcq",
+   "level": 3,
+   "passage": "IT project: planned versus actual effort\nPhase   Planned days  Actual days  Day rate (£)\n-----------------------------------------------\nDesign            20           24           650\nBuild             45           52           540\nTest              15           13           480\nDeploy             6            8           720",
+   "q": "By how much did the actual cost exceed the planned cost?",
+   "options": [
+    "£5,940",
+    "£6,860",
+    "£6,600",
+    "£5,420",
+    "£7,820"
+   ],
+   "answer": 1,
+   "why": "Actual = 24 × 650 + 52 × 540 + 13 × 480 + 8 × 720 = 15,600 + 28,080 + 6,240 + 5,760 = £55,680. Overrun = £55,680 − £48,820 = £6,860."
+  },
+  {
+   "id": "dat-067",
+   "type": "mcq",
+   "level": 2,
+   "passage": "IT project: planned versus actual effort\nPhase   Planned days  Actual days  Day rate (£)\n-----------------------------------------------\nDesign            20           24           650\nBuild             45           52           540\nTest              15           13           480\nDeploy             6            8           720",
+   "q": "What was the cost overrun as a percentage of the planned cost?",
+   "options": [
+    "12.8%",
+    "16%",
+    "14.1%",
+    "12%",
+    "12.3%"
+   ],
+   "answer": 2,
+   "why": "£6,860 ÷ £48,820 × 100 = 14.1%. Note this differs from the overrun in days (+12.8%) because phases have different day rates."
+  },
+  {
+   "id": "dat-068",
+   "type": "mcq",
+   "level": 1,
+   "passage": "IT project: planned versus actual effort\nPhase   Planned days  Actual days  Day rate (£)\n-----------------------------------------------\nDesign            20           24           650\nBuild             45           52           540\nTest              15           13           480\nDeploy             6            8           720",
+   "q": "Which phase had the largest percentage overrun in days?",
+   "options": [
+    "Deploy",
+    "Design",
+    "Build",
+    "Test"
+   ],
+   "answer": 0,
+   "why": "Day overruns: Design 20%; Build 15.6%; Test -13.3%; Deploy 33.3%. Deploy is highest; Build ran over by the most days (7) but that is only 15.6%."
+  },
+  {
+   "id": "dat-069",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Insurance claims received last year\nClaim type  Claims received  Average claim (£)  Approved (%)\n------------------------------------------------------------\nMotor                 3,425              2,850            88\nHome                  1,950              4,120            82\nTravel                2,700                640            91\nPet                   1,280                910            85",
+   "q": "How many Home claims were approved?",
+   "options": [
+    "2,808",
+    "351",
+    "1,439",
+    "1,868",
+    "1,599"
+   ],
+   "answer": 4,
+   "why": "82% of 1,950 = 1,599."
+  },
+  {
+   "id": "dat-070",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Insurance claims received last year\nClaim type  Claims received  Average claim (£)  Approved (%)\n------------------------------------------------------------\nMotor                 3,425              2,850            88\nHome                  1,950              4,120            82\nTravel                2,700                640            91\nPet                   1,280                910            85",
+   "q": "Assuming approved claims are paid at the average claim value, how much was paid out on Motor claims?",
+   "options": [
+    "£858,990",
+    "£9,761,250",
+    "£1,171,350",
+    "£8,589,900",
+    "£9,448,890"
+   ],
+   "answer": 3,
+   "why": "Approved = 3,425 × 0.88 = 3,014. Paid = 3,014 × £2,850 = £8,589,900."
+  },
+  {
+   "id": "dat-071",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Insurance claims received last year\nClaim type  Claims received  Average claim (£)  Approved (%)\n------------------------------------------------------------\nMotor                 3,425              2,850            88\nHome                  1,950              4,120            82\nTravel                2,700                640            91\nPet                   1,280                910            85",
+   "q": "On the same assumption, which claim type paid out the most in total?",
+   "options": [
+    "Travel",
+    "Home",
+    "Pet",
+    "Motor"
+   ],
+   "answer": 3,
+   "why": "Payouts: Motor £8,589,900; Home £6,587,880; Travel £1,572,480; Pet £990,080. Highest: Motor."
+  },
+  {
+   "id": "dat-072",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Insurance claims received last year\nClaim type  Claims received  Average claim (£)  Approved (%)\n------------------------------------------------------------\nMotor                 3,425              2,850            88\nHome                  1,950              4,120            82\nTravel                2,700                640            91\nPet                   1,280                910            85",
+   "q": "What percentage of ALL claims received were approved?",
+   "options": [
+    "85%",
+    "88.4%",
+    "87.2%",
+    "88%",
+    "86.5%"
+   ],
+   "answer": 2,
+   "why": "Approved: 3,014 + 1,599 + 2,457 + 1,088 = 8,158. Total claims = 9,355. 8,158 ÷ 9,355 = 87.2%. The plain average of the four rates is 86.5%."
+  },
+  {
+   "id": "dat-073",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Company fleet, typical month\nVehicle  Distance per month (km)  Fuel use (L/100 km)\n-----------------------------------------------------\nTruck A                    8,400                 28.5\nTruck B                    7,950                 31.2\nVan C                      5,600                 11.8\nVan D                      6,250                 10.4\nFuel price: €1.65 per litre",
+   "q": "How many litres of fuel does Truck A use in a typical month?",
+   "options": [
+    "239 litres",
+    "2,633 litres",
+    "3,950 litres",
+    "295 litres",
+    "2,394 litres"
+   ],
+   "answer": 4,
+   "why": "8,400 km × 28.5 L ÷ 100 km = 2,394 litres."
+  },
+  {
+   "id": "dat-074",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Company fleet, typical month\nVehicle  Distance per month (km)  Fuel use (L/100 km)\n-----------------------------------------------------\nTruck A                    8,400                 28.5\nTruck B                    7,950                 31.2\nVan C                      5,600                 11.8\nVan D                      6,250                 10.4\nFuel price: €1.65 per litre",
+   "q": "What is Van D's monthly fuel cost?",
+   "options": [
+    "€1,072.50",
+    "€650.00",
+    "€1,179.75",
+    "€107.25",
+    "€991.59"
+   ],
+   "answer": 0,
+   "why": "Fuel = 6,250 × 10.4 ÷ 100 = 650 L. Cost = 650 × €1.65 = €1,072.5."
+  },
+  {
+   "id": "dat-075",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Company fleet, typical month\nVehicle  Distance per month (km)  Fuel use (L/100 km)\n-----------------------------------------------------\nTruck A                    8,400                 28.5\nTruck B                    7,950                 31.2\nVan C                      5,600                 11.8\nVan D                      6,250                 10.4\nFuel price: €1.65 per litre",
+   "q": "What is the total monthly fuel cost for the whole fleet?",
+   "options": [
+    "€9,527.02",
+    "€10,205.58",
+    "€11,226.14",
+    "€6,185.20",
+    "€9,796.31"
+   ],
+   "answer": 1,
+   "why": "Litres: A 2,394 + B 2,480.4 + C 660.8 + D 650 = 6,185.2 L. × €1.65 = €10,205.58."
+  },
+  {
+   "id": "dat-076",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Company fleet, typical month\nVehicle  Distance per month (km)  Fuel use (L/100 km)\n-----------------------------------------------------\nTruck A                    8,400                 28.5\nTruck B                    7,950                 31.2\nVan C                      5,600                 11.8\nVan D                      6,250                 10.4\nFuel price: €1.65 per litre",
+   "q": "If Truck B's fuel consumption (L/100 km) were reduced by 10%, how much would the company save per month?",
+   "options": [
+    "€248.04",
+    "€409.27",
+    "€368.34",
+    "€3,683.39",
+    "€514.80"
+   ],
+   "answer": 1,
+   "why": "Current use = 7,950 × 31.2 ÷ 100 = 2,480.4 L. A 10% cut saves 248.04 L. × €1.65 = €409.27. Trap: €2,250.96 is the NEW monthly cost, not the saving."
+  },
+  {
+   "id": "dat-077",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Retail chain: store performance\nStore    Floor area (m²)  Annual sales (£000)  Staff\n----------------------------------------------------\nStore 1            1,200                3,480     32\nStore 2              850                2,720     24\nStore 3            1,500                3,900     41\nStore 4              640                2,176     18\nStore 5              980                2,744     27",
+   "q": "What are Store 4's annual sales per square metre?",
+   "options": [
+    "£2,941",
+    "£3,200",
+    "£3,400",
+    "£1,209",
+    "£340"
+   ],
+   "answer": 2,
+   "why": "Sales = £2,176,000. ÷ 640 m² = £3,400 per m². Remember the table is in £ thousands."
+  },
+  {
+   "id": "dat-078",
+   "type": "mcq",
+   "level": 2,
+   "passage": "Retail chain: store performance\nStore    Floor area (m²)  Annual sales (£000)  Staff\n----------------------------------------------------\nStore 1            1,200                3,480     32\nStore 2              850                2,720     24\nStore 3            1,500                3,900     41\nStore 4              640                2,176     18\nStore 5              980                2,744     27",
+   "q": "Which store has the highest sales per member of staff?",
+   "options": [
+    "Store 1",
+    "Store 3",
+    "Store 5",
+    "Store 4",
+    "Store 2"
+   ],
+   "answer": 3,
+   "why": "Sales per staff (£000): Store 1 108.75; Store 2 113.33; Store 3 95.12; Store 4 120.89; Store 5 101.63. Highest: Store 4."
+  },
+  {
+   "id": "dat-079",
+   "type": "mcq",
+   "level": 1,
+   "passage": "Retail chain: store performance\nStore    Floor area (m²)  Annual sales (£000)  Staff\n----------------------------------------------------\nStore 1            1,200                3,480     32\nStore 2              850                2,720     24\nStore 3            1,500                3,900     41\nStore 4              640                2,176     18\nStore 5              980                2,744     27",
+   "q": "What were the total annual sales of the five stores?",
+   "options": [
+    "£15.4 million",
+    "£150.2 million",
+    "£1.5 million",
+    "£12.84 million",
+    "£15.02 million"
+   ],
+   "answer": 4,
+   "why": "3,480 + 2,720 + 3,900 + 2,176 + 2,744 = £15,020 thousand = £15.02 million."
+  },
+  {
+   "id": "dat-080",
+   "type": "mcq",
+   "level": 3,
+   "passage": "Retail chain: store performance\nStore    Floor area (m²)  Annual sales (£000)  Staff\n----------------------------------------------------\nStore 1            1,200                3,480     32\nStore 2              850                2,720     24\nStore 3            1,500                3,900     41\nStore 4              640                2,176     18\nStore 5              980                2,744     27",
+   "q": "What are average sales per square metre across the whole chain (to the nearest pound)?",
+   "options": [
+    "£2,905",
+    "£3,000",
+    "£2,980",
+    "£291",
+    "£3,055"
+   ],
+   "answer": 0,
+   "why": "Total sales £15,020k ÷ total area 5,170 m² = £2,905 per m². Averaging the five stores' figures gives £2,980 — wrong because stores differ in size."
+  }
+ ]
+}

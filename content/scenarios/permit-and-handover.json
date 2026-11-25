@@ -1,0 +1,138 @@
+{
+  "id": "permit-and-handover",
+  "title": "The night shift handover",
+  "area": "HSE & process safety",
+  "after": 25,
+  "days": [
+    25,
+    18
+  ],
+  "minutes": 7,
+  "role": "You are the incoming night-shift production supervisor on an offshore gas and condensate platform. You sign off on permits to work for your area.",
+  "setting": "6:00pm, North Sea, mid-winter. The day supervisor, Gareth, is already in his survival suit for the helicopter home. He's been on the platform for 21 days. Your platform processes gas and condensate (light liquid hydrocarbon) from 18 wells and exports both by pipeline. Tonight, two condensate injection pumps, A and B, push condensate into the export line. Several maintenance jobs are running under permits to work: written authorisations that say what work is being done, what has been isolated, and what must happen before equipment is returned to service.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Five-minute handover",
+      "text": "Gareth hands you a stack of permits. 'All quiet. Pump A's down for maintenance, B's running fine. Couple of hot work jobs on the deck below. Helicopter's waiting, I need to go.' He's halfway to the door. The control room operator glances over at you, waiting to see whether you'll sign the handover sheet.",
+      "choices": [
+        {
+          "label": "Ask him to stop for five minutes: walk through each live permit and the handover log together, and confirm exactly what has been done to pump A.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Yes. Shift handover is one of the highest-risk moments in operations, because information lives in people's heads. Five minutes of awkwardness with a tired colleague is nothing compared with an incomplete picture all night."
+        },
+        {
+          "label": "Let him go; he's exhausted, and you'll read the permits yourself.",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "Kind, and reading the permits is good. But paperwork rarely captures everything: what's half-finished, what's temporary, what 'down for maintenance' actually means physically. The person who knows is about to fly away."
+        },
+        {
+          "label": "Sign the handover; 'all quiet' from an experienced supervisor is good enough.",
+          "next": "n1b",
+          "points": 1,
+          "feedback": "'All quiet' is a feeling, not a status. You're now accountable for every permit in that stack. Signing without understanding them means accepting risks you can't see."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Reading the stack alone",
+      "text": "Gareth's helicopter has gone. You go through the permits at your desk. There are two for pump A: one for general maintenance, signed off as complete, and another, filed separately in the suspended permits box, for 'PSV recertification'. You're not sure what state pump A is really in.",
+      "choices": [
+        {
+          "label": "Check the suspended permit properly, call the maintenance lead, and go and look at pump A yourself before relying on it.",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Good recovery. A separately filed permit is a warning sign that something on pump A is still not finished. Physically checking the equipment, not just the paperwork, closes the gap the rushed handover left."
+        },
+        {
+          "label": "The general maintenance permit says complete, so treat pump A as available.",
+          "next": "end-piper",
+          "points": 0,
+          "feedback": "Two permits on one piece of equipment means two separate jobs. One being complete says nothing about the other. Assuming equipment is ready because one form looks finished is exactly how Piper Alpha happened."
+        }
+      ]
+    },
+    "n2": {
+      "title": "What 'down' means",
+      "text": "You find the detail. On pump A, the pressure safety valve (PSV), which protects the pump against overpressure, was removed today for recertification. A blank flange has been fitted in its place, hand-tight, as a temporary cover. The PSV is onshore. The pump is isolated but not ready, and nothing on the control room display shows the PSV is missing.",
+      "choices": [
+        {
+          "label": "Tag pump A's start controls 'DO NOT START: PSV removed', record it in the shift log and on the control room display, and brief the control room operator in person.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is how you turn knowledge in your head into a barrier on the plant. Tags, the log and a face-to-face briefing make the hazard visible to anyone who might try to use the pump tonight, even when you're not there."
+        },
+        {
+          "label": "Make a note in your notebook and remember to tell the morning shift.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Your notebook protects nobody at 10pm when someone else is deciding what to start. Critical information must live on the equipment and in the systems, where decisions get made."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Pump B trips",
+      "text": "9:50pm. Pump B trips. Condensate is backing up and pressure is rising in the separators. If you can't get condensate moving within about 30 minutes, the whole platform's gas production will shut down. The control room operator calls: 'Pump A looks fine on screen. Can we start it?' The onshore production manager is on the phone pushing to keep the gas flowing.",
+      "choices": [
+        {
+          "label": "No. Pump A cannot run without its PSV. Reduce gas rates and accept a controlled shutdown if needed while maintenance works on pump B.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Exactly right, and the hardest call in the scenario. A pump with a hand-tight blank flange where its relief valve should be will leak under pressure. A controlled shutdown costs some production; an uncontrolled condensate leak can cost the platform."
+        },
+        {
+          "label": "Start pump A: the control room says it looks fine and the isolation valves can be opened.",
+          "next": "end-piper",
+          "points": 0,
+          "feedback": "'Looks fine on screen' is the core of the trap: the screen didn't know the PSV was gone. Equipment state must be confirmed against the permit system and physically, never only from a display."
+        },
+        {
+          "label": "Ask a technician to quickly tighten the blank flange, then start pump A carefully and watch it.",
+          "next": "end-piper",
+          "points": 1,
+          "feedback": "Tightening a blank flange in a hurry doesn't recreate the relief valve it replaced; the pump would run with no overpressure protection. A rushed 'quick fix' on hydrocarbon equipment, outside the permit system, is how temporary hazards become disasters."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The hot work permit",
+      "text": "10:30pm. Gas rates are reduced and pump B is being repaired. A welding team asks you to re-validate their hot work permit on the deck below the condensate area. Their gas test was done at 6pm. The production upset means extra venting and pressure changes in the area.",
+      "choices": [
+        {
+          "label": "Suspend the hot work until the process is stable, then require a fresh gas test and continuous gas monitoring before restarting.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Correct. A gas test is a snapshot: it only tells you about conditions at the time. After a process upset, the risk picture has changed. Hot work near hydrocarbons during an upset is a classic combination behind major accidents."
+        },
+        {
+          "label": "Re-validate it: the 6pm gas test was clear and the welders are below the process area.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "The 6pm test is stale after a process upset, and gas is heavier or lighter than air depending on its composition. It can travel to decks below. Permits must reflect current conditions, not the conditions when they were written."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A boring night",
+      "text": "The platform has a controlled reduction in gas output for three hours while pump B is repaired. Production recovers before dawn. The welders restart after a fresh gas test at 2am. In the morning you hand over properly to the day shift, face to face, walking through every permit. The PSV returns two days later and pump A is reinstated under its permit. The onshore manager grumbles about lost production, then reads your log and says no more.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "A close call",
+      "text": "The pump A decision was right, but the welders restarted on a stale gas test. At 11:15pm a gas detector near their work area reads 15% LEL during a venting operation. The welders stop and evacuate; nothing ignites. The investigation classifies it as a high-potential near miss and finds the hot work permit was re-validated without a new gas test. You keep your job, and you never re-validate a permit on an old test again.",
+      "choices": []
+    },
+    "end-piper": {
+      "end": "bad",
+      "title": "Condensate release",
+      "text": "Pump A is started. Condensate under high pressure escapes past the loosely fitted blank flange and forms a vapour cloud in the module. It ignites. The explosion damages fire walls and process pipework, and the fire spreads. In this simulation you can stop here. In 1988, on Piper Alpha, this exact sequence led to the deaths of 167 men. Every step that led here (rushed handover, permits filed separately, a screen that didn't show reality) was a barrier that could have stopped it.",
+      "choices": []
+    }
+  },
+  "debrief": "Permits to work and shift handovers are barriers, just like valves and alarms. They fail quietly: a rushed handover, two permits on one piece of equipment filed in different places, a temporary blank flange no one can see from the control room. Professionals treat handover as a structured conversation, check equipment physically, make hazards visible with tags and logs, and refuse to start equipment whose status isn't confirmed. When production pressure rises, a controlled shutdown is always available and always cheaper than an uncontrolled release. And remember a gas test is a snapshot: when conditions change, re-test.",
+  "real": "On 6 July 1988 Piper Alpha in the UK North Sea exploded, killing 167 men. A condensate pump's pressure safety valve had been removed for maintenance and replaced by a loosely fitted blank flange; the permit was not effectively communicated at shift change. When the other pump tripped, the night shift started the first one. Lord Cullen's 1990 inquiry led to the UK offshore Safety Case regime."
+}

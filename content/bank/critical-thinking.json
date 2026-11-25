@@ -1,0 +1,566 @@
+{
+  "category": "critical-thinking",
+  "title": "Critical thinking (Watson-Glaser style)",
+  "group": "Aptitude",
+  "about": "Tests whether you can draw sound inferences, spot hidden assumptions, apply strict logic, interpret evidence and weigh arguments. Watson-Glaser style tests are widely used by law firms, banks, consultancies and management-trainee schemes.",
+  "tips": [
+    "Inferences: 'True' needs certainty from the facts; 'Probably true' is likely but not certain; 'Insufficient data' means no basis either way.",
+    "Assumptions: ask 'Must the speaker believe this for the statement to make sense?' If not, it is not made.",
+    "Deduction: treat premises as true even if they seem odd; the conclusion must follow in EVERY possible case.",
+    "Interpretation: correlation is not causation, and conclusions must not go beyond the data (watch 'exactly', 'all', 'causes').",
+    "Strong arguments are both important and directly related to the question; anecdotes, irrelevancies and sweeping generalisations are weak."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "crt-001",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A regional transport authority introduced a contactless payment system on its buses and then surveyed 3,000 commuters. Average boarding time per passenger fell from 9 seconds to 5 seconds, and journeys on the busiest routes became, on average, 4 minutes shorter. The survey and the journey-time measurements were carried out during the school holidays, when traffic is usually lighter. Of the commuters surveyed, 71 per cent said they preferred contactless payment to buying paper tickets.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Faster boarding contributed to the shorter journey times on the busiest routes.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 1,
+      "why": "Probably true. Each passenger boarding 4 seconds faster plausibly saves minutes on a busy route, but the measurements were taken in the school holidays when traffic is lighter, so lighter traffic may explain part of the gain. Likely, but not certain."
+    },
+    {
+      "id": "crt-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A regional transport authority introduced a contactless payment system on its buses and then surveyed 3,000 commuters. Average boarding time per passenger fell from 9 seconds to 5 seconds, and journeys on the busiest routes became, on average, 4 minutes shorter. The survey and the journey-time measurements were carried out during the school holidays, when traffic is usually lighter. Of the commuters surveyed, 71 per cent said they preferred contactless payment to buying paper tickets.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Most of the commuters surveyed preferred contactless payment to paper tickets.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 0,
+      "why": "True. 71 per cent said they preferred contactless payment; 71 per cent is more than half, so this follows directly from the facts given."
+    },
+    {
+      "id": "crt-003",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A regional transport authority introduced a contactless payment system on its buses and then surveyed 3,000 commuters. Average boarding time per passenger fell from 9 seconds to 5 seconds, and journeys on the busiest routes became, on average, 4 minutes shorter. The survey and the journey-time measurements were carried out during the school holidays, when traffic is usually lighter. Of the commuters surveyed, 71 per cent said they preferred contactless payment to buying paper tickets.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Journey times on the busiest routes will stay 4 minutes shorter once the schools reopen.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 3,
+      "why": "Probably false. The 4-minute gain was measured when traffic is 'usually lighter'. When schools reopen, heavier traffic is likely to eat into the saving, so the full 4 minutes is unlikely to remain - but this is not certain, so not 'False'."
+    },
+    {
+      "id": "crt-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A regional transport authority introduced a contactless payment system on its buses and then surveyed 3,000 commuters. Average boarding time per passenger fell from 9 seconds to 5 seconds, and journeys on the busiest routes became, on average, 4 minutes shorter. The survey and the journey-time measurements were carried out during the school holidays, when traffic is usually lighter. Of the commuters surveyed, 71 per cent said they preferred contactless payment to buying paper tickets.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: The authority reduced fares at the same time as introducing contactless payment.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 2,
+      "why": "Insufficient data. The passage says nothing about fares, so there is no basis for judging this either way."
+    },
+    {
+      "id": "crt-005",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A regional transport authority introduced a contactless payment system on its buses and then surveyed 3,000 commuters. Average boarding time per passenger fell from 9 seconds to 5 seconds, and journeys on the busiest routes became, on average, 4 minutes shorter. The survey and the journey-time measurements were carried out during the school holidays, when traffic is usually lighter. Of the commuters surveyed, 71 per cent said they preferred contactless payment to buying paper tickets.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Average boarding time per passenger increased after the new system was introduced.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 4,
+      "why": "False. Boarding time 'fell from 9 seconds to 5 seconds', which directly contradicts an increase."
+    },
+    {
+      "id": "crt-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Over the past decade, a town library has shifted much of its budget from printed books to e-books and online databases. Physical loans fell by 40 per cent over the period, while digital loans grew six-fold. Visitor numbers to the library building stayed roughly constant, and attendance at the library's free computer classes, mostly by older residents, doubled. The library's total budget was unchanged in cash terms over the decade, a period in which general prices rose.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: The library now spends less on printed books than it did ten years ago.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 0,
+      "why": "True. The total budget was unchanged in cash terms and much of it was shifted away from printed books. With the same total and a smaller share, spending on printed books must have fallen."
+    },
+    {
+      "id": "crt-007",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Over the past decade, a town library has shifted much of its budget from printed books to e-books and online databases. Physical loans fell by 40 per cent over the period, while digital loans grew six-fold. Visitor numbers to the library building stayed roughly constant, and attendance at the library's free computer classes, mostly by older residents, doubled. The library's total budget was unchanged in cash terms over the decade, a period in which general prices rose.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Many people visit the library building for reasons other than borrowing printed books.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 1,
+      "why": "Probably true. Physical loans fell 40 per cent while visitor numbers stayed constant and computer-class attendance doubled, which strongly suggests people come for other reasons. It is not certain (for example, the classes might not all be held in the building), so 'Probably true' rather than 'True'."
+    },
+    {
+      "id": "crt-008",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Over the past decade, a town library has shifted much of its budget from printed books to e-books and online databases. Physical loans fell by 40 per cent over the period, while digital loans grew six-fold. Visitor numbers to the library building stayed roughly constant, and attendance at the library's free computer classes, mostly by older residents, doubled. The library's total budget was unchanged in cash terms over the decade, a period in which general prices rose.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: The library's budget has increased in real terms over the decade.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 3,
+      "why": "Probably false. The budget was unchanged in cash terms while general prices rose, so its buying power has very probably fallen. We are not told the library's own costs rose, so 'Probably false' rather than 'False'."
+    },
+    {
+      "id": "crt-009",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Over the past decade, a town library has shifted much of its budget from printed books to e-books and online databases. Physical loans fell by 40 per cent over the period, while digital loans grew six-fold. Visitor numbers to the library building stayed roughly constant, and attendance at the library's free computer classes, mostly by older residents, doubled. The library's total budget was unchanged in cash terms over the decade, a period in which general prices rose.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Most of the library's e-book borrowers are under 30.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 2,
+      "why": "Insufficient data. The passage gives no information about the ages of e-book borrowers (only that computer-class attendees are mostly older)."
+    },
+    {
+      "id": "crt-010",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Over the past decade, a town library has shifted much of its budget from printed books to e-books and online databases. Physical loans fell by 40 per cent over the period, while digital loans grew six-fold. Visitor numbers to the library building stayed roughly constant, and attendance at the library's free computer classes, mostly by older residents, doubled. The library's total budget was unchanged in cash terms over the decade, a period in which general prices rose.",
+      "q": "Inference. Using only the passage (plus common knowledge), decide whether the inference is True, Probably true, Insufficient data, Probably false or False.\n\nProposed inference: Physical loans increased over the decade.",
+      "options": [
+        "True",
+        "Probably true",
+        "Insufficient data",
+        "Probably false",
+        "False"
+      ],
+      "answer": 4,
+      "why": "False. Physical loans 'fell by 40 per cent', which directly contradicts the inference."
+    },
+    {
+      "id": "crt-011",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statement: 'We should advertise the graduate vacancies on social media to attract more younger applicants.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: Younger people use social media.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 0,
+      "why": "Assumption made. Advertising on social media would only attract younger applicants if younger people actually use it. The recommendation depends on this."
+    },
+    {
+      "id": "crt-012",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statement: 'We should advertise the graduate vacancies on social media to attract more younger applicants.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: Older people do not use social media.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 1,
+      "why": "Assumption not made. The speaker only needs younger people to use social media. Whether older people use it too is irrelevant to the recommendation."
+    },
+    {
+      "id": "crt-013",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statement: 'The council will repair the river bridge next year, once its budget has been approved.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: The council's budget will be approved in time for the repair to happen next year.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 0,
+      "why": "Assumption made. The repair is promised for next year but depends on approval, so the speaker is taking for granted that approval will come in time."
+    },
+    {
+      "id": "crt-014",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Statement: 'Since the new booking software was installed, customer complaints have fallen. The software must be working.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: Nothing else that could have reduced complaints changed at the same time.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 0,
+      "why": "Assumption made. Crediting the software with the fall takes for granted that no other cause (new staff, fewer customers, a seasonal dip) explains it. If another change had occurred, the conclusion would not hold."
+    },
+    {
+      "id": "crt-015",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statement: 'Students should revise in short sessions, because concentration tends to decline after about 40 minutes.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: Every student has exactly the same concentration span.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 1,
+      "why": "Assumption not made. The advice relies on concentration TENDING to decline - a general pattern. It does not require every student to be identical."
+    },
+    {
+      "id": "crt-016",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statement: 'Buy the larger pack - it costs only 20 per cent more but contains 50 per cent more.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: The larger pack is of better quality than the smaller pack.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 1,
+      "why": "Assumption not made. The argument is about value for money (more product per unit cost), not quality. It works even if the quality is identical."
+    },
+    {
+      "id": "crt-017",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statement: 'The museum should open on Mondays to increase its visitor numbers.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: Some people would visit the museum on a Monday if it were open.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 0,
+      "why": "Assumption made. Opening on Mondays can only increase visitor numbers if some people would actually come on Mondays."
+    },
+    {
+      "id": "crt-018",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statement: 'The museum should open on Mondays to increase its visitor numbers.'",
+      "q": "Recognising assumptions. Is the following assumption made (taken for granted) in the statement?\n\nProposed assumption: The museum is currently overcrowded at weekends.",
+      "options": [
+        "Assumption made",
+        "Assumption not made"
+      ],
+      "answer": 1,
+      "why": "Assumption not made. The proposal is about adding visitors, not relieving crowding. Nothing in it depends on weekends being overcrowded."
+    },
+    {
+      "id": "crt-019",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Premises: All members of the audit team are qualified accountants. Priya is a member of the audit team.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Priya is a qualified accountant.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. Priya is in the group 'audit team', and everyone in that group is a qualified accountant, so she must be one."
+    },
+    {
+      "id": "crt-020",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Premises: All qualified accountants have passed the professional exam. Tom has passed the professional exam.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Tom is a qualified accountant.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. Accountants are a subset of exam passers, but other people may also have passed the exam without qualifying. This is the error of 'affirming the consequent'."
+    },
+    {
+      "id": "crt-021",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Premises: No electric buses in the fleet run on diesel. Some buses in the fleet are more than ten years old.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Some buses that are more than ten years old do not run on diesel.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. We know nothing about whether any of the old buses are electric. All of the old buses could be diesel buses, so the conclusion is not guaranteed."
+    },
+    {
+      "id": "crt-022",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Premises: Every project approved this year had a business case. Some projects with a business case were delayed.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Some projects approved this year were delayed.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. The delayed projects with a business case might all be ones that were NOT approved this year (business cases exist for other projects too)."
+    },
+    {
+      "id": "crt-023",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Premises: If the fire alarm sounds, the building is evacuated. The building was not evacuated.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: The fire alarm did not sound.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. If the alarm had sounded, evacuation would have happened. Since there was no evacuation, the alarm cannot have sounded (denying the consequent - modus tollens)."
+    },
+    {
+      "id": "crt-024",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Premises: Some engineers are managers. All managers attend the Monday meeting.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Some engineers attend the Monday meeting.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. The engineers who are managers belong to 'all managers', so they attend the Monday meeting. Therefore at least some engineers attend."
+    },
+    {
+      "id": "crt-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Premises: Only staff with security clearance can enter the server room. Dana has security clearance.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Dana entered the server room.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. 'Only cleared staff can enter' means clearance is required, not that everyone cleared actually goes in. Dana may never have entered."
+    },
+    {
+      "id": "crt-026",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Premises: No reports submitted late were accepted. Some accepted reports contained errors.",
+      "q": "Deduction. Assume the premises are true. Does the conclusion necessarily follow?\n\nConclusion: Some reports that contained errors were not submitted late.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. Every accepted report was on time (none of the late ones were accepted). Some accepted reports contained errors, so those error-containing reports were not late."
+    },
+    {
+      "id": "crt-027",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A factory makes the same product on two lines. After new sensors were fitted to Line A, its defect rate fell from 4 per cent to 1 per cent. Line B, which did not receive the sensors, kept a defect rate of about 4 per cent over the same period.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: The sensors are likely to have contributed to the fall in defects on Line A.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. Line B acts as a comparison: same product, same period, no sensors, no change. The fall on Line A coincides with the sensors, so it is reasonable beyond doubt that they contributed."
+    },
+    {
+      "id": "crt-028",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A factory makes the same product on two lines. After new sensors were fitted to Line A, its defect rate fell from 4 per cent to 1 per cent. Line B, which did not receive the sensors, kept a defect rate of about 4 per cent over the same period.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: Fitting the same sensors to Line B will reduce its defect rate to exactly 1 per cent.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. A similar improvement might be expected, but nothing guarantees the EXACT same result on a different line."
+    },
+    {
+      "id": "crt-029",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A survey of 500 gym members found that those who attended at least three times a week reported higher job satisfaction than those who attended less often.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: Going to the gym three times a week causes higher job satisfaction.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. The survey shows an association, not a cause. People with satisfying, less stressful jobs might simply have more time and energy for the gym."
+    },
+    {
+      "id": "crt-030",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Over a five-year period, a chain of shops sold three times as many umbrellas in months with above-average rainfall as in other months.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: At this chain, umbrella sales are associated with rainfall.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. The conclusion only claims an association at this chain, which the five years of data clearly show."
+    },
+    {
+      "id": "crt-031",
+      "type": "mcq",
+      "level": 3,
+      "passage": "This year a company's revenue rose by 10 per cent while its costs rose by 15 per cent. Last year its costs were 80 per cent of its revenue.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: The company's profit fell this year.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 0,
+      "why": "Follows. Take last year's revenue as 100, so costs were 80 and profit 20. This year revenue = 110 and costs = 80 x 1.15 = 92, so profit = 18. Profit fell from 20 to 18."
+    },
+    {
+      "id": "crt-032",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Of 200 trainees, 150 passed the safety exam at the first attempt. Every trainee who failed had attended fewer than half of the training sessions.",
+      "q": "Interpretation. Does the conclusion follow beyond reasonable doubt from the information given?\n\nConclusion: Every trainee who attended fewer than half of the sessions failed the exam.",
+      "options": [
+        "Conclusion follows",
+        "Conclusion does not follow"
+      ],
+      "answer": 1,
+      "why": "Does not follow. We know all failures were low attenders, but not that all low attenders failed. Some trainees with poor attendance may still have passed. (The reverse - everyone who attended at least half passed - would follow.)"
+    },
+    {
+      "id": "crt-033",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Question: Should the company introduce mandatory safety training for all warehouse staff?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: Yes - accidents fell by more than a third at comparable firms that introduced such training.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 0,
+      "why": "Strong. It is directly relevant (it addresses the purpose of the training) and important (it cites evidence of a large reduction in accidents at comparable firms)."
+    },
+    {
+      "id": "crt-034",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Question: Should the company introduce mandatory safety training for all warehouse staff?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: Yes - most of our competitors require their warehouse staff to wear blue uniforms.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 1,
+      "why": "Weak. Uniform colour has nothing to do with whether safety training is worthwhile; the argument is not directly related to the question."
+    },
+    {
+      "id": "crt-035",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Question: Should cars be banned from the city centre?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: No - some people enjoy driving.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 1,
+      "why": "Weak. Personal enjoyment of driving is a minor consideration compared with congestion, pollution and safety, so it is not important enough to decide the question."
+    },
+    {
+      "id": "crt-036",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Question: Should cars be banned from the city centre?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: No - emergency services and disabled residents rely on vehicle access to central areas.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 0,
+      "why": "Strong. It is directly related and important: an outright ban would affect safety and access for vulnerable people, a serious consequence any decision must address."
+    },
+    {
+      "id": "crt-037",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Question: Should the government subsidise home insulation?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: Yes - insulation cuts heating bills and emissions, and many low-income households cannot afford the upfront cost.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 0,
+      "why": "Strong. It addresses the purpose of a subsidy directly: real benefits exist, and cost is the barrier the subsidy would remove."
+    },
+    {
+      "id": "crt-038",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Question: Should the government subsidise home insulation?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: No - a subsidy for a different product ten years ago was badly managed.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 1,
+      "why": "Weak. One unrelated scheme being poorly run does not show that this subsidy is a bad idea; it argues from a different case rather than the merits of insulation."
+    },
+    {
+      "id": "crt-039",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Question: Should schools teach coding from the age of seven?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: Yes - every successful technology entrepreneur learned to code as a child.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 1,
+      "why": "Weak. It rests on a sweeping and almost certainly false generalisation ('every'), and even if true would not show that school coding at seven helps most pupils."
+    },
+    {
+      "id": "crt-040",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Question: Should a company move all of its data to a single cloud provider?",
+      "q": "Evaluating arguments. Is this argument strong (important and directly related to the question) or weak?\n\nArgument: No - relying on one provider creates a single point of failure if that provider has a major outage.",
+      "options": [
+        "Strong argument",
+        "Weak argument"
+      ],
+      "answer": 0,
+      "why": "Strong. Resilience is a central concern for a decision about where all company data lives, and the argument identifies a real, serious risk directly tied to the 'single provider' part of the question."
+    }
+  ]
+}

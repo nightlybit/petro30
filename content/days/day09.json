@@ -1,0 +1,206 @@
+{
+  "day": 9,
+  "week": 2,
+  "title": "How much is there? Volumes, reserves & honesty",
+  "theme": "Reserves & Resources",
+  "minutes": 45,
+  "mindset": "Oil in the ground is not money in the bank - only what you can produce commercially, with a plan and approvals, counts as reserves.",
+  "cards": [
+    {
+      "title": "Volume is the company's bank balance",
+      "body": "Oil companies are valued largely on how much oil and gas they can produce in future. Banks lend against it, investors buy shares on it, and governments tax and license it. So estimating volumes is one of the most important, and most audited, jobs in the industry. Analogy: a company's reserves are like a savings account it cannot see directly, only estimate. Overstate it and you are lying to investors; understate it and you undervalue the business."
+    },
+    {
+      "title": "Volumetrics: filling the sponge",
+      "body": "The basic recipe for oil in place: take the rock volume of the trap, keep only the good rock (net-to-gross), multiply by porosity (pore space), then by oil saturation (1 minus water saturation). Finally divide by the **formation volume factor** (Bo), because oil shrinks when it comes to the surface and loses its dissolved gas. Think of measuring the juice in an orange: total size, minus peel, minus pulp, and some juice evaporates once squeezed. The result is **STOIIP** for oil or **GIIP** for gas."
+    },
+    {
+      "title": "The units pros use",
+      "body": "In field (US) units, 1 acre-foot of rock holds 7,758 barrels of space, so STOIIP = 7,758 x area (acres) x thickness (ft) x porosity x (1 - Sw) / Bo, in stock-tank barrels. In metric, multiply cubic metres of rock by the same fractions, then convert: 1 cubic metre = 6.29 barrels. Typical inputs: porosity 15-30%, water saturation 15-40%, Bo 1.1-1.5 for oil. Volumes are quoted in millions of barrels (MMbbl) or billions (Bbbl). A 'giant' field holds over about 500 million barrels recoverable."
+    },
+    {
+      "title": "Recovery factor: you never get it all",
+      "body": "Oil sticks to rock and gets trapped in tiny pores, like syrup left in a bottle you cannot pour out. The **recovery factor** is the share of oil in place you actually produce. For conventional oil fields it is often 20-40%, sometimes over 50% with water or gas injection; for shale oil it can be under 10%. Gas fields recover more, often 60-80%, because gas expands and flows easily. So a 1-billion-barrel STOIIP may only mean 300 million barrels of sales."
+    },
+    {
+      "title": "PRMS: the shared rulebook",
+      "body": "The industry classifies volumes with **PRMS** (Petroleum Resources Management System), published by the Society of Petroleum Engineers with partners. Volumes are sorted by two things: how certain they are, and how mature the project is. Only volumes from a discovered, commercial project with a development plan are **reserves**. Discovered volumes lacking commerciality (no market, no approval) are **contingent resources**. Undiscovered volumes are **prospective resources**. Listed companies also follow securities rules, such as the US SEC's, which are stricter."
+    },
+    {
+      "title": "1P, 2P, 3P: low, best, high",
+      "body": "Reserves come in three confidence levels. **1P (proved)**: reasonable certainty, about 90% chance to recover at least this much (P90). **2P (proved + probable)**: the best estimate, about 50% chance (P50). **3P (proved + probable + possible)**: the optimistic case, about 10% chance (P10). Like planning a road trip: 1P is 'we will definitely make it this far', 2P 'most likely arrival', 3P 'if traffic is perfect'. Banks lend against 1P or 2P; never 3P."
+    },
+    {
+      "title": "Reserves change over time",
+      "body": "Reserves are not fixed. They grow as wells prove more rock and technology improves (called reserve growth), and they shrink if production disappoints. Prices matter too: when oil prices fall, some barrels become uneconomic and are removed from reserves. The **reserves replacement ratio** compares new reserves booked to oil produced in a year; under 100% means the company is shrinking. Nigeria's proved oil reserves were about 37 billion barrels in 2024, among the largest in Africa, but much is undeveloped."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Volumetric estimation (STOIIP / GIIP)",
+      "analogy": "Like estimating how much water a huge, buried sponge holds: measure its size, how holey it is, and how much of the holes are full of oil instead of water.",
+      "how": [
+        "Map the top and base of the reservoir on depth-converted seismic to get gross rock volume above the oil-water contact.",
+        "Apply net-to-gross from logs to keep only reservoir-quality rock.",
+        "Multiply by average porosity and hydrocarbon saturation (1 - Sw) from petrophysics.",
+        "Divide by the formation volume factor (Bo for oil, Bg for gas) from lab fluid analysis to get surface volumes.",
+        "Run low/best/high cases or Monte Carlo simulation to express uncertainty as P90/P50/P10."
+      ],
+      "thinking": "A pro asks 'Which input drives the uncertainty most?' Usually it is the gross rock volume (the depth of the oil-water contact and the map) rather than porosity. They present ranges, never single numbers, and check if the P10/P90 ratio is realistic: too narrow usually means overconfidence.",
+      "risks": "Picking the oil-water contact too deep, ignoring compartments separated by faults, assuming the whole trap is full, and Monte Carlo models where inputs are wrongly treated as independent. Overstated volumes lead to oversized facilities and destroyed value.",
+      "best": "Tie maps to wells, use pressure data to confirm contacts, document every assumption, get independent peer review, and update volumes after each new well."
+    },
+    {
+      "name": "Reserves booking and audits",
+      "analogy": "Like a company's financial audit, but for barrels: an outside expert checks that every barrel claimed is backed by evidence and a real plan.",
+      "how": [
+        "Engineers estimate recoverable volumes per field using volumetrics, decline curves or simulation.",
+        "Each volume is classified under PRMS (and SEC rules if listed) based on certainty and project maturity.",
+        "An internal reserves committee reviews, then independent auditors (firms such as DeGolyer and MacNaughton or Ryder Scott) often verify.",
+        "Figures are published in annual reports and filed with regulators, such as the NUPRC in Nigeria or the SEC in the US."
+      ],
+      "thinking": "Pros separate technical volumes from commercial ones: 'Is there a sanctioned development plan, a market, and a reasonable timeline (often within 5 years for SEC proved undeveloped)?' If not, it is a contingent resource, however big the oil column.",
+      "risks": "Booking aggressively to meet targets or bonuses, keeping barrels as 'proved' when the project has stalled, and ignoring the effect of falling prices. The 2004 Shell case shows the damage: fines, lawsuits and leaders resigning.",
+      "best": "Keep reserves estimators independent from bonus-driven management, use external audits, write down promptly when evidence changes, and be conservative with 1P."
+    }
+  ],
+  "story": {
+    "title": "Shell reserves restatement (2004)",
+    "body": "In January 2004, Royal Dutch/Shell announced it was reclassifying about 3.9 billion barrels of oil equivalent - roughly 20% of its proved reserves - out of the proved category. Later revisions brought the total cut to around 4.5 billion boe. Many barrels came from projects not ready for development, including in Nigeria, Oman and Australia. Chairman Sir Philip Watts and the head of exploration resigned. The US SEC fined Shell US$120 million and the UK regulator fined it £17 million. Lesson: reserves must be backed by evidence and commerciality, and governance must separate estimates from incentives."
+  },
+  "hunt": "A small company's investor presentation says: 'Our new discovery offshore Ghana holds 800 million barrels of reserves (P50 STOIIP). Development concept under study; no buyer yet for the gas; licence expires next year with extension pending.' What is the problem?\nAnswer: Several. STOIIP is oil in place, not recoverable volume: with a 30% recovery factor it would be about 240 million barrels at most. And without a development plan, a gas market or a secure licence, the volumes are not reserves at all under PRMS - they are contingent resources. Calling them '800 million barrels of reserves' misleads investors.",
+  "lab": {
+    "title": "Estimate STOIIP and reserves for a discovery",
+    "goal": "Calculate oil in place with the volumetric formula and convert it to recoverable reserves.",
+    "steps": [
+      "Collect inputs: area 2,000 acres, net pay 50 ft, porosity 22%, water saturation 25%, Bo 1.2.",
+      "Apply the formula STOIIP = 7,758 x A x h x porosity x (1 - Sw) / Bo.",
+      "Apply a recovery factor of 35% to get recoverable oil.",
+      "Estimate gross value at an assumed US$70 per barrel and remember it is not profit."
+    ],
+    "numbers": [
+      {
+        "label": "Oil in place (STOIIP)",
+        "calc": "7,758 x 2,000 x 50 x 0.22 x (1 - 0.25) / 1.2 = about 107 million stock-tank barrels",
+        "explain": "7,758 barrels fit in one acre-foot of space. We multiply by the rock volume, then keep the pore fraction (22%) that holds oil (75%), and shrink by Bo 1.2 because oil loses gas at surface."
+      },
+      {
+        "label": "Recoverable oil",
+        "calc": "107 MMstb x 0.35 = about 37 million barrels",
+        "explain": "Only about a third can be produced with water injection. That is the number engineers would carry as a best-estimate (2P-type) volume once the project is approved."
+      },
+      {
+        "label": "Gross revenue (not profit)",
+        "calc": "37 million bbl x US$70 = about US$2.6 billion over the field's life",
+        "explain": "Before costs, taxes and royalties, and spread over 15-25 years. NPV would be much smaller; that comes on Day 24."
+      }
+    ],
+    "answer": "STOIIP is about 107 million barrels, recoverable oil about 37 million barrels, gross revenue about US$2.6 billion before costs. A mid-size discovery: worth developing if wells and a facility can be built cheaply, possibly as a tie-back to nearby infrastructure."
+  },
+  "tech": {
+    "title": "Tech edge: Monte Carlo volumes with P90/P50/P10",
+    "why": "Every exploration and development decision rests on a volume range. Commercial tools like Crystal Ball, @RISK and GeoX are widely used, but a programmer can build transparent, version-controlled Monte Carlo models in Python and link them to databases of wells. Reserves analysts, subsurface data scientists and investment analysts (who check company claims against NUPRC, SEC or Sodir FactPages data) all use this.",
+    "lang": "python",
+    "explain": "The script draws each input (area, pay, porosity, Sw, Bo) from a triangular distribution 20,000 times, computes STOIIP each time, sorts the results and reads off percentiles. Note the PRMS convention: P90 is the LOW number (90% chance of exceeding it). Extend it by correlating inputs (e.g. porosity and Sw) or by plotting a histogram with matplotlib.",
+    "code": "import random, statistics\nrandom.seed(9)\n# Monte Carlo STOIIP in field units: 7758 bbl per acre-ft\nruns = []\nfor _ in range(20000):\n    area = random.triangular(1500, 3000, 2000)   # acres (low, high, most likely)\n    h    = random.triangular(30, 80, 50)         # net pay, ft\n    phi  = random.triangular(0.18, 0.26, 0.22)   # porosity\n    sw   = random.triangular(0.20, 0.35, 0.25)   # water saturation\n    bo   = random.triangular(1.1, 1.3, 1.2)      # formation volume factor\n    runs.append(7758 * area * h * phi * (1 - sw) / bo / 1e6)\nruns.sort()\npct = lambda p: runs[int(p / 100 * len(runs))]\n# PRMS convention: P90 = low case (90% chance of at least this much)\nprint(f\"P90 (low)  STOIIP: {pct(10):6.0f} MMstb\")\nprint(f\"P50 (best) STOIIP: {pct(50):6.0f} MMstb\")\nprint(f\"P10 (high) STOIIP: {pct(90):6.0f} MMstb\")\nprint(f\"Mean: {statistics.mean(runs):.0f} MMstb; at 35% recovery -> {0.35*statistics.mean(runs):.0f} MMbbl\")"
+  },
+  "terms": [
+    {
+      "term": "STOIIP",
+      "def": "Stock-tank oil initially in place: the total oil in a reservoir, measured at surface conditions, before any production. Not all of it can be recovered.",
+      "use": "STOIIP is 1.2 billion barrels, but at a 30% recovery factor we are talking about 360 million barrels."
+    },
+    {
+      "term": "GIIP",
+      "def": "Gas initially in place: the total gas volume in a reservoir before production, usually in billion or trillion cubic feet.",
+      "use": "The appraisal well raised GIIP to 4 Tcf, enough to underpin an LNG train."
+    },
+    {
+      "term": "Recovery factor",
+      "def": "The percentage of oil or gas in place that is actually produced over a field's life.",
+      "use": "Waterflooding should lift the recovery factor from 18% to about 35%."
+    },
+    {
+      "term": "Formation volume factor",
+      "def": "The ratio of a fluid's volume underground to its volume at surface. Oil shrinks at surface as gas escapes, so Bo is above 1.",
+      "use": "With a Bo of 1.4, every 1.4 reservoir barrels gives one barrel in the tank."
+    },
+    {
+      "term": "PRMS",
+      "def": "Petroleum Resources Management System: the industry-standard framework (led by the SPE) for classifying volumes as reserves, contingent resources or prospective resources.",
+      "use": "Under PRMS that volume is a contingent resource until the gas sales agreement is signed."
+    },
+    {
+      "term": "1P / 2P / 3P reserves",
+      "def": "Proved (about 90% confidence), proved plus probable (best estimate, about 50%), and proved plus probable plus possible (about 10%) reserves.",
+      "use": "The bank lends against our 1P; our internal plans run on 2P."
+    },
+    {
+      "term": "Contingent resources",
+      "def": "Discovered volumes that are not yet commercial, for example because there is no development plan, market or approval.",
+      "use": "Most of the gas in that block sits in contingent resources until a pipeline is built."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A field has STOIIP of 500 million barrels and an expected recovery factor of 30%. Roughly how much oil will it produce?",
+      "options": [
+        "500 million barrels",
+        "150 million barrels",
+        "350 million barrels",
+        "30 million barrels"
+      ],
+      "answer": 1,
+      "why": "500 x 0.30 = 150 million barrels. Oil in place is not what you produce."
+    },
+    {
+      "q": "Under PRMS, which volume is the most certain?",
+      "options": [
+        "3P",
+        "2P",
+        "P10",
+        "1P"
+      ],
+      "answer": 3,
+      "why": "1P (proved) has about 90% confidence. 3P and P10 are the optimistic high cases."
+    },
+    {
+      "q": "A company discovers a large gas field but there is no pipeline, no buyer and no approved plan. How should the volumes be classified?",
+      "options": [
+        "Proved reserves",
+        "Prospective resources",
+        "Contingent resources",
+        "Probable reserves"
+      ],
+      "answer": 2,
+      "why": "The gas is discovered (so not prospective) but not commercial yet, so it is a contingent resource until a market and plan exist."
+    },
+    {
+      "q": "Why is the formation volume factor (Bo) used to divide in the STOIIP formula?",
+      "options": [
+        "Oil shrinks at surface as dissolved gas comes out, so reservoir barrels are more than tank barrels",
+        "Oil expands when cooled at surface",
+        "It converts acres into hectares",
+        "It accounts for the water produced with oil"
+      ],
+      "answer": 0,
+      "why": "Underground oil carries dissolved gas. At surface the gas escapes and the oil shrinks, so we divide reservoir volume by Bo."
+    },
+    {
+      "q": "What was the core lesson of Shell's 2004 reserves restatement?",
+      "options": [
+        "Seismic data is unreliable",
+        "Reserves must be backed by evidence and commerciality, with governance independent of incentives",
+        "Oil prices should not affect reserves",
+        "Only national oil companies should report reserves"
+      ],
+      "answer": 1,
+      "why": "Shell had booked barrels as proved before projects were mature. The result was fines, resignations and a lasting governance lesson."
+    }
+  ],
+  "talk": {
+    "scenario": "An investor on a call asks: 'Your discovery is said to have a billion barrels. Is that real?'",
+    "model": "The billion-barrel figure is our best-estimate oil in place, not recoverable reserves. With the reservoir quality we see, a recovery factor of 25-35% is realistic, so we are looking at roughly 250-350 million barrels recoverable. Today those barrels are contingent resources under PRMS, because the development plan and approvals are still pending. Once we sanction the project, we expect to book a portion as 2P reserves, and an independent auditor will verify the numbers."
+  },
+  "reflect": "Why do you think it is so tempting for companies to overstate reserves, and what checks would you put in place if you ran the reserves process?"
+}

@@ -1,0 +1,205 @@
+{
+  "day": 22,
+  "week": 4,
+  "title": "Products, petrochemicals & the pump price",
+  "theme": "Downstream",
+  "minutes": 45,
+  "mindset": "A fuel is a specification, not just a liquid - and the price at the pump is a stack of costs, taxes and policy choices that you can take apart line by line.",
+  "cards": [
+    {
+      "title": "The product barrel",
+      "body": "Each barrel of crude becomes a slate of products. Globally, the biggest are **diesel/gasoil** (trucks, generators, farms), **gasoline/petrol** (cars), **jet fuel/kerosene**, **LPG** (cooking gas), **fuel oil** (ships, power), **naphtha** (petrochemical feed), plus lubricants and bitumen for roads. In Nigeria the street names differ: petrol is **PMS** (premium motor spirit), diesel is **AGO** (automotive gas oil), kerosene is **DPK** (dual purpose kerosene) and jet fuel is **ATK**. Learn both sets of names - you'll hear both in meetings."
+    },
+    {
+      "title": "Specs: octane, cetane and sulphur",
+      "body": "A fuel must meet a **specification**, like a recipe card. Petrol's key number is **octane** (RON): resistance to 'knocking' - premature ignition that damages engines; common grades are RON 91-95+. Diesel's is **cetane**: how easily it ignites under compression (higher is better). Both must meet limits on **sulphur**, which causes acid rain and harmful particles: Europe's 'Euro 5/6' fuels allow 10 ppm. ECOWAS states agreed in 2020 to cap West African petrol and diesel at 50 ppm from 2021 - previously, very high-sulphur 'African quality' diesel was common."
+    },
+    {
+      "title": "IMO 2020: a rule that changed the barrel",
+      "body": "Ships burn heavy fuel oil, historically with up to 3.5% sulphur. From 1 January 2020 the International Maritime Organization (**IMO 2020**) cut the global limit to 0.5% (with exceptions for ships fitted with exhaust 'scrubbers'). Overnight, demand shifted from high-sulphur fuel oil to low-sulphur fuels, changing refinery margins and crude values: sweet crudes like Nigeria's Bonny Light became more attractive. Lesson: a regulation far from the oilfield can move prices of specific crudes and products worldwide."
+    },
+    {
+      "title": "Petrochemicals: oil you wear and touch",
+      "body": "Not all oil is burned. Roughly 12-15% of oil demand goes into **petrochemicals** - plastics, fibres, detergents, fertilisers, medicines, tyres. The building blocks are **olefins** (ethylene, propylene) and **aromatics** (benzene, xylene), made from naphtha, ethane or LPG. They become polymers like polyethylene (bags, bottles) and polypropylene (car parts, packaging). The IEA (2018) expects petrochemicals to be one of the largest drivers of oil demand growth in coming decades, because plastics demand keeps rising even as cars electrify."
+    },
+    {
+      "title": "The plastics value chain",
+      "body": "Follow a water bottle: **crude or gas -> naphtha or ethane -> steam cracker -> ethylene -> polyethylene pellets -> bottle factory -> shop**. Each step adds value, like wheat to flour to bread. Feedstock matters: US crackers use cheap shale ethane, Middle East crackers use associated gas, Europe and Asia mostly use naphtha. Nigeria has Indorama's Eleme petrochemical complex near Port Harcourt, and Dangote has added a polypropylene plant at Lekki. Integrating refining and petrochemicals captures more of the value chain."
+    },
+    {
+      "title": "Retail: from depot to pump",
+      "body": "Products move from refineries or import jetties to **depots** (storage terminals), then by truck to filling stations. **Marketers** (e.g. NNPC Retail, TotalEnergies, MRS, Ardova and many independents in Nigeria) run the stations. Retail fuel margins are thin - often a few cents per litre - so marketers earn extra from shops, lubricants, car washes and LPG. Big risks: product **adulteration** (mixing cheap kerosene into petrol), short-measuring at pumps, and stock losses. Regulators like NMDPRA in Nigeria police quality and pricing."
+    },
+    {
+      "title": "Fuel subsidies",
+      "body": "A **fuel subsidy** pays the gap between what fuel really costs and a lower price fixed by government. It helps consumers but is expensive and leaky: smuggling to neighbouring countries, fake import claims, and starved refinery investment. Nigeria's petrol subsidy cost trillions of naira a year (reported at over N4 trillion in 2022) before President Tinubu declared it 'gone' on 29 May 2023. Pump prices roughly tripled within weeks, then rose further as the naira weakened. Many countries (Indonesia, Egypt, Ghana) have wrestled with similar reforms."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Steam cracking",
+      "analogy": "Like flash-frying: feedstock is heated extremely hot for a fraction of a second, then instantly cooled, so molecules snap into small reactive pieces.",
+      "how": [
+        "Ethane, LPG or naphtha is mixed with steam and heated to about 800-850 °C in furnace coils for well under a second.",
+        "The cracked gas is quenched (rapidly cooled) to stop further reactions.",
+        "It is compressed and separated in very cold distillation columns into ethylene, propylene, butadiene and other products.",
+        "Ethylene and propylene go to polymer plants to become polyethylene and polypropylene."
+      ],
+      "thinking": "Pros focus on feedstock cost vs product prices (the cracker margin), and on feed flexibility. Ethane gives mostly ethylene; naphtha gives a wider product mix. Scale matters: world-class crackers make 1-1.5+ million tonnes of ethylene per year.",
+      "risks": "Furnace coking (carbon build-up) forces shutdowns; leaks of flammable, high-pressure gases can explode; margins collapse when too much new capacity arrives at once, as happened with Chinese capacity growth in the 2020s.",
+      "best": "Secure low-cost feedstock, integrate with a refinery or gas plant, schedule decoking and turnarounds, and run rigorous process safety management."
+    },
+    {
+      "name": "Pump price build-up (import parity)",
+      "analogy": "Like the price of an imported phone: factory price, plus shipping, plus port charges, plus taxes, plus the shop's margin.",
+      "how": [
+        "Start with the international product price (e.g. a Platts benchmark in US$/tonne or US$/bbl).",
+        "Add freight, insurance and port costs to get the **landed cost**.",
+        "Convert to local currency per litre (1 barrel = about 159 litres).",
+        "Add depot, transport, levies, taxes and marketer and dealer margins to reach the pump price."
+      ],
+      "thinking": "A pro knows the two biggest drivers are the international product price and the **exchange rate**. In Nigeria, after the 2023 subsidy removal, naira weakness moved pump prices as much as oil prices did.",
+      "risks": "Fixing the pump price below import parity creates a subsidy bill, shortages, queues and smuggling. Volatile exchange rates make pricing formulas outdated within weeks.",
+      "best": "Use transparent, published pricing templates, adjust regularly, and protect vulnerable groups with targeted support (cash transfers, mass transit) rather than blanket subsidies."
+    }
+  ],
+  "story": {
+    "title": "Nigeria's 'Occupy Nigeria' subsidy protests, 2012",
+    "body": "On 1 January 2012 the government of President Goodluck Jonathan removed the petrol subsidy. The pump price jumped overnight from about N65 to around N140 per litre. Labour unions called a nationwide strike and mass protests, dubbed 'Occupy Nigeria', shut down cities for about a week. On 16 January the government partly reversed, fixing petrol at N97. A parliamentary probe that year exposed huge fraud in subsidy payments. The lesson the industry took: subsidy reform is as much about trust, timing and protecting the poor as about economics - and that lesson shaped the 2023 removal debate."
+  },
+  "hunt": "A fuel marketer's quality report: 'Tank 3 petrol sample: RON 86, sulphur 45 ppm, density normal, slight kerosene smell. Supplier is the cheapest on the market this month and offers 8% below others. Recommend we keep buying and release Tank 3 to our stations today to meet weekend demand.' What is the problem?\n\nAnswer: RON 86 is below a typical petrol minimum (around RON 91 in Nigeria), and the kerosene smell plus an unusually cheap supplier suggests adulteration. Selling off-spec petrol can damage engines, harm customers and bring regulatory sanctions and lawsuits. Tank 3 should be quarantined, re-tested by an accredited lab, and the supplier investigated - the weekend sales are not worth the liability.",
+  "lab": {
+    "title": "Build a pump price from scratch",
+    "goal": "Turn an international petrol price into a local pump price per litre and size a subsidy.",
+    "steps": [
+      "Convert the international price plus freight from US$/bbl to US$/litre.",
+      "Convert to naira using an exchange rate.",
+      "Add local costs and margins.",
+      "Compare with a capped price to calculate a subsidy per litre and per year."
+    ],
+    "numbers": [
+      {
+        "label": "Landed cost per litre (illustrative)",
+        "calc": "(US$95 + US$3 freight) / 159 litres x N1,500/US$ = about N925/litre",
+        "explain": "International price plus shipping, converted to naira at an illustrative exchange rate."
+      },
+      {
+        "label": "Pump price at import parity",
+        "calc": "925 + 20 (depot) + 15 (levies) + 25 (trucking) + 40 (margins) = N1,025/litre",
+        "explain": "Local costs add roughly 10% on top of landed cost in this example."
+      },
+      {
+        "label": "Subsidy if price is capped at N600",
+        "calc": "1,025 - 600 = N425/litre x 50 million litres/day x 365 = about N7.8 trillion/yr",
+        "explain": "Even a moderate gap becomes trillions per year at national volumes - the scale of budget pressure that drove Nigeria's 2023 reform."
+      }
+    ],
+    "answer": "Illustrative import parity is about N1,025/litre; capping at N600 would cost about N425/litre or roughly N7.7-7.8 trillion a year at 50 million litres/day. Change the exchange rate and see how strongly it drives the result."
+  },
+  "tech": {
+    "title": "Tech edge: an import-parity price model",
+    "why": "Pricing analysts, regulators, marketers and economists build exactly this kind of model, then automate it with daily benchmark prices and exchange rates. Programmers in downstream companies also build station sales dashboards, fuel-quality tracking, tank-level monitoring and route optimisation for trucks. Public data: Nigeria's NBS publishes monthly petrol price watch reports; the US EIA publishes retail price breakdowns.",
+    "lang": "python",
+    "code": "# Import parity petrol price build-up per litre (all inputs illustrative)\nLITRES_PER_BBL = 158.987\nproduct_usd_bbl = 95.0      # international petrol price (e.g. a Platts benchmark)\nfreight_usd_bbl = 3.0       # shipping to West Africa\nfx = 1500.0                 # naira per US$ (illustrative exchange rate)\n\nlanded = (product_usd_bbl + freight_usd_bbl) / LITRES_PER_BBL * fx\ncosts = {\"jetty/depot & storage\": 20, \"regulatory levies\": 15,\n         \"trucking (bridging)\": 25, \"marketer & dealer margin\": 40}\npump = landed + sum(costs.values())\nprint(f\"Landed cost: N{landed:,.0f}/litre\")\nfor k, v in costs.items():\n    print(f\"  + {k}: N{v}\")\nprint(f\"Import parity pump price: N{pump:,.0f}/litre\")\nfor cap in (600, 1000):     # what if government fixes a lower pump price?\n    gap = max(0, pump - cap)\n    print(f\"Cap N{cap}: subsidy N{gap:,.0f}/litre = \"\n          f\"N{gap * 50e6 * 365 / 1e12:,.1f} trillion/yr at 50 million litres/day\")",
+    "explain": "The code converts an international petrol price to naira per litre, adds local costs and prints the import parity pump price, then calculates the subsidy bill if the price were capped. All inputs are illustrative. Extend it with a list of exchange rates to show sensitivity, or read daily prices from a CSV and chart the subsidy gap over time."
+  },
+  "terms": [
+    {
+      "term": "PMS (premium motor spirit)",
+      "def": "The Nigerian and West African name for petrol (gasoline). AGO is diesel, DPK is kerosene, ATK is jet fuel.",
+      "use": "PMS demand dropped after subsidy removal - people are driving less."
+    },
+    {
+      "term": "Octane rating (RON)",
+      "def": "A measure of petrol's resistance to engine knocking; higher octane suits higher-compression engines.",
+      "use": "That cargo tested at RON 88 - it's off-spec for our market."
+    },
+    {
+      "term": "Cetane number",
+      "def": "A measure of how readily diesel ignites under compression; higher cetane gives smoother combustion.",
+      "use": "The cetane is low, so cold starts on the trucks will be rough."
+    },
+    {
+      "term": "Steam cracker",
+      "def": "A petrochemical plant that breaks ethane, LPG or naphtha at very high temperature into ethylene, propylene and other building blocks.",
+      "use": "With cheap shale ethane, US steam crackers are among the lowest-cost in the world."
+    },
+    {
+      "term": "Olefins",
+      "def": "Reactive hydrocarbon building blocks such as ethylene and propylene, used to make plastics and chemicals.",
+      "use": "Olefins margins are weak because of new capacity in China."
+    },
+    {
+      "term": "Import parity price",
+      "def": "The price of a product if it were imported: international price plus freight, port, local costs and margins.",
+      "use": "Dangote's petrol should be priced around import parity, or imports will undercut it."
+    },
+    {
+      "term": "Fuel subsidy",
+      "def": "Government spending that keeps the consumer fuel price below its real market cost.",
+      "use": "The fuel subsidy was eating a big share of federal revenue, so its removal was a fiscal decision."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why did IMO 2020 make low-sulphur crudes like Bonny Light more attractive?",
+      "options": [
+        "Ships suddenly needed less fuel",
+        "Refiners could make compliant low-sulphur fuels more cheaply from them",
+        "IMO banned heavy crude production",
+        "Bonny Light became cheaper to ship"
+      ],
+      "answer": 1,
+      "why": "With the marine sulphur limit cut from 3.5% to 0.5%, low-sulphur feedstocks gained value because less desulphurisation is needed."
+    },
+    {
+      "q": "A country caps petrol below import parity. Which side-effect is most likely?",
+      "options": [
+        "Smuggling to neighbouring countries and a growing government bill",
+        "Lower demand for petrol",
+        "More private refinery investment",
+        "Higher fuel quality"
+      ],
+      "answer": 0,
+      "why": "Below-market prices encourage cross-border smuggling, shortages and fiscal strain, and discourage private investment."
+    },
+    {
+      "q": "Why are retail fuel stations increasingly built around shops, car washes and LPG?",
+      "options": [
+        "Regulators require it",
+        "Fuel sales are illegal at night",
+        "Retail fuel margins are thin, so non-fuel sales boost profits",
+        "Petrol cannot be stored at stations"
+      ],
+      "answer": 2,
+      "why": "Margins of a few cents per litre make convenience retail and services important profit sources."
+    },
+    {
+      "q": "After Nigeria's 2023 subsidy removal, what besides oil prices strongly drove pump prices?",
+      "options": [
+        "Rainfall",
+        "The number of refineries in Europe",
+        "Shipping regulations",
+        "The naira exchange rate"
+      ],
+      "answer": 3,
+      "why": "Imported fuel is priced in dollars, so a weaker naira raises the local landed cost directly."
+    },
+    {
+      "q": "What is the main feedstock for steam crackers in the US, and why?",
+      "options": [
+        "Naphtha, because it's imported cheaply",
+        "Ethane, because shale gas made it abundant and cheap",
+        "Crude oil, because it's simplest",
+        "Coal, because of government rules"
+      ],
+      "answer": 1,
+      "why": "The shale revolution produced large volumes of cheap ethane, giving US crackers a cost advantage."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer at a downstream company asks: 'What determines the price of petrol at a Lagos filling station?'",
+    "model": "Start with the import parity build-up: the international petrol price plus freight and port costs gives the landed cost, which is converted to naira at the exchange rate. Then you add depot and storage costs, transport, regulatory levies and the marketer's and dealer's margins. Since the 2023 subsidy removal, the exchange rate has been as big a driver as global prices. Local refining like Dangote can reduce freight and import costs, but prices still track import parity because that's the alternative supply."
+  },
+  "reflect": "Imagine you advise a government on removing a fuel subsidy. What would you do to protect poor households while still saving money?"
+}

@@ -1,0 +1,104 @@
+{
+  "updated": "2026-11-25",
+  "items": [
+    {
+      "title": "OPEC+ freezes December quotas; 2027 policy due on 29 November",
+      "date": "2026-11-01",
+      "area": "Markets / OPEC+",
+      "summary": "Seven core OPEC+ members led by Saudi Arabia and Russia kept production quotas unchanged for December after a video call on 1 November 2026, sticking to a pause in quota hikes through the end of 2026. War with Iran is still limiting output in parts of the Persian Gulf. A full ministerial meeting on 29 November is due to set 2027 policy, including whether to restore output cut back in 2022, partly based on an audit of members' production capacity.",
+      "why": "OPEC+ quota decisions move the oil price, which drives every company's budget, every project's economics and how many people the industry hires. Pros read the communiqué for the detail: who gets which quota, whether 'paper' increases turn into real barrels, and how much spare capacity is left to cushion the next supply shock.",
+      "source": "World Oil (Bloomberg)",
+      "day": 23
+    },
+    {
+      "title": "Brent slides toward the mid-$90s as traders price a coming surplus",
+      "date": "2026-11-15",
+      "area": "Markets / prices",
+      "summary": "On 15 November 2026 Brent traded around US$95.30/bbl and WTI around US$88.34, after Brent lost 16% the previous week. Futures had touched US$118 in late October. The drivers: shipments through the Strait of Hormuz back close to pre-war levels, weaker Chinese refinery runs, and an IEA forecast that the market returns to surplus in Q4 2026, with supply about 1.7 million bbl/d above demand.",
+      "why": "Prices can swing 20% in a few weeks on news. Pros never plan on today's price: projects are tested at a conservative 'price deck', and traders watch inventories, shipping rates and refinery runs, not just headlines. High freight costs from Gulf risk are also holding up delivered prices.",
+      "source": "BOE Report (Reuters)",
+      "day": 23
+    },
+    {
+      "title": "IEA: the Hormuz crisis is the 'largest threat to energy security in history'",
+      "date": "2026-11-19",
+      "area": "Energy security / outlook",
+      "summary": "The IEA's World Energy Outlook 2026, released on 19 November as COP31 opened in Türkiye, says the Strait of Hormuz crisis, which followed US and Israeli strikes on Iran in February 2026, was still unresolved. Before the crisis the strait carried about one-fifth of global oil shipments. The IEA added two scenarios for a long Middle East crisis and still sees oil demand peaking around 2030, with gas demand rising until about 2035.",
+      "why": "Chokepoints are the industry's single points of failure. This shock reshapes where buyers source oil and LNG, which bypass pipelines and storage get built, and how governments value domestic supply. Interviewers will expect you to explain why a strait in the Gulf moves fuel prices in Lagos, London or Texas.",
+      "source": "Daily Sabah (reporting on the IEA World Energy Outlook 2026)",
+      "day": 27
+    },
+    {
+      "title": "Qatar's LNG hit by attacks while its Texas project, Golden Pass, starts exporting",
+      "date": "2026-04-23",
+      "area": "LNG",
+      "summary": "In March 2026 QatarEnergy paused LNG operations at home and declared force majeure after military attacks on its infrastructure, warning repairs could take up to five years. On 23 April, Golden Pass LNG in Texas (QatarEnergy 70%, ExxonMobil 30%), designed for about 18 million tonnes a year, loaded its first export cargo. Reports said global LNG supply fell by up to 20% in March.",
+      "why": "Shows how LNG really works: long-term contracts, force majeure clauses, and portfolio players moving supply around the world. Owning plants in different regions is a hedge against exactly this kind of outage. Expect buyers to pay more for security of supply and to sign new long-term deals.",
+      "source": "Rigzone; The Maritime Executive",
+      "day": 20
+    },
+    {
+      "title": "Nigeria pumps 1.69 million bbl/d in October, meeting its OPEC quota for a sixth month",
+      "date": "2026-11-11",
+      "area": "Nigeria / upstream",
+      "summary": "Regulator NUPRC reported October 2026 crude plus condensate output of 1,687,710 bbl/d, down 1.7% from September. Crude alone was about 1.51 million bbl/d, roughly 101% of Nigeria's 1.5 million bbl/d OPEC quota and the sixth month in a row at or above quota. Daily output swung between 1.60 and 1.79 million bbl/d. Output stayed below the 1.84 million bbl/d assumed in the 2026 federal budget.",
+      "why": "Nigeria's output depends on 'uptime' and getting crude to export terminals, not on what's underground. Pipeline security, theft and maintenance decide the numbers. The gap between production and the budget assumption hits government revenue and the naira, so it's a number pros track every month.",
+      "source": "Nairametrics (NUPRC data)",
+      "day": 19
+    },
+    {
+      "title": "Dangote refinery posts US$4.73 billion nine-month profit ahead of Africa's biggest IPO",
+      "date": "2026-10-13",
+      "area": "Refining / Nigeria",
+      "summary": "Dangote Petroleum Refinery reported net profit of US$4.73 billion for January-September 2026, against a US$117 million loss a year earlier, on revenue of US$22.48 billion. It is seeking to raise about US$1.6 billion in an IPO valuing it at roughly US$47 billion. The refinery is now described as 700,000 bbl/d, up from its 650,000 bbl/d design, and aims to reach 1.4 million bbl/d by 2029.",
+      "why": "A single giant refinery is changing West Africa's fuel trade: less petrol imported from Europe, more Nigerian crude refined at home. Margins (crack spreads) were strong in a disrupted market. Watch crude supply deals with NNPC, product pricing rules, and how a listing changes transparency.",
+      "source": "OilPrice.com",
+      "day": 21
+    },
+    {
+      "title": "Nigeria launches a 2026 licensing round with 40 oil and gas blocks",
+      "date": "2026-10-07",
+      "area": "Nigeria / licensing & PIA",
+      "summary": "Regulator NUPRC opened Nigeria's 2026 licensing round, offering 40 blocks across onshore, shallow-water and deepwater areas. The guidelines are due to publish the evaluation method, publish results more fully and require bidders to disclose their beneficial owners. The round comes as international oil companies continue to sell onshore and shallow-water assets to Nigerian independents and refocus on deepwater.",
+      "why": "Licensing rounds are where the life of a field starts. Under the Petroleum Industry Act 2021, how blocks are awarded, and to whom, decides who explores, how fast, and whether winners can actually fund the work. Transparency rules are a direct response to past concerns about who really owns licences.",
+      "source": "Offshore Engineer (OE Digital)",
+      "day": 6
+    },
+    {
+      "title": "Divestment gone wrong: NUPRC revokes TotalEnergies' US$860m onshore stake sale",
+      "date": "2025-09-25",
+      "area": "Nigeria / IOC divestments",
+      "summary": "NUPRC revoked its consent for TotalEnergies' sale of its 10% stake in the onshore SPDC joint venture to Chappal Energies, a US$860 million deal. The regulator said the parties failed to meet financial obligations tied to ministerial approval despite repeated extensions; Reuters reported the buyer could not raise financing. The deal sat inside a wider wave of IOC exits from Nigeria's onshore and shallow water.",
+      "why": "Selling an asset is not only about price. Regulators check that the buyer can fund operations, environmental clean-up and decommissioning liabilities. Pros in M&A and commercial roles look at the buyer's financing, liability transfer and community obligations, not just the headline value.",
+      "source": "Legit.ng (citing Reuters)",
+      "day": 24
+    },
+    {
+      "title": "ExxonMobil starts Uaru, lifting Guyana's installed capacity to 1.1 million bbl/d",
+      "date": "2026-11-16",
+      "area": "Deepwater / Guyana",
+      "summary": "ExxonMobil started production at Uaru, the fifth development in Guyana's Stabroek block, using the Errea Wittu FPSO built by MODEC. The vessel is expected to reach its initial capacity of 250,000 bbl/d in Q1 2027 and stores two million barrels. ExxonMobil operates with 45%, alongside Hess (now part of Chevron) at 30% and CNOOC at 25%. The Longtail project was sanctioned on 12 November, targeting 2030.",
+      "why": "Guyana went from first discovery (Liza, 2015) to over 1 million bbl/d of capacity in about a decade, a record pace built on standardised FPSO designs. It's the textbook case of fast-track deepwater development, and it makes Guyana a key source of non-OPEC supply growth.",
+      "source": "ExxonMobil press release; World Oil",
+      "day": 17
+    },
+    {
+      "title": "EQT agrees to buy Range Resources, creating the largest US gas producer",
+      "date": "2026-10-26",
+      "area": "M&A / natural gas",
+      "summary": "EQT agreed an all-stock merger with Range Resources (0.987 EQT shares per Range share), creating a company with pro forma enterprise value above US$50 billion and more than 9 Bcfe/d of net production in Appalachia. Targets: US$325 million a year of synergies within two years and a free-cash-flow breakeven under US$2/MMBtu. Closing is expected in Q1 2027. Earlier in 2026, Devon and Coterra agreed a roughly US$58 billion merger.",
+      "why": "Consolidation is how mature basins compete: bigger inventories, cheaper wells, more pipeline and LNG marketing power. A low breakeven is the number that matters when gas prices fall. Mergers also change jobs, so pros watch which teams and assets get combined or sold.",
+      "source": "World Oil",
+      "day": 24
+    },
+    {
+      "title": "COP31 in Türkiye: fossil-fuel transition roadmaps on the table, still voluntary",
+      "date": "2026-11-18",
+      "area": "Energy transition / climate policy",
+      "summary": "At COP31 in Antalya, Türkiye (co-presided with Australia), more than ten ministers urged the presidencies to advance roadmaps for transitioning away from fossil fuels, building on the COP28 commitment. Denmark, Luxembourg, Spain and Portugal announced national plans. South Africa argued such roadmaps should stay voluntary, Tanzania said the transition must be nationally determined, and Iran warned against prescribing energy pathways.",
+      "why": "Climate diplomacy shapes long-term demand, financing and licensing. Companies plan for several futures at once, and producer countries like Nigeria push for a 'just transition' that funds development. Knowing both sides of this debate is expected in interviews and in strategy roles.",
+      "source": "Down To Earth",
+      "day": 27
+    }
+  ]
+}

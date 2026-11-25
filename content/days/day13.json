@@ -1,0 +1,210 @@
+{
+  "day": 13,
+  "week": 3,
+  "title": "Completions: turning a hole into a well",
+  "theme": "Completions & Well Integrity",
+  "minutes": 45,
+  "mindset": "Drilling makes a hole; the completion makes it a well - a safe, controllable pipe that must keep oil in and the world out for 20-40 years.",
+  "cards": [
+    {
+      "title": "What a completion is",
+      "body": "After drilling, you have a deep hole lined with steel casing and cement - but nothing flows yet. The **completion** is all the hardware installed to connect the reservoir to the surface safely: holes through the casing, a production pipe, seals, valves and gauges. Think of a new house: drilling builds the walls; the completion is the plumbing, taps and meters. A completion is designed once and expected to work for decades, so mistakes here are expensive. Offshore, completing a well can cost as much as drilling it - often tens of millions of US dollars."
+    },
+    {
+      "title": "Perforating: punching doors in the steel",
+      "body": "The casing and cement seal the reservoir off - good for drilling, bad for producing. So engineers lower a **perforating gun**: a tube loaded with small shaped explosive charges. Fired electrically, each charge shoots a jet of metal at extreme pressure that punches a finger-sized tunnel through casing and cement and up to a metre or so into the rock. It is like poking holes in a juice box exactly where the juice is. Pros choose shot density (often 4-12 shots per foot), angle and which depth intervals to open, using the logs from Day 8."
+    },
+    {
+      "title": "Tubing and packer: a straw inside a straw",
+      "body": "Oil rarely flows up the big casing. Instead a smaller pipe, the **production tubing** (often 3.5-7 inches across), is hung inside it. Near the bottom, a **packer** - a rubber-and-steel ring that expands like a cork - seals the gap between tubing and casing. Now fluids can only travel up the tubing. Why bother? The tubing is replaceable when it corrodes, the casing is protected from hot corrosive fluids, and the sealed gap (the annulus) becomes a pressure 'alarm' - if pressure appears there, something is leaking."
+    },
+    {
+      "title": "Sand control: keeping the beach out of the pipes",
+      "body": "Young, loose sandstones - common in the Niger Delta, the Gulf of Mexico and the North Sea - crumble as oil rushes out. Sand flying through steel at high speed acts like a sandblaster: it erodes chokes and valves and fills the well. Solutions: **sand screens** (steel mesh filters), **gravel packs** (sized gravel packed around a screen so the gravel holds the formation sand back, like a coffee filter) and **frac packs** (a short fracture filled with gravel). Rule of thumb: if the rock is weak, plan sand control from day one - fixing it later costs far more."
+    },
+    {
+      "title": "Safety valves and the Christmas tree",
+      "body": "At the top of the well sits a stack of valves called the **Christmas tree** (it looked like one to early oilmen). It lets operators open, close and throttle the well, and inject chemicals. Lower down, inside the tubing, a **subsurface safety valve** closes automatically if surface control is lost - say a fire or a ship hitting the platform. It is held open by hydraulic pressure from surface; lose the pressure and it snaps shut, like a dead-man's switch on a train. Most offshore regulators, including in Norway and the US Gulf, require one."
+    },
+    {
+      "title": "Well integrity: two barriers, always",
+      "body": "**Well integrity** means the well keeps fluids where they belong, for its whole life, until it is plugged. The core rule (written into Norway's NORSOK D-010 standard and copied worldwide) is two independent, tested barriers between the reservoir and the environment. Think of a bank vault with two separate locked doors: if one fails, the other holds while you fix it. Tubing, packer and safety valve form the first barrier; casing, cement and wellhead the second. Integrity engineers track every barrier's status, test results and annulus pressures, well by well."
+    },
+    {
+      "title": "Smart wells and workovers",
+      "body": "A **smart well** (intelligent completion) has downhole gauges and remotely controlled valves for each zone, so engineers can choke back a zone that starts making water without sending a rig - like adjusting individual taps from your phone. When something breaks anyway, the fix is a **workover**: bringing in a rig to pull and replace the completion. Lighter jobs use **well intervention** tools - wireline, slickline or coiled tubing - run in through the tree without pulling tubing. Offshore, a rig workover can cost US$10-50 million, so pros always ask: can we fix it with intervention instead?"
+    }
+  ],
+  "dives": [
+    {
+      "name": "Perforating a well",
+      "analogy": "Like using a hole punch on a sealed envelope - you must punch only where the letter is, and you cannot un-punch a hole.",
+      "how": [
+        "Logs and cores pick the pay intervals; water and gas zones are left closed.",
+        "Guns are run on wireline or on the bottom of the tubing (tubing-conveyed perforating) and correlated to depth with a gamma-ray or collar log.",
+        "Charges fire; jets punch tunnels through casing, cement and into rock.",
+        "Often the well is perforated 'underbalanced' - wellbore pressure below reservoir pressure - so the surge of fluid cleans debris out of the tunnels.",
+        "The well is flowed and tested to confirm the zone is productive."
+      ],
+      "thinking": "A pro's first question is 'Are we on depth?' A perforation 5 metres too low can open a water zone for good. Then: clean tunnels matter more than many tunnels - a few deep, clean perforations beat many crushed, plugged ones. They also plan the gun so it does not leave debris that blocks the well.",
+      "risks": "Shooting the wrong interval (depth errors), opening a water or gas zone, guns firing at surface (a serious safety hazard managed with strict explosives procedures), shallow or plugged tunnels that give a high 'skin' (extra resistance to flow), and damaging cement so zones communicate behind the casing.",
+      "best": "Double depth correlation, independent sign-off on intervals, explosives handling under permit-to-work with radio silence where required, underbalanced or extreme-overbalance techniques for clean tunnels, and a post-job flow test compared against the forecast."
+    },
+    {
+      "name": "Well integrity management",
+      "analogy": "Like a car's annual inspection plus warning lights on the dashboard: you test the brakes on a schedule and react immediately when a light comes on.",
+      "how": [
+        "Each well has a barrier diagram showing its primary and secondary barrier elements.",
+        "Safety valves and tree valves are function- and leak-tested on a schedule (often every 6-12 months).",
+        "Annulus pressures are monitored daily against a limit called MAASP (maximum allowable annulus surface pressure).",
+        "Any failed barrier element puts the well into a category - for example 'shut in until repaired' or 'produce with extra controls' - with a deadline for repair."
+      ],
+      "thinking": "Pros think in barriers, not components: 'If this valve fails, what is now holding the reservoir back - and is that tested?' They treat a pressure that comes back after being bled off as a leak until proven otherwise. In ageing fields - many Niger Delta and North Sea wells are 30-50 years old - integrity is often the main limit on production.",
+      "risks": "Corroded tubing and casing, packer leaks, cement that never sealed, safety valves that fail tests but stay in service, and 'normalised deviance' - crews getting used to bleeding an annulus every week instead of fixing the cause. Undetected leaks can lead to underground blowouts, surface leaks or shut-in fields.",
+      "best": "A single well integrity database, risk-based testing schedules, clear rules on which failures force a shut-in, independent review of deviations, and designing completions with corrosion-resistant alloys where CO2 or H2S are present."
+    }
+  ],
+  "story": {
+    "title": "Montara blowout, Timor Sea (2009)",
+    "body": "On 21 August 2009 the Montara H1 well off north-west Australia blew out while the West Atlas rig was over the platform. Oil and gas leaked for 74 days before a relief well killed it; the official estimate was about 400 barrels a day. The Montara Commission of Inquiry found the well had been suspended months earlier with a poorly cemented casing shoe that was never properly tested, and pressure-containing caps that should have been a second barrier had not been installed. The two-barrier rule existed on paper but not in the hole. Lesson the industry took: a barrier only counts if it is verified and tested - and suspended wells need the same discipline as producing ones."
+  },
+  "hunt": "Morning report, 12-year-old Niger Delta producer: 'Well flowing 900 bbl/d. A-annulus pressure 850 psi; bled to zero at 09:00, back to 600 psi by 18:00. Same as the last two weeks - we bleed it every Monday. MAASP is 1,500 psi. No further action.' What is the problem?\n\nAnswer: Pressure that rebuilds quickly after bleeding is **sustained casing pressure**: the tubing or packer is probably leaking reservoir fluid into the annulus. The primary barrier has failed and the casing is now working alone. Weekly bleeding just normalises it. Open an integrity case, sample the annulus fluid, diagnose the leak and apply the company's rules - produce with extra controls or shut in for a workover.",
+  "lab": {
+    "title": "Is this workover worth it?",
+    "goal": "Do the quick numbers a completions or production engineer runs before asking management for a workover rig.",
+    "steps": [
+      "Work out how many perforations a planned interval needs.",
+      "Work out the volume of fluid inside the tubing (needed to plan how much kill fluid to pump before a workover).",
+      "Work out what a dead well costs per day and how fast the workover pays back."
+    ],
+    "numbers": [
+      {
+        "label": "Perforations needed",
+        "calc": "30 m interval = about 98 ft; 98 ft x 6 shots per foot = about 590 shots",
+        "explain": "Shot density is quoted per foot even in metric countries. About 590 charges, so several gun sections joined together."
+      },
+      {
+        "label": "Tubing volume",
+        "calc": "Capacity of 4.5-inch tubing (inside diameter 3.958 in) = 3.958^2 / 1029.4 = 0.0152 bbl/ft; x 10,000 ft = about 152 bbl",
+        "explain": "ID squared divided by 1029.4 gives barrels per foot - a standard oilfield shortcut. About 150 barrels of kill fluid fills the tubing."
+      },
+      {
+        "label": "Cost of a dead well",
+        "calc": "800 bbl/d lost x US$70/bbl = US$56,000 per day",
+        "explain": "Every day the well is down because of a failed completion, about US$56,000 of revenue is deferred (before royalties and costs)."
+      },
+      {
+        "label": "Workover payback",
+        "calc": "US$1.5 million workover / US$56,000 per day = about 27 days",
+        "explain": "If the workover restores 800 bbl/d, it pays back in under a month of production - an easy yes, as long as the reservoir really can still deliver that rate."
+      }
+    ],
+    "answer": "About 590 perforations, about 152 bbl of tubing volume, about US$56,000/day of deferred revenue and a payback of about 27 days. The professional caveat: check why the well died first - if the problem is the reservoir (water, depletion) rather than the hardware, a new completion will not bring the 800 bbl/d back."
+  },
+  "tech": {
+    "title": "Tech edge: auto-flag sustained casing pressure",
+    "why": "Operators run thousands of wells and annulus pressures are logged daily in SCADA historians, but many leaks are spotted late because nobody reads every chart. Well integrity teams use dedicated well integrity software and in-house dashboards to triage. A programmer who can write rules (and later machine-learning models) that flag rebuilding annulus pressure, overdue valve tests and wells near MAASP saves engineers hours and can prevent incidents.",
+    "lang": "python",
+    "code": "# Daily A-annulus pressure (psi) on one producer. 'B' = bled down to ~0 that day.\nMAASP = 1500          # maximum allowable annulus surface pressure for this well\nlog = [300, 650, 900, \"B\", 620, 880, \"B\", 700, 940]\nrebuilds, since_bleed = 0, None\nfor day, p in enumerate(log, start=1):\n    if p == \"B\":\n        print(f\"day {day}: bled off to 0 psi\")\n        since_bleed = 0\n        continue\n    note = \"\"\n    if since_bleed == 0 and p > 0.3 * MAASP:   # back up fast, the day after a bleed\n        rebuilds += 1\n        note = f\"<- rebuilt within 1 day of bleed (#{rebuilds})\"\n    if p > 0.8 * MAASP:\n        note += \" ALARM: >80% of MAASP\"\n    print(f\"day {day}: {p:4d} psi {note}\")\n    since_bleed = None if since_bleed is None else since_bleed + 1\nif rebuilds >= 2:\n    print(\"VERDICT: sustained casing pressure. Suspect tubing or packer leak.\")\n    print(\"Open a well integrity case; do not just keep bleeding it down.\")",
+    "explain": "The script walks through a daily annulus pressure log, notes each bleed-off, and counts how often the pressure rebuilds above 30% of MAASP the very next day. Two or more rebuilds trigger a 'sustained casing pressure' verdict, and any reading above 80% of MAASP raises an alarm. Extend it by reading a CSV export from a historian with the csv module, looping over many wells, and producing a ranked list of wells for the integrity engineer to review."
+  },
+  "terms": [
+    {
+      "term": "Completion",
+      "def": "All the equipment installed in a drilled well to let it produce (or inject) safely: perforations, tubing, packer, valves, sand control and gauges.",
+      "use": "\"The well's drilled to TD; completion crew mobilises Monday and we expect first oil in three weeks.\""
+    },
+    {
+      "term": "Perforation",
+      "def": "A tunnel punched by an explosive charge through casing and cement into the reservoir so fluids can enter the well.",
+      "use": "\"We'll add perforations in the upper sand once the lower zone waters out.\""
+    },
+    {
+      "term": "Packer",
+      "def": "A device that expands to seal the gap between the tubing and the casing, forcing flow up the tubing and isolating zones.",
+      "use": "\"A-annulus pressure tracks tubing pressure, so I think the packer is leaking.\""
+    },
+    {
+      "term": "Gravel pack",
+      "def": "A sand-control method: sized gravel is packed around a screen so it holds back loose formation sand while letting oil through.",
+      "use": "\"These sands are unconsolidated - no gravel pack, no well, in my view.\""
+    },
+    {
+      "term": "Sustained casing pressure",
+      "def": "Pressure in a well's annulus that keeps coming back after it is bled off, a warning sign of a leak in a barrier.",
+      "use": "\"Well 14 has sustained casing pressure on the A-annulus; let's raise an integrity case before we bleed it again.\""
+    },
+    {
+      "term": "Workover",
+      "def": "A major repair of a producing well using a rig to pull out and replace the completion or treat the reservoir.",
+      "use": "\"The ESP failed and the tubing is corroded, so it's a full workover, not just an intervention.\""
+    },
+    {
+      "term": "Smart well",
+      "def": "A well with downhole sensors and remotely operated valves that let engineers control each zone's flow from surface without a rig.",
+      "use": "\"With a smart well we can choke the watered-out zone from the control room instead of paying for a workover.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why do most wells produce up a separate tubing string sealed with a packer, rather than straight up the casing?",
+      "options": [
+        "Tubing is cheaper per metre than casing so it saves money",
+        "It protects the casing, makes the flow path replaceable, and turns the annulus into a leak monitor",
+        "Oil flows faster in large pipes, so tubing increases friction to slow it down",
+        "Regulators ban flow up casing everywhere in the world"
+      ],
+      "answer": 1,
+      "why": "Tubing can be pulled and replaced when it corrodes; the casing (permanent) is shielded; and the sealed annulus shows pressure if something leaks. Not a cost or legal trick."
+    },
+    {
+      "q": "A field in young, loose deltaic sandstones starts producing sand and the choke is eroding. What is the root-cause fix?",
+      "options": [
+        "Open the choke wider so the sand passes through faster",
+        "Install sand control (screens / gravel pack) and manage drawdown",
+        "Add more perforations at the same depth",
+        "Inject more corrosion inhibitor"
+      ],
+      "answer": 1,
+      "why": "Sand is a rock-strength problem. Sand control holds the grains back, and limiting drawdown reduces the stress that breaks the rock. Opening the choke makes erosion worse."
+    },
+    {
+      "q": "Annulus pressure on a well returns to 70% of MAASP within hours each time it is bled. The best next step is:",
+      "options": [
+        "Keep bleeding it; it is below MAASP",
+        "Raise MAASP so the alarm stops",
+        "Treat it as a barrier failure: open an integrity case, diagnose and apply the shut-in rules",
+        "Increase production to reduce the annulus pressure"
+      ],
+      "answer": 2,
+      "why": "Fast rebuild means a leak path from the reservoir. The primary barrier is compromised; pros investigate and follow the company's barrier rules rather than normalising it."
+    },
+    {
+      "q": "Under the two-barrier principle, what is true?",
+      "options": [
+        "Two barriers are needed only while drilling",
+        "A barrier counts once it is designed, whether or not it was tested",
+        "One strong barrier is equivalent to two weaker ones",
+        "There must be two independent, verified barriers between the reservoir and surface at all times"
+      ],
+      "answer": 3,
+      "why": "Independence and verification are the point. Montara showed that untested barriers on paper do not stop a blowout."
+    },
+    {
+      "q": "An offshore well's lower zone starts producing lots of water. It has an intelligent completion. What is the cheapest sensible first action?",
+      "options": [
+        "Remotely choke back or close the lower zone's interval control valve",
+        "Mobilise a rig for a workover immediately",
+        "Abandon the well",
+        "Shut in the whole platform"
+      ],
+      "answer": 0,
+      "why": "This is exactly what smart wells are for: change the zone's flow from surface and avoid a multi-million-dollar rig intervention."
+    }
+  ],
+  "talk": {
+    "scenario": "In an interview for a graduate production role, the panel asks: 'What would you look at first if a well suddenly showed pressure on its A-annulus?'",
+    "model": "First I'd check whether the pressure is thermal - wells heat up when they start flowing and trapped fluid expands - or whether it rebuilds after a bleed-off, which points to sustained casing pressure. I'd compare it with tubing pressure: if they track each other, a tubing or packer leak is likely. Then I'd check the well's barrier diagram and MAASP to see what is now holding the reservoir back and apply our well integrity rules, which may mean shutting in. I would not just keep bleeding it - that hides a failed barrier."
+  },
+  "reflect": "In your own words, explain the two-barrier principle using something from your own life (a server with backups, a door with two locks...). Why does an untested barrier not count?"
+}

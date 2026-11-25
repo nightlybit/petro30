@@ -1,0 +1,157 @@
+{
+  "id": "pipeline-pressure-drop",
+  "title": "The missing 6,000 barrels",
+  "area": "Pipelines & midstream",
+  "after": 19,
+  "days": [
+    19,
+    26
+  ],
+  "minutes": 7,
+  "role": "You are the duty pipeline integrity engineer for a crude oil trunk line in the Niger Delta, watching it from the control room in Port Harcourt.",
+  "setting": "11:05pm. Your company's 24-inch trunk line carries crude about 97 km from three flow stations, through mangrove swamp and creeks, to an export terminal on the coast. It moves roughly 150,000 bbl/d, worth over US$10 million a day. The line runs near several fishing communities. Crude theft on lines like this is a well-known problem: thieves drill into the pipe and fit a valve, then siphon crude into boats for illegal refining or onward sale. Your SCADA screens show inlet and outlet meters, pressures at four stations, and the leak detection system.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The numbers don't add up",
+      "text": "Over six hours, the gap between barrels in and barrels out has grown to 4%. Normal metering uncertainty on this line is about half a percent. Pressure at the mid-line station near kilometre point (KP) 42 has dropped slightly while inlet pressure is steady. Your colleague shrugs: 'Outlet meter's due for proving. It's drift.'",
+      "data": "Inlet (flow stations): 152,000 bbl/d | Inlet pressure: 68 bar (steady)\nOutlet (terminal): 146,000 bbl/d\nImbalance: 6,000 bbl/d (about 4%), rising over 6 h\nKP 42 station pressure: 41.2 -> 39.8 bar\nLeak detection system estimate: anomaly between KP 38 and KP 46",
+      "choices": [
+        {
+          "label": "Shut down the pipeline now and send a repair crew to KP 42 tonight.",
+          "next": "n2",
+          "points": 5,
+          "feedback": "Stopping the flow is defensible, but a full shutdown hits three flow stations and the terminal schedule. Sending a crew by boat into the creeks at night, possibly toward armed thieves, is a serious security risk. Reduce, locate and go at first light with security."
+        },
+        {
+          "label": "Treat it as a suspected leak or illegal tap near KP 42: alert security and the surveillance contractor, request an aerial or drone survey at first light, and reduce throughput.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Good reading. Meter drift doesn't usually come with a local pressure drop. A growing imbalance plus a pressure 'notch' at one point is the signature of fluid leaving the line there. Reducing rate limits losses, and daylight surveillance avoids sending people into creeks at night."
+        },
+        {
+          "label": "Log it as meter drift and request outlet meter proving next week.",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Your colleague's explanation is plausible but doesn't fit all the data. Drift wouldn't create a pressure drop at KP 42. Always check whether a simple explanation accounts for every symptom, not just the convenient one."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Sheen on the creek",
+      "text": "Three days later, a community liaison officer calls: fishermen near KP 42 report an oil sheen spreading on the creek and the smell of crude. The imbalance is now 7%. The asset manager asks why nobody acted earlier. The imbalance alarm has been flashing amber on your screen for three days.",
+      "choices": [
+        {
+          "label": "Keep pumping and send a boat patrol to check; shutting in costs too much.",
+          "next": "end-spill",
+          "points": 1,
+          "feedback": "With an active leak and oil already on the water, continuing to pump at full pressure keeps feeding the spill. The cost of a reduced rate is small compared with clean-up, compensation and regulatory penalties."
+        },
+        {
+          "label": "Reduce throughput immediately, alert security and surveillance, and mobilise a survey and spill response team to KP 42.",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Right action, three days late. The data was telling you this on day one. You've recovered the situation, but more crude has been lost and spilled, and the community already knows before the company does."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The tap",
+      "text": "At first light the drone finds it at KP 41.8: a valve welded onto the top of the pipe, with a hose running into the mangroves toward a creek where boats can moor. Crude is weeping around the poorly fitted clamp. Men fled when the drone appeared. The security lead says: 'We could leave it and watch. Catch them when they come back.' A crew supervisor suggests cutting the valve off right away.",
+      "choices": [
+        {
+          "label": "Shut in or depressurise that section, secure the site with security forces, and have a qualified crew remove the tap and fit a certified repair clamp under a permit.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Correct. Illegal taps are dangerous: poor welds, crude under pressure and fumes in the air. Repairs must be done on a depressurised line, by qualified people, with gas testing and fire cover. Security protects the crew, because thieves have been known to return."
+        },
+        {
+          "label": "Leave the tap in place for a few days so security can catch the thieves.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Catching thieves matters, but you'd be leaving a leaking connection on a live line in a fishing creek, and more crude would flow into the environment. Stop the loss and the leak first; intelligence work can continue separately."
+        },
+        {
+          "label": "Cut the valve and hose off immediately while the line is live, to stop the theft today.",
+          "next": "end-fire",
+          "points": 0,
+          "feedback": "Cutting or grinding on a live crude line with vapour around is a classic ignition scenario. Many of the deadliest pipeline fires in the Niger Delta started at damaged or tapped lines. Speed never justifies hot work on a live, leaking line."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Who caused the spill?",
+      "text": "About 300 barrels have reached the creek. A message from head office says: 'Log the cause as third-party interference (sabotage) in today's report. And don't start clean-up until the Joint Investigation Visit confirms it. We're not paying for what criminals did.'",
+      "choices": [
+        {
+          "label": "Log it as sabotage now: you have drone footage of the tap. Wait for the JIV before clean-up.",
+          "next": "end-spill",
+          "points": 2,
+          "feedback": "Your evidence is strong, but deciding the cause alone undermines the JIV process and community trust. Delaying clean-up while the tide spreads oil through the mangroves multiplies the damage, and the clean-up bill."
+        },
+        {
+          "label": "Hold the report until you can measure the spilled volume properly.",
+          "next": "n4",
+          "points": 4,
+          "feedback": "Accurate volumes matter, but reporting deadlines exist so regulators and responders can act early. Report what you know now with an estimate, and update it later."
+        },
+        {
+          "label": "Report the spill to the regulator (NOSDRA) within 24 hours as 'suspected third-party interference, pending JIV', and start containment and clean-up now regardless of cause.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Correct on both counts. The cause is determined at the Joint Investigation Visit with the regulator, community and company present, not by the company alone. And the operator is expected to contain and clean up whatever the cause. Oil spreading on a creek doesn't wait for paperwork."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Fixing the line for good",
+      "text": "The tap is removed, the line is back to full flow and the spill response is under way. But the records show this line has averaged 8% losses for two years and suffered 23 taps. The managing director asks you for a plan to present to the board next month.",
+      "choices": [
+        {
+          "label": "Accept the losses as a cost of doing business and focus on other assets.",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Writing off 8% of throughput also writes off government revenue, community health and the environment, and theft tends to grow when it's tolerated. It's not a strategy; it's a slow decline."
+        },
+        {
+          "label": "More armed patrols and burying the line deeper in the vulnerable sections.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Security and burial help in places, but on their own they've often been outpaced: taps move to the next unpatrolled stretch, and heavy security can inflame community tension. Without detection, you still find taps days late."
+        },
+        {
+          "label": "A layered plan: fibre-optic acoustic sensing along the line, a tuned leak detection system, community surveillance contracts, faster repair teams, and transparent metering reports.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Theft is a socio-economic problem with a technical signature. Detection technology shortens the time between tap and response. Community partnerships give locals a stake in protecting the line, and transparent metering builds pressure on everyone in the chain."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Caught in hours, not days",
+      "text": "The board approves the plan. A year later, fibre-optic sensing picks up the sound of drilling on the pipe, and taps are found in hours rather than days. Community surveillance teams report suspicious activity. Losses fall from 8% to under 2%. The JIV confirmed third-party interference, and because the company cleaned up immediately, relations with the fishing communities improved. Your SCADA alarm logic, built from that first night's data, is rolled out to the company's other lines.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Patched, not solved",
+      "text": "This incident is handled acceptably, but the line keeps losing 6-8% to new taps in different places. Each one is found days later by a sheen or a meter gap. Repair crews spend half their time on illegal connections. Two years later the partners decide to sell the asset at a discount to a local company, citing 'security challenges', a story repeated across many onshore Niger Delta assets.",
+      "choices": []
+    },
+    "end-spill": {
+      "end": "bad",
+      "title": "The creek that died",
+      "text": "Oil spreads with the tides through kilometres of mangrove and into fishing grounds. Fishermen lose their catch and their income. The community blockades the flow station; production stops. The regulator fines the company for late reporting and delayed response. Even though the JIV later confirms the tap was criminal, the company's slow action becomes the story, and the clean-up and compensation cost many times the value of the stolen crude.",
+      "choices": []
+    },
+    "end-fire": {
+      "end": "bad",
+      "title": "Fire in the mangroves",
+      "text": "Sparks from the cutting tool ignite crude vapour around the tap. A fire engulfs the work site and spreads along the oil-soaked mangrove. Several crew members are badly burned and the line ruptures further, so the whole pipeline is shut down for weeks. The investigation finds that the line was never depressurised and no gas test was done. The theft was stopped. Everything else was lost.",
+      "choices": []
+    }
+  },
+  "debrief": "A pipeline talks through its numbers. A volume imbalance alone may be a meter, but an imbalance plus a local pressure drop points to fluid leaving the line at a specific place. Read every symptom before accepting the convenient explanation. When you find a tap, treat it as a live hazard: depressurise, secure, and repair with qualified crews and permits. Never do hot work on a leaking, live line. Report spills promptly, let the joint investigation determine cause, and clean up whatever the cause. Long-term, crude theft is beaten by layers: fast detection, community partnerships, quick repair and transparent measurement.",
+  "real": "Nigeria's extractive industries transparency body, NEITI, has estimated that the country lost about 620 million barrels of crude to theft between 2009 and 2020. In 2022 NNPC reported finding an illegal 4 km line tapping crude from the Forcados export system. Operators have repeatedly declared force majeure on Niger Delta pipelines because of theft. The 1998 Jesse pipeline fire in Delta State killed more than 1,000 people."
+}

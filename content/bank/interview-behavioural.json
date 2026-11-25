@@ -1,0 +1,976 @@
+{
+ "category": "interview-behavioural",
+ "title": "Behavioural interview (STAR)",
+ "group": "Interview",
+ "about": "Competency questions that test how you behaved in real situations: teamwork, leadership, safety mindset, integrity and resilience. Used by IOC/NOC graduate programmes, service companies and assessment centres.",
+ "tips": [
+  "Use STAR: Situation and Task in 2-3 sentences, Action is most of the answer, Result with a number if possible.",
+  "Say 'I', not just 'we': the interviewer is assessing you.",
+  "Prepare 8-10 strong stories and adapt them to different competencies.",
+  "End with what you learned and how it applies to the role or to oil & gas.",
+  "For safety and integrity questions, show you would stop, speak up and report."
+ ],
+ "seconds": 150,
+ "questions": [
+  {
+   "id": "beh-001",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you worked successfully as part of a team.",
+   "asks": "Whether you can contribute to shared goals and describe your own specific role, not just 'we'.",
+   "points": [
+    "Clear situation and team goal",
+    "Your specific role and actions ('I', not only 'we')",
+    "How you coordinated or supported others",
+    "A measurable or concrete result",
+    "What you learned about teamwork"
+   ],
+   "model": "In my final year, four of us built a fault-reporting app for our hostel as a capstone project (Situation). We had eight weeks and very different skill levels (Task). I proposed splitting the work by strengths: I took the backend and database, and set up a shared Trello board and a 15-minute check-in twice a week. When our front-end teammate fell behind, I paired with him for two evenings to unblock the API calls rather than taking the work off him (Action). We delivered a week early, the hostel used it for the whole semester and logged over 300 faults, and we scored an A (Result). I learned that a simple routine of visible tasks and short check-ins prevents most team friction, which is exactly how I would approach a shift handover or project team in operations.",
+   "avoid": "Saying 'we did everything' without explaining what you personally did."
+  },
+  {
+   "id": "beh-002",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to work with a difficult team member.",
+   "asks": "Your maturity, empathy and ability to keep delivery on track without escalating drama.",
+   "points": [
+    "Describes behaviour, not personality, and stays respectful",
+    "Seeks to understand the other person's view",
+    "Has a direct, private conversation",
+    "Agrees a practical way forward",
+    "Positive outcome for the work and the relationship"
+   ],
+   "model": "During a hackathon, one teammate kept rewriting other people's code at 2am without telling anyone, which broke our build twice (Situation). I needed to fix the process without losing his talent, because he was our strongest developer (Task). I spoke to him privately over breakfast and asked what was going on. He felt our code was sloppy and that we would lose. I acknowledged he had a point, and suggested he become our code reviewer: every change went through a pull request he approved, so he improved quality without surprising anyone (Action). The build stayed green for the final 20 hours and we placed second out of 31 teams (Result). I learned that 'difficult' behaviour usually has a reason, and giving someone a legitimate channel for their concern works better than confrontation.",
+   "avoid": "Criticising the colleague personally or describing a conflict you 'won'."
+  },
+  {
+   "id": "beh-003",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a situation where you took the lead.",
+   "asks": "Whether you step up, set direction and bring people with you even without formal authority.",
+   "points": [
+    "Why leadership was needed",
+    "How you set a clear goal and plan",
+    "How you delegated and motivated others",
+    "How you handled a setback",
+    "Result and reflection on your leadership style"
+   ],
+   "model": "In my internship at a fintech company, our sprint stalled when the team lead went on sudden medical leave a week before a client demo (Situation). Someone needed to coordinate four developers and the client contact (Task). I offered to run the daily stand-ups, listed every open ticket with an owner and deadline on one board, and agreed with the product manager which two features we would drop so the core demo would work. I checked in one-to-one with a junior developer who was anxious, and paired with him on the payment screen (Action). We delivered the demo on time; the client signed a six-month extension, and my manager asked me to run stand-ups for the rest of my internship (Result). I learned that leadership is mostly clarity and removing blockers, not having a title.",
+   "avoid": "Describing yourself doing all the work instead of leading others."
+  },
+  {
+   "id": "beh-004",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you disagreed with your manager or a senior person.",
+   "asks": "Whether you can challenge respectfully with evidence and then commit to the decision.",
+   "points": [
+    "Disagreement based on evidence, not ego",
+    "Raised privately and respectfully at the right time",
+    "Listened and understood the senior person's constraints",
+    "Accepted the final decision or reached a better compromise",
+    "Relationship preserved and outcome stated"
+   ],
+   "model": "As a data intern, my manager wanted to report a customer churn figure from a dashboard I suspected was double-counting reactivated accounts (Situation). The report was going to the board in two days (Task). I reran the query with deduplication, which cut churn from 9% to 6.5%, and asked my manager for ten minutes privately. I showed both queries side by side and said I might be missing context. She explained the finance team defined churn differently, so we agreed to show both figures with a clear definition footnote (Action). The board discussion focused on the right number, and finance later adopted the deduplicated definition (Result). I learned to bring evidence, raise it early and privately, and stay open to being wrong; in a safety context I would use the same approach but escalate immediately if I believed someone was at risk.",
+   "avoid": "Going over your manager's head first, or saying you have never disagreed with anyone."
+  },
+  {
+   "id": "beh-005",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you failed.",
+   "asks": "Self-awareness, ownership and whether you learn and change behaviour.",
+   "points": [
+    "A real failure with genuine consequences",
+    "Takes ownership without blaming others",
+    "Explains the root cause honestly",
+    "Concrete actions taken to recover",
+    "Lasting lesson shown in later behaviour"
+   ],
+   "model": "In my second year I deployed an update to a student society website on a Friday evening without testing on a copy of the database (Situation). A migration script wiped the event registrations for an upcoming conference, 140 sign-ups (Task: I had to recover and own it). I told the society president immediately, restored what I could from a three-day-old backup, and emailed the remaining attendees personally to re-register, apologising for my error (Action). We recovered 128 of 140 within 48 hours (Result). The root cause was me skipping a test step under time pressure. Since then I always use a staging copy, a written checklist and never deploy before a weekend. That is why permit-to-work and management of change processes in oil and gas make immediate sense to me: they exist to stop exactly that kind of shortcut.",
+   "avoid": "Picking a fake failure ('I worked too hard') or blaming circumstances."
+  },
+  {
+   "id": "beh-006",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you worked under pressure to meet a tight deadline.",
+   "asks": "How you prioritise, stay calm and keep quality when time is short.",
+   "points": [
+    "Clear deadline and why it mattered",
+    "How you prioritised and planned",
+    "Stayed calm and communicated status",
+    "Maintained quality or flagged trade-offs",
+    "Result delivered"
+   ],
+   "model": "Two days before my final-year project submission, my supervisor asked for an extra evaluation chapter comparing my model with a baseline (Situation). I had 48 hours and other coursework due (Task). I broke the work into a checklist, ran the baseline experiments overnight on a cloud instance, and wrote while they ran. I told my coursework lecturer early that I might need a short extension and agreed a new date, rather than rushing both and doing them badly. I also kept to my test suite so I would not introduce errors in the rush (Action). I submitted the chapter on time, it lifted my project grade to a first, and the coursework extension cost me nothing (Result). Under pressure I now plan first, communicate early, and never skip the checks that protect quality.",
+   "avoid": "Glorifying all-nighters without showing planning or quality control."
+  },
+  {
+   "id": "beh-007",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you identified a risk or hazard and did something about it.",
+   "asks": "Whether you notice hazards and act, the core of an oil & gas safety culture.",
+   "points": [
+    "Noticed a risk others had missed or accepted",
+    "Assessed likelihood and consequence",
+    "Took action or used stop-work authority appropriately",
+    "Escalated or reported so it was fixed permanently",
+    "Result and link to HSE values"
+   ],
+   "model": "While volunteering at a university open day, I noticed extension cables for the robotics demo run across a busy walkway, held down loosely with paper tape (Situation). With hundreds of visitors including children, a trip was likely and could pull a robot off the table (Task). I told the demo lead, asked that we pause the demo briefly, rerouted the cables along the wall and borrowed proper cable covers from the estates team. I then mentioned it in the event debrief so cable routing was added to the setup checklist (Action). There were no incidents that day and the checklist is still used (Result). It taught me that safety is everyone's job and that stopping for five minutes costs nothing compared with an injury, which is exactly the mindset behind stop-work authority on a site.",
+   "avoid": "Choosing a trivial example, or showing you noticed a hazard but did nothing."
+  },
+  {
+   "id": "beh-008",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you were asked or tempted to do something you felt was wrong.",
+   "asks": "Your integrity and willingness to speak up when it is uncomfortable.",
+   "points": [
+    "A genuine ethical dilemma",
+    "Recognised the issue and its consequences",
+    "Acted with integrity even at personal cost",
+    "Handled it respectfully and used proper channels",
+    "Outcome and what it says about your values"
+   ],
+   "model": "In a group assignment, a teammate suggested copying a solution from a previous year's student that had been shared online, because we were behind (Situation). It would have been academic misconduct and unfair to others (Task). I said clearly I would not submit it and explained the risk to all of us. To make the honest route realistic, I proposed we split the remaining problems and meet the next morning, and I took the hardest one myself (Action). We submitted our own work and got a B+; later that term, two groups were penalised for exactly that copied solution (Result). In industry the stakes are far higher, from falsified inspection records to bribery, and I want to work somewhere I can always do the right thing and be supported for it.",
+   "avoid": "Claiming you have never faced an ethical choice, or a story where you went along with it."
+  },
+  {
+   "id": "beh-009",
+   "type": "open",
+   "level": 1,
+   "q": "Give an example of when you showed initiative.",
+   "asks": "Whether you spot opportunities and act without being told.",
+   "points": [
+    "Noticed a problem or opportunity unprompted",
+    "Took ownership beyond your role",
+    "Planned and acted sensibly, getting buy-in",
+    "Measurable benefit",
+    "Reflection"
+   ],
+   "model": "During my internship at a logistics company, I saw the operations team spending about four hours every Monday copying delivery data from emails into a spreadsheet (Situation). Nobody had asked me to fix it, but it looked automatable (Task). I asked the team lead if I could try, wrote a Python script that parsed the emails and filled the sheet, and tested it in parallel with the manual process for two weeks to prove it matched (Action). It cut the Monday job to 15 minutes, and the team rolled it out to two other depots (Result). I learned that initiative works best when you ask permission, prove it safely alongside the old way, and then hand over something others can maintain. I would bring that habit to an operations or digital role in oil and gas.",
+   "avoid": "Taking initiative in a way that bypassed rules or your manager."
+  },
+  {
+   "id": "beh-010",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you had to learn something new quickly.",
+   "asks": "Your learning agility, crucial for a career-changer entering a technical industry.",
+   "points": [
+    "Context and why speed mattered",
+    "A structured learning approach",
+    "Used experts and good sources",
+    "Applied the learning to deliver something",
+    "Shows you can repeat this in oil & gas"
+   ],
+   "model": "In my internship I was moved onto a project using Kubernetes, which I had never touched, and was expected to deploy a service within two weeks (Situation and Task). I made a plan: the official tutorial in the first three days, then building a small toy deployment, then shadowing a senior engineer for one deployment. I kept a running notes file of commands and errors and asked focused questions in batches so I did not interrupt him constantly (Action). I deployed the service on day nine and my notes became the onboarding guide for the next intern (Result). I am using the same approach for oil and gas now: structured study of the value chain, building small projects like a production decline model in Python, and talking to engineers. I learn fastest by doing and writing things down.",
+   "avoid": "Saying you are a fast learner without proving it with a method and a result."
+  },
+  {
+   "id": "beh-011",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you persuaded someone to change their mind.",
+   "asks": "How you influence using evidence and empathy rather than authority.",
+   "points": [
+    "Understood the other person's position and motives",
+    "Built a case with data or evidence",
+    "Tailored the message to the audience",
+    "Handled objections",
+    "Outcome achieved with relationship intact"
+   ],
+   "model": "Our student tech society always ran its annual hackathon in-person only, and the committee rejected my idea of a hybrid format as too complicated (Situation). I wanted to widen participation without creating chaos (Task). I first asked the chair what worried him: mainly judging fairness and the workload. I surveyed past applicants and found 40% had dropped out because of travel costs. I proposed a small pilot: one remote track with its own judges, and I would run the logistics myself (Action). The committee agreed, remote entries added 60 participants, and the hybrid format has continued (Result). I learned that people are persuaded when you address their real concern and lower the risk of saying yes, and I would use that approach to win support for a new digital tool from experienced field engineers.",
+   "avoid": "Describing pushing harder or going around people rather than persuading."
+  },
+  {
+   "id": "beh-012",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to work with incomplete information or unclear instructions.",
+   "asks": "How you handle ambiguity: clarifying, making sensible assumptions and moving forward.",
+   "points": [
+    "Recognised what was unclear",
+    "Sought clarification from the right people",
+    "Made and documented reasonable assumptions",
+    "Delivered iteratively and checked in",
+    "Result"
+   ],
+   "model": "A local clinic asked our volunteer group to 'build something to reduce waiting times', with no data or requirements (Situation). We had six weeks (Task). I interviewed the receptionist and two nurses, sat in the waiting room for a morning to observe, and found most delays came from patients arriving without their records. I wrote down my assumptions, shared a one-page proposal for a simple SMS reminder with a checklist, and agreed to review it with the clinic manager after two weeks (Action). After launch, the share of patients arriving with complete records rose from roughly half to over 80% and average waits fell by about 20 minutes (Result). I learned to turn vague requests into specific problems by asking questions, writing assumptions down and testing quickly.",
+   "avoid": "Waiting passively for perfect information or guessing without checking."
+  },
+  {
+   "id": "beh-013",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you went above and beyond for a customer or user.",
+   "asks": "Your customer focus: understanding needs and delivering value to internal or external clients.",
+   "points": [
+    "Identified who the customer was and their need",
+    "Listened and understood the real problem",
+    "Took extra steps that added value",
+    "Kept them informed",
+    "Feedback or measurable outcome"
+   ],
+   "model": "While working part-time in IT support at my university, a lecturer's laptop with her unsubmitted research grant draft crashed the day before the deadline (Situation). My task was technically just to log the ticket for the hardware team (Task). I realised the deadline mattered more than the laptop, so I recovered the file from her cloud sync history, set her up on a loan laptop with her software within an hour, and checked back that evening that it had uploaded correctly (Action). She submitted on time, won the grant, and wrote to my supervisor, who used the case to change our process to prioritise deadline-critical tickets (Result). I learned to focus on the customer's real outcome, not just my task, which matters for internal customers like operations teams too.",
+   "avoid": "Describing simply doing your normal job, or overpromising."
+  },
+  {
+   "id": "beh-014",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you made a mistake at work or on a project. How did you handle it?",
+   "asks": "Honesty and speed in owning and correcting errors, vital in safety-critical industries.",
+   "points": [
+    "Admits a real mistake",
+    "Reports it promptly rather than hiding it",
+    "Fixes the immediate impact",
+    "Fixes the root cause or process",
+    "Shows learning culture"
+   ],
+   "model": "In my internship I wrote a report script that rounded sales figures before summing them, and the monthly total I sent to managers was off by about 2% (Situation). I spotted it myself two days later when a total didn't match finance (Task). I told my manager the same hour, explained the cause, corrected the script, and resent the report with a clear note saying what changed and why. I then added an automated test comparing my totals to the finance system each month (Action). My manager thanked me for flagging it quickly; nothing had been decided on the wrong numbers, and the test caught a different data issue a month later (Result). I learned that reporting errors fast is always better than hoping no one notices, which is the basis of a just safety culture.",
+   "avoid": "Hiding the mistake or presenting it as someone else's fault."
+  },
+  {
+   "id": "beh-015",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had several competing priorities. How did you decide what to do first?",
+   "asks": "Your judgement and organisation when everything seems urgent.",
+   "points": [
+    "Listed the competing demands",
+    "Used clear criteria such as impact, urgency, risk",
+    "Communicated with stakeholders about trade-offs",
+    "Delivered the critical items",
+    "Reflection on prioritisation"
+   ],
+   "model": "In my final semester I had a dissertation draft, two exams, a part-time job and a request to help run a coding bootcamp, all in the same fortnight (Situation). I couldn't do everything at full quality (Task). I listed every task with its deadline and consequence of slipping. Exams and the dissertation were fixed and high-impact, so I blocked mornings for them. I told the bootcamp organiser I could teach one session instead of three, and swapped two work shifts with a colleague, giving her mine later in the month (Action). I got a first in both exams, submitted the draft on time, and the bootcamp still ran well (Result). I prioritise by consequence and urgency, and I tell people early what I won't do, rather than quietly dropping balls.",
+   "avoid": "Saying you just worked harder on everything without prioritising."
+  },
+  {
+   "id": "beh-016",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to adapt to a major change.",
+   "asks": "Resilience and flexibility when plans, tools or teams change.",
+   "points": [
+    "Describes the change and its impact",
+    "Positive, practical response",
+    "Steps taken to adapt quickly",
+    "Helped others adapt",
+    "Outcome"
+   ],
+   "model": "Midway through my internship, the company switched from on-premise servers to AWS, and my half-built data pipeline needed redesigning (Situation). I still had to deliver in the remaining five weeks (Task). Rather than resist, I completed an AWS fundamentals course in my evenings, rebuilt the pipeline using managed services, and wrote a short guide for two other interns facing the same switch (Action). The pipeline went live on time, ran at lower cost than the old design, and my guide was added to the team wiki (Result). Oil and gas is going through big changes too, in digitalisation, the energy transition and oil-price cycles, so I see adapting quickly as a core strength, and moving from tech into this industry is itself a change I am managing deliberately.",
+   "avoid": "Complaining about the change or showing you only coped grudgingly."
+  },
+  {
+   "id": "beh-017",
+   "type": "open",
+   "level": 1,
+   "q": "Give an example of when your attention to detail made a difference.",
+   "asks": "Accuracy, essential for well data, permits and engineering calculations.",
+   "points": [
+    "Context where detail mattered",
+    "What you noticed that others missed",
+    "Systematic checking method",
+    "Consequence avoided or value created",
+    "Habit you keep"
+   ],
+   "model": "While cleaning sensor data for a university research project on air quality, I noticed that one station's readings jumped at exactly midnight on certain dates (Situation). The team was about to publish a trend analysis (Task). I traced it to daylight-saving changes: the station logged local time while the others logged UTC, so an hour of readings was duplicated or missing. I converted everything to UTC and added a validation check for timestamp gaps (Action). The corrected analysis removed a false spike the paper would have reported, and my supervisor credited me in the acknowledgements (Result). Since then I always check units, time zones and edge cases before trusting a dataset. In oil and gas, mixing up units or timestamps in production or pressure data can lead to bad decisions, so I take that habit seriously.",
+   "avoid": "Claiming you are detail-oriented without a concrete example."
+  },
+  {
+   "id": "beh-018",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you received critical feedback.",
+   "asks": "Whether you are coachable and act on feedback without becoming defensive.",
+   "points": [
+    "Specific feedback received",
+    "Listened without being defensive",
+    "Sought to understand",
+    "Changed behaviour",
+    "Evidence of improvement"
+   ],
+   "model": "After my first presentation as an intern, my manager told me I had buried the key finding under ten slides of method and lost the audience (Situation). I had to present again to senior leaders a month later (Task). I thanked her, asked her to show me a presentation she thought worked well, and rebuilt mine to lead with the answer, then the evidence, with method in the appendix. I rehearsed twice with a colleague timing me (Action). The second presentation finished early with ten minutes of good questions, and one director asked for the analysis to be rolled out across regions (Result). Now I always start with the 'so what'. I actively ask for feedback because it is the fastest way to grow, especially when entering a new industry.",
+   "avoid": "Choosing feedback you disagreed with and arguing it was wrong."
+  },
+  {
+   "id": "beh-019",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you worked with people from different backgrounds or cultures.",
+   "asks": "Inclusiveness, important in multinational oil & gas teams and remote sites.",
+   "points": [
+    "Context of diversity",
+    "Recognised different working styles or communication norms",
+    "Adapted your approach",
+    "Used differences as strength",
+    "Outcome"
+   ],
+   "model": "In an online open-source project I contributed to, our core team was spread across Nigeria, India, Germany and Brazil (Situation). Our releases kept slipping because discussions in calls left some people out (Task). I noticed quieter members, often from cultures where openly disagreeing with seniors is uncomfortable, rarely spoke in calls but wrote detailed comments. I proposed we make decisions asynchronously in written threads with a 48-hour comment window, and rotate meeting times across time zones (Action). Participation rose, two contributors who had been silent proposed a caching fix that halved load time, and we hit the next three release dates (Result). I learned that inclusion is about designing processes so everyone can contribute, which matters in oil and gas, where crews and project teams are highly international.",
+   "avoid": "Talking in stereotypes or saying 'I treat everyone the same' without adapting."
+  },
+  {
+   "id": "beh-020",
+   "type": "open",
+   "level": 1,
+   "q": "How do you handle stress? Give an example.",
+   "asks": "Resilience and self-management, important for rotational, field and high-stakes roles.",
+   "points": [
+    "Acknowledges stress honestly",
+    "Concrete coping techniques",
+    "Example where techniques worked",
+    "Maintains performance and safety",
+    "Knows when to ask for help"
+   ],
+   "model": "I handle stress by breaking problems down, keeping basic routines and talking to people early. During my final-year exams, my father was hospitalised and I was travelling between campus and home (Situation). I still needed to sit five exams (Task). I wrote a day-by-day plan, studied in short focused blocks on the bus, kept to my sleep and gym routine, and told my personal tutor, who arranged a deferred paper for one exam (Action). I passed all five, four with distinctions, and my father recovered (Result). What I learned is that stress becomes dangerous when you hide it or stop sleeping. In a field or offshore role, fatigue is a safety risk, so I would use the same habits and speak up early if I were not fit to work.",
+   "avoid": "Saying you never get stressed."
+  },
+  {
+   "id": "beh-021",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you motivated a team that was losing energy.",
+   "asks": "Leadership through morale, recognition and clarity.",
+   "points": [
+    "Recognised the drop in motivation and its cause",
+    "Reconnected the team to purpose",
+    "Created quick wins",
+    "Recognised contributions",
+    "Outcome"
+   ],
+   "model": "Six weeks into a year-long volunteer project building a website for a youth charity, attendance at our weekly sessions fell from eight people to three (Situation). As coordinator, I needed to rebuild momentum (Task). I asked people privately why they had stopped: the scope felt endless. I cut the plan into fortnightly releases, invited the charity director to tell us how the site would help young people find apprenticeships, and started each session by showing what had shipped and thanking whoever built it (Action). Within a month we were back to seven regulars, and we launched the site two weeks ahead of the revised plan (Result). I learned that people stay motivated when they see progress, understand the purpose, and feel their work is noticed.",
+   "avoid": "Relying on pep talks rather than fixing the actual cause."
+  },
+  {
+   "id": "beh-022",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you had to delegate work.",
+   "asks": "Whether you trust others, match tasks to people and follow up appropriately.",
+   "points": [
+    "Why delegation was needed",
+    "Matched tasks to skills and development goals",
+    "Gave clear expectations and deadlines",
+    "Supported without micromanaging",
+    "Result and learning"
+   ],
+   "model": "As team lead for a four-person mobile app project, I was trying to do the architecture, the API and the code reviews myself and becoming the bottleneck (Situation). We needed to deliver a beta in five weeks (Task). I listed all the work and matched it to people: a teammate who wanted backend experience took the API, with me reviewing his design on day one; another took testing. I set clear acceptance criteria and short check-ins rather than watching every commit (Action). We released the beta on time, my teammate built an API cleaner than mine would have been, and he later got a backend internship partly because of it (Result). I learned delegation is about clarity and trust, and that it develops people as well as saving time.",
+   "avoid": "Delegating only boring tasks or micromanaging."
+  },
+  {
+   "id": "beh-023",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about the toughest decision you have had to make.",
+   "asks": "Judgement, structured thinking and willingness to own hard calls.",
+   "points": [
+    "Why the decision was genuinely hard",
+    "Options considered and criteria used",
+    "Consulted appropriately",
+    "Made and owned the decision",
+    "Result and reflection, including what you'd change"
+   ],
+   "model": "As captain of my university's robotics team, two days before a national competition, our main robot failed its weight check by 400 grams (Situation). I had to decide between removing the gripper we had spent a month on, or risking disqualification by trying to lighten the frame overnight (Task). I gathered the team, listed both options with the probability of success and consequence of failure, and asked our mentor for a reality check. Frame modifications risked structural failure. I decided to remove the gripper and redesign our strategy around pushing tasks, and I took responsibility for that call with the team (Action). We passed inspection and finished fourth of twenty (Result). It was painful, but I learned to separate sunk cost from the decision in front of me and to choose the option with acceptable downside.",
+   "avoid": "Picking a trivial decision or one you made without any analysis."
+  },
+  {
+   "id": "beh-024",
+   "type": "open",
+   "level": 1,
+   "q": "Give an example of when you worked independently with little supervision.",
+   "asks": "Self-management, reliability and judgement about when to ask for help.",
+   "points": [
+    "Context with limited supervision",
+    "Planned and organised own work",
+    "Knew when to check in",
+    "Delivered to standard",
+    "Result"
+   ],
+   "model": "During my summer internship, my supervisor was on another site for three weeks and asked me to build a dashboard tracking equipment service tickets (Situation). I needed to deliver without daily guidance (Task). I wrote a one-page scope with the metrics she wanted, sent it for a quick thumbs-up, then set myself weekly milestones. I collected requirements from two engineers who used the data, and sent my supervisor a short Friday email with progress, risks and one decision I needed from her (Action). The dashboard was ready when she returned, the team adopted it, and average ticket response time dropped because overdue tickets were finally visible (Result). Working independently, for me, means being self-driven but keeping people informed and escalating early.",
+   "avoid": "Implying you never needed or wanted input from anyone."
+  },
+  {
+   "id": "beh-025",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a complex problem you solved.",
+   "asks": "Analytical thinking: breaking down a problem, testing hypotheses, using data.",
+   "points": [
+    "Defines the problem clearly",
+    "Breaks it down and gathers data",
+    "Tests hypotheses systematically",
+    "Implements and verifies the fix",
+    "Quantified result"
+   ],
+   "model": "At my internship, our web app slowed down randomly every afternoon, and nobody could reproduce it (Situation). I was asked to find the cause (Task). I gathered logs for two weeks and plotted response time against traffic, database load and scheduled jobs. Traffic didn't explain it, but slowdowns lined up with a reporting job that someone had scheduled at 3pm. I tested the hypothesis by moving the job to 2am in our staging environment and replaying afternoon traffic, then proposed the change with the job's owner (Action). Afternoon response times fell from about 4 seconds to under 1, and we added monitoring for long-running queries (Result). This is essentially root-cause analysis, which I know is central in oil and gas, from production losses to equipment failures.",
+   "avoid": "Jumping to the solution without explaining the reasoning process."
+  },
+  {
+   "id": "beh-026",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you came up with a new or creative idea.",
+   "asks": "Innovation balanced with practicality, important for digital transformation roles.",
+   "points": [
+    "Problem or opportunity",
+    "The original idea and how you developed it",
+    "Tested or piloted it",
+    "Got buy-in",
+    "Impact"
+   ],
+   "model": "My department's lab booking system was a paper sheet on a door, causing clashes and wasted trips (Situation). I wanted a fix that cost nothing and that non-technical staff would actually use (Task). Instead of building a full app, I used a shared Google Calendar with booking rules and a QR code on each lab door linking to it, plus a simple form for equipment requests. I piloted it in one lab for two weeks, asked the technician for feedback, and adjusted the time slots (Action). It was rolled out to all six labs, clashes stopped, and the technician estimated it saved her two hours a week (Result). The lesson I took was that the best innovation is often simple and adoptable; in operations, a tool field staff will use beats a clever one they ignore.",
+   "avoid": "An idea that was never implemented or tested."
+  },
+  {
+   "id": "beh-027",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you stood up for something when the majority disagreed.",
+   "asks": "Courage and conviction, key to stop-work authority and safety culture.",
+   "points": [
+    "Why you believed the majority was wrong",
+    "Raised concerns respectfully with evidence",
+    "Stayed open to being wrong",
+    "Held firm where it mattered",
+    "Outcome"
+   ],
+   "model": "At a hackathon, my team wanted to demo a health app using real patient data a teammate had obtained from a relative's clinic, because it would impress the judges (Situation). I believed it was a privacy breach and could get us disqualified or worse (Task). I said I would not be part of it and explained the data protection issue calmly. When others argued no one would know, I proposed generating realistic synthetic data and offered to build the generator that night (Action). The team reluctantly agreed; I finished the generator by 3am, our demo worked, and the judges praised our privacy-by-design approach (Result). I learned that you can stand firm on principle while still offering a practical way forward. In oil and gas, that is what using stop-work authority feels like.",
+   "avoid": "Showing stubbornness on a minor preference rather than principle."
+  },
+  {
+   "id": "beh-028",
+   "type": "open",
+   "level": 1,
+   "q": "How do you manage your time? Give an example.",
+   "asks": "Organisation and reliability.",
+   "points": [
+    "Concrete system or tools",
+    "Example of using it",
+    "Handles interruptions",
+    "Delivers reliably",
+    "Continuous improvement"
+   ],
+   "model": "I plan weekly on Sunday evening and daily each morning, using a to-do app with deadlines and time blocks for deep work. During my final year, I was studying full-time, working 15 hours a week as a part-time developer, and leading the coding club (Situation and Task). I blocked mornings for study, afternoons on two days for work, and kept one evening for the club. I batched emails twice a day and kept a 'parking list' for interruptions so I didn't lose focus (Action). I graduated with a first, my employer extended my contract, and the club grew from 20 to 55 members (Result). I also review each week what slipped and why, which helps me improve. That kind of discipline should transfer well to shift work or rotational roles.",
+   "avoid": "Vague answers like 'I'm very organised' with no evidence."
+  },
+  {
+   "id": "beh-029",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you built a relationship with someone important to your work.",
+   "asks": "Stakeholder management and networking ability.",
+   "points": [
+    "Identified why the relationship mattered",
+    "Took time to understand their priorities",
+    "Offered value first",
+    "Maintained the relationship",
+    "Benefit to the work"
+   ],
+   "model": "In my internship, my data project depended on data from the warehouse operations manager, who was known to ignore requests from head office (Situation). I needed his trust to get access and context (Task). I asked to spend a morning on the warehouse floor to understand his processes. I noticed his team struggled with a manual stock-count report, so I built them a simple automated version first, before asking for anything. I then sent him a weekly two-line update on how his data was being used (Action). He gave me full access, flagged two data quality issues I would have missed, and later asked my manager for me to join their improvement project (Result). I learned that relationships are built by understanding people's work and giving before you ask, which is crucial when office and field teams work together.",
+   "avoid": "Describing networking purely for personal benefit."
+  },
+  {
+   "id": "beh-030",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you dealt with an angry or upset customer or stakeholder.",
+   "asks": "Emotional control, listening and service recovery.",
+   "points": [
+    "Stayed calm and listened fully",
+    "Acknowledged feelings without blame",
+    "Found the root issue",
+    "Agreed and delivered a solution",
+    "Follow-up and outcome"
+   ],
+   "model": "While working on an IT helpdesk, a department head called furious because his team had been locked out of a system for a day before a deadline (Situation). I needed to calm the situation and restore access (Task). I let him explain fully, acknowledged how disruptive it was, and told him exactly what I would do and when I would update him. I found that a password policy change had expired their accounts, worked with the systems team to restore access within 40 minutes, and called him back myself to confirm (Action). He thanked me, and I wrote up the issue so future policy changes came with advance notice to departments (Result). I learned that people mainly want to be heard and to know someone owns their problem.",
+   "avoid": "Getting defensive or blaming another department to the customer."
+  },
+  {
+   "id": "beh-031",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you had to follow a strict procedure or rule, even when it seemed inefficient.",
+   "asks": "Respect for procedures and permit-to-work culture, while still improving them properly.",
+   "points": [
+    "Recognised why the procedure existed",
+    "Followed it despite pressure",
+    "Raised improvement ideas through proper channels",
+    "Did not take shortcuts",
+    "Outcome and safety link"
+   ],
+   "model": "In my internship, any change to the production database required a change request approved by two people, even for small fixes (Situation). A customer-facing bug needed a one-line fix late on a Friday and a colleague suggested I just push it (Task). I followed the process, explained the urgency to the approvers by phone, and got approval within an hour. Afterwards, I suggested a documented fast-track route for low-risk emergency fixes, which the team adopted (Action). The fix went in safely, and a month later the same approval check caught a colleague's 'small fix' that would have deleted records (Result). I learned that procedures usually exist because something went wrong once. In oil and gas, management of change and permit-to-work exist for the same reason, and I would follow them and improve them only through the proper process.",
+   "avoid": "Boasting about bypassing rules to get something done faster."
+  },
+  {
+   "id": "beh-032",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to speak up about something uncomfortable.",
+   "asks": "Psychological courage and openness, key to near-miss reporting culture.",
+   "points": [
+    "Recognised the issue needed raising",
+    "Chose the right person and setting",
+    "Presented facts, not accusations",
+    "Followed through",
+    "Outcome and value of speaking up"
+   ],
+   "model": "During a group project, I noticed our lead had been reporting progress to our supervisor that wasn't true: features marked done were not working (Situation). If unaddressed, we would all fail the demo (Task). I spoke to the lead privately first, showed which tests were failing, and suggested we give the supervisor an honest status update together with a recovery plan. He agreed after some reluctance, and we presented the plan jointly the next day (Action). The supervisor appreciated the honesty, gave us a one-week extension for two features, and we passed with a good grade (Result). Speaking up felt awkward, but hiding problems makes them worse. That is why I value near-miss reporting in oil and gas: small problems raised early prevent serious incidents later.",
+   "avoid": "Going straight to authority without giving the person a chance, or staying silent."
+  },
+  {
+   "id": "beh-033",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a goal you set yourself and how you achieved it.",
+   "asks": "Drive, planning and persistence.",
+   "points": [
+    "Specific, stretching goal",
+    "Plan with milestones",
+    "Obstacles and persistence",
+    "Achievement measured",
+    "What it shows about you"
+   ],
+   "model": "Last year I set a goal to understand the oil and gas industry well enough to switch careers from software within twelve months (Situation and Task). I made a plan: complete a structured 30-day industry programme, take an IOSH or NEBOSH-style safety course, build two portfolio projects using public production data, and speak to ten industry professionals. I studied an hour each morning, built a decline-curve analysis tool in Python and a dashboard of Nigerian production statistics, and reached out on LinkedIn to engineers, eight of whom spoke to me (Action). I completed all of it in ten months, and it is why I can talk confidently about the industry today and why I'm in this interview (Result). It shows that I set measurable goals, plan, and follow through.",
+   "avoid": "Picking a goal with no challenge or no evidence of achievement."
+  },
+  {
+   "id": "beh-034",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you faced a major setback. How did you bounce back?",
+   "asks": "Resilience and growth mindset.",
+   "points": [
+    "Real setback and its impact",
+    "Managed emotions constructively",
+    "Analysed what went wrong",
+    "Took action to recover",
+    "Positive outcome or learning"
+   ],
+   "model": "I applied for eleven graduate tech programmes in my final year and was rejected by all of them, several after the final assessment centre (Situation). I had to find out why and fix it (Task). I asked every company for feedback; three replied, and all said my answers lacked structure and evidence. I practised STAR answers weekly with a friend, recorded myself, and joined a mock assessment centre run by the careers service. I also widened my search and built a stronger portfolio (Action). On my next four applications I received three offers, and I joined a fintech company (Result). Rejection hurt, but asking for feedback and practising systematically turned it around. I am applying the same discipline to entering oil and gas.",
+   "avoid": "Blaming the employers or showing you gave up."
+  },
+  {
+   "id": "beh-035",
+   "type": "open",
+   "level": 2,
+   "q": "Describe a time you collaborated with people you couldn't meet in person.",
+   "asks": "Remote collaboration skills, relevant to offshore/onshore teams and remote operations centres.",
+   "points": [
+    "Context and challenges of distance",
+    "Communication tools and rhythms set up",
+    "Built trust remotely",
+    "Handled misunderstandings",
+    "Result"
+   ],
+   "model": "During the pandemic, I led a five-person university project with teammates in three cities and two time zones (Situation). We had to deliver a working app in ten weeks without meeting (Task). I set up a shared board, a written decision log, and two fixed 30-minute video calls per week. I encouraged quick voice notes instead of long text threads when things got tense, because tone was easily misread. When two members disagreed about the database design over chat, I got them on a short call and we resolved it in 15 minutes (Action). We delivered on time with a distinction (Result). Remote work in oil and gas, between offshore platforms and onshore support centres, depends on the same things: clear rhythms, written records and picking up the phone.",
+   "avoid": "Not explaining how you built trust or resolved remote misunderstandings."
+  },
+  {
+   "id": "beh-036",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time a team decision went against your view. What did you do?",
+   "asks": "Team player: disagree, then commit.",
+   "points": [
+    "Stated your view and reasoning",
+    "Accepted the decision gracefully",
+    "Committed fully to making it work",
+    "No 'I told you so'",
+    "Outcome and learning"
+   ],
+   "model": "In a final-year project, I argued for building our app as a web app, while the team voted for a native Android app (Situation). I had to decide how to respond once outvoted (Task). I accepted the decision and committed fully: I took the hardest part, the offline data sync, and learned Kotlin to do it properly. When we hit problems, I helped solve them rather than reminding anyone of my earlier view (Action). The app worked well, and testers liked the offline mode, which would have been harder on the web (Result). My original view wasn't wrong, but the team's choice had advantages I underestimated. I learned that once a decision is made, a team needs everyone pulling in the same direction.",
+   "avoid": "Showing you sulked, sabotaged, or kept relitigating the decision."
+  },
+  {
+   "id": "beh-037",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time a project you were responsible for went wrong because of someone else.",
+   "asks": "Ownership and accountability as a leader without scapegoating.",
+   "points": [
+    "Takes responsibility for the outcome as the lead",
+    "Avoids blaming publicly",
+    "Addressed the issue with the person constructively",
+    "Fixed the process",
+    "Learning"
+   ],
+   "model": "I organised a coding workshop for 60 secondary-school students, and the volunteer responsible for preparing laptops didn't install the software, so the first hour was lost (Situation). As organiser, the outcome was mine (Task). I apologised to the school and the students, reorganised into pairs on the laptops that worked, and moved to a paper-based algorithms activity while others installed software. Later, I spoke privately with the volunteer, who said he hadn't understood the setup instructions. I realised I had never checked; I had just assumed (Action). The rest of the day went well and the school invited us back. For the next workshop, I wrote a step-by-step checklist and did a setup check the day before (Result). As the lead, I own the gaps in my process.",
+   "avoid": "Blaming the volunteer in the interview."
+  },
+  {
+   "id": "beh-038",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to make a quick decision without all the facts.",
+   "asks": "Judgement under uncertainty, balancing speed with risk.",
+   "points": [
+    "Explains time pressure and missing information",
+    "Identifies the key risks",
+    "Chooses the reversible or safer option",
+    "Communicates the decision and rationale",
+    "Reviews afterwards"
+   ],
+   "model": "During my internship, our payment service started returning errors during a Saturday sale while the senior engineer was unreachable (Situation). I had to decide whether to roll back a deployment from the previous day without knowing for sure it was the cause (Task). I checked the error timing against the deployment log, saw they matched, and noted a rollback was reversible and low-risk while leaving it could lose sales and customer trust. I rolled back, posted what I had done and why in the team channel, and monitored errors (Action). Errors stopped within five minutes. On Monday we found the bug in the new release (Result). I learned to favour the safe, reversible action when uncertain, which is similar to how operations teams choose to shut in and investigate rather than push on.",
+   "avoid": "Showing reckless decisions or paralysis."
+  },
+  {
+   "id": "beh-039",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you convinced experienced people to adopt a new tool or way of working.",
+   "asks": "Change management, highly relevant for digital roles where field staff resist new tech.",
+   "points": [
+    "Understood users' concerns and expertise",
+    "Involved them in design",
+    "Showed value with a pilot",
+    "Addressed trust and usability",
+    "Adoption achieved"
+   ],
+   "model": "In my internship at a manufacturing firm, maintenance technicians with 20 years' experience preferred paper logbooks to the new mobile maintenance app (Situation). My task was to increase adoption (Task). I spent two shifts with them and found the app needed eight taps to log a job and failed with poor signal on the shop floor. Instead of pushing training, I worked with the vendor to add an offline mode and a three-tap quick-log, and asked the most respected technician to test it first and suggest changes (Action). Within two months, 85% of jobs were logged in the app, and the senior technician became its champion (Result). I learned that experienced people resist tools that make their work harder, not change itself, which I expect applies to field crews in oil and gas.",
+   "avoid": "Blaming users as resistant or 'old-fashioned'."
+  },
+  {
+   "id": "beh-040",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had access to sensitive information. How did you handle it?",
+   "asks": "Trustworthiness and confidentiality, relevant to commercial, security and data roles.",
+   "points": [
+    "Recognised sensitivity",
+    "Applied access controls and need-to-know",
+    "Resisted pressure to share",
+    "Reported any issue",
+    "Outcome"
+   ],
+   "model": "In my internship I had access to the HR database to build an attrition dashboard, including salaries and disciplinary records (Situation). A friend in another team asked me casually what a certain manager earned (Task). I told him politely I couldn't share anything from that data. I also realised my dashboard didn't need names, so I asked my manager to give me an anonymised extract instead and suggested access was removed for the full table, which IT did (Action). The project finished with no data incidents and my approach became the template for later HR analytics work (Result). I take confidentiality seriously; in oil and gas there is commercially sensitive data such as reserves, bids and contracts, and I would apply the same need-to-know discipline.",
+   "avoid": "Treating it lightly or suggesting a minor leak was harmless."
+  },
+  {
+   "id": "beh-041",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you taught or explained something technical to a non-technical audience.",
+   "asks": "Communication skills, vital when digital people work with engineers and managers, and vice versa.",
+   "points": [
+    "Knew the audience and their needs",
+    "Simplified without being patronising",
+    "Used analogies, visuals or examples",
+    "Checked understanding",
+    "Outcome"
+   ],
+   "model": "I volunteered to teach a basic data skills course to staff at a small NGO who were nervous about spreadsheets (Situation). They needed to analyse their programme data themselves (Task). I avoided jargon and used their own data from day one. I explained a pivot table as 'sorting your receipts into envelopes by month and adding each envelope up'. Each session ended with them doing one real task they needed that week, and I asked them to explain it back to me (Action). After four sessions, they built their own donor report, which previously cost them a consultant fee each quarter (Result). In oil and gas, I'd need to explain data findings to engineers and managers clearly, and to learn their language too.",
+   "avoid": "Using jargon in your answer about avoiding jargon."
+  },
+  {
+   "id": "beh-042",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you had to do repetitive or routine work. How did you stay effective?",
+   "asks": "Reliability with routine tasks, common in early graduate roles and operations.",
+   "points": [
+    "Accepted the importance of the task",
+    "Kept quality high",
+    "Used methods to stay focused",
+    "Improved the process where sensible",
+    "Result"
+   ],
+   "model": "In my first month as an intern, my job was largely checking and tagging 3,000 customer support tickets for a machine-learning training set (Situation). It was repetitive but the quality mattered, because bad labels would make a bad model (Task). I worked in 45-minute blocks, double-checked a random 5% of my own tags, and kept a list of ambiguous cases to discuss with my supervisor weekly. I also wrote a small script to pre-fill obvious categories, which I verified by hand (Action). I finished a week early, my error rate on review was under 2%, and the guidelines I wrote for ambiguous cases were used by the next labelling team (Result). Routine work is often where mistakes hide, so I treat it seriously.",
+   "avoid": "Showing disdain for basic tasks."
+  },
+  {
+   "id": "beh-043",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you were out of your depth. What did you do?",
+   "asks": "Humility, help-seeking and learning, crucial for a career-changer in a technical field.",
+   "points": [
+    "Admits being out of depth honestly",
+    "Asked for help appropriately",
+    "Created a learning plan",
+    "Did not pretend or bluff",
+    "Outcome"
+   ],
+   "model": "In my internship I was asked to help analyse vibration data from factory pumps, but I knew nothing about rotating equipment (Situation). I needed to produce useful analysis, not just pretty charts (Task). I told my manager honestly I needed domain input, asked a maintenance engineer for 30 minutes, and learned the basics of how bearings and imbalance show up in vibration frequencies. I read two introductory guides and checked my early findings with him before sharing them (Action). My analysis flagged two pumps with rising vibration that the engineer confirmed had worn bearings; they were repaired before failure (Result). I learned that pairing data skills with engineering expertise is far more powerful than either alone, and that is exactly how I hope to work in oil and gas.",
+   "avoid": "Bluffing, or a story where you never admitted you didn't know."
+  },
+  {
+   "id": "beh-044",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time a project was falling behind. What did you do?",
+   "asks": "Project management: diagnosis, re-planning and communication.",
+   "points": [
+    "Identified slippage early with evidence",
+    "Diagnosed causes",
+    "Re-planned scope, resources or schedule",
+    "Communicated honestly to stakeholders",
+    "Delivered result"
+   ],
+   "model": "Halfway through a ten-week client project in my internship, our burndown chart showed we would finish three weeks late (Situation). I was the junior developer but offered to help the lead recover (Task). We found the causes: unclear requirements generating rework, and two of us blocked waiting for API access. I drafted a list of features ranked by client value, and the lead agreed a reduced first release with the client. I chased API access daily until we got it and took on testing to free others (Action). We delivered the core release one week late instead of three, the client was satisfied, and the remaining features followed in a second release (Result). Spotting problems early and being honest about scope is better than promising everything and missing.",
+   "avoid": "Saying you simply worked overtime without addressing root causes."
+  },
+  {
+   "id": "beh-045",
+   "type": "open",
+   "level": 3,
+   "q": "Describe a time you led or implemented a change that people resisted.",
+   "asks": "Change leadership, listening, and persistence.",
+   "points": [
+    "Case for change clearly made",
+    "Understood and addressed resistance",
+    "Involved people in the solution",
+    "Phased implementation",
+    "Sustained outcome"
+   ],
+   "model": "As treasurer of my student society, I wanted to replace cash collections with digital payments after money went missing, but several committee members resisted, worried that members without cards would be excluded (Situation). I needed to make the change without losing members (Task). I presented the loss figures, listened to the concerns, and agreed to keep a cash option with a two-person count and receipt for one term. I ran a short demo session and got two sceptical members to help design the process (Action). By the end of the term, 90% of payments were digital, losses stopped, and the committee voted to make it permanent with a small cash fallback (Result). People accept change more readily when their concerns are built into the design and there's a safe transition.",
+   "avoid": "Forcing a change through by authority."
+  },
+  {
+   "id": "beh-046",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a significant obstacle you overcame.",
+   "asks": "Determination and resourcefulness.",
+   "points": [
+    "Clear, substantial obstacle",
+    "Resourceful actions",
+    "Persistence over time",
+    "Outcome",
+    "What it shows"
+   ],
+   "model": "When I started university, I had never used a computer for programming, because my secondary school had no computer lab (Situation). I was in a programming course where most classmates had coded for years (Task). I spent evenings in the library labs, completed free online courses, and formed a study group where I traded maths help for coding help. When I failed my first programming test, I went to every office hour that term (Action). By the end of first year I was in the top 10% of my cohort, and by final year I was tutoring first-years (Result). Starting behind and catching up through structured effort is something I have done before, and it is exactly what I'm doing now in moving from tech into oil and gas.",
+   "avoid": "Choosing a minor inconvenience."
+  },
+  {
+   "id": "beh-047",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you worked with someone far more experienced than you.",
+   "asks": "Respect, humility and ability to add value as a newcomer.",
+   "points": [
+    "Showed respect for their expertise",
+    "Learned actively",
+    "Contributed your own strengths",
+    "Handled disagreement respectfully",
+    "Outcome"
+   ],
+   "model": "In my internship, I was paired with a senior network engineer with 25 years' experience to automate network configuration checks (Situation). He was sceptical of 'scripts written by kids' (Task). I asked him to walk me through how he checked configurations manually, took detailed notes, and turned his checklist into a script he could read and approve line by line. When he disagreed with an approach, I asked about the incidents behind his view rather than arguing (Action). The script cut his weekly checks from a day to 20 minutes and found two misconfigurations; he later presented it to his manager as a joint project (Result). I learned that experienced colleagues are the best source of knowledge, and the way to earn their trust is to respect their expertise and make their work easier.",
+   "avoid": "Implying the experienced person was outdated or wrong."
+  },
+  {
+   "id": "beh-048",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you balanced studies with work or other commitments.",
+   "asks": "Reliability and time management under real-life constraints.",
+   "points": [
+    "Clear commitments and demands",
+    "Organisation strategies",
+    "Communication with employers or tutors",
+    "Sustained performance",
+    "Result"
+   ],
+   "model": "Throughout my final two years of university, I worked 20 hours a week as a junior web developer to pay my fees (Situation). I needed good grades and to be reliable at work (Task). I agreed fixed working days with my employer around my timetable, kept a shared calendar so they always knew my exam weeks, and studied on my commute. When exams approached, I front-loaded work hours in the preceding weeks rather than letting anyone down (Action). I graduated with a 2:1, and my employer gave me a reference describing me as 'one of our most dependable developers' (Result). It taught me to plan around fixed commitments and communicate early, habits I expect to need on rotation schedules.",
+   "avoid": "Admitting either work or study suffered with no lesson learned."
+  },
+  {
+   "id": "beh-049",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you learned from a mistake made by someone else or an incident elsewhere.",
+   "asks": "Learning culture: applying lessons from incidents, as oil & gas does with incident sharing.",
+   "points": [
+    "Identified the external incident or mistake",
+    "Analysed its relevance to you",
+    "Took preventive action",
+    "Shared learning with others",
+    "Outcome"
+   ],
+   "model": "When a well-known company suffered a major outage caused by an expired security certificate, I checked the systems at my internship and found two certificates expiring within a month with no alerts (Situation and Task). I renewed them with my manager's approval, set up automated expiry monitoring, and wrote a one-page note for the team on what went wrong at the other company and how we were exposed (Action). We avoided an outage, and the monitoring later caught three more certificates (Result). I like that the oil and gas industry learns from incidents like Piper Alpha, Macondo and Texas City through safety alerts and lessons learned. I'd naturally read and apply those, because the cheapest lessons are other people's.",
+   "avoid": "Being judgmental about the other party rather than focused on learning."
+  },
+  {
+   "id": "beh-050",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to satisfy stakeholders with conflicting needs.",
+   "asks": "Negotiation, prioritisation and transparency.",
+   "points": [
+    "Identified each stakeholder's need and why",
+    "Found common ground or criteria",
+    "Made trade-offs transparent",
+    "Got agreement or escalated appropriately",
+    "Outcome"
+   ],
+   "model": "In my internship, I was building a reporting dashboard where sales wanted real-time data while finance wanted monthly figures that matched the audited books exactly (Situation). Both were senior stakeholders and the requests conflicted (Task). I met each separately to understand why: sales needed daily trends to act quickly, finance needed one source of truth. I proposed two clearly labelled views, a daily 'operational' view and a monthly 'reconciled' view, with a note explaining differences. I wrote it up and got both heads to sign off together (Action). Both teams used the dashboard, and arguments over 'whose number is right' dropped noticeably (Result). In oil and gas, similar tensions exist, such as production versus maintenance; I'd use the same approach of understanding real needs and making trade-offs explicit.",
+   "avoid": "Picking a side or trying to please everyone with vague promises."
+  },
+  {
+   "id": "beh-051",
+   "type": "open",
+   "level": 1,
+   "q": "What have you done recently to develop yourself?",
+   "asks": "Curiosity and commitment to self-improvement, especially industry learning.",
+   "points": [
+    "Specific recent activities",
+    "Linked to the role and industry",
+    "Applied the learning",
+    "Ongoing plan",
+    "Genuine enthusiasm"
+   ],
+   "model": "Over the past few months I've focused on building industry knowledge for my move into oil and gas (Situation and Task). I completed a structured 30-day programme covering the value chain from exploration to refining, studied HSE fundamentals including permit-to-work and process safety, and followed industry news such as OPEC+ decisions and NUPRC announcements. To apply it, I built a Python decline-curve tool using public production data and a dashboard comparing Nigerian crude output month by month, and I explained both to two petroleum engineers for feedback (Action). Their feedback taught me about the limits of decline analysis and data quality issues in production reporting (Result). Next, I plan to learn more about reservoir engineering and the OT security standard IEC 62443.",
+   "avoid": "Listing things you haven't actually applied or can't discuss."
+  },
+  {
+   "id": "beh-052",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you improved a process.",
+   "asks": "Continuous improvement and efficiency mindset.",
+   "points": [
+    "Identified inefficiency with evidence",
+    "Analysed root cause",
+    "Designed and tested improvement",
+    "Got buy-in and implemented",
+    "Measured benefit"
+   ],
+   "model": "At my part-time IT job, laptop setups for new students took about two hours each, with 40 setups at the start of term (Situation). I wanted to reduce that without cutting corners (Task). I timed each step and found most time went on manual software installs and updates. I created a standard image and an install script, tested it on five laptops alongside the manual method, and documented a short checklist for the final checks. I presented the time savings to my supervisor, who approved it (Action). Setup time fell to 25 minutes per laptop, saving over 50 staff hours in the first term, and errors dropped because every laptop was set up identically (Result). Measuring first, then standardising, is the same approach behind lean and reliability work in oil and gas.",
+   "avoid": "Describing a change without measuring before and after."
+  },
+  {
+   "id": "beh-053",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you worked in an uncomfortable or demanding environment.",
+   "asks": "Whether you can cope with field, offshore or remote conditions.",
+   "points": [
+    "Describes the demanding conditions honestly",
+    "Shows adaptability and resilience",
+    "Prioritised safety and wellbeing",
+    "Kept performance up",
+    "Link to field or rotational work"
+   ],
+   "model": "During my national youth service year, I was posted to a rural community with unreliable power and no internet, teaching computer studies at a secondary school with three working computers (Situation). I needed to teach 120 students effectively (Task). I adjusted quickly: I taught concepts with paper exercises, rotated small groups on the computers, charged equipment with a borrowed generator during scheduled hours, and kept to a routine to stay healthy and focused (Action). By the end of the year, 85% of my students passed their computer studies exam, up from about half the year before (Result). It showed me I can work well in tough, remote conditions and adapt to limited resources, which I know is part of field and offshore life.",
+   "avoid": "Complaining about the conditions or only describing hardship without results."
+  },
+  {
+   "id": "beh-054",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about a time you exceeded expectations.",
+   "asks": "High standards and drive to add value.",
+   "points": [
+    "Clear expectation set",
+    "What you did beyond it",
+    "Why you chose to go further",
+    "Impact",
+    "Balanced, not just overtime"
+   ],
+   "model": "In my internship I was asked to clean a dataset of 50,000 equipment service records for a report (Situation and Task). Beyond cleaning it, I noticed the same problems would recur every month, so I wrote reusable cleaning functions with tests and documented them, which took an extra two days. I also added a short summary of the most common data entry errors with suggestions for the form design (Action). The report was delivered on time, the monthly cleaning now runs automatically, and the operations team changed two form fields, cutting data errors by about a third (Result). I try to look for the underlying problem behind the task I'm given, while still delivering what was asked first.",
+   "avoid": "Exceeding expectations at the cost of missing the actual brief."
+  },
+  {
+   "id": "beh-055",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you helped a colleague or classmate succeed.",
+   "asks": "Team orientation and generosity.",
+   "points": [
+    "Noticed someone needed help",
+    "Offered help appropriately",
+    "Helped them grow, not just did it for them",
+    "Outcome for them",
+    "What it shows about you"
+   ],
+   "model": "A classmate in my data structures course was failing and considering dropping out (Situation). I wanted to help without doing her work (Task). I offered two study sessions a week. I had her explain each problem to me before coding, a technique that had helped me, and we worked through past papers under timed conditions. I also introduced her to the tutor's office hours, which she'd been too shy to attend (Action). She passed with a B and went on to do a data internship. Her success meant more to me than my own grade that term (Result). I enjoy developing others, and in a graduate cohort I'd want to be someone who helps the whole group succeed.",
+   "avoid": "Making the story about your own brilliance."
+  },
+  {
+   "id": "beh-056",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you personally followed a safety rule when others did not.",
+   "asks": "Personal commitment to HSE when no one is watching.",
+   "points": [
+    "Clear safety rule and its purpose",
+    "Peer pressure or inconvenience faced",
+    "Complied and encouraged others",
+    "Handled it respectfully",
+    "Reflection on safety culture"
+   ],
+   "model": "During a university engineering lab, the rule was safety glasses at all times, but most students removed them when the technician stepped out because they fogged up (Situation). I needed to decide whether to follow the crowd (Task). I kept mine on and, when a friend joked about it, I mentioned that the drill press we were using had thrown a metal chip the week before. I also suggested to the technician that anti-fog glasses would help compliance, and he ordered some (Action). A few weeks later a piece of swarf hit my glasses during a cut; without them it would have hit my eye (Result). It convinced me that safety rules are often written after someone got hurt, and that following them consistently, even when inconvenient, is a personal choice.",
+   "avoid": "Lecturing others self-righteously, or saying you'd quietly ignore the rule."
+  },
+  {
+   "id": "beh-057",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time you used data to make a decision or change someone's mind.",
+   "asks": "Data-driven thinking, key for digital and engineering graduate roles.",
+   "points": [
+    "Clear question or decision",
+    "Relevant data gathered and checked",
+    "Sound analysis",
+    "Insight communicated clearly",
+    "Decision and outcome"
+   ],
+   "model": "Our student union believed food waste at the cafeteria was due to poor portion sizes, and planned to cut portions (Situation). I volunteered to check that assumption (Task). I recorded leftover weights by dish for three weeks and matched them with sales data. Waste was concentrated in two dishes on Fridays, when attendance dropped by 40% because of early-weekend travel, not in portion sizes. I presented a simple chart and recommended preparing less on Fridays instead (Action). The union changed Friday preparation, food waste fell by about 30%, and portion sizes stayed the same, so students stayed happy (Result). Testing assumptions with data before acting is what I'd bring to production optimisation or maintenance planning.",
+   "avoid": "Presenting data without checking its quality or explaining the decision."
+  },
+  {
+   "id": "beh-058",
+   "type": "open",
+   "level": 3,
+   "q": "Tell me about a time you had to deliver bad news.",
+   "asks": "Honesty, timing and tact in difficult communication.",
+   "points": [
+    "Delivered news early and directly",
+    "Took ownership of your part",
+    "Explained impact and options",
+    "Showed empathy",
+    "Outcome and relationship"
+   ],
+   "model": "As lead for a volunteer project building an inventory system for a food bank, I realised three weeks before launch that we couldn't deliver the barcode scanning feature they had been promised (Situation). I had to tell the director (Task). I asked for a meeting immediately rather than waiting until the deadline. I explained what we would deliver, why the scanning wasn't ready, my part in underestimating it, and two options: launch on time without scanning, or delay a month. I brought a demo of the manual entry workaround to show it was usable (Action). She chose the on-time launch, the system worked well, and we added scanning six weeks later. She later recommended us to another charity (Result). Bad news delivered early with options keeps trust; bad news delivered late destroys it.",
+   "avoid": "Delaying or sugar-coating the message."
+  },
+  {
+   "id": "beh-059",
+   "type": "open",
+   "level": 2,
+   "q": "Tell me about a time your role or responsibilities were unclear. How did you handle it?",
+   "asks": "Initiative and communication when expectations are unclear, common in new graduate rotations.",
+   "points": [
+    "Recognised role ambiguity",
+    "Clarified with the manager",
+    "Proposed a definition of the role",
+    "Delivered value meanwhile",
+    "Outcome"
+   ],
+   "model": "In my first week as an intern, I was told to 'support the analytics team', but nobody had specific tasks for me (Situation). I didn't want to waste the opportunity (Task). I asked each analyst what took them the most time and found they all struggled with a slow monthly data refresh. I wrote a short proposal for my manager listing three possible projects, with the refresh automation first, and asked her to choose and set success criteria with me (Action). She approved it; I cut the refresh from a day to an hour, and my internship plan became the template for later interns (Result). On a graduate rotation, roles can be loosely defined, so I'd take the same approach: ask, propose, and agree clear expectations.",
+   "avoid": "Waiting to be told what to do or complaining about the lack of structure."
+  },
+  {
+   "id": "beh-060",
+   "type": "open",
+   "level": 1,
+   "q": "What is your greatest achievement so far?",
+   "asks": "What you value and your capacity for effort and impact.",
+   "points": [
+    "Chosen achievement is substantial and relevant",
+    "Explains the challenge",
+    "Your specific actions",
+    "Measurable outcome",
+    "Links to the role"
+   ],
+   "model": "My greatest achievement is building and launching a lesson-booking platform for a network of private tutors while I was at university (Situation). I wanted to solve the messy WhatsApp-and-cash booking system they used (Task). I interviewed 15 tutors and 30 parents, built the platform in four months on evenings and weekends, handled payments securely, and kept improving it from user feedback. I also wrote a simple guide and personally onboarded the first tutors (Action). Within a year, it had 140 tutors and over 6,000 bookings, and it still runs today (Result). It's my greatest achievement because I owned it from idea to real users, solving a practical problem. I want to bring that ownership to solving operational problems in oil and gas.",
+   "avoid": "Choosing something with no clear personal contribution or that is too long ago."
+  }
+ ]
+}

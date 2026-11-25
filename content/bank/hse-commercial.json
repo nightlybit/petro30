@@ -1,0 +1,916 @@
+{
+  "category": "hse-commercial",
+  "title": "HSE & commercial awareness",
+  "group": "Industry",
+  "about": "Checks the two things oil & gas interviewers probe in every candidate, whatever the role: do you think safety-first (process safety, permits, barriers, lessons from major accidents), and do you understand how the business makes money (benchmarks, OPEC+, project economics, contracts, LNG, Nigeria's PIA, the energy transition).",
+  "tips": [
+    "For HSE, think in barriers: what stops the hazard becoming an incident, and what limits the damage if it does?",
+    "Know three major accidents cold (Piper Alpha 1988, Texas City 2005, Macondo 2010): what failed and what the industry changed.",
+    "For commercial questions, follow the money: price, volume, cost, timing and who takes the risk.",
+    "Prices change daily, so learn mechanisms (why spreads move, why contango appears) rather than today's numbers. Always date any figure you quote.",
+    "Show your working on NPV, payback and split questions; most wrong options come from skipping a step."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "hsc-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "In the hierarchy of controls, which option is generally the MOST effective way to manage a hazard?",
+      "options": [
+        "Eliminating the hazard altogether",
+        "Writing a detailed procedure and training people",
+        "Putting up warning signs",
+        "Providing personal protective equipment (PPE)"
+      ],
+      "answer": 0,
+      "why": "The hierarchy runs: elimination, substitution, engineering controls, administrative controls (procedures, training, signs), then PPE. Removing the hazard beats relying on people to behave perfectly. PPE is the last line of defence, not the first.",
+      "day": 25
+    },
+    {
+      "id": "hsc-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "A team wants to reduce the risk of workers inhaling solvent vapour while cleaning parts. Which option is an ENGINEERING control?",
+      "options": [
+        "Switching to a water-based cleaner",
+        "Issuing respirators to the cleaners",
+        "Fitting local exhaust ventilation at the cleaning station",
+        "Limiting each worker to one hour of cleaning per shift"
+      ],
+      "answer": 2,
+      "why": "Engineering controls change the workplace to isolate people from the hazard, such as extraction, guards or enclosures. Respirators are PPE, shift limits are administrative, and switching cleaners is substitution (which sits higher in the hierarchy).",
+      "day": 25
+    },
+    {
+      "id": "hsc-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is 'stop-work authority' in most oil & gas companies?",
+      "options": [
+        "A clause letting contractors stop work if they are not paid",
+        "A government order closing a facility after an accident",
+        "The power of the site manager alone to halt operations",
+        "The right and duty of anyone on site to stop a task they believe is unsafe, without fear of blame"
+      ],
+      "answer": 3,
+      "why": "Stop-work authority applies to everyone, from new starters to senior staff and contractors. Companies back it with a no-blame promise because the person closest to the hazard often sees it first.",
+      "day": 25
+    },
+    {
+      "id": "hsc-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the main purpose of a permit-to-work system?",
+      "options": [
+        "To transfer legal responsibility for accidents to the person doing the job",
+        "To control non-routine or hazardous work by confirming hazards are identified, isolations made and the right people informed before work starts",
+        "To prove to regulators that work was carried out",
+        "To record who was on site for payroll purposes"
+      ],
+      "answer": 1,
+      "why": "A permit to work is a formal written control: it defines the job, the hazards, isolations, gas tests and precautions, and coordinates work between teams and shifts. It is a safety system, not an attendance or liability record.",
+      "day": 25
+    },
+    {
+      "id": "hsc-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "In James Reason's 'Swiss cheese' model of accidents, what do the holes in each slice represent?",
+      "options": [
+        "Hazards that cannot be controlled",
+        "Workers who ignore safety rules",
+        "Weaknesses in individual barriers, which cause an accident only when they line up",
+        "The gaps between shifts on a rota"
+      ],
+      "answer": 2,
+      "why": "Each slice is a barrier (design, procedures, alarms, training, supervision). Every barrier has weaknesses, latent or active. An accident happens when holes in several layers line up and let the hazard pass through. The fix is more, stronger and independent barriers.",
+      "day": 25
+    },
+    {
+      "id": "hsc-006",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a bow-tie diagram for a loss of containment from a gas pipeline, which of these is a MITIGATION (right-hand side) barrier?",
+      "options": [
+        "Gas detectors that trigger automatic emergency shutdown and isolation",
+        "Pressure relief to prevent over-pressure",
+        "Excavation permits to prevent third-party damage",
+        "A corrosion inspection programme"
+      ],
+      "answer": 0,
+      "why": "In a bow-tie, threats sit on the left, consequences on the right and the 'top event' (here, loss of containment) in the middle. Preventive barriers (inspection, pressure protection, dig permits) stop the top event; mitigation barriers (detection, shutdown, firefighting, emergency response) limit the consequences once it has happened.",
+      "day": 25
+    },
+    {
+      "id": "hsc-007",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which statement about hydrogen sulphide (H2S) is correct?",
+      "options": [
+        "It is lighter than air and disperses upward quickly",
+        "Its smell always warns you, at any concentration",
+        "It is harmless in small amounts and only a nuisance smell",
+        "It is heavier than air and can collect in low-lying areas"
+      ],
+      "answer": 3,
+      "why": "H2S is a toxic, flammable gas about 1.2 times as dense as air, so it pools in pits, cellars and low spots. It smells of rotten eggs at low levels, but higher concentrations quickly deaden the sense of smell, so smell is not a reliable warning. Personal gas monitors are essential.",
+      "day": 25
+    },
+    {
+      "id": "hsc-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why is relying on the 'rotten egg' smell of H2S dangerous?",
+      "options": [
+        "H2S has no smell at all",
+        "At higher concentrations H2S paralyses the sense of smell, so the smell can disappear while the danger increases",
+        "Other gases always mask the smell on site",
+        "The smell only appears once the gas is already fatal"
+      ],
+      "answer": 1,
+      "why": "Olfactory fatigue and paralysis happen at concentrations around 100 ppm, which is also roughly the level NIOSH lists as immediately dangerous to life or health. Workers have died after the smell 'went away'. Use calibrated detectors and follow evacuation routes upwind and uphill.",
+      "day": 25
+    },
+    {
+      "id": "hsc-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "Before hot work (welding, grinding) near a hydrocarbon process area, what is the key test normally carried out?",
+      "options": [
+        "A gas test to confirm flammable gas is below a set fraction of the lower explosive limit (LEL)",
+        "A check of the worker's welding certificate only",
+        "A pressure test of the welding gas bottles",
+        "A noise survey of the work area"
+      ],
+      "answer": 0,
+      "why": "Hot work creates an ignition source. Gas testing confirms the atmosphere is well below the LEL (the lowest concentration that can ignite), and continuous monitoring is often required. Certificates matter too, but they do not tell you whether the air will explode.",
+      "day": 25
+    },
+    {
+      "id": "hsc-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does 'lockout-tagout' (LOTO) achieve during maintenance?",
+      "options": [
+        "It keeps energy sources physically isolated and labelled so equipment cannot be started or re-energised while people work on it",
+        "It tags faulty equipment for disposal",
+        "It records who borrowed which tools",
+        "It locks the site gate to keep out visitors"
+      ],
+      "answer": 0,
+      "why": "LOTO puts personal locks and tags on isolation points (electrical breakers, valves) so nobody can restore power, pressure or flow while work is under way. Each worker typically applies their own lock.",
+      "day": 25
+    },
+    {
+      "id": "hsc-011",
+      "type": "mcq",
+      "level": 3,
+      "q": "What is the difference between 'process safety' and 'personal (occupational) safety'?",
+      "options": [
+        "Process safety covers office workers; personal safety covers site workers",
+        "Process safety prevents major releases of hazardous energy or substances (fires, explosions, toxic leaks); personal safety prevents individual injuries like slips and falls",
+        "Process safety is about following procedures; personal safety is about PPE",
+        "They are the same thing measured differently"
+      ],
+      "answer": 1,
+      "why": "Both matter, but they need different controls and indicators. A low slip-and-trip injury rate says little about whether pressure vessels, relief valves and alarms are working. Confusing the two was a key lesson of BP Texas City 2005.",
+      "day": 25
+    },
+    {
+      "id": "hsc-012",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which of these is a LEADING indicator of process safety performance?",
+      "options": [
+        "Lost-time injury frequency",
+        "Percentage of safety-critical equipment inspections completed on time",
+        "Number of fires last year",
+        "Number of hydrocarbon releases recorded"
+      ],
+      "answer": 1,
+      "why": "Leading indicators measure whether barriers are being maintained before anything goes wrong (inspections, tests, training, overdue actions). Lagging indicators count things that have already happened, such as releases, fires and injuries.",
+      "day": 25
+    },
+    {
+      "id": "hsc-013",
+      "type": "mcq",
+      "level": 3,
+      "q": "What does 'ALARP' mean in safety regulation such as the UK's?",
+      "options": [
+        "Risk can be ignored if the probability is below one in a million",
+        "Risk must be eliminated completely",
+        "Risk must be reduced 'as low as reasonably practicable': further measures are required unless their cost is grossly disproportionate to the benefit",
+        "Risk is acceptable once legal minimums are met"
+      ],
+      "answer": 2,
+      "why": "ALARP does not demand zero risk, but it puts the burden on the operator: you must keep reducing risk unless the sacrifice is grossly disproportionate. Meeting a minimum standard is not automatically enough.",
+      "day": 25
+    },
+    {
+      "id": "hsc-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is the purpose of 'management of change' (MOC)?",
+      "options": [
+        "To approve changes to the company logo",
+        "To handle staff resignations",
+        "To manage budget changes on projects",
+        "To make sure any change to equipment, processes, procedures or key people is reviewed for new hazards before it is made"
+      ],
+      "answer": 3,
+      "why": "Unreviewed changes are a classic cause of disasters. At Flixborough, UK, in 1974 a temporary bypass pipe installed without proper engineering review failed, causing an explosion that killed 28 people. MOC forces a hazard review of even 'temporary' changes.",
+      "day": 25
+    },
+    {
+      "id": "hsc-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "What is a 'near miss'?",
+      "options": [
+        "An unplanned event that could have caused harm or damage but did not",
+        "A task finished slightly late",
+        "A failed safety audit",
+        "An incident that caused minor injury"
+      ],
+      "answer": 0,
+      "why": "Near misses are free lessons: the same conditions that nearly caused harm will eventually cause it. Good safety cultures encourage reporting them without blame.",
+      "day": 25
+    },
+    {
+      "id": "hsc-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "An incident investigation finds 'operator opened the wrong valve'. Which next question best reflects a root-cause approach?",
+      "options": [
+        "Which disciplinary action is appropriate?",
+        "How many years of experience did the operator have?",
+        "Was the operator wearing the correct PPE?",
+        "Why did the system make it easy to open the wrong valve: labelling, layout, procedures, training or workload?"
+      ],
+      "answer": 3,
+      "why": "Root-cause analysis (for example the '5 whys' or barrier analysis) looks past human error to the conditions that allowed it. Discipline alone leaves the trap in place for the next person.",
+      "day": 25
+    },
+    {
+      "id": "hsc-017",
+      "type": "mcq",
+      "level": 3,
+      "q": "What is meant by a 'just culture' in safety management?",
+      "options": [
+        "Only managers are responsible for safety outcomes",
+        "Every error leads to formal discipline to deter others",
+        "People are not punished for honest mistakes, but reckless or deliberate violations are still dealt with",
+        "Nobody is ever held accountable for anything"
+      ],
+      "answer": 2,
+      "why": "A just culture separates honest error (learn from it), at-risk behaviour (coach) and reckless violation (sanction). It encourages reporting while keeping accountability, so the organisation sees its real problems.",
+      "day": 25
+    },
+    {
+      "id": "hsc-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "What does 'SIMOPS' refer to on an oil and gas facility?",
+      "options": [
+        "A simplified operating procedure",
+        "Simulation software for operator training",
+        "A standby vessel for emergency response",
+        "Simultaneous operations: several activities in the same area at once, which need coordinated risk assessment"
+      ],
+      "answer": 3,
+      "why": "Drilling, production, lifting and maintenance may run at the same time on one installation. SIMOPS plans identify interactions (for example a crane lift over live equipment) and decide which activities can run together.",
+      "day": 25
+    },
+    {
+      "id": "hsc-019",
+      "type": "mcq",
+      "level": 1,
+      "q": "Piper Alpha, the North Sea platform destroyed by fire and explosions in July 1988, killed how many people?",
+      "options": [
+        "15",
+        "11",
+        "28",
+        "167"
+      ],
+      "answer": 3,
+      "why": "Piper Alpha killed 167 people, making it the deadliest offshore oil and gas disaster. 11 died at Macondo (2010), 15 at BP Texas City (2005) and 28 at Flixborough (1974).",
+      "day": 25
+    },
+    {
+      "id": "hsc-020",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which failure set off the initial gas release on Piper Alpha in 1988?",
+      "options": [
+        "A condensate pump was restarted while its pressure safety valve had been removed for maintenance, and the opening was not securely sealed",
+        "A blowout came up through the drill string",
+        "A ship collided with the platform",
+        "A pipeline was hit by a dropped anchor"
+      ],
+      "answer": 0,
+      "why": "The day shift removed a relief valve and fitted a blank flange that was not leak-tight. The permit for that work was not effectively communicated at shift handover, so the night shift restarted the pump. Condensate leaked and ignited. Permit-to-work and handover failures were central findings.",
+      "day": 25
+    },
+    {
+      "id": "hsc-021",
+      "type": "mcq",
+      "level": 3,
+      "q": "What major regulatory change followed Lord Cullen's 1990 inquiry into Piper Alpha?",
+      "options": [
+        "A rule that all platforms must be unmanned",
+        "Mandatory nationalisation of UK offshore installations",
+        "A ban on gas production from North Sea platforms",
+        "A goal-setting 'safety case' regime in which operators must demonstrate to the regulator that major hazards are controlled"
+      ],
+      "answer": 3,
+      "why": "Cullen recommended moving from prescriptive rules to operators proving their own safety management, through a safety case accepted by the regulator. The UK's Offshore Installations (Safety Case) Regulations 1992 followed, and responsibility for offshore safety moved to the Health and Safety Executive.",
+      "day": 25
+    },
+    {
+      "id": "hsc-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "At BP's Texas City refinery in March 2005, 15 people were killed. What happened?",
+      "options": [
+        "An offshore platform supplying the refinery caught fire",
+        "A distillation tower was overfilled during start-up, and hydrocarbon liquid overflowed from a blowdown stack vented to the atmosphere and ignited",
+        "A tanker ship exploded at the refinery jetty",
+        "A pipeline outside the refinery ruptured after corrosion"
+      ],
+      "answer": 1,
+      "why": "During the start-up of the isomerisation unit's raffinate splitter, the tower was overfilled while level indication misled operators. Liquid and vapour erupted from a blowdown drum and stack open to the air and found an ignition source. Most victims were in temporary trailers placed too close to the unit.",
+      "day": 25
+    },
+    {
+      "id": "hsc-023",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which lesson is most strongly associated with the Baker Panel review (2007) after BP Texas City?",
+      "options": [
+        "Distillation towers should not use level instruments",
+        "A good personal-safety injury rate had masked serious weaknesses in process safety management",
+        "Refineries should only operate during daylight",
+        "Contractors should not be allowed on refinery sites"
+      ],
+      "answer": 1,
+      "why": "BP's injury statistics had been improving, yet process safety controls (instrument maintenance, start-up procedures, siting of occupied buildings) were poor. The industry responded by developing process safety indicators, such as the tiered approach in API RP 754 (2010).",
+      "day": 25
+    },
+    {
+      "id": "hsc-024",
+      "type": "mcq",
+      "level": 1,
+      "q": "How many workers died in the Deepwater Horizon (Macondo well) blowout in the Gulf of Mexico in April 2010?",
+      "options": [
+        "167",
+        "1",
+        "56",
+        "11"
+      ],
+      "answer": 3,
+      "why": "Eleven workers died in the explosion and fire on 20 April 2010. The well then flowed for 87 days, releasing roughly 4 million barrels of oil (the US government's estimate was about 4.9 million barrels before collection), the largest marine spill in US history.",
+      "day": 12
+    },
+    {
+      "id": "hsc-025",
+      "type": "mcq",
+      "level": 3,
+      "q": "In the Macondo blowout (2010), what was a key warning sign that the crew misinterpreted shortly before the event?",
+      "options": [
+        "The negative pressure test, which indicated the well was not sealed, was judged successful",
+        "A seismic survey showing a fault",
+        "A drop in oil prices that day",
+        "A storm forecast for the next week"
+      ],
+      "answer": 0,
+      "why": "The negative pressure test checks whether the cement and casing hold back the reservoir when pressure inside the well is reduced. Pressure readings showed they did not, but an explanation was accepted and the test was treated as passed. Hydrocarbons then entered the well as the heavy mud was displaced.",
+      "day": 12
+    },
+    {
+      "id": "hsc-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Investigations into Macondo concluded that several barriers failed together. Which set of barriers is correct?",
+      "options": [
+        "The cement at the bottom of the well, the well-integrity test interpretation, kick detection, and the blowout preventer",
+        "The refinery, the pipeline and the tanker",
+        "The helicopter deck, the lifeboats and the living quarters",
+        "The seismic survey, the lease auction and the drilling contract"
+      ],
+      "answer": 0,
+      "why": "The bottom-hole cement did not isolate the reservoir, the negative test was misread, the influx was not detected for some time, and the blowout preventer failed to seal the well. It is a textbook Swiss cheese case.",
+      "day": 12
+    },
+    {
+      "id": "hsc-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "In well control, what is meant by having 'two independent barriers'?",
+      "options": [
+        "At all times there should be at least two separately tested barriers between the reservoir and the surface, so one failure does not cause a blowout",
+        "Two supervisors must sign every permit",
+        "Two crews must be on duty in every shift",
+        "Two blowout preventers must be stacked on every well"
+      ],
+      "answer": 0,
+      "why": "Barriers include fluid (mud weight), cement, casing, packers and the BOP. The two-barrier principle means a single failure leaves another line of defence, and every barrier must be verified, not assumed.",
+      "day": 12
+    },
+    {
+      "id": "hsc-028",
+      "type": "mcq",
+      "level": 3,
+      "q": "In December 2005 a fuel storage depot at Buncefield, UK, suffered a huge vapour cloud explosion. What started it?",
+      "options": [
+        "A pipeline was damaged by construction work outside the site",
+        "A lightning strike ignited a full tank",
+        "A storage tank was overfilled because its level gauge stuck and the independent high-level shutdown switch did not work",
+        "A road tanker crashed into the depot"
+      ],
+      "answer": 2,
+      "why": "Petrol overflowed from a tank for a long time, forming a large vapour cloud that ignited. Both the level gauge and the independent high-level switch failed. Lessons included testing safety-critical instruments properly and treating overfill protection as a safety-critical barrier.",
+      "day": 25
+    },
+    {
+      "id": "hsc-029",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why do oil companies increasingly treat routine gas flaring as a problem to eliminate?",
+      "options": [
+        "Flares are too bright for aircraft",
+        "It wastes a valuable resource and emits CO2 and other pollutants, and flaring that does not burn completely releases methane",
+        "Flaring is always illegal everywhere",
+        "Flaring increases the reservoir pressure"
+      ],
+      "answer": 1,
+      "why": "Routine flaring burns gas there is no infrastructure to use. The World Bank's 'Zero Routine Flaring by 2030' initiative, launched in 2015, is backed by many governments and companies. Emergency safety flaring remains essential.",
+      "day": 18
+    },
+    {
+      "id": "hsc-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why is cutting methane leaks seen as one of the fastest ways for the oil and gas industry to reduce its climate impact?",
+      "options": [
+        "Methane is the only gas produced by oil fields",
+        "Methane traps far more heat than CO2 in the short term (roughly 80 times more over 20 years), and many leaks can be fixed cheaply",
+        "Methane has no effect on climate but is toxic",
+        "Methane leaks increase oil production"
+      ],
+      "answer": 1,
+      "why": "The IPCC's 2021 assessment put fossil methane's 20-year warming effect at roughly 80 times that of CO2 by mass. Leak detection and repair, replacing gas-driven pneumatic devices and stopping venting are often low-cost or even profitable, since the gas can be sold.",
+      "day": 26
+    },
+    {
+      "id": "hsc-031",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which crude oil benchmark is most widely used to price oil traded internationally, including much of West African crude such as Nigeria's Bonny Light?",
+      "options": [
+        "Dubai/Oman",
+        "Henry Hub",
+        "Brent",
+        "WTI"
+      ],
+      "answer": 2,
+      "why": "Brent, based on North Sea grades, is the main international benchmark. Nigerian grades are typically priced as a premium or discount to Dated Brent. WTI is the US benchmark, Dubai/Oman is used for Middle East crude going to Asia, and Henry Hub is a US natural gas price.",
+      "day": 23
+    },
+    {
+      "id": "hsc-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "Where is the WTI crude futures contract (traded on NYMEX) physically delivered?",
+      "options": [
+        "Rotterdam, Netherlands",
+        "Cushing, Oklahoma",
+        "Houston, Texas",
+        "Sullom Voe, Shetland"
+      ],
+      "answer": 1,
+      "why": "WTI futures settle by delivery at the storage and pipeline hub at Cushing, Oklahoma. That is why Cushing storage levels matter so much to WTI prices.",
+      "day": 23
+    },
+    {
+      "id": "hsc-033",
+      "type": "mcq",
+      "level": 3,
+      "q": "On 20 April 2020 the expiring May WTI futures contract settled at about minus 37 US dollars per barrel. What was the main reason?",
+      "options": [
+        "OPEC+ agreed to give oil away free",
+        "Demand had collapsed during COVID-19 lockdowns and storage at Cushing was nearly full, so holders of expiring contracts paid others to take physical delivery",
+        "The US banned crude exports that week",
+        "A pipeline explosion contaminated US crude"
+      ],
+      "answer": 1,
+      "why": "Futures contracts that are held to expiry require taking physical oil. With little storage left, traders who could not take delivery paid to exit. It was a lesson in how physical constraints drive paper markets. Brent, which is cash-settled, stayed positive.",
+      "day": 23
+    },
+    {
+      "id": "hsc-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "When an oil market is in 'contango', what does the futures curve look like?",
+      "options": [
+        "Prices for later delivery are higher than the spot (prompt) price",
+        "All delivery months have exactly the same price",
+        "Prices for later delivery are lower than the spot price",
+        "Prices change only when OPEC meets"
+      ],
+      "answer": 0,
+      "why": "Contango (upward-sloping curve) usually signals a well-supplied market with spare oil seeking storage. Backwardation (downward-sloping curve) signals tight supply, where buyers pay a premium for oil now.",
+      "day": 23
+    },
+    {
+      "id": "hsc-035",
+      "type": "mcq",
+      "level": 2,
+      "q": "A trader sees spot crude at $70/bbl and the six-month future at $76/bbl. Storage plus financing costs $0.80 per barrel per month. What is the profit per barrel from buying spot, storing it and selling the future?",
+      "options": [
+        "A loss of $0.80 per barrel",
+        "$6.00 per barrel",
+        "$1.20 per barrel",
+        "$5.20 per barrel"
+      ],
+      "answer": 2,
+      "why": "Spread = 76 - 70 = $6.00. Six months of carrying cost = 6 x 0.80 = $4.80. Profit = 6.00 - 4.80 = $1.20/bbl. This 'cash and carry' trade is why steep contango fills storage tanks and even tankers at sea. $5.20 subtracts only one month's cost.",
+      "day": 23
+    },
+    {
+      "id": "hsc-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "What does a market in 'backwardation' typically tell you?",
+      "options": [
+        "Storage is cheap and profitable to use",
+        "Future demand is expected to be much higher than today",
+        "There is a large surplus of oil in storage",
+        "Supply is tight now, so buyers pay more for prompt barrels than for future ones"
+      ],
+      "answer": 3,
+      "why": "In backwardation the spot price exceeds later prices, so storing oil loses money. It usually reflects low inventories and strong near-term demand.",
+      "day": 23
+    },
+    {
+      "id": "hsc-037",
+      "type": "mcq",
+      "level": 1,
+      "q": "In which year was OPEC founded, and where?",
+      "options": [
+        "1960, in Baghdad",
+        "1973, in Riyadh",
+        "2016, in Vienna",
+        "1945, in Vienna"
+      ],
+      "answer": 0,
+      "why": "OPEC was founded in Baghdad in September 1960 by Iran, Iraq, Kuwait, Saudi Arabia and Venezuela. Its headquarters later moved to Vienna. 1973 is the year of the Arab oil embargo; 2016 is when the wider OPEC+ grouping was formed.",
+      "day": 5
+    },
+    {
+      "id": "hsc-038",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is 'OPEC+'?",
+      "options": [
+        "A new name for OPEC after it expanded to all G20 countries",
+        "OPEC members plus a group of non-OPEC producers, led by Russia, that have coordinated output since late 2016",
+        "OPEC plus the International Energy Agency",
+        "OPEC plus the major international oil companies"
+      ],
+      "answer": 1,
+      "why": "Under the 'Declaration of Cooperation' agreed in December 2016, OPEC and around ten non-OPEC producers, including Russia, Kazakhstan and Mexico, began coordinating production. The IEA represents consuming countries and is not part of it.",
+      "day": 5
+    },
+    {
+      "id": "hsc-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "In which year did Nigeria join OPEC?",
+      "options": [
+        "1960",
+        "2007",
+        "1999",
+        "1971"
+      ],
+      "answer": 3,
+      "why": "Nigeria joined OPEC in 1971, eleven years after the five founders created it in 1960.",
+      "day": 5
+    },
+    {
+      "id": "hsc-040",
+      "type": "mcq",
+      "level": 3,
+      "q": "Why does spare production capacity, held mostly by a few Gulf producers such as Saudi Arabia and the UAE, matter for oil prices?",
+      "options": [
+        "It only affects natural gas prices",
+        "It sets the price of every barrel in the world by law",
+        "It is a buffer that can be brought on quickly to offset supply disruptions, so low spare capacity tends to make prices more volatile",
+        "It is oil stored in tanks that is released every month"
+      ],
+      "answer": 2,
+      "why": "Spare capacity is production that can be started within weeks and sustained. When it is large, markets worry less about outages; when it is thin, any disruption can cause sharp price spikes. It differs from strategic stocks held in tanks.",
+      "day": 23
+    },
+    {
+      "id": "hsc-041",
+      "type": "mcq",
+      "level": 1,
+      "q": "What does NPV (net present value) measure?",
+      "options": [
+        "The total revenue a project will earn over its life",
+        "The project's profit in its first year",
+        "The interest rate charged by the bank",
+        "The value today of all a project's future cash flows, discounted for the time value of money, minus the investment"
+      ],
+      "answer": 3,
+      "why": "A dollar received in ten years is worth less than a dollar today. NPV discounts each year's cash flow back to today and sums them. A positive NPV at the company's discount rate means the project creates value.",
+      "day": 24
+    },
+    {
+      "id": "hsc-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "A project costs $100 million today and returns $60 million at the end of each of the next two years. What is its NPV at a 10% discount rate?",
+      "options": [
+        "About +$9.1 million",
+        "About -$4.1 million",
+        "About +$4.1 million",
+        "+$20 million"
+      ],
+      "answer": 2,
+      "why": "NPV = -100 + 60/1.1 + 60/1.1² = -100 + 54.55 + 49.59 = +4.13 million. +$20 million ignores discounting entirely.",
+      "day": 24
+    },
+    {
+      "id": "hsc-043",
+      "type": "mcq",
+      "level": 3,
+      "q": "For the same project (-$100 million now, +$60 million in each of the next two years), what is the internal rate of return (IRR), approximately?",
+      "options": [
+        "About 10%",
+        "About 20%",
+        "About 13%",
+        "About 60%"
+      ],
+      "answer": 2,
+      "why": "IRR is the discount rate at which NPV = 0. At 10% the NPV is +4.1 million, so IRR is above 10%. Solving -100 + 60/(1+r) + 60/(1+r)² = 0 gives r ≈ 13.1%. 20% is the undiscounted gain divided by the investment.",
+      "day": 24
+    },
+    {
+      "id": "hsc-044",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is $100 million received in five years' time worth today at a 10% annual discount rate?",
+      "options": [
+        "About $62 million",
+        "$100 million",
+        "About $50 million",
+        "About $161 million"
+      ],
+      "answer": 0,
+      "why": "Present value = 100 / 1.1⁵ = 100 / 1.611 = $62.1 million. $161 million is the compounded future value, the opposite operation.",
+      "day": 24
+    },
+    {
+      "id": "hsc-045",
+      "type": "mcq",
+      "level": 1,
+      "q": "A development costs $500 million and is expected to generate $120 million of net cash flow per year. What is the simple payback period?",
+      "options": [
+        "About 2.4 years",
+        "6 years",
+        "About 0.24 years",
+        "About 4.2 years"
+      ],
+      "answer": 3,
+      "why": "Payback = investment / annual cash flow = 500 / 120 = 4.17 years. Payback is easy to explain but ignores the time value of money and what happens after payback, so companies use it alongside NPV and IRR.",
+      "day": 24
+    },
+    {
+      "id": "hsc-046",
+      "type": "mcq",
+      "level": 1,
+      "q": "Under a production sharing contract (PSC), who usually owns the oil in the ground?",
+      "options": [
+        "The contractor, from the moment the licence is signed",
+        "The host state, with the contractor receiving a share of production as reward for taking the investment risk",
+        "The bank that finances the project",
+        "The landowner on the surface"
+      ],
+      "answer": 1,
+      "why": "In a PSC the state keeps ownership of the resource. The contractor funds exploration and development at its own risk and, if successful, recovers costs ('cost oil') and shares the remaining 'profit oil' with the state.",
+      "day": 24
+    },
+    {
+      "id": "hsc-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "How does a concession (tax and royalty) system differ from a production sharing contract?",
+      "options": [
+        "A concession only applies to gas, a PSC only to oil",
+        "In a concession the state does all the drilling",
+        "In a concession the company owns the oil it produces at the wellhead and pays royalties and taxes; in a PSC the state owns it and shares production",
+        "In a concession the company pays no tax"
+      ],
+      "answer": 2,
+      "why": "Concessions (used for example in the US, UK and Norway) give title to produced hydrocarbons to the licence holder, who pays royalties and taxes. PSCs (common in Nigeria's deepwater, Angola and Indonesia) keep title with the state. Both can deliver similar government takes; the mechanics differ.",
+      "day": 24
+    },
+    {
+      "id": "hsc-048",
+      "type": "mcq",
+      "level": 3,
+      "q": "Under a PSC, a field produces 100,000 barrels in a month. The contractor recovers costs of 30,000 barrels, and the remaining profit oil is split 70% to the government and 30% to the contractor. How many barrels does the contractor receive?",
+      "options": [
+        "21,000 barrels",
+        "79,000 barrels",
+        "51,000 barrels",
+        "30,000 barrels"
+      ],
+      "answer": 2,
+      "why": "Profit oil = 100,000 - 30,000 = 70,000. Contractor profit oil = 30% x 70,000 = 21,000. Contractor total = cost oil 30,000 + profit oil 21,000 = 51,000 barrels (before any tax on profit oil). 21,000 forgets the cost oil.",
+      "day": 24
+    },
+    {
+      "id": "hsc-049",
+      "type": "mcq",
+      "level": 2,
+      "q": "A producer realises $77/bbl for its crude. It pays a 10% royalty on that price, $4/bbl transport and $12/bbl operating costs. What is its netback per barrel?",
+      "options": [
+        "$57.30",
+        "$61.00",
+        "$53.30",
+        "$69.30"
+      ],
+      "answer": 2,
+      "why": "Royalty = 10% x 77 = 7.70. Netback = 77 - 7.70 - 4 - 12 = $53.30/bbl. Netback shows how much cash each barrel really generates at the field; $61 forgets the royalty.",
+      "day": 24
+    },
+    {
+      "id": "hsc-050",
+      "type": "mcq",
+      "level": 2,
+      "q": "What is a project's 'breakeven oil price'?",
+      "options": [
+        "The lowest oil price ever recorded",
+        "The oil price at which the project's NPV is zero at the company's required discount rate",
+        "The price set by OPEC each year",
+        "The price at which the field's operating costs are covered, ignoring capital"
+      ],
+      "answer": 1,
+      "why": "A full-cycle breakeven includes capital, operating costs, taxes and the cost of capital. Covering only operating costs gives a much lower 'cash breakeven', which tells you whether to keep producing an existing field, not whether to build a new one.",
+      "day": 24
+    },
+    {
+      "id": "hsc-051",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which body did Nigeria's Petroleum Industry Act (PIA), signed in August 2021, create to regulate UPSTREAM petroleum operations?",
+      "options": [
+        "The Department of Petroleum Resources (DPR)",
+        "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC)",
+        "The Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA)",
+        "NNPC Limited"
+      ],
+      "answer": 1,
+      "why": "The PIA 2021 created two regulators: NUPRC for upstream and NMDPRA for midstream and downstream. They replaced the Department of Petroleum Resources and other agencies. NNPC Limited is the commercial national oil company, not a regulator.",
+      "day": 24
+    },
+    {
+      "id": "hsc-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "Under Nigeria's Petroleum Industry Act 2021, what happened to NNPC?",
+      "options": [
+        "It was abolished and its assets sold to international oil companies",
+        "It was merged with the Central Bank of Nigeria",
+        "It was converted into NNPC Limited, a commercial limited liability company expected to operate for profit",
+        "It became the industry's sole regulator"
+      ],
+      "answer": 2,
+      "why": "The PIA required NNPC to be incorporated as a company under Nigeria's Companies and Allied Matters Act. NNPC Limited was formally launched in July 2022, owned by the federal government but run on commercial lines.",
+      "day": 24
+    },
+    {
+      "id": "hsc-053",
+      "type": "mcq",
+      "level": 3,
+      "q": "Under Nigeria's PIA 2021, how are Host Communities Development Trusts mainly funded?",
+      "options": [
+        "By an annual contribution from upstream operators equal to 3% of their actual operating expenditure in the previous year",
+        "By a fixed $1 per barrel levy paid by buyers",
+        "By voluntary donations from oil company staff",
+        "By 13% of all federal oil revenue"
+      ],
+      "answer": 0,
+      "why": "The PIA requires settlors (upstream licence and lease holders) to fund trusts for their host communities with 3% of the previous year's actual operating expenditure. The 13% figure is the separate constitutional derivation allocation to oil-producing states.",
+      "day": 24
+    },
+    {
+      "id": "hsc-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "Historically, how were most long-term LNG contracts to Asian buyers such as Japan priced?",
+      "options": [
+        "Linked to electricity prices in Europe",
+        "At a fixed price set for the 20-year life of the contract",
+        "Linked to coal prices in Australia",
+        "Linked to oil prices through a 'slope' (a percentage of an oil price such as the Japan Customs-cleared Crude price or Brent)"
+      ],
+      "answer": 3,
+      "why": "Asian LNG contracts traditionally used oil indexation, because no liquid regional gas hub existed. Hub-linked pricing (Henry Hub, TTF, JKM) has grown since US LNG exports began in 2016, but oil linkage remains common.",
+      "day": 20
+    },
+    {
+      "id": "hsc-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "An LNG contract is priced at 14% of Brent plus $0.50 per MMBtu. If Brent is $80/bbl, what is the LNG price?",
+      "options": [
+        "$11.70 per MMBtu",
+        "$12.00 per MMBtu",
+        "$11.20 per MMBtu",
+        "$80.50 per MMBtu"
+      ],
+      "answer": 0,
+      "why": "Price = 0.14 x 80 + 0.50 = 11.20 + 0.50 = $11.70/MMBtu. $11.20 forgets the constant term. The 'slope' (here 14%) is the key negotiated number.",
+      "day": 20
+    },
+    {
+      "id": "hsc-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "Many US LNG export contracts are priced at '115% of Henry Hub plus a fixed fee'. With Henry Hub at $3.00/MMBtu and a fee of $2.50, what is the price at the US export terminal?",
+      "options": [
+        "$5.50 per MMBtu",
+        "$5.95 per MMBtu",
+        "$6.33 per MMBtu",
+        "$3.45 per MMBtu"
+      ],
+      "answer": 1,
+      "why": "1.15 x 3.00 = 3.45, plus 2.50 = $5.95/MMBtu. The 15% roughly covers the gas used in liquefaction; the fixed fee pays for the plant and is owed whether or not cargoes are lifted. Shipping and regasification are extra.",
+      "day": 20
+    },
+    {
+      "id": "hsc-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "Using the rule of thumb that one barrel of oil contains about 5.8 MMBtu of energy, what gas price would match the energy cost of oil at $80/bbl?",
+      "options": [
+        "About $13.80 per MMBtu",
+        "About $8.00 per MMBtu",
+        "About $5.80 per MMBtu",
+        "About $464 per MMBtu"
+      ],
+      "answer": 0,
+      "why": "Oil parity = 80 / 5.8 ≈ $13.79/MMBtu. In practice US gas often trades far below oil parity because it is harder and costlier to transport.",
+      "day": 4
+    },
+    {
+      "id": "hsc-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "A refinery buys crude at $80/bbl and sells gasoline at $105/bbl and diesel at $117.60/bbl. What is the 3-2-1 crack spread?",
+      "options": [
+        "$62.60 per barrel",
+        "$31.30 per barrel",
+        "$25.00 per barrel",
+        "$29.20 per barrel"
+      ],
+      "answer": 3,
+      "why": "3-2-1 means 3 barrels of crude make 2 of gasoline and 1 of diesel. Margin = (2 x 105 + 117.60 - 3 x 80) / 3 = 87.60 / 3 = $29.20 per barrel of crude. It is a quick proxy for refining margins.",
+      "day": 21
+    },
+    {
+      "id": "hsc-059",
+      "type": "mcq",
+      "level": 1,
+      "q": "For an oil and gas company, which category of emissions is usually by far the largest?",
+      "options": [
+        "Scope 1: emissions from the company's own operations",
+        "Scope 2: emissions from electricity the company buys",
+        "Business travel by employees",
+        "Scope 3: emissions from customers burning the fuels the company sells"
+      ],
+      "answer": 3,
+      "why": "For oil and gas producers, burning their products typically accounts for the large majority of total lifecycle emissions. That is why targets that include Scope 3 are far more demanding than operational (Scope 1 and 2) targets.",
+      "day": 27
+    },
+    {
+      "id": "hsc-060",
+      "type": "mcq",
+      "level": 2,
+      "q": "Norway's Sleipner field is often cited in discussions of carbon capture and storage (CCS). Why?",
+      "options": [
+        "It was the first field to produce hydrogen from seawater",
+        "It runs entirely on solar power",
+        "Since 1996 it has separated CO2 from its produced gas and injected it into a deep saline formation, around one million tonnes a year",
+        "It captures CO2 directly from the air above the North Sea"
+      ],
+      "answer": 2,
+      "why": "Sleipner began injecting CO2 in 1996, partly because of Norway's offshore CO2 tax introduced in 1991. It is one of the longest-running commercial CCS projects and a key reference for monitoring stored CO2.",
+      "day": 27
+    }
+  ]
+}

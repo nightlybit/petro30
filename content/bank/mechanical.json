@@ -1,0 +1,996 @@
+{
+  "category": "mechanical",
+  "title": "Mechanical reasoning",
+  "group": "Aptitude",
+  "about": "Tests whether you can predict how everyday mechanical and physical systems behave: levers, pulleys, gears, springs, fluids, heat and simple circuits. Used by engineering, energy, manufacturing and technical-trainee employers (and in many oil & gas graduate and technician assessments).",
+  "tips": [
+    "Learn the handful of rules that answer most items: moments balance (force x distance), work in = work out for ideal machines, meshing gears reverse direction, pressure = force / area.",
+    "Picture the system moving a little: which way does each part turn, rise or fall? Trace gears one at a time.",
+    "Count supporting rope segments to get a pulley system's mechanical advantage.",
+    "Watch units: convert cm to m and Celsius to kelvin before using gas laws.",
+    "If two options look the same, check what the question actually asks for: force, distance, speed or direction."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "mec-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "A crowbar is used to lift a 400 N load. The load is 0.5 m from the pivot and you push down 2 m from the pivot on the other side. Ignoring the bar's weight, what force do you need?",
+      "options": [
+        "100 N",
+        "1,600 N",
+        "400 N",
+        "200 N"
+      ],
+      "answer": 0,
+      "why": "Moments balance: effort x 2 m = 400 N x 0.5 m = 200 N·m, so effort = 200 / 2 = 100 N. A longer effort arm means less force. 1,600 N comes from multiplying by the ratio the wrong way round."
+    },
+    {
+      "id": "mec-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "Two children sit on a seesaw pivoted at its centre. A 30 kg child sits 2 m from the pivot. Where must a 40 kg child sit, on the other side, to balance it?",
+      "options": [
+        "2.7 m from the pivot",
+        "2 m from the pivot",
+        "1 m from the pivot",
+        "1.5 m from the pivot"
+      ],
+      "answer": 3,
+      "why": "Balance needs equal moments: 30 x 2 = 60, so 40 x d = 60 and d = 1.5 m. The heavier child must sit closer to the pivot."
+    },
+    {
+      "id": "mec-003",
+      "type": "mcq",
+      "level": 2,
+      "q": "A uniform beam is balanced on a pivot at its centre. A 100 N weight hangs 1.5 m to the left of the pivot. What downward force must be applied 2 m to the right of the pivot to keep it level?",
+      "options": [
+        "50 N",
+        "75 N",
+        "100 N",
+        "133 N"
+      ],
+      "answer": 1,
+      "why": "Clockwise moment = anticlockwise moment: F x 2 = 100 x 1.5 = 150 N·m, so F = 75 N. The beam's own weight acts at the pivot, so it adds no moment. 133 N comes from dividing the wrong way (100 x 2 / 1.5)."
+    },
+    {
+      "id": "mec-004",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 6 m beam rests on a support at each end. A 600 N load sits 2 m from the left support. Ignoring the beam's weight, what upward force does the left support provide?",
+      "options": [
+        "200 N",
+        "400 N",
+        "300 N",
+        "600 N"
+      ],
+      "answer": 1,
+      "why": "Take moments about the right support: R_left x 6 = 600 x 4 (the load is 4 m from the right support), so R_left = 400 N. The right support carries the other 200 N. The support nearer the load always carries more of it."
+    },
+    {
+      "id": "mec-005",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a wheelbarrow, the wheel is the pivot and you lift the handles. Where is the load?",
+      "options": [
+        "Beyond the effort, so the barrow multiplies distance instead of force",
+        "Between the pivot and the effort, which lets a small force lift a large load",
+        "On the far side of the pivot from the effort, like a seesaw",
+        "At the pivot itself, so no force is needed"
+      ],
+      "answer": 1,
+      "why": "A wheelbarrow is a second-class lever: load in the middle, pivot at one end, effort at the other. Because the effort arm is longer than the load arm, it always gives a force advantage."
+    },
+    {
+      "id": "mec-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "Why is it easier to undo a tight nut with a long spanner than a short one?",
+      "options": [
+        "The longer spanner grips the nut more tightly",
+        "The longer handle increases the turning moment for the same hand force",
+        "The longer spanner reduces friction in the thread",
+        "The longer spanner is heavier"
+      ],
+      "answer": 1,
+      "why": "Moment (torque) = force x perpendicular distance from the pivot. Doubling the handle length doubles the turning effect of the same push."
+    },
+    {
+      "id": "mec-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "A mechanic pushes with 50 N at right angles to a spanner, 0.3 m from the centre of the bolt. What torque is applied?",
+      "options": [
+        "1.5 N·m",
+        "15 N·m",
+        "150 N·m",
+        "167 N·m"
+      ],
+      "answer": 1,
+      "why": "Torque = force x distance = 50 x 0.3 = 15 N·m. 167 comes from dividing 50 by 0.3; 150 and 1.5 are decimal-point slips."
+    },
+    {
+      "id": "mec-008",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 3 m uniform plank weighing 200 N overhangs a wall edge by 1 m (so 2 m rests on the wall). How far out along the overhang (measured from the wall edge) can a 400 N person walk before the plank starts to tip?",
+      "options": [
+        "0.25 m",
+        "0.5 m",
+        "1 m",
+        "0.125 m"
+      ],
+      "answer": 0,
+      "why": "Tipping is about the wall edge. The plank's centre of gravity is at its midpoint, 1.5 m from either end, which is 0.5 m back from the edge on the wall side. Restoring moment = 200 x 0.5 = 100 N·m. The person tips it when 400 x d > 100, so d = 0.25 m."
+    },
+    {
+      "id": "mec-009",
+      "type": "mcq",
+      "level": 1,
+      "q": "A single fixed pulley at the top of a flagpole is used to raise a flag. What does the pulley mainly do?",
+      "options": [
+        "Reduces the distance you must pull",
+        "Doubles the force needed",
+        "Changes the direction of the force, with no force advantage",
+        "Halves the force needed"
+      ],
+      "answer": 2,
+      "why": "A single fixed pulley has a mechanical advantage of 1: you pull down to lift up, which is more convenient, but the force equals the load (ignoring friction)."
+    },
+    {
+      "id": "mec-010",
+      "type": "mcq",
+      "level": 2,
+      "q": "A load of 600 N hangs from a single movable pulley. One end of the rope is tied to the ceiling and you pull the other end straight up. Ignoring friction and pulley weight, what force do you need?",
+      "options": [
+        "1,200 N",
+        "600 N",
+        "300 N",
+        "150 N"
+      ],
+      "answer": 2,
+      "why": "Two rope segments support the movable pulley, so each carries half the load: 600 / 2 = 300 N. The trade-off: you pull twice as much rope as the height the load rises."
+    },
+    {
+      "id": "mec-011",
+      "type": "mcq",
+      "level": 2,
+      "q": "A block-and-tackle has four rope segments supporting the lower (moving) block. What effort lifts an 800 N load, ignoring friction?",
+      "options": [
+        "400 N",
+        "800 N",
+        "3,200 N",
+        "200 N"
+      ],
+      "answer": 3,
+      "why": "Mechanical advantage = number of supporting segments = 4. Effort = 800 / 4 = 200 N. 3,200 N multiplies instead of divides."
+    },
+    {
+      "id": "mec-012",
+      "type": "mcq",
+      "level": 2,
+      "q": "Using the same four-segment block-and-tackle, how much rope must be pulled through to raise the load 1 m?",
+      "options": [
+        "2 m",
+        "0.25 m",
+        "1 m",
+        "4 m"
+      ],
+      "answer": 3,
+      "why": "Each of the four supporting segments must shorten by 1 m, so 4 m of rope passes through your hands. Work in (200 N x 4 m) equals work out (800 N x 1 m)."
+    },
+    {
+      "id": "mec-013",
+      "type": "mcq",
+      "level": 3,
+      "q": "A pulley system with four supporting rope segments is 80% efficient. What effort is needed to lift a 1,000 N load?",
+      "options": [
+        "200 N",
+        "320 N",
+        "312.5 N",
+        "250 N"
+      ],
+      "answer": 2,
+      "why": "Ideal effort = 1,000 / 4 = 250 N. Real effort = ideal / efficiency = 250 / 0.8 = 312.5 N. Friction always makes the real effort larger, so 200 N (250 x 0.8) is the common trap."
+    },
+    {
+      "id": "mec-014",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 1,000 N load hangs from the middle of a rope whose two halves each rise at 30° above the horizontal to fixed anchors. What is the tension in each half of the rope?",
+      "options": [
+        "2,000 N",
+        "577 N",
+        "500 N",
+        "1,000 N"
+      ],
+      "answer": 3,
+      "why": "Each half supplies an upward component T sin 30° = 0.5T. Two halves: 2 x 0.5T = 1,000 N, so T = 1,000 N. Flatter ropes need far more tension, which is why slings should not be rigged at shallow angles. 500 N assumes vertical ropes."
+    },
+    {
+      "id": "mec-015",
+      "type": "mcq",
+      "level": 1,
+      "q": "Gear A turns clockwise and meshes directly with gear B. Which way does gear B turn?",
+      "options": [
+        "Clockwise",
+        "Anticlockwise",
+        "It depends on the number of teeth",
+        "It does not turn"
+      ],
+      "answer": 1,
+      "why": "Meshing external gears always turn in opposite directions. Tooth count changes speed, not direction."
+    },
+    {
+      "id": "mec-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "Three gears are in a straight line: A meshes with B and B meshes with C. A turns clockwise. Which way does C turn?",
+      "options": [
+        "It does not turn",
+        "It alternates direction",
+        "Anticlockwise",
+        "Clockwise"
+      ],
+      "answer": 3,
+      "why": "Each mesh reverses direction: A clockwise, B anticlockwise, C clockwise. Shortcut: in a simple chain, odd-numbered gears turn the same way as the first."
+    },
+    {
+      "id": "mec-017",
+      "type": "mcq",
+      "level": 3,
+      "q": "Three gears are meshed in a closed triangle so that each gear touches both of the others. What happens when you try to turn one of them?",
+      "options": [
+        "All three turn clockwise",
+        "Two turn one way and one turns the other way freely",
+        "They turn but at half speed",
+        "The gears jam and cannot turn"
+      ],
+      "answer": 3,
+      "why": "Each mesh must reverse direction. Around a loop of three, gear 1 would need to turn both ways at once, which is impossible, so the set locks. Any closed loop with an odd number of gears jams."
+    },
+    {
+      "id": "mec-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 20-tooth driver gear turns at 300 rpm and meshes with a 60-tooth gear. How fast does the 60-tooth gear turn?",
+      "options": [
+        "100 rpm",
+        "150 rpm",
+        "900 rpm",
+        "300 rpm"
+      ],
+      "answer": 0,
+      "why": "Teeth x speed is the same for both gears: 20 x 300 = 60 x N, so N = 100 rpm. A bigger driven gear turns slower but with more torque."
+    },
+    {
+      "id": "mec-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "Gear A (30 teeth) drives an idler gear (15 teeth), which drives gear C (30 teeth). If A turns clockwise at 120 rpm, what does C do?",
+      "options": [
+        "Turns anticlockwise at 60 rpm",
+        "Turns clockwise at 240 rpm",
+        "Turns clockwise at 120 rpm",
+        "Turns anticlockwise at 120 rpm"
+      ],
+      "answer": 2,
+      "why": "An idler does not change the overall ratio: the speed ratio depends only on the first and last gears (30 to 30), so C turns at 120 rpm. Two meshes reverse direction twice, so C turns the same way as A."
+    },
+    {
+      "id": "mec-020",
+      "type": "mcq",
+      "level": 3,
+      "q": "Gear A (20 teeth) turns clockwise at 1,000 rpm and drives gear B (40 teeth). Gear C (10 teeth) is fixed on the same shaft as B and drives gear D (50 teeth). What does D do?",
+      "options": [
+        "Turns anticlockwise at 100 rpm",
+        "Turns clockwise at 250 rpm",
+        "Turns clockwise at 100 rpm",
+        "Turns anticlockwise at 400 rpm"
+      ],
+      "answer": 2,
+      "why": "B: 1,000 x 20/40 = 500 rpm, anticlockwise. C shares B's shaft: 500 rpm anticlockwise. D: 500 x 10/50 = 100 rpm, and reversed again, so clockwise. Gears on a shared shaft turn together; only meshes reverse direction."
+    },
+    {
+      "id": "mec-021",
+      "type": "mcq",
+      "level": 1,
+      "q": "Two pulleys are connected by a crossed (figure-of-eight) belt. The driving pulley turns clockwise. Which way does the driven pulley turn?",
+      "options": [
+        "Anticlockwise",
+        "It depends on pulley size",
+        "It cannot turn",
+        "Clockwise"
+      ],
+      "answer": 0,
+      "why": "A crossed belt reverses direction, just like meshing gears. An open (uncrossed) belt keeps both pulleys turning the same way."
+    },
+    {
+      "id": "mec-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 10 cm diameter pulley turning at 600 rpm drives a 30 cm diameter pulley with an open belt. What is the speed and direction of the larger pulley?",
+      "options": [
+        "600 rpm, same direction",
+        "1,800 rpm, same direction",
+        "200 rpm, same direction",
+        "200 rpm, opposite direction"
+      ],
+      "answer": 2,
+      "why": "Belt speed is shared: 10 x 600 = 30 x N, so N = 200 rpm. An open belt keeps the direction the same; only a crossed belt reverses it."
+    },
+    {
+      "id": "mec-023",
+      "type": "mcq",
+      "level": 3,
+      "q": "A rack-and-pinion has a 20-tooth pinion and rack teeth spaced 5 mm apart. How far does the rack move when the pinion makes 3 full turns?",
+      "options": [
+        "300 mm",
+        "15 mm",
+        "100 mm",
+        "60 mm"
+      ],
+      "answer": 0,
+      "why": "Each turn moves 20 teeth past the rack: 20 x 5 mm = 100 mm per turn. Three turns: 300 mm. 100 mm forgets the 3 turns; 15 mm uses only 3 x 5."
+    },
+    {
+      "id": "mec-024",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which device converts the rotation of a shaft into a repeated up-and-down movement of a follower resting on it?",
+      "options": [
+        "A universal joint",
+        "A ratchet",
+        "A clutch",
+        "A cam"
+      ],
+      "answer": 3,
+      "why": "A cam is an off-centre or shaped wheel; as it rotates, the follower rides up and down its profile. A ratchet allows rotation in one direction only, a clutch connects and disconnects shafts, and a universal joint passes rotation through an angle."
+    },
+    {
+      "id": "mec-025",
+      "type": "mcq",
+      "level": 1,
+      "q": "A wheel spins at a steady speed. Point P is near the rim and point Q is halfway between the rim and the centre. Which statement is true?",
+      "options": [
+        "Q moves faster than P",
+        "P moves faster than Q, though both complete a turn in the same time",
+        "Both move at the same speed",
+        "P completes more turns per minute than Q"
+      ],
+      "answer": 1,
+      "why": "All points on a rigid wheel share the same rotational speed (rpm), but a point farther out travels a bigger circle each turn, so its linear speed is higher."
+    },
+    {
+      "id": "mec-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "A bicycle's pedal sprocket has 48 teeth and the rear-wheel sprocket has 16 teeth. How many times does the rear wheel turn for one turn of the pedals?",
+      "options": [
+        "16",
+        "32",
+        "3",
+        "1/3"
+      ],
+      "answer": 2,
+      "why": "The chain passes 48 teeth per pedal turn. The rear sprocket needs 16 teeth per turn, so it turns 48 / 16 = 3 times."
+    },
+    {
+      "id": "mec-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "A windlass has a wheel of radius 0.4 m and an axle of radius 0.1 m. The rope carrying a 200 N bucket winds on the axle. What force on the rim of the wheel lifts the bucket (ignoring friction)?",
+      "options": [
+        "50 N",
+        "20 N",
+        "800 N",
+        "200 N"
+      ],
+      "answer": 0,
+      "why": "Moments about the axle: F x 0.4 = 200 x 0.1, so F = 50 N. The mechanical advantage is the radius ratio, 0.4 / 0.1 = 4."
+    },
+    {
+      "id": "mec-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 500 N box is pushed up a frictionless ramp 5 m long to a platform 1 m high. What force, parallel to the ramp, is needed?",
+      "options": [
+        "2,500 N",
+        "100 N",
+        "250 N",
+        "500 N"
+      ],
+      "answer": 1,
+      "why": "Work in = work out: F x 5 m = 500 N x 1 m, so F = 100 N. The ramp trades a longer distance for a smaller force."
+    },
+    {
+      "id": "mec-029",
+      "type": "mcq",
+      "level": 1,
+      "q": "Two ramps reach the same platform height. Ramp X is twice as long as ramp Y. Ignoring friction, pushing a trolley up ramp X compared with ramp Y needs:",
+      "options": [
+        "Less force over a longer distance",
+        "More force over a shorter distance",
+        "The same force over the same distance",
+        "More force over a longer distance"
+      ],
+      "answer": 0,
+      "why": "A gentler slope needs a smaller push, but you push for longer. The total work (force x distance) is the same because the height gained is the same."
+    },
+    {
+      "id": "mec-030",
+      "type": "mcq",
+      "level": 3,
+      "q": "A car jack's handle moves through 1.2 m for every 4 mm the car rises. If the jack is 25% efficient, what force on the handle lifts a 6,000 N load?",
+      "options": [
+        "20 N",
+        "80 N",
+        "5 N",
+        "240 N"
+      ],
+      "answer": 1,
+      "why": "Ideal force: work in = work out, F x 1.2 = 6,000 x 0.004 = 24 J, so F = 20 N. At 25% efficiency, the real force is 20 / 0.25 = 80 N. Screw jacks have high friction, which is what stops them unwinding under load."
+    },
+    {
+      "id": "mec-031",
+      "type": "mcq",
+      "level": 1,
+      "q": "A spring has a stiffness of 200 N/m. How far does it stretch when a 50 N force is applied (within its elastic limit)?",
+      "options": [
+        "10,000 m",
+        "4 m",
+        "0.25 m",
+        "0.5 m"
+      ],
+      "answer": 2,
+      "why": "Hooke's law: extension = force / stiffness = 50 / 200 = 0.25 m. 4 m comes from dividing the wrong way round."
+    },
+    {
+      "id": "mec-032",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two identical springs, each with a stiffness of 100 N/m, are joined end to end (in series). A 20 N load hangs from the bottom. What is the total stretch?",
+      "options": [
+        "0.05 m",
+        "0.4 m",
+        "0.1 m",
+        "0.2 m"
+      ],
+      "answer": 1,
+      "why": "In series each spring carries the full 20 N and stretches 20 / 100 = 0.2 m, so the total is 0.4 m. Springs in series behave like one softer spring (here 50 N/m)."
+    },
+    {
+      "id": "mec-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two identical springs, each with a stiffness of 100 N/m, hang side by side (in parallel) and share a 20 N load equally. How far does the load drop?",
+      "options": [
+        "0.1 m",
+        "0.4 m",
+        "0.05 m",
+        "0.2 m"
+      ],
+      "answer": 0,
+      "why": "In parallel each spring carries 10 N and stretches 10 / 100 = 0.1 m. Parallel springs act like one stiffer spring (200 N/m)."
+    },
+    {
+      "id": "mec-034",
+      "type": "mcq",
+      "level": 1,
+      "q": "A spring stretches 2 cm under a 10 N load. Within its elastic limit, how far will it stretch under 30 N?",
+      "options": [
+        "3 cm",
+        "2 cm",
+        "15 cm",
+        "6 cm"
+      ],
+      "answer": 3,
+      "why": "Extension is proportional to force: three times the force gives three times the extension, 2 x 3 = 6 cm."
+    },
+    {
+      "id": "mec-035",
+      "type": "mcq",
+      "level": 3,
+      "q": "A spring is stretched well past its elastic limit and then released. What will you observe?",
+      "options": [
+        "It returns exactly to its original length",
+        "It becomes stiffer and shorter than before",
+        "It follows Hooke's law even more closely",
+        "It does not return to its original length"
+      ],
+      "answer": 3,
+      "why": "Beyond the elastic limit the material deforms plastically, so it keeps a permanent stretch. Hooke's law only applies below that limit."
+    },
+    {
+      "id": "mec-036",
+      "type": "mcq",
+      "level": 1,
+      "q": "A 600 N force acts evenly on an area of 0.02 m². What is the pressure?",
+      "options": [
+        "1,200 Pa",
+        "12 Pa",
+        "3,000 Pa",
+        "30,000 Pa"
+      ],
+      "answer": 3,
+      "why": "Pressure = force / area = 600 / 0.02 = 30,000 Pa (30 kPa). 12 Pa comes from multiplying instead of dividing."
+    },
+    {
+      "id": "mec-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a hydraulic press, the small piston has an area of 0.01 m² and the large piston 0.5 m². A 200 N force is applied to the small piston. What force does the large piston exert?",
+      "options": [
+        "1,000 N",
+        "10,000 N",
+        "200 N",
+        "4 N"
+      ],
+      "answer": 1,
+      "why": "Pressure is transmitted equally through the liquid: 200 / 0.01 = 20,000 Pa. Force on large piston = 20,000 x 0.5 = 10,000 N, a 50 times multiplication."
+    },
+    {
+      "id": "mec-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "In the same hydraulic press (area ratio 50:1), the small piston is pushed down 50 cm. How far does the large piston rise?",
+      "options": [
+        "50 cm",
+        "2 cm",
+        "1 cm",
+        "25 m"
+      ],
+      "answer": 2,
+      "why": "The liquid volume pushed out of the small cylinder enters the large one: 0.01 x 0.5 = 0.5 x h, so h = 0.01 m = 1 cm. Force is multiplied 50 times, distance is divided 50 times."
+    },
+    {
+      "id": "mec-039",
+      "type": "mcq",
+      "level": 2,
+      "q": "Why do hydraulic brakes feel spongy when air gets into the brake fluid lines?",
+      "options": [
+        "Air makes the fluid heavier",
+        "Air raises the fluid's boiling point",
+        "Air compresses, so pedal movement squashes the air instead of moving the brake pistons",
+        "Air increases friction in the pads"
+      ],
+      "answer": 2,
+      "why": "Hydraulics rely on liquids being almost incompressible so that pressure transmits immediately. A gas bubble compresses, absorbing pedal travel. That is why brakes are bled to remove air."
+    },
+    {
+      "id": "mec-040",
+      "type": "mcq",
+      "level": 1,
+      "q": "Three open containers of different shapes (a narrow tube, a wide tank and a cone) are filled with water to the same depth. Where is the water pressure at the bottom greatest?",
+      "options": [
+        "In the narrow tube",
+        "It is the same in all three",
+        "In the wide tank",
+        "In the cone"
+      ],
+      "answer": 1,
+      "why": "Liquid pressure depends only on depth and density (p = ρgh), not on the shape or total volume of the container."
+    },
+    {
+      "id": "mec-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "Approximately what extra pressure (above atmospheric) does a diver feel 10 m below the surface of fresh water? Take water density 1,000 kg/m³ and g = 9.81 N/kg.",
+      "options": [
+        "About 981 kPa",
+        "About 98 kPa",
+        "About 9.8 kPa",
+        "About 1 kPa"
+      ],
+      "answer": 1,
+      "why": "p = ρgh = 1,000 x 9.81 x 10 = 98,100 Pa, about 98 kPa, roughly one extra atmosphere for every 10 m of water."
+    },
+    {
+      "id": "mec-042",
+      "type": "mcq",
+      "level": 1,
+      "q": "Water leaves three holes drilled at different heights in the side of a full, open tank. From which hole does it leave fastest?",
+      "options": [
+        "The middle hole",
+        "The lowest hole",
+        "The highest hole",
+        "All at the same speed"
+      ],
+      "answer": 1,
+      "why": "Pressure increases with depth, so the lowest hole has the most water pressure behind it and the fastest jet."
+    },
+    {
+      "id": "mec-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "Water flows at 2 m/s through a pipe of cross-sectional area 0.2 m² into a narrower section of area 0.05 m². What is its speed in the narrow section?",
+      "options": [
+        "8 m/s",
+        "2 m/s",
+        "4 m/s",
+        "0.5 m/s"
+      ],
+      "answer": 0,
+      "why": "Continuity: area x speed is constant for an incompressible fluid. 0.2 x 2 = 0.05 x v, so v = 8 m/s. Narrower pipe, faster flow."
+    },
+    {
+      "id": "mec-044",
+      "type": "mcq",
+      "level": 3,
+      "q": "If a pipe's internal diameter is halved while the flow rate stays the same, what happens to the flow speed?",
+      "options": [
+        "It halves",
+        "It doubles",
+        "It stays the same",
+        "It becomes four times faster"
+      ],
+      "answer": 3,
+      "why": "Area is proportional to diameter squared, so halving the diameter cuts the area to a quarter. Same flow rate through a quarter of the area means four times the speed."
+    },
+    {
+      "id": "mec-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "Water flows steadily through a horizontal pipe that narrows in the middle. Compared with the wide section, the pressure in the narrow section is:",
+      "options": [
+        "Lower",
+        "Zero",
+        "The same",
+        "Higher"
+      ],
+      "answer": 0,
+      "why": "Bernoulli's principle: where a fluid speeds up, its pressure drops. This is how venturi flow meters and carburettors work."
+    },
+    {
+      "id": "mec-046",
+      "type": "mcq",
+      "level": 2,
+      "q": "A siphon hose is used to empty a fish tank. For water to keep flowing, where must the outlet end of the hose be?",
+      "options": [
+        "Anywhere, once the hose is full",
+        "At exactly the same level as the water surface",
+        "Below the water surface in the tank",
+        "Above the top of the tank"
+      ],
+      "answer": 2,
+      "why": "A siphon is driven by the height difference between the water surface and the outlet. If the outlet is raised to the surface level, flow stops; higher still and it runs backward."
+    },
+    {
+      "id": "mec-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "A boat floats in a freshwater river and then sails into the salty sea. How does it float in the sea?",
+      "options": [
+        "Higher, because sea water is denser",
+        "Lower, because salt adds weight to the hull",
+        "At exactly the same level",
+        "Lower, because sea water is denser"
+      ],
+      "answer": 0,
+      "why": "A floating object displaces its own weight of water. Denser sea water means less volume must be displaced to support the same weight, so the boat rides higher."
+    },
+    {
+      "id": "mec-048",
+      "type": "mcq",
+      "level": 2,
+      "q": "A metal block weighs 50 N in air and 30 N when fully submerged in water. What is the buoyant force on it?",
+      "options": [
+        "30 N",
+        "80 N",
+        "50 N",
+        "20 N"
+      ],
+      "answer": 3,
+      "why": "The apparent loss of weight equals the upthrust: 50 - 30 = 20 N, which equals the weight of water displaced (Archimedes' principle)."
+    },
+    {
+      "id": "mec-049",
+      "type": "mcq",
+      "level": 3,
+      "q": "The same block weighs 50 N in air and 30 N fully submerged in water (density 1,000 kg/m³). What is the block's density?",
+      "options": [
+        "1,667 kg/m³",
+        "600 kg/m³",
+        "2,500 kg/m³",
+        "1,500 kg/m³"
+      ],
+      "answer": 2,
+      "why": "Upthrust 20 N equals the weight of the displaced water, so the block's volume holds 20 N of water. Density ratio = weight in air / upthrust = 50 / 20 = 2.5, so density = 2.5 x 1,000 = 2,500 kg/m³. 1,667 uses 50/30 by mistake."
+    },
+    {
+      "id": "mec-050",
+      "type": "mcq",
+      "level": 1,
+      "q": "A sealed, rigid metal container of gas is heated. What happens to the pressure inside?",
+      "options": [
+        "It stays the same",
+        "It decreases",
+        "It drops to zero",
+        "It increases"
+      ],
+      "answer": 3,
+      "why": "Heated gas molecules move faster and hit the walls harder and more often. With fixed volume, the pressure rises, which is why aerosol cans warn against heating."
+    },
+    {
+      "id": "mec-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "A gas occupies 2 L at 100 kPa. It is slowly compressed at constant temperature to 0.5 L. What is the new pressure?",
+      "options": [
+        "50 kPa",
+        "400 kPa",
+        "200 kPa",
+        "25 kPa"
+      ],
+      "answer": 1,
+      "why": "Boyle's law: p1V1 = p2V2, so 100 x 2 = p2 x 0.5 and p2 = 400 kPa. Quarter the volume, four times the pressure."
+    },
+    {
+      "id": "mec-052",
+      "type": "mcq",
+      "level": 3,
+      "q": "A sealed rigid cylinder holds gas at 200 kPa and 27 °C. It is heated to 177 °C. What is the new pressure?",
+      "options": [
+        "1,311 kPa",
+        "200 kPa",
+        "300 kPa",
+        "267 kPa"
+      ],
+      "answer": 2,
+      "why": "At constant volume p is proportional to absolute temperature. Convert: 27 °C = 300 K, 177 °C = 450 K. p2 = 200 x 450/300 = 300 kPa. Using Celsius directly gives the trap answer 1,311 kPa."
+    },
+    {
+      "id": "mec-053",
+      "type": "mcq",
+      "level": 1,
+      "q": "A metal lid is stuck on a glass jar. Running hot water over the lid often frees it. Why?",
+      "options": [
+        "The metal expands more than the glass when heated",
+        "The glass expands more than the metal",
+        "Heat makes the metal softer and weaker",
+        "Hot water lubricates the thread"
+      ],
+      "answer": 0,
+      "why": "Metals generally expand more with temperature than glass, so the lid grows slightly larger than the neck and loosens."
+    },
+    {
+      "id": "mec-054",
+      "type": "mcq",
+      "level": 1,
+      "q": "How does heat reach the Earth from the Sun through the vacuum of space?",
+      "options": [
+        "Radiation",
+        "Conduction",
+        "Convection",
+        "Evaporation"
+      ],
+      "answer": 0,
+      "why": "Conduction and convection need matter. Radiation (electromagnetic waves) travels through a vacuum."
+    },
+    {
+      "id": "mec-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "A bimetallic strip is made of brass bonded to steel. Brass expands more than steel when heated. When the strip is heated, it bends so that:",
+      "options": [
+        "The brass is on the outside of the curve",
+        "It twists into a spiral with no preferred side",
+        "It stays straight but gets longer",
+        "The steel is on the outside of the curve"
+      ],
+      "answer": 0,
+      "why": "The brass side becomes longer than the steel side, and the longer side must be on the outside of the curve. This is how simple thermostats switch circuits."
+    },
+    {
+      "id": "mec-056",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two identical cans of water, one painted matt black and one shiny silver, are left in strong sunshine. Which warms faster?",
+      "options": [
+        "Neither warms, as water reflects sunlight",
+        "Both warm at the same rate",
+        "The shiny silver can",
+        "The matt black can"
+      ],
+      "answer": 3,
+      "why": "Matt black surfaces absorb radiation well; shiny surfaces reflect it. That is also why shiny insulation and silver tank paint reduce heat gain."
+    },
+    {
+      "id": "mec-057",
+      "type": "mcq",
+      "level": 1,
+      "q": "A 12 V battery is connected across a 4 Ω resistor. What current flows?",
+      "options": [
+        "16 A",
+        "3 A",
+        "48 A",
+        "0.33 A"
+      ],
+      "answer": 1,
+      "why": "Ohm's law: I = V / R = 12 / 4 = 3 A."
+    },
+    {
+      "id": "mec-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "Resistors of 2 Ω and 4 Ω are connected in series across a 12 V supply. What current flows?",
+      "options": [
+        "6 A",
+        "2 A",
+        "3 A",
+        "9 A"
+      ],
+      "answer": 1,
+      "why": "Series resistances add: 2 + 4 = 6 Ω. I = 12 / 6 = 2 A. 9 A comes from treating them as parallel (1.33 Ω)."
+    },
+    {
+      "id": "mec-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two 6 Ω resistors are connected in parallel. What is their combined resistance?",
+      "options": [
+        "12 Ω",
+        "6 Ω",
+        "3 Ω",
+        "36 Ω"
+      ],
+      "answer": 2,
+      "why": "For two equal resistors in parallel, the total is half of one: 6 / 2 = 3 Ω. Parallel paths always give less resistance than the smallest single branch."
+    },
+    {
+      "id": "mec-060",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 230 V kettle is rated at 2,300 W. What is the resistance of its element when working?",
+      "options": [
+        "23 Ω",
+        "10 Ω",
+        "0.1 Ω",
+        "529 Ω"
+      ],
+      "answer": 0,
+      "why": "Current I = P / V = 2,300 / 230 = 10 A. Resistance R = V / I = 230 / 10 = 23 Ω (or R = V² / P = 52,900 / 2,300 = 23 Ω). 10 is the current, not the resistance."
+    },
+    {
+      "id": "mec-061",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which of these materials is the best electrical conductor?",
+      "options": [
+        "Dry wood",
+        "Rubber",
+        "Glass",
+        "Copper"
+      ],
+      "answer": 3,
+      "why": "Metals such as copper have free electrons that carry current easily, which is why copper is used for wiring. Rubber, glass and dry wood are insulators."
+    },
+    {
+      "id": "mec-062",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 2 kW heater runs for 3 hours a day. Electricity costs 0.25 currency units per kWh. What does it cost to run for 10 days?",
+      "options": [
+        "150 units",
+        "1.5 units",
+        "15 units",
+        "60 units"
+      ],
+      "answer": 2,
+      "why": "Energy per day = 2 kW x 3 h = 6 kWh. Ten days = 60 kWh. Cost = 60 x 0.25 = 15 units. 60 is the energy, not the cost."
+    },
+    {
+      "id": "mec-063",
+      "type": "mcq",
+      "level": 1,
+      "q": "A box is pushed to the right across a floor. In which direction does friction act on the box?",
+      "options": [
+        "Downward",
+        "Upward",
+        "To the left",
+        "To the right"
+      ],
+      "answer": 2,
+      "why": "Friction opposes the relative motion between surfaces, so it acts opposite to the direction of sliding."
+    },
+    {
+      "id": "mec-064",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which object is least likely to tip over when pushed sideways?",
+      "options": [
+        "One with a wide base and a low centre of gravity",
+        "One with a wide base and a high centre of gravity",
+        "One with a narrow base and a low centre of gravity",
+        "One with a narrow base and a high centre of gravity"
+      ],
+      "answer": 0,
+      "why": "An object tips when its centre of gravity moves outside its base. A wide base and low centre of gravity make that hardest. This is why cranes use outriggers and why loads are stowed low."
+    },
+    {
+      "id": "mec-065",
+      "type": "mcq",
+      "level": 3,
+      "q": "A pendulum's length is increased to four times its original length. What happens to its period (time for one swing)?",
+      "options": [
+        "It stays the same",
+        "It halves",
+        "It quadruples",
+        "It doubles"
+      ],
+      "answer": 3,
+      "why": "Period is proportional to the square root of length: √4 = 2, so the period doubles."
+    },
+    {
+      "id": "mec-066",
+      "type": "mcq",
+      "level": 1,
+      "q": "A worker pushes a crate 5 m across a floor with a steady horizontal force of 200 N. How much work is done?",
+      "options": [
+        "1,000 J",
+        "40 J",
+        "25 J",
+        "205 J"
+      ],
+      "answer": 0,
+      "why": "Work = force x distance moved in the direction of the force = 200 x 5 = 1,000 J."
+    },
+    {
+      "id": "mec-067",
+      "type": "mcq",
+      "level": 2,
+      "q": "A hoist lifts a 100 kg load through 10 m in 20 seconds. Taking g = 9.81 N/kg, what useful power does it deliver?",
+      "options": [
+        "About 9,810 W",
+        "About 50 W",
+        "About 490 W",
+        "About 4,905 W"
+      ],
+      "answer": 2,
+      "why": "Work = mgh = 100 x 9.81 x 10 = 9,810 J. Power = work / time = 9,810 / 20 = 490.5 W. 9,810 forgets to divide by time."
+    },
+    {
+      "id": "mec-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "A pump motor takes in 2,000 W of electrical power and delivers 1,500 W of useful hydraulic power. What is its efficiency?",
+      "options": [
+        "50%",
+        "133%",
+        "25%",
+        "75%"
+      ],
+      "answer": 3,
+      "why": "Efficiency = useful output / input = 1,500 / 2,000 = 0.75 = 75%. The other 25% is lost mostly as heat and noise. Efficiency can never exceed 100%."
+    },
+    {
+      "id": "mec-069",
+      "type": "mcq",
+      "level": 2,
+      "q": "If a vehicle's speed doubles, what happens to its kinetic energy?",
+      "options": [
+        "It halves",
+        "It becomes four times larger",
+        "It stays the same",
+        "It doubles"
+      ],
+      "answer": 1,
+      "why": "Kinetic energy = ½mv², so it scales with the square of speed: 2² = 4. That is why braking distances grow so quickly with speed."
+    },
+    {
+      "id": "mec-070",
+      "type": "mcq",
+      "level": 3,
+      "q": "A tool is dropped from a platform 20 m above the deck. Ignoring air resistance and taking g = 9.81 m/s², approximately how fast is it moving when it hits the deck?",
+      "options": [
+        "About 20 m/s",
+        "About 14 m/s",
+        "About 392 m/s",
+        "About 40 m/s"
+      ],
+      "answer": 0,
+      "why": "v = √(2gh) = √(2 x 9.81 x 20) = √392 ≈ 19.8 m/s, roughly 71 km/h, which is why dropped objects are a major hazard at height. 392 forgets the square root."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "day": 21,
+  "week": 4,
+  "title": "Refining: the kitchen that cooks crude into products",
+  "theme": "Refining",
+  "minutes": 45,
+  "mindset": "A refinery does not sell crude - it sells the difference between what products are worth and what crude costs, so it lives and dies on margins, reliability and the crude it can run.",
+  "cards": [
+    {
+      "title": "Why refine at all?",
+      "body": "Crude oil is useless in a car. It is a mixture of thousands of hydrocarbon molecules, from tiny gas molecules to heavy tar. A refinery is a kitchen that separates and re-cooks those ingredients into products people pay for: petrol (gasoline), diesel, jet fuel, kerosene, LPG, lubricants, asphalt and petrochemical feedstocks. Refineries range from about 50,000 bbl/d to over 1 million bbl/d. In 2023 the world's refineries processed around 80+ million bbl/d of crude."
+    },
+    {
+      "title": "Step 1: distillation splits by boiling point",
+      "body": "Everything starts at the **crude distillation unit (CDU)**: crude is heated to about 350-400 °C and fed into a tall column. Light molecules rise as vapour and condense near the top (gas, LPG, naphtha); medium ones in the middle (kerosene, diesel); heavy residue drops to the bottom. It works like a kettle with shelves - each shelf collects liquids that condense at a certain temperature. The residue goes to a **vacuum distillation unit**, which boils it at low pressure to avoid burning (cracking) the molecules."
+    },
+    {
+      "title": "Step 2: conversion - cracking big molecules",
+      "body": "Distillation alone gives too much heavy, cheap residue and not enough petrol and diesel. **Conversion units** break big molecules into smaller, more valuable ones - like chopping a big log into kindling. **Fluid catalytic cracking (FCC)** uses hot powdered catalyst to make petrol; **hydrocracking** uses hydrogen and high pressure to make diesel and jet; **cokers** squeeze the last liquids from the heaviest residue, leaving solid petroleum coke. More conversion = more profit from each barrel, but more capital and complexity."
+    },
+    {
+      "title": "Step 3: upgrading and cleaning",
+      "body": "Products must meet specifications. The **catalytic reformer** rearranges naphtha molecules to raise octane for petrol, and produces hydrogen as a by-product. **Alkylation** makes high-octane petrol components. **Hydrotreaters** use hydrogen to strip out sulphur so fuels meet modern limits (e.g. 10 ppm in Europe). Finally, products are **blended** - like mixing a recipe - from several streams to hit octane, sulphur, density and volatility specs at the lowest cost. Blending is where a lot of a refinery's money is made or lost."
+    },
+    {
+      "title": "Complexity: simple vs sophisticated refineries",
+      "body": "A simple refinery (distillation plus a little treating) is a basic kitchen; it makes lots of low-value fuel oil. A complex refinery adds FCC, hydrocrackers and cokers, so it can buy cheaper heavy, sour crudes and still make mostly petrol and diesel. The **Nelson Complexity Index** scores this: simple plants score around 2-5; highly complex ones 10-15+. India's **Jamnagar** complex (Reliance, roughly 1.2-1.4 million bbl/d) is the world's largest refining site and one of the most complex. Higher complexity costs more to build but earns more per barrel."
+    },
+    {
+      "title": "Margins and crack spreads",
+      "body": "A refiner's gross margin is product value minus crude cost. Traders track it with **crack spreads**: the difference between product prices and crude prices. The popular **3-2-1 crack** assumes 3 barrels of crude make 2 of gasoline and 1 of diesel. Margins swing a lot: in 2022, when Russian supply was disrupted, diesel cracks rose to roughly US$50-60+/bbl at times, versus a more typical US$15-25. Refineries also lose money when units trip, so **reliability** (uptime) is as important as prices."
+    },
+    {
+      "title": "Nigeria: from fuel importer to Dangote",
+      "body": "For decades, Nigeria exported crude but imported most of its petrol, because its four state refineries (Port Harcourt x2, Warri, Kaduna; about 445,000 bbl/d nameplate) ran far below capacity. The **Dangote refinery** at Lekki, Lagos is a 650,000 bbl/d single-train plant, the largest single-train refinery in the world, costing roughly US$19-20 billion. It began processing crude in early 2024 and producing petrol in September 2024, changing West Africa's fuel trade. Its challenges include securing local crude supply and competing with imported fuel."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Fluid catalytic cracking (FCC)",
+      "analogy": "Like a popcorn machine: hot, fine catalyst powder hits heavy oil and 'pops' its big molecules into smaller petrol-sized ones in a few seconds.",
+      "how": [
+        "Heavy gas oil from the vacuum unit is sprayed into a riser pipe with hot catalyst powder (around 700 °C).",
+        "Molecules crack in seconds; the products and catalyst separate at the top in cyclones.",
+        "Products go to a fractionator to split into gas, LPG, gasoline and heavier oils.",
+        "The used catalyst, coated in coke, goes to a **regenerator** where the coke is burned off, reheating the catalyst for the next cycle."
+      ],
+      "thinking": "A pro watches conversion (how much heavy feed becomes light products), catalyst health and the heat balance between reactor and regenerator. They tune the FCC daily depending on whether gasoline or diesel cracks are stronger.",
+      "risks": "Catalyst circulation upsets, erosion, and explosions in auxiliary equipment - e.g. the 2015 ExxonMobil Torrance (California) FCC explosion. Running feed that is too heavy or contaminated (metals) poisons the catalyst.",
+      "best": "Monitor the unit closely, maintain safe-operating limits, schedule turnarounds every 3-5 years, and optimise feed and catalyst using real-time data."
+    },
+    {
+      "name": "Choosing the crude slate",
+      "analogy": "Like a restaurant choosing ingredients: cheap ingredients only pay off if the kitchen has the tools to turn them into good dishes.",
+      "how": [
+        "Planners compare available crudes (light sweet, heavy sour) and their prices.",
+        "Each crude's **assay** (laboratory fingerprint) shows how much of each product it yields and its sulphur and metals content.",
+        "A linear programming (LP) model calculates which mix maximises margin given the refinery's units and product demand.",
+        "Traders buy the chosen cargoes weeks ahead."
+      ],
+      "thinking": "Pros ask: what is this crude really worth **to our refinery**, given our units? A heavy sour crude discounted by US$10/bbl may be a bargain for a complex refinery but a disaster for a simple one.",
+      "risks": "Buying crude the refinery can't handle (excess sulphur, metals, acidity) can corrode equipment or produce off-spec fuel. Depending on one crude source exposes you to supply disruptions.",
+      "best": "Keep updated assays, run LP models regularly, test new crudes in small blends, and diversify supply."
+    }
+  ],
+  "story": {
+    "title": "Philadelphia Energy Solutions refinery explosion, 2019",
+    "body": "On 21 June 2019 a corroded pipe elbow failed in the hydrofluoric acid (HF) alkylation unit at Philadelphia Energy Solutions, then the largest refinery on the US East Coast (about 335,000 bbl/d). Escaping propane and HF caught fire, causing a series of explosions; a vessel fragment weighing about 17 tonnes was thrown across the river. Remarkably, no one was killed, but the refinery - already in financial trouble - never reopened. The US Chemical Safety Board highlighted the need for better inspection of ageing pipework and safer alternatives to HF. Lesson: mechanical integrity is a business survival issue."
+  },
+  "hunt": "A refinery planning meeting: 'Heavy sour crude is US$12/bbl cheaper than our usual light sweet grade. Let's switch 100% of our intake to it next month. Our refinery has a CDU, a reformer and a small hydrotreater - no coker, no hydrocracker. The extra margin will be huge.' What is the problem?\n\nAnswer: This is a simple (hydroskimming) refinery. Without a coker or hydrocracker, heavy crude will yield much more low-value residue/fuel oil and less petrol and diesel, and the small hydrotreater can't remove the extra sulphur, risking off-spec fuels. The US$12 discount reflects exactly these problems. They should run the crude through their LP model with its assay and test small blends first.",
+  "lab": {
+    "title": "Calculate a crack spread and refinery margin",
+    "goal": "Convert product prices into US$/bbl, compute a 3-2-1 crack spread and a simple margin.",
+    "steps": [
+      "Convert gasoline and diesel prices from US$/gallon to US$/bbl (42 gallons per barrel).",
+      "Compute the 3-2-1 crack spread.",
+      "Subtract operating cost to estimate the net margin.",
+      "Scale to a 650,000 bbl/d refinery."
+    ],
+    "numbers": [
+      {
+        "label": "Convert product prices",
+        "calc": "Gasoline 2.20 x 42 = US$92.40/bbl; diesel 2.45 x 42 = US$102.90/bbl",
+        "explain": "US product prices are often quoted per gallon; always convert to per barrel before comparing with crude."
+      },
+      {
+        "label": "3-2-1 crack spread with crude at US$75",
+        "calc": "(2 x 92.40 + 1 x 102.90 - 3 x 75) / 3 = US$20.90/bbl",
+        "explain": "Each barrel processed earns about US$21 gross on this simplified basis."
+      },
+      {
+        "label": "Net margin after US$5/bbl operating cost",
+        "calc": "20.90 - 5 = about US$16/bbl (simplified - real yields include low-value products, so actual margins are lower)",
+        "explain": "Real refineries also make fuel oil, coke and losses, so the crack overstates the true margin."
+      },
+      {
+        "label": "Daily earnings at 650,000 bbl/d",
+        "calc": "650,000 x 16 = about US$10 million per day",
+        "explain": "Shows why reliability matters: a 10-day unplanned outage could cost around US$100 million."
+      }
+    ],
+    "answer": "Gasoline US$92.40/bbl, diesel US$102.90/bbl, 3-2-1 crack about US$20.90/bbl, simplified net margin about US$16/bbl, around US$10 million per day for a Dangote-sized plant under these illustrative prices."
+  },
+  "tech": {
+    "title": "Tech edge: crack spreads and product worth",
+    "why": "Refineries are data-rich: thousands of sensors, LP planning models (e.g. AspenTech PIMS), advanced process control and daily margin reports. Programmers work in refinery planning, optimisation and trading-analytics teams, automating margin reports, building crude-value models and predicting equipment failures. Public sources such as the US EIA (weekly refinery runs and product prices) give you real data to practise on.",
+    "lang": "python",
+    "code": "# 3-2-1 crack spread and a simple refinery margin estimate\ncrude = 75.00            # US$/bbl crude (illustrative)\ngasoline_gal = 2.20      # US$/gallon wholesale gasoline\ndiesel_gal = 2.45        # US$/gallon wholesale diesel\nGAL_PER_BBL = 42\n\ngasoline = gasoline_gal * GAL_PER_BBL\ndiesel = diesel_gal * GAL_PER_BBL\ncrack_321 = (2 * gasoline + 1 * diesel - 3 * crude) / 3\nprint(f\"Gasoline ${gasoline:.2f}/bbl, diesel ${diesel:.2f}/bbl\")\nprint(f\"3-2-1 crack spread: ${crack_321:.2f}/bbl\")\n\n# Gross product worth from a refinery yield slate (fractions of a barrel)\nyields = {\"gasoline\": (0.45, gasoline), \"diesel/jet\": (0.30, diesel),\n          \"LPG\": (0.04, 40.0), \"fuel oil\": (0.12, 65.0), \"loss/fuel\": (0.09, 0.0)}\ngpw = sum(frac * price for frac, price in yields.values())\nopex = 5.0               # US$/bbl operating cost\nprint(f\"Gross product worth ${gpw:.2f}/bbl -> net margin ${gpw - crude - opex:.2f}/bbl\")\nprint(f\"At 650,000 bbl/d: ${(gpw - crude - opex) * 650_000 / 1e6:.1f} million per day\")",
+    "explain": "The code converts per-gallon prices to per-barrel, computes the 3-2-1 crack spread, then estimates gross product worth (GPW) from a yield slate. Notice the realistic yield-based margin is much lower than the crack spread. Extend it by loading two crude assays with different yields and prices and seeing which gives the higher margin - a mini version of an LP crude-selection model."
+  },
+  "terms": [
+    {
+      "term": "Crude distillation unit (CDU)",
+      "def": "The first and largest unit in a refinery: it heats crude and separates it into fractions by boiling point.",
+      "use": "The CDU sets our capacity - 650,000 bbl/d through one column."
+    },
+    {
+      "term": "Fluid catalytic cracking (FCC)",
+      "def": "A conversion unit using hot powdered catalyst to break heavy gas oil into gasoline and lighter products.",
+      "use": "The FCC tripped last night, so gasoline output will be down for days."
+    },
+    {
+      "term": "Catalytic reformer",
+      "def": "A unit that rearranges naphtha molecules into high-octane gasoline components, producing hydrogen as a by-product.",
+      "use": "We need the reformer running - it supplies the hydrogen for our hydrotreaters."
+    },
+    {
+      "term": "Hydrotreater",
+      "def": "A unit that uses hydrogen and catalyst to remove sulphur and other impurities from fuels.",
+      "use": "Without enough hydrotreating capacity, we can't meet the 10 ppm sulphur spec."
+    },
+    {
+      "term": "Nelson Complexity Index",
+      "def": "A score of a refinery's conversion and upgrading capability relative to simple distillation.",
+      "use": "With an NCI above 10, they can run heavy sour crude profitably."
+    },
+    {
+      "term": "Crack spread",
+      "def": "The difference between refined product prices and crude price, used as a proxy for refining margins.",
+      "use": "Diesel cracks are strong this quarter, so we're maximising the hydrocracker."
+    },
+    {
+      "term": "Crude assay",
+      "def": "A laboratory analysis of a crude showing its yields of each product, sulphur, metals and other properties.",
+      "use": "Run the new grade's assay through the LP before we buy a cargo."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why can a complex refinery profit from heavy sour crude that a simple refinery cannot?",
+      "options": [
+        "Heavy crude contains more petrol",
+        "Its conversion and treating units turn cheap heavy, sulphur-rich crude into high-value light products",
+        "Simple refineries are not allowed to buy heavy crude",
+        "Complex refineries pay less tax"
+      ],
+      "answer": 1,
+      "why": "Cokers, hydrocrackers and hydrotreaters let complex refineries upgrade discounted crudes - that's the value of complexity."
+    },
+    {
+      "q": "What does the crude distillation unit separate crude by?",
+      "options": [
+        "Colour",
+        "Sulphur content",
+        "Price",
+        "Boiling point"
+      ],
+      "answer": 3,
+      "why": "Distillation exploits different boiling points: light fractions rise, heavy ones fall."
+    },
+    {
+      "q": "Diesel cracks are very high and gasoline cracks are weak. What would a refinery planner likely do?",
+      "options": [
+        "Shift operations (e.g. hydrocracker, cut points) to maximise diesel/middle distillate yield",
+        "Shut down the refinery",
+        "Maximise gasoline from the FCC",
+        "Buy more naphtha"
+      ],
+      "answer": 0,
+      "why": "Refiners adjust unit operations and crude choice to chase the most valuable products."
+    },
+    {
+      "q": "Why did Nigeria import most of its petrol for decades despite being a major crude exporter?",
+      "options": [
+        "Nigerian crude cannot be refined",
+        "Petrol imports were banned",
+        "Its state refineries ran far below nameplate capacity",
+        "Refining is illegal in West Africa"
+      ],
+      "answer": 2,
+      "why": "The Port Harcourt, Warri and Kaduna refineries had long periods of very low utilisation, leaving domestic demand to imports until new capacity like Dangote."
+    },
+    {
+      "q": "The 3-2-1 crack spread often overstates a refinery's true margin. Why?",
+      "options": [
+        "It ignores the price of crude",
+        "Real refineries also yield lower-value products, losses and incur operating costs",
+        "It uses outdated prices by law",
+        "It only applies to LNG"
+      ],
+      "answer": 1,
+      "why": "Actual yields include fuel oil, coke and own-use fuel, and there are operating costs, so real margins are lower."
+    }
+  ],
+  "talk": {
+    "scenario": "A journalist asks you: 'Will the Dangote refinery end Nigeria's fuel problems?'",
+    "model": "It's a big step: a 650,000 bbl/d single-train refinery can in principle cover Nigeria's petrol demand and export to West Africa, replacing imports. But a refinery's success depends on margins, crude supply and reliability. Dangote needs steady local crude at competitive prices, its complex units must run reliably, and product pricing must be market-based for the economics to work. So it can transform supply, but it won't fix distribution, pricing policy or affordability on its own."
+  },
+  "reflect": "Explain in your own words why a refinery's value comes from the 'difference' rather than the products themselves. What would you watch daily if you managed one?"
+}

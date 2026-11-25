@@ -1,0 +1,205 @@
+{
+  "day": 10,
+  "week": 2,
+  "title": "Reservoir engineering: pressure is everything",
+  "theme": "Reservoir Engineering",
+  "minutes": 45,
+  "mindset": "A reservoir is a pressurised system with a finite energy budget - every barrel you produce spends some of that energy, so manage pressure, not just rate.",
+  "cards": [
+    {
+      "title": "What reservoir engineers do",
+      "body": "Reservoir engineers answer three questions: how much can we recover, how fast, and how do we get more? They combine geology, physics and economics to plan wells, forecast production and justify spending. Analogy: they are the financial planners of a field, managing an energy 'savings account' that cannot be topped up for free. Their forecasts feed reserves bookings, facility sizes and company budgets, so a 10% error can mean hundreds of millions of dollars."
+    },
+    {
+      "title": "Reservoir pressure: the push",
+      "body": "Fluids deep underground are squeezed by the weight of rock and water above. A normal pressure gradient is about 0.433 psi per foot (roughly 10 MPa per km) - the weight of a column of water. So at 3,000 m a reservoir may sit near 4,300 psi (about 300 bar). That pressure pushes oil into the well, like air in a shaken soda bottle forcing drink out when you open it. As you produce, pressure drops and flow slows unless something replaces the energy."
+    },
+    {
+      "title": "Bubble point: when gas comes out",
+      "body": "Underground oil contains dissolved gas, like fizzy drink in a sealed can. As long as pressure stays above the **bubble point**, the gas stays in solution. When pressure falls below it, bubbles form in the rock. Gas then moves faster than oil, steals energy and clogs pore throats, so oil recovery suffers. Reservoir engineers watch the **gas-oil ratio** climbing as a warning sign. Many operators inject water specifically to keep pressure above bubble point."
+    },
+    {
+      "title": "Drive mechanisms: where the energy comes from",
+      "body": "A **drive mechanism** is the natural energy that pushes oil to wells. **Solution gas drive**: expanding dissolved gas; weak, often 5-30% recovery. **Gas cap drive**: an expanding gas layer above the oil; 20-40%. **Water drive**: a large connected aquifer pushes in from below or the side, like a spring; often 35-60%, the best natural drive. **Compaction drive**: the rock itself squeezes. Knowing the drive decides whether you need water injection from day one or can rely on nature."
+    },
+    {
+      "title": "Decline curves: the field's ageing pattern",
+      "body": "After peaking, wells and fields produce less each year, called decline. Engineers fit **decline curves** to production history, usually using the Arps equations (1945): exponential, hyperbolic or harmonic. A conventional field might decline 5-15% per year; a US shale well often loses 60-70% in its first year. Like a phone battery that drains faster when new apps run, the curve tells you how fast the energy is being spent and predicts remaining reserves until the **economic limit**."
+    },
+    {
+      "title": "Material balance: the reservoir's bank statement",
+      "body": "**Material balance** is accounting applied to a reservoir: what you took out (oil, gas, water) must be balanced by fluid expansion and what flowed in (aquifer water, injection). By tracking produced volumes against pressure decline, engineers back-calculate how much oil was originally in place and which drive is working. Like reconciling a bank account: if spending outpaces the balance drop, someone is depositing money - in a reservoir, that hidden depositor is usually an aquifer."
+    },
+    {
+      "title": "Reservoir simulation: a digital field",
+      "body": "A **reservoir simulator** splits the reservoir into millions of grid cells, each with porosity, permeability and fluids, and solves flow equations through time. Tools include SLB's Eclipse and Intersect, CMG, and the open-source OPM Flow. Engineers **history match**: they tweak the model until it reproduces past production and pressure, then forecast future scenarios such as new wells or injection. Like a weather model, it is only as good as its inputs and calibration. Big runs can take hours even on clusters."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Arps decline curve analysis",
+      "analogy": "Like predicting how long a car will run by watching how fast the fuel gauge drops - the shape of the drop tells you the remaining range.",
+      "how": [
+        "Gather clean production history (rate vs time) per well, removing periods when the well was shut in.",
+        "Fit an Arps model: exponential q = qi x exp(-Dt), or hyperbolic with b-factor between 0 and 1 (higher for shale).",
+        "Extrapolate until the economic limit, the rate where revenue no longer covers operating cost.",
+        "Integrate the curve to get remaining reserves and estimated ultimate recovery (EUR) per well."
+      ],
+      "thinking": "A pro asks 'Is the decline caused by the reservoir, or by something fixable?' - a choked valve, a failing pump, or scale can mimic decline. They also distrust hyperbolic b-factors above 1 that predict unrealistic long tails, a known cause of overbooked shale reserves.",
+      "risks": "Fitting through noise or operational changes, using too short a history, extrapolating early-life shale data, and ignoring the effect of new wells or injection that change the trend.",
+      "best": "Normalise data, cap b-factors or switch to exponential terminal decline, cross-check with material balance and simulation, and update forecasts every quarter."
+    },
+    {
+      "name": "Pressure maintenance by water injection",
+      "analogy": "Like topping up a leaking bike tyre while riding: you pump water back into the reservoir so pressure (and flow) does not collapse.",
+      "how": [
+        "Engineers choose injector wells, usually at the edges or in patterns around producers.",
+        "Treated seawater or produced water is injected under pressure into the reservoir.",
+        "The water replaces withdrawn fluids (the voidage replacement ratio target is often about 1.0) and pushes oil toward producers.",
+        "Pressure, water cut and 4D seismic are monitored to steer injection rates."
+      ],
+      "thinking": "Pros track voidage replacement monthly: are we putting back as much volume as we take out? Below 1 means pressure will fall toward bubble point; well above 1 risks fracturing rock or pushing water straight to producers.",
+      "risks": "Early water breakthrough through high-permeability streaks, reservoir souring (bacteria creating H2S), scale, and injection pumps failing. Delay in starting injection can permanently lose recoverable oil.",
+      "best": "Start pressure support early when the drive is weak, treat water properly, use tracers and 4D seismic to see where water goes, and adjust patterns over time. (Day 16 covers waterflood and EOR in depth.)"
+    }
+  ],
+  "story": {
+    "title": "Ekofisk seabed subsidence, Norway (1984-1987)",
+    "body": "Ekofisk, discovered by Phillips in 1969, was Norway's first major oil field, producing from soft chalk. In 1984 engineers found that the seabed above the field had sunk by several metres: as pressure fell, the weakened chalk compacted like a crushed sponge. Platforms risked waves hitting their decks. In 1987 six platforms were jacked up by about 6 metres, and later a new central complex was built. Water injection, started in 1987, slowed the compaction and dramatically raised recovery - far above early forecasts of under 20%. Lesson: pressure depletion has physical consequences, and pressure management can turn a problem into a much bigger field."
+  },
+  "hunt": "A monthly field report: 'Oil rate down 18% in three months. Gas-oil ratio up from 600 to 1,800 scf/bbl. Reservoir pressure now 2,350 psi; lab bubble point 2,500 psi. Water injection paused since Q1 to save on pump maintenance costs. Recommendation: drill two more producers to restore rate.' What is the problem?\nAnswer: Pressure has fallen below the bubble point, so gas is coming out of solution in the reservoir (hence the soaring GOR) and oil flow is suffering. More producers would drain pressure faster and make it worse. The real fix is to restore water injection to rebuild pressure; pausing injection to save maintenance money is likely destroying recoverable oil.",
+  "lab": {
+    "title": "Pressure and decline back-of-the-envelope",
+    "goal": "Estimate reservoir pressure from depth and forecast a well's production with an exponential decline.",
+    "steps": [
+      "Estimate normal reservoir pressure at 10,000 ft using the hydrostatic gradient of 0.433 psi/ft.",
+      "A well starts at 5,000 bbl/d and declines exponentially at 20% per year (nominal). Calculate the rate after 3 years.",
+      "Calculate cumulative oil over those 3 years.",
+      "Compare the result with the economic limit to judge remaining life."
+    ],
+    "numbers": [
+      {
+        "label": "Normal pressure at 10,000 ft",
+        "calc": "0.433 psi/ft x 10,000 ft = 4,330 psi",
+        "explain": "This is the pressure of a water column 10,000 ft tall. Readings well above it mean overpressure (important for drilling safety on Day 12)."
+      },
+      {
+        "label": "Rate after 3 years",
+        "calc": "5,000 x e^(-0.20 x 3) = 5,000 x 0.549 = about 2,740 bbl/d",
+        "explain": "Exponential decline: the well loses a constant fraction each year. After 3 years it produces about 55% of its initial rate."
+      },
+      {
+        "label": "Cumulative oil in 3 years",
+        "calc": "(5,000 - 2,740) / 0.20 x 365 = 11,300 x 365 = about 4.1 million bbl",
+        "explain": "For exponential decline, cumulative = (qi - q) / D, in barrels per day times days per year. At US$70/bbl that is about US$290 million gross."
+      }
+    ],
+    "answer": "Normal pressure is about 4,330 psi; the well declines to about 2,740 bbl/d after 3 years and produces about 4.1 million barrels in that time. A pro would ask whether injection could flatten that decline, and how many years remain before the rate hits the economic limit."
+  },
+  "tech": {
+    "title": "Tech edge: fit a decline curve and estimate EUR",
+    "why": "Decline curve analysis is done on thousands of wells by every operator, bank and investor - and is the most common entry point for programmers into petroleum data. Public production data is available from the Texas RRC, North Dakota Industrial Commission, Sodir FactPages (Norway) and UK NSTA. Tools like Python, Spotfire and Power BI are standard; the open-source OPM Flow simulator is free to explore.",
+    "lang": "python",
+    "explain": "The script fits an exponential decline to 12 months of rates using linear regression on the logarithm of rate, reports the annual decline, then calculates how long until the economic limit and the estimated ultimate recovery. Extend it with a hyperbolic fit using numpy or scipy, or run it across every well in a Texas RRC download.",
+    "code": "import math\n# Monthly oil rate (bbl/d) for a well - fit an exponential Arps decline q = qi * exp(-D t)\nrates = [1200, 1130, 1068, 1001, 950, 893, 846, 797, 752, 712, 668, 633]\nt = list(range(len(rates)))\ny = [math.log(q) for q in rates]\nn = len(t); tm = sum(t) / n; ym = sum(y) / n\nslope = sum((a - tm) * (b - ym) for a, b in zip(t, y)) / sum((a - tm) ** 2 for a in t)\nqi, D = math.exp(ym - slope * tm), -slope             # D is per month\nprint(f\"qi = {qi:.0f} bbl/d, decline = {D:.3f}/month ({1 - math.exp(-12 * D):.0%} per year)\")\necon_limit = 50                                       # bbl/d where opex exceeds revenue\nt_end = math.log(qi / econ_limit) / D                 # months until economic limit\neur = (qi - econ_limit) / D * 30.4                    # cumulative bbl (30.4 days/month)\nprint(f\"Hits economic limit after {t_end / 12:.1f} years\")\nprint(f\"Estimated ultimate recovery (EUR): {eur / 1e3:,.0f} thousand bbl\")"
+  },
+  "terms": [
+    {
+      "term": "Reservoir pressure",
+      "def": "The pressure of fluids inside the reservoir rock, which provides the energy to push oil and gas into wells.",
+      "use": "Reservoir pressure has dropped 600 psi since start-up, so we need to bring injection forward."
+    },
+    {
+      "term": "Bubble point",
+      "def": "The pressure below which dissolved gas starts to come out of oil as bubbles, like opening a fizzy drink.",
+      "use": "We must keep pressure above bubble point or the GOR will blow out and recovery will drop."
+    },
+    {
+      "term": "Drive mechanism",
+      "def": "The natural source of energy that pushes fluids to the wells: dissolved gas, a gas cap, an aquifer (water drive) or rock compaction.",
+      "use": "It is a strong water drive, so we expect high recovery but early water production."
+    },
+    {
+      "term": "Decline curve",
+      "def": "A graph and equation describing how a well's or field's production rate falls over time, used to forecast future output.",
+      "use": "The decline curve says this well has about 8 years left before hitting its economic limit."
+    },
+    {
+      "term": "Economic limit",
+      "def": "The production rate at which a well or field no longer earns enough to cover its operating costs.",
+      "use": "At 50 bbl/d we hit the economic limit, so we either do a workover or plug the well."
+    },
+    {
+      "term": "Material balance",
+      "def": "Reservoir 'accounting' that balances produced fluids against pressure change and fluid inflow to estimate oil in place and drive strength.",
+      "use": "Material balance suggests a strong aquifer - pressure is holding up better than depletion alone would explain."
+    },
+    {
+      "term": "History matching",
+      "def": "Adjusting a reservoir simulation model until it reproduces the field's real past production and pressure, so forecasts can be trusted.",
+      "use": "We will not use the simulation to pick new wells until the history match on water cut is better."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Which natural drive mechanism usually gives the highest oil recovery?",
+      "options": [
+        "Strong water drive",
+        "Solution gas drive",
+        "Gravity drainage in a thin reservoir",
+        "No drive - pressure is not needed"
+      ],
+      "answer": 0,
+      "why": "A strong aquifer keeps pushing oil and maintaining pressure, often giving 35-60% recovery versus 5-30% for solution gas drive."
+    },
+    {
+      "q": "Pressure in an oil reservoir falls below the bubble point. What do you expect to see at surface?",
+      "options": [
+        "Falling gas-oil ratio",
+        "No change",
+        "Higher water salinity",
+        "Rising gas-oil ratio and falling oil rate"
+      ],
+      "answer": 3,
+      "why": "Free gas forms in the reservoir and flows faster than oil, so more gas reaches surface per barrel while oil flow suffers."
+    },
+    {
+      "q": "A well's rate has dropped 30% in two months, but the pump was reported faulty last month. What should a reservoir engineer do before revising reserves?",
+      "options": [
+        "Cut reserves immediately",
+        "Check whether the drop is mechanical (fixable) or caused by the reservoir",
+        "Ignore the data",
+        "Increase the decline rate in all field forecasts"
+      ],
+      "answer": 1,
+      "why": "Operational issues mimic reservoir decline. Fix or exclude them before changing forecasts."
+    },
+    {
+      "q": "Why do reservoir engineers 'history match' a simulation model?",
+      "options": [
+        "To make the model run faster",
+        "To make past production look better for investors",
+        "To make the model reproduce real past behaviour so its forecasts are credible",
+        "Because regulators require exactly 10 million grid cells"
+      ],
+      "answer": 2,
+      "why": "A model that cannot reproduce the past is unlikely to predict the future. History matching calibrates uncertain inputs."
+    },
+    {
+      "q": "Ekofisk's seabed sank several metres in the 1980s. What was the main cause?",
+      "options": [
+        "An earthquake",
+        "Compaction of the chalk reservoir as pressure fell during production",
+        "Heavy platforms sinking into mud",
+        "Ocean erosion"
+      ],
+      "answer": 1,
+      "why": "Pressure depletion weakened the chalk, which compacted. Water injection later helped support pressure and boosted recovery."
+    }
+  ],
+  "talk": {
+    "scenario": "A production manager asks you: 'Our oil rate is falling. Should we just drill more wells?'",
+    "model": "First I would check why it is falling. If reservoir pressure is dropping toward the bubble point and the gas-oil ratio is rising, more producers will only deplete it faster. Material balance and pressure data can tell us whether the aquifer is weak; if so, starting or increasing water injection to hold voidage replacement near 1 is usually the better investment. Then we can use the history-matched model to test where infill wells add oil rather than just accelerate it."
+  },
+  "reflect": "A reservoir has a limited energy budget, just like a battery or a bank account. What did you learn today that changes how you would read a headline saying 'oil field production falling'?"
+}

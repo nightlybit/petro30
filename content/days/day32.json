@@ -1,0 +1,197 @@
+{
+  "day": 32,
+  "week": 6,
+  "title": "Securing the oilfield",
+  "theme": "OT cybersecurity",
+  "minutes": 60,
+  "mindset": "In office IT a breach leaks data; in an oilfield a breach can open a valve, so safety and availability come before confidentiality.",
+  "cards": [
+    {
+      "title": "IT vs OT: different priorities",
+      "body": "**IT** (information technology) runs email, finance and HR. **OT** (operational technology) runs the physical plant: pumps, valves, compressors. In IT the classic priority is confidentiality first. In OT it flips: safety and availability come first, because a stopped pipeline or a wrong valve position can hurt people. Think of a hospital: losing patient records is bad, but switching off life support is catastrophic. OT systems also live 15-30 years, so many run old, unpatched software that cannot simply be rebooted on a Tuesday."
+    },
+    {
+      "title": "Controllers, SCADA and the safety layer",
+      "body": "At the bottom, sensors and actuators touch the process. **PLCs** (programmable logic controllers) are small rugged computers that read sensors and drive valves, like a thermostat on steroids. **SCADA** systems let operators watch and command sites spread across hundreds of kilometres, such as a pipeline. Separate from normal control is the **safety instrumented system**, an independent 'emergency brake' that trips the plant to a safe state if pressure or temperature goes dangerous. Attacking that brake is the nightmare scenario."
+    },
+    {
+      "title": "The Purdue model: floors of a building",
+      "body": "The **Purdue model** (from Purdue University research in the 1990s) sorts industrial systems into levels, like floors in a building. Level 0: sensors and valves. Level 1: PLCs and safety controllers. Level 2: operator screens (HMI) and SCADA. Level 3: site systems such as the historian, a database of all sensor readings. Level 4-5: business IT and the internet. A demilitarised zone (often called Level 3.5) sits between plant and office. The rule: traffic should only climb one floor at a time, through guarded doors."
+    },
+    {
+      "title": "Why oil and gas is a target",
+      "body": "Energy is critical infrastructure: disrupt it and you disrupt transport, power and economies. Attackers range from criminal ransomware gangs chasing money to state-backed groups preparing sabotage. Real history: in 2012 the **Shamoon** malware wiped about 30,000 computers at Saudi Aramco's business network. In 2017 **Triton** targeted a petrochemical plant's safety system. In 2021 ransomware led to the **Colonial Pipeline** shutdown. Each hit a different floor of the Purdue building, and each changed how the industry defends itself."
+    },
+    {
+      "title": "Old protocols, no passwords",
+      "body": "Many industrial protocols were designed in the 1970s-1990s for closed serial networks where everyone was trusted. **Modbus**, still everywhere, has no authentication: any device that can reach a PLC can send it a 'write' command, like a door that opens for anyone who knocks. That is why network segmentation and monitoring matter so much in OT. Defenders cannot easily patch the protocol, so they control who can reach it and watch every write command closely."
+    },
+    {
+      "title": "IEC 62443: the rulebook",
+      "body": "**IEC 62443** is the main international standard family for industrial cybersecurity, developed by ISA and IEC. It splits responsibilities between asset owners (the operator), system integrators and product vendors. Its core idea is **zones and conduits**: group assets with similar risk into zones, and tightly control the conduits (connections) between them, like fire compartments and fire doors in a building. It also defines security levels SL 1-4, from casual mistakes up to well-resourced, state-level attackers. Operators increasingly write it into contracts."
+    },
+    {
+      "title": "Careers where cyber meets energy",
+      "body": "OT security is short of people who understand both networks and plants. Roles include OT security engineer, ICS security analyst, OT SOC analyst and industrial security consultant, at operators, engineering firms and vendors such as Dragos, Claroty and Nozomi Networks. Useful credentials include GIAC's GICSP, SANS ICS courses and ISA/IEC 62443 certificates. Your edge: you can talk to a control engineer about trips and interlocks, not just to a CISO about firewalls. Learn the process first, the packets second."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Defending with the Purdue model and segmentation",
+      "analogy": "Like a bank building: the public lobby, the offices and the vault are separated by locked doors, and only the right people pass through each one, with cameras watching.",
+      "how": [
+        "Build an asset inventory: every PLC, HMI, historian and network switch, with firmware versions and owners. You cannot protect what you do not know exists.",
+        "Map each asset to a Purdue level and group them into IEC 62443 zones.",
+        "Put an industrial DMZ between business IT and the plant: data leaves the plant via a replicated historian, so office users never connect straight to controllers.",
+        "Restrict conduits with firewalls that allow only named hosts and protocols; use one-way data diodes where the plant only needs to send data out.",
+        "Monitor passively: OT network sensors listen to traffic and alert on new devices, firmware changes or unexpected write commands."
+      ],
+      "thinking": "An OT security pro first asks: 'What is the worst physical consequence if this system is controlled by someone else?' They rank risks by consequence (fire, release, outage) rather than by CVE count, and they never run active scans on live controllers without the control engineers' approval, because a scan can crash fragile devices.",
+      "risks": "Flat networks where an office laptop can reach a PLC. Remote access for vendors left permanently on. 'Air-gapped' systems that in practice have USB sticks and forgotten modems. Copying IT habits, such as aggressive scanning or automatic patching, can trip the plant.",
+      "best": "Segment by zones and conduits, multi-factor authentication on all remote access, time-limited vendor sessions, offline tested backups of PLC logic, an OT-specific incident response plan rehearsed with operations, and joint drills where cyber and process-safety teams practise together."
+    },
+    {
+      "name": "Protecting safety instrumented systems",
+      "analogy": "The safety system is the airbag and automatic brakes of the plant. You must be sure nobody can quietly disconnect them while the car is moving.",
+      "how": [
+        "Sensors measure critical variables such as pressure, level or gas detection, independently of the normal control system.",
+        "The safety controller compares readings to trip limits set in a hazard study and, if exceeded, closes shutdown valves or depressurises equipment.",
+        "Each safety function has a required reliability level (SIL, safety integrity level) from IEC 61508 / IEC 61511.",
+        "Engineers change the safety logic only from a dedicated engineering workstation, under a management-of-change process."
+      ],
+      "thinking": "Pros treat the safety system as the last line of defence for both process safety and cyber. They ask: can this controller be reprogrammed remotely? Is its physical program key switch in RUN? Is it on the same network as basic control? Any 'yes' to remote change is a red flag.",
+      "risks": "Safety and control systems sharing one network, engineering workstations used for email and browsing, key switches left in PROGRAM mode, and unexplained trips treated as 'just a glitch' instead of investigated.",
+      "best": "Keep the safety system logically and physically separate, keep key switches in RUN and locked, log and review every logic change, investigate every spurious trip, and include cyber scenarios in hazard and LOPA studies."
+    }
+  ],
+  "story": {
+    "title": "Triton / Trisis attack on a safety system, 2017",
+    "body": "In 2017 attackers inside a petrochemical plant in Saudi Arabia deployed malware, later named Triton (also Trisis), against Schneider Electric Triconex safety controllers. The goal appears to have been to reprogram the plant's emergency brake. A mistake in the attack caused controllers to fail safe and trip the plant, which triggered the investigation. It was the first publicly known malware built to target safety instrumented systems. In 2020 the US government sanctioned a Russian state research institute it linked to the tool. Lessons: segment safety systems, keep key switches in RUN, and investigate unexplained trips."
+  },
+  "hunt": "Audit note from a gas processing plant: 'Safety controllers are on the same network switch as the control system for convenience. The vendor has a permanent VPN account so they can help at night. The SIS engineering workstation is also used by the shift supervisor for email. Two unexplained plant trips last month were logged as sensor glitches.' What is the problem?\n\nAnswer: It mirrors the Triton conditions. The safety system is not segmented, vendor remote access is always on, the engineering workstation is exposed to phishing, and unexplained trips went uninvestigated, though in 2017 trips were the first sign of attack. Fix: separate zones, time-limited MFA vendor access, a dedicated workstation, and trip investigations.",
+  "lab": {
+    "title": "Map a pipeline company to the Purdue model and size the impact",
+    "goal": "Place real systems on the Purdue levels and estimate the business impact of a shutdown, the way a risk team prepares a board briefing.",
+    "steps": [
+      "List these systems and assign each a Purdue level: pressure transmitter, pump-station PLC, control-room SCADA screen, historian, billing system, corporate email.",
+      "Mark where the industrial DMZ sits and which connections should cross it.",
+      "Use the Colonial Pipeline figures below to estimate fuel not delivered during the 2021 shutdown.",
+      "Estimate the revenue at risk for a smaller, hypothetical offshore facility.",
+      "Write two sentences for a manager: why was shutting down the OT a reasonable choice even though the attack hit IT?"
+    ],
+    "numbers": [
+      {
+        "label": "Fuel not moved during the Colonial shutdown (2021)",
+        "calc": "about 2.5 million bbl/d x about 5 days = about 12.5 million barrels",
+        "explain": "Colonial carried roughly 2.5 million barrels a day; the line was stopped from 7 to 12 May 2021. That gap is why stations across the US Southeast ran dry."
+      },
+      {
+        "label": "Hypothetical offshore platform trip",
+        "calc": "50,000 bbl/d x 3 days x US$80/bbl = US$12 million",
+        "explain": "Production rate x days down x oil price gives deferred revenue (illustrative numbers). This is why OT security budgets are argued in barrels, not in laptops."
+      }
+    ],
+    "answer": "Transmitter = Level 0; PLC = Level 1; SCADA screen = Level 2; historian = Level 3 (a copy is often mirrored into the DMZ); billing and email = Level 4. Only data flows such as historian replication should cross the DMZ, never office-to-PLC connections. Colonial: about 12.5 million barrels undelivered. Platform: about US$12 million deferred. Shutting OT was prudent because the company could not be sure the attack had not spread and could not bill or track shipments reliably."
+  },
+  "tech": {
+    "title": "Tech edge: flag unauthorised PLC write commands",
+    "why": "OT security monitoring tools (Dragos, Claroty, Nozomi Networks, open-source Zeek with ICS parsers) all do one core thing: learn what normal industrial traffic looks like and alert on deviations. A Python script that audits exported Modbus logs shows an interviewer you understand OT risk: in a protocol without authentication, who writes to a controller matters most.",
+    "lang": "python",
+    "code": "import csv, io\nfrom collections import Counter\n\n# Exported Modbus/TCP flow log from a passive OT monitor (simulated)\nLOG = \"\"\"time,src,dst,func\n08:00:01,10.1.2.10,10.1.1.5,3\n08:00:02,10.1.2.10,10.1.1.5,6\n08:03:17,10.1.3.44,10.1.1.5,16\n08:03:18,10.1.3.44,10.1.1.5,16\n08:05:00,10.1.2.11,10.1.1.7,3\n02:14:09,10.1.4.99,10.1.1.7,6\"\"\"\n\nWRITE_CODES = {5, 6, 15, 16}          # Modbus \"write\" function codes\nALLOWED_WRITERS = {\"10.1.2.10\"}       # the approved HMI / engineering station\nseen = Counter()\n\nfor row in csv.DictReader(io.StringIO(LOG)):\n    if int(row[\"func\"]) in WRITE_CODES and row[\"src\"] not in ALLOWED_WRITERS:\n        seen[(row[\"src\"], row[\"dst\"])] += 1\n        night = int(row[\"time\"][:2]) < 6\n        print(f\"ALERT {row['time']} {row['src']} wrote to PLC {row['dst']}\"\n              f\" (code {row['func']}){' OUT OF HOURS' if night else ''}\")\n\nprint(\"Unapproved writer pairs:\", dict(seen))",
+    "explain": "The script reads a simulated Modbus/TCP flow log, keeps only write commands (function codes 5, 6, 15, 16), and alerts when a host that is not on the approved list writes to a PLC, highlighting out-of-hours activity. Extend it: load a real CSV export with pandas, learn the allowlist from a baseline week instead of hard-coding it, and add an alert for new devices. Run it only on logs you own or are authorised to analyse."
+  },
+  "terms": [
+    {
+      "term": "Purdue model",
+      "def": "A reference model that sorts industrial control systems into levels, from field devices (0) to business IT (4-5), used to design network segmentation.",
+      "use": "\"The historian sits at Purdue Level 3, so office users should only see its mirror in the DMZ.\""
+    },
+    {
+      "term": "Safety instrumented system",
+      "def": "An independent automated system that takes a plant to a safe state, for example by closing shutdown valves, when a dangerous condition is detected.",
+      "use": "\"Nothing on the business network should ever be able to reach the safety instrumented system.\""
+    },
+    {
+      "term": "IEC 62443",
+      "def": "The international family of standards for securing industrial automation and control systems, covering operators, integrators and vendors.",
+      "use": "\"We require suppliers to show IEC 62443-4-1 secure development certification.\""
+    },
+    {
+      "term": "Zones and conduits",
+      "def": "The IEC 62443 approach of grouping assets with similar security needs into zones and strictly controlling the connections (conduits) between them.",
+      "use": "\"Let's put the compressor-station PLCs in their own zone with one conduit to SCADA.\""
+    },
+    {
+      "term": "Industrial DMZ",
+      "def": "A buffer network between business IT and the plant network, where shared services like a historian mirror or patch server live so nothing connects straight through.",
+      "use": "\"The vendor's remote session must terminate in the industrial DMZ, not on the control network.\""
+    },
+    {
+      "term": "Triton (Trisis)",
+      "def": "Malware discovered in 2017 at a Saudi petrochemical plant, built to tamper with Triconex safety controllers; the first known attack tool aimed at safety systems.",
+      "use": "\"Since Triton, every unexplained safety trip gets a cyber check as well as an instrument check.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "In OT security, which priority usually comes first?",
+      "options": [
+        "Confidentiality of data",
+        "Safety and availability of the process",
+        "Fast patching of every device",
+        "Encrypting all historian data"
+      ],
+      "answer": 1,
+      "why": "In a plant, loss of control can harm people and the environment, so safety and availability lead. Confidentiality matters but comes after."
+    },
+    {
+      "q": "Colonial Pipeline's 2021 ransomware hit business IT, yet the company stopped the pipeline. Why was that a defensible decision?",
+      "options": [
+        "Ransomware always spreads to PLCs within an hour",
+        "Regulators require shutdown after any phishing email",
+        "They could not be sure OT was clean and could not reliably track or bill shipments",
+        "Pipelines must stop whenever IT is patched"
+      ],
+      "answer": 2,
+      "why": "Uncertainty about spread plus loss of business systems needed to operate commercially made a precautionary shutdown reasonable. It also shows how IT and OT are interdependent."
+    },
+    {
+      "q": "A team wants to run an aggressive vulnerability scan on live PLCs during production. What is the best response?",
+      "options": [
+        "Run it at night when fewer people notice",
+        "Allow it because IT does this weekly",
+        "Scan only the safety controllers",
+        "Stop: use passive monitoring and agree any active testing with operations, ideally on a test rig or during a planned shutdown"
+      ],
+      "answer": 3,
+      "why": "Fragile controllers can crash under scans, tripping the plant. OT practice favours passive discovery and planned, approved testing."
+    },
+    {
+      "q": "Why is Modbus considered risky on a network that office computers can reach?",
+      "options": [
+        "It has no built-in authentication, so anyone who can reach a PLC can send write commands",
+        "It is too slow for business use",
+        "It only works over Wi-Fi",
+        "It encrypts data with outdated algorithms"
+      ],
+      "answer": 0,
+      "why": "Modbus was designed for trusted closed networks and has no authentication. The defence is segmentation and monitoring of who sends writes."
+    },
+    {
+      "q": "What made Triton especially alarming to the oil and gas industry?",
+      "options": [
+        "It stole customer credit card data",
+        "It targeted the safety instrumented system, the last automated barrier against disaster",
+        "It encrypted the plant's email server",
+        "It was the first ransomware ever recorded"
+      ],
+      "answer": 1,
+      "why": "Disabling the safety system could let a dangerous process event escalate without the automatic trip. That changed how the industry thinks about cyber and process safety."
+    }
+  ],
+  "talk": {
+    "scenario": "A hiring manager at an oil company says: 'You study cybersecurity. What would you look at first if we asked you to assess the security of an offshore platform?'",
+    "model": "I would start with consequences, not vulnerabilities: with the operations team, I would identify which systems could cause a release, fire or outage if misused, especially the safety instrumented system. Next, I would build an asset inventory and map it to the Purdue model, checking whether there is a proper industrial DMZ and whether any path lets business IT reach controllers directly. I would review remote access, particularly vendor accounts, for MFA and time limits, and use passive monitoring rather than active scanning on live equipment. Finally, I would benchmark against IEC 62443 zones and conduits and prioritise fixes by risk to people and production."
+  },
+  "reflect": "Your cybersecurity training probably taught 'confidentiality, integrity, availability' in that order. How will you explain to a control engineer that you understand why their order is different, and what habits from IT will you consciously leave at the plant gate?"
+}

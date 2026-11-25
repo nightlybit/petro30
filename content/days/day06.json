@@ -1,0 +1,211 @@
+{
+  "day": 6,
+  "week": 1,
+  "title": "The life of a field",
+  "theme": "Asset lifecycle",
+  "minutes": 45,
+  "mindset": "A field is a 20-to-50-year business, not a lucky strike: value is won or lost at the decision gates, long before and long after the first barrel.",
+  "cards": [
+    {
+      "title": "A field's life in one line",
+      "body": "Every oil and gas field follows the same story, like opening and running a restaurant from finding the site to closing the doors:\n\n`LICENCE -> EXPLORATION -> APPRAISAL -> FID -> DEVELOPMENT -> PRODUCTION -> DECOMMISSIONING`\n\nFrom first licence to final clean-up often takes 30-50 years. The early stages are cheap but very uncertain; development is hugely expensive; production pays it all back over decades. Ekofisk in Norway has produced since 1971 and is planned to keep going for decades more. Pros always ask: \"Which stage are we in, and what decision comes next?\""
+    },
+    {
+      "title": "Licence: the right to look",
+      "body": "Because the state usually owns the oil, a company first needs a **licence**: permission to explore an area, called a block, for a set time. Governments award licences in bid rounds, like renting land through an auction. Companies compete on money, work promised (seismic surveys, wells) and sometimes local content. Under Nigeria's PIA 2021, the NUPRC awards petroleum prospecting licences to explore and petroleum mining leases to produce. Norway runs yearly award rounds in mature areas. The licence comes with obligations: miss your work commitments and you can lose the block."
+    },
+    {
+      "title": "Exploration and appraisal",
+      "body": "Exploration means studying seismic images and drilling a first well into a prospect. If it finds hydrocarbons, that is a **discovery**, but one well is like one spoonful of soup: it shows there is soup, not how big the pot is. So companies drill **appraisal wells** to test how far the field extends, how thick and good the reservoir is, and how well it flows. Appraisal can take years and cost hundreds of millions of dollars offshore. It narrows the range of possible volumes enough to design a development."
+    },
+    {
+      "title": "FID: the point of no return",
+      "body": "The **final investment decision (FID)** is when the company and its partners commit to build. Before FID, engineers compare development concepts (a platform? subsea wells tied to a floating production vessel? onshore plant?) and prepare a **field development plan (FDP)** for regulator approval. After FID, contracts are signed and billions start flowing: a large deepwater development commonly costs several to over ten billion dollars. Like signing a 30-year mortgage on a house you will build yourself: pros want the uncertainty reduced as far as is sensible first."
+    },
+    {
+      "title": "Development: building the machine",
+      "body": "Development means drilling production wells (and often water or gas injection wells) and building the facilities, pipelines and export routes. Offshore, it typically takes 3-5 years from FID to **first oil**. Speeds vary hugely. Shell's Bonga, offshore Nigeria, was discovered in 1996 and produced first oil in 2005. ExxonMobil's Liza in Guyana went from discovery in 2015 to first oil in December 2019, record speed for deepwater, helped by a standardised floating vessel design. Equinor's giant Johan Sverdrup in Norway was discovered in 2010 and started production in 2019."
+    },
+    {
+      "title": "Production: build-up, plateau, decline",
+      "body": "When wells come online, production climbs (**build-up**), then stays flat at the facility's maximum capacity (**plateau**) for a few years, then falls (**decline**) as reservoir pressure drops and water arrives. A typical decline might be 5-15% a year. Teams fight decline with new infill wells, water injection, well repairs and better equipment. Many fields produce far longer than first planned, often after being sold to smaller companies that specialise in late-life assets. Production stops at the economic limit, when costs exceed revenue."
+    },
+    {
+      "title": "Decommissioning: leaving it clean",
+      "body": "When a field ends, the operator must **decommission** it: plug wells permanently with cement barriers, remove or make safe platforms and pipelines, and restore the site. It is like moving out of a rented house: you must clean up and return the keys, and the bill can be large. In the UK North Sea, total future decommissioning costs are estimated in the tens of billions of pounds. In 2017, the giant vessel Pioneering Spirit lifted Shell's 24,000-tonne Brent Delta topside in one piece. Regulators now require decommissioning plans and money set aside early."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The stage-gate process",
+      "analogy": "Like a TV talent show with judging rounds: a project must pass each round (gate) to continue, and many are sent home early, which is cheaper than failing in the final.",
+      "how": [
+        "Assess (or Appraise): is the opportunity real and potentially valuable? Gather data, frame uncertainties, decide whether to spend more.",
+        "Select: compare development concepts (platform, subsea tie-back, FPSO, onshore plant) and pick the best balance of value and risk.",
+        "Define: engineer the chosen concept in detail (front-end engineering design, FEED), firm up cost and schedule, prepare the field development plan, then take FID.",
+        "Execute: build and install facilities, drill wells, commission everything safely and start up.",
+        "Operate: run the field, optimise production, and eventually plan decommissioning. Each gate is a formal review by managers and independent experts."
+      ],
+      "thinking": "Pros know that the ability to influence value is highest early and the cost of changes is lowest early. So they spend time on Select: a wrong concept cannot be fixed by excellent execution. At each gate they ask: \"Is the remaining uncertainty acceptable for the money we are about to commit?\"",
+      "risks": "Rushing through gates to meet a deadline or a high oil price leads to cost overruns and under-performing fields. The opposite also happens: analysis paralysis that keeps a good project waiting for years. Industry studies have repeatedly found many large projects finish late and over budget.",
+      "best": "Use clear gate criteria, independent peer reviews, honest cost and schedule ranges, and a decision record. Standardise designs where possible (as with Guyana's repeated FPSO design) to cut time and risk."
+    },
+    {
+      "name": "The production profile",
+      "analogy": "Like the life of a phone battery: it charges up (build-up), stays at full power for a while (plateau), then slowly holds less charge every year (decline) until it is not worth using.",
+      "how": [
+        "Build-up: production rises as new wells are drilled and started, often over one to three years.",
+        "Plateau: the facility runs at its design capacity; extra reservoir potential is held back by the size of the plant.",
+        "Decline: reservoir pressure falls and water or gas production rises, so oil rates drop each year.",
+        "Economic limit: when revenue no longer covers operating costs, the field is shut in and decommissioned."
+      ],
+      "thinking": "Engineers size facilities as a trade-off: a bigger plant gives a higher, shorter plateau but costs more; a smaller one gives a longer plateau with less capital. Because money earned early is worth more, companies usually favour reaching plateau fast. Pros always ask how long the plateau will last and what the decline rate will be.",
+      "risks": "Overestimating volumes means an oversized plant and a short plateau; underestimating means leaving value in the ground. Unplanned downtime, early water breakthrough and well failures cut plateau short.",
+      "best": "Base profiles on a range of reservoir outcomes, design facilities with room to expand, track actual versus planned production monthly, and plan infill drilling and injection before decline starts."
+    }
+  ],
+  "story": {
+    "title": "Brent Spar: decommissioning under the spotlight (1995)",
+    "body": "Brent Spar was a large floating oil storage and loading buoy in Shell's Brent field in the North Sea. In 1995, Shell planned, with UK government approval, to sink it in the deep Atlantic. Greenpeace activists occupied the structure, and consumer boycotts hit Shell, especially in Germany. Shell abandoned the sea disposal. The Spar was later towed to Norway and parts were reused in a quay extension. Greenpeace itself later apologised for overestimating the oil left on board. In 1998, the OSPAR agreement banned dumping most disused installations at sea. Lesson: decommissioning is technical, environmental and social, and must be planned from day one."
+  },
+  "hunt": "At a project review the team says: \"Our discovery well found 40 m of oil-bearing sand. The oil price is high right now, so let's skip appraisal, take FID next month and order a floating production vessel sized for 150,000 bbl/d. We'll learn the rest after first oil.\" What is the problem?\n\nAnswer: One well shows there is oil at one point, not how big or connected the field is or how well it flows. Skipping appraisal means the facility size and the number of wells are guesses: the plant could be badly oversized (wasted billions, short plateau) or undersized (lost value). Taking FID to chase today's price ignores that the field will produce for decades. The stage gates exist to reduce uncertainty before committing billions.",
+  "lab": {
+    "title": "Timelines, plateaus and the cost of delay",
+    "goal": "Put numbers on how long field stages take and why time is money.",
+    "steps": [
+      "Compare discovery-to-first-oil times for Bonga (Nigeria) and Liza (Guyana).",
+      "Estimate the revenue pushed back by a one-year delay for a 100,000 bbl/d field at US$70/bbl.",
+      "Calculate total oil produced during a 4-year plateau at 100,000 bbl/d.",
+      "Estimate the rate after five years of 12% annual decline."
+    ],
+    "numbers": [
+      {
+        "label": "Discovery to first oil",
+        "calc": "Bonga: 1996 to 2005 = about 9 years. Liza: 2015 to December 2019 = about 4.5 years",
+        "explain": "Deepwater projects often take 5-10 years from discovery to first oil. Liza's speed was exceptional and widely studied."
+      },
+      {
+        "label": "Revenue pushed back by a one-year delay",
+        "calc": "100,000 bbl/d x US$70 x 365 = about US$2.6 billion",
+        "explain": "A delay does not lose the oil, but pushes billions of revenue a year later, which lowers the project's value and can strain budgets and partners."
+      },
+      {
+        "label": "Oil produced on plateau",
+        "calc": "100,000 bbl/d x 365 x 4 years = 146 million bbl",
+        "explain": "The plateau years usually deliver a big share of the field's money, and they come early, when money is worth more."
+      },
+      {
+        "label": "Rate after five years of 12% decline",
+        "calc": "100,000 x 0.88^5 = 100,000 x 0.528 = about 52,800 bbl/d",
+        "explain": "Five years of decline roughly halve production. That is why operators plan infill wells and injection early."
+      }
+    ],
+    "answer": "About 9 years for Bonga versus about 4.5 for Liza; about US$2.6 billion of revenue pushed back per year of delay; 146 million barrels on plateau; about 52,800 bbl/d after five years of 12% decline. Lesson: schedule and decline rate are as important to value as the size of the field."
+  },
+  "tech": {
+    "title": "Tech edge: simulate a field's life",
+    "why": "Production forecasters, planners and decision analysts build field profiles every day, feeding them from reservoir simulators like Eclipse into economics software such as PEEP or Python models. Real profiles are public: Norway's Sodir FactPages publish monthly production for every Norwegian field, and the UK NSTA publishes field production too. Plotting real build-up, plateau and decline curves, and comparing them with plans, is a strong portfolio project for a petroleum data analyst role.",
+    "lang": "python",
+    "code": "# A simple field life: build-up, plateau, decline (illustrative offshore field)\nbuild_years, plateau_rate, plateau_years = 2, 100_000, 4   # bbl/d\ndecline = 0.12            # 12% per year once the plateau ends\neconomic_limit = 8_000    # bbl/d below which costs beat revenue\n\nrate, year, cumulative = 0.0, 1, 0.0\nwhile True:\n    if year <= build_years:\n        rate = plateau_rate * year / build_years          # wells coming online\n    elif year <= build_years + plateau_years:\n        rate = plateau_rate                               # facility full\n    else:\n        rate *= 1 - decline                               # reservoir tiring\n    if rate < economic_limit:\n        break\n    cumulative += rate * 365\n    print(f\"Year {year:2d}: {rate:9,.0f} bbl/d \" + \"#\" * round(rate / 5000))\n    year += 1\nprint(f\"Decommission after year {year - 1}; produced {cumulative/1e6:,.0f} million bbl\")",
+    "explain": "The loop ramps production up over the build-up years, holds it at plateau, then applies a constant 12% yearly decline until the rate drops below an economic limit. It prints a text bar chart and the cumulative oil produced before decommissioning. Extend it: add an oil price and operating cost per year to compute annual cash flow, or test how a bigger plant (higher plateau, shorter duration) changes cumulative production and timing."
+  },
+  "terms": [
+    {
+      "term": "Licence",
+      "def": "Permission from the government for a company to explore for, or produce, oil and gas in a defined area (block) for a set period, with work obligations.",
+      "use": "\"We must drill one well before the licence expires or we lose the block.\""
+    },
+    {
+      "term": "Appraisal well",
+      "def": "A well drilled after a discovery to measure the field's size, reservoir quality and flow, so a development can be designed.",
+      "use": "\"Two more appraisal wells should tell us whether the fault splits the field.\""
+    },
+    {
+      "term": "Final investment decision (FID)",
+      "def": "The formal decision by a company and its partners to commit the money to build a project.",
+      "use": "\"Partners are aiming for FID next year once the gas sales agreement is signed.\""
+    },
+    {
+      "term": "Field development plan (FDP)",
+      "def": "The document describing how a field will be developed (wells, facilities, export, costs, schedule), usually submitted to the regulator for approval.",
+      "use": "\"The regulator approved the FDP, so we can start the tendering for the subsea contracts.\""
+    },
+    {
+      "term": "Stage gate",
+      "def": "A formal decision checkpoint between project phases (assess, select, define, execute, operate) where managers decide whether to continue.",
+      "use": "\"We failed the select stage gate because the cost estimate was too uncertain.\""
+    },
+    {
+      "term": "Plateau",
+      "def": "The period when a field produces at a steady maximum rate, usually limited by the size of its processing facilities.",
+      "use": "\"Infill drilling should extend the plateau by about two years.\""
+    },
+    {
+      "term": "Decommissioning",
+      "def": "Safely ending a field's life: permanently plugging wells, removing or making safe facilities, and restoring the site.",
+      "use": "\"Decommissioning liabilities are a big issue when buying a late-life North Sea asset.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What is the main purpose of appraisal wells?",
+      "options": [
+        "To produce oil as early as possible",
+        "To find a completely new field elsewhere in the basin",
+        "To reduce uncertainty about the size, quality and flow of a discovery before committing to development",
+        "To satisfy the regulator's minimum drilling quota"
+      ],
+      "answer": 2,
+      "why": "A discovery well proves oil at one point. Appraisal tests extent, thickness, quality and flow, so the development can be sized correctly."
+    },
+    {
+      "q": "Why is FID treated as such a major milestone?",
+      "options": [
+        "It is the point where billions are committed to contracts and construction, and reversing becomes very costly",
+        "It is when the first barrel is sold",
+        "It is when exploration starts",
+        "It is when the licence is awarded"
+      ],
+      "answer": 0,
+      "why": "Before FID, spending is relatively small and decisions can change. After FID, large contracts and construction commit most of the project's capital."
+    },
+    {
+      "q": "A field held a steady 80,000 bbl/d for four years and has now declined by about 10% a year for two years. What is the best interpretation?",
+      "options": [
+        "The facilities have broken down",
+        "The field is nearly empty and must close now",
+        "The reservoir is being mismanaged",
+        "It is a normal profile: plateau, then decline; the team should look at infill wells and injection"
+      ],
+      "answer": 3,
+      "why": "Build-up, plateau and decline is the normal life of a field. Decline is managed, not avoided, with new wells, injection and optimisation."
+    },
+    {
+      "q": "When should decommissioning be planned?",
+      "options": [
+        "Only when production stops",
+        "From the development stage, with designs and money set aside for it",
+        "Never: platforms can be left in place",
+        "Only if the regulator complains"
+      ],
+      "answer": 1,
+      "why": "Modern regulators and good operators plan decommissioning from the start. Designs that are easier to remove and funds set aside early avoid nasty surprises decades later."
+    },
+    {
+      "q": "In the \"Select\" stage of a project, what is the team mainly doing?",
+      "options": [
+        "Choosing the best development concept among options such as a platform, subsea tie-back or floating production vessel",
+        "Bidding for the licence",
+        "Plugging old wells",
+        "Starting production"
+      ],
+      "answer": 0,
+      "why": "Select compares concepts and picks the best balance of value and risk. It is where the most value can be created or destroyed."
+    }
+  ],
+  "talk": {
+    "scenario": "An investor at a conference asks you: \"A company just announced a big offshore discovery. When will it actually produce oil, and what could go wrong in between?\"",
+    "model": "A discovery is only the start of the field's life. Next come appraisal wells to firm up size and flow, then concept selection and a field development plan, and only then the final investment decision. Offshore, first oil typically comes three to five years after FID, so five to ten years from discovery is common; Guyana's Liza did it in about four and a half, which is exceptional. The main risks are that appraisal shows a smaller or more complex field, costs and schedule overrun during development, and that production declines faster than planned."
+  },
+  "reflect": "Draw the life of a field as a timeline from licence to decommissioning. For each stage, write the key question the team is trying to answer and roughly how long it takes. At which stage do you think a data-savvy person adds the most value, and why?"
+}

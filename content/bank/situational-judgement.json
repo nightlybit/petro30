@@ -1,0 +1,856 @@
+{
+  "category": "situational-judgement",
+  "title": "Situational judgement",
+  "group": "Aptitude",
+  "about": "Presents realistic workplace dilemmas and asks for the most effective response. Employers (energy companies, banks, consultancies, engineering firms and graduate schemes) use it to check how your instincts fit their values: safety, integrity, teamwork, ownership and customer focus.",
+  "tips": [
+    "The best answer usually deals with the problem directly, early and with the right person, rather than ignoring it, escalating too fast or acting alone outside your authority.",
+    "Safety and integrity beat deadlines, cost and convenience every time, especially in energy and engineering firms.",
+    "Prefer actions that fix the immediate issue AND stop it recurring.",
+    "Be wary of extreme options: doing nothing, going over someone's head immediately, or making promises you cannot keep.",
+    "Read the company values on the employer's website before the test; the scoring key reflects them."
+  ],
+  "seconds": 90,
+  "questions": [
+    {
+      "id": "sjt-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are a graduate on your first offshore trip. During a task you see a contractor working at height without his harness clipped on. The supervisor is in a meeting. What is the most effective response?",
+      "options": [
+        "Note it in your end-of-trip report so it can be reviewed",
+        "Stop the job politely, explain the concern and wait until he is clipped on, then inform the supervisor",
+        "Say nothing because the contractor is far more experienced than you",
+        "Wait for the supervisor to finish the meeting and let him decide"
+      ],
+      "answer": 1,
+      "why": "Everyone has stop-work authority, including new starters, and a fall can happen in seconds. Stopping the job and then informing the supervisor protects the worker now and makes sure the gap is followed up. Writing it up later or waiting leaves him exposed; staying silent because of seniority is exactly how serious incidents happen."
+    },
+    {
+      "id": "sjt-002",
+      "type": "mcq",
+      "level": 2,
+      "q": "At a site you are visiting, the team is behind schedule. The supervisor suggests skipping the gas test before entering a tank because 'it was clear yesterday'. What should you do?",
+      "options": [
+        "Refuse to take part but let the others go ahead",
+        "Enter first yourself to show it is safe",
+        "Go along with it this once, since it tested clear yesterday",
+        "Insist the gas test is done before anyone enters, and raise it with the area authority if the supervisor refuses"
+      ],
+      "answer": 3,
+      "why": "Confined-space atmospheres change overnight (gas can seep in, oxygen can be consumed), so yesterday's result means nothing today. Holding the line and escalating if needed protects everyone. Going along with it accepts a potentially fatal risk; entering first puts yourself at risk; stepping aside while others enter fails your duty to stop unsafe work."
+    },
+    {
+      "id": "sjt-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "You notice a small oil leak dripping from a flange on a pump during a walk-round. It is not your area. What is the most effective response?",
+      "options": [
+        "Tighten the flange bolts yourself",
+        "Take a photo and post it in the team chat at the end of the day",
+        "Report it immediately to the area operator or control room with the exact location, and keep people clear if needed",
+        "Leave it because it is not your area"
+      ],
+      "answer": 2,
+      "why": "Leaks can escalate and may be flammable. The area operator knows the system and isolations, so a prompt, precise report gets it handled safely. Tightening bolts on live equipment without authorisation can make it worse; ignoring it or delaying the report lets the hazard grow."
+    },
+    {
+      "id": "sjt-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your manager asks you to sign off a routine safety checklist for equipment you did not personally inspect, saying a colleague checked it earlier. What do you do?",
+      "options": [
+        "Refuse and report the manager to HR",
+        "Explain that you can only sign for what you checked, and offer to inspect it now or have the colleague sign",
+        "Sign it, since the colleague is reliable",
+        "Sign it but add 'not personally checked' in tiny writing"
+      ],
+      "answer": 1,
+      "why": "A signature is a personal statement that you verified something. Offering to check it yourself or have the right person sign solves the manager's problem without falsifying a record. Signing anyway is a falsified record; a hidden caveat is still misleading; going to HR immediately is out of proportion when a simple fix exists."
+    },
+    {
+      "id": "sjt-005",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are on a drilling rig as a trainee. During a tea break, the driller mentions that the mud pit level 'crept up a bit' over the last 20 minutes but says it is probably nothing. What is the most effective action?",
+      "options": [
+        "Wait until the end of the tea break, then mention it in the handover",
+        "Agree it is probably nothing; he has years of experience",
+        "Encourage him to check it now and flow-check the well if needed, and make sure the toolpusher is informed",
+        "Go to the company man and report the driller for ignoring a kick"
+      ],
+      "answer": 2,
+      "why": "An unexplained pit gain is a classic early sign of a kick (formation fluid entering the well). Early detection is the most important defence against a blowout, so checking immediately and informing the toolpusher is right. Deferring to experience or waiting wastes the most valuable minutes; going straight over his head to accuse him skips the fastest fix and damages trust."
+    },
+    {
+      "id": "sjt-006",
+      "type": "mcq",
+      "level": 1,
+      "q": "During a site induction, you realise you did not understand the muster procedure for a gas alarm. What should you do?",
+      "options": [
+        "Look it up later on the intranet",
+        "Follow other people if an alarm sounds",
+        "Ask the person giving the induction to explain it again before you go onto site",
+        "Say nothing to avoid looking slow"
+      ],
+      "answer": 2,
+      "why": "Knowing where to go in an emergency is essential before you are exposed to the hazard. Asking is quick and expected. Following others can lead you the wrong way (for example, towards a gas cloud); looking it up later leaves a gap now; staying silent puts you at risk."
+    },
+    {
+      "id": "sjt-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "A permit to work for a job you are helping with lists one isolation valve, but on site you notice a second line connected to the same equipment that is not isolated. What is the most effective response?",
+      "options": [
+        "Close the second valve yourself and carry on",
+        "Mention it to the team after the job is finished",
+        "Stop before work starts and ask the permit issuer to review the isolations",
+        "Proceed, since the permit has been signed by the authorised person"
+      ],
+      "answer": 2,
+      "why": "A permit is only as good as its isolations. An unisolated line could release pressure or hydrocarbons. The issuer must reassess and update the permit. Closing valves yourself bypasses the system that tracks isolations (someone may reopen it); trusting a signature you suspect is wrong and raising it afterwards both leave the hazard in place."
+    },
+    {
+      "id": "sjt-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are driving a company vehicle to a remote site and are running late for an important meeting. You feel very tired. What is the most effective response?",
+      "options": [
+        "Open the window and turn the radio up to stay awake",
+        "Pull over somewhere safe, rest, and call ahead to say you will be late",
+        "Drive faster to arrive sooner and rest there",
+        "Keep going but ask a colleague to phone you to keep you alert"
+      ],
+      "answer": 1,
+      "why": "Fatigued driving is one of the biggest causes of serious incidents in the energy sector. Resting removes the risk, and calling ahead manages the meeting. Fresh air, radio or phone calls do not fix fatigue (and phoning adds distraction); speeding increases the risk."
+    },
+    {
+      "id": "sjt-009",
+      "type": "mcq",
+      "level": 3,
+      "q": "Your team has had no recorded injuries for 500 days, and management is proud of it. You notice that several near misses in the last month were discussed verbally but never logged. What is the most effective action?",
+      "options": [
+        "Leave it alone; the injury record shows safety is good",
+        "Raise it with your supervisor, explaining that unlogged near misses hide warning signs, and help get them recorded",
+        "Tell the team that logging near misses will spoil the record",
+        "Log them all anonymously without telling anyone"
+      ],
+      "answer": 1,
+      "why": "A low injury rate does not prove that major hazards are controlled (Texas City 2005 showed good personal-safety statistics alongside poor process safety). Near-miss reports are free lessons. Raising it openly and helping fix the habit is most effective. Ignoring it keeps the blind spot; secret logging without context fixes the symptom but not the culture; discouraging reports is the opposite of good practice."
+    },
+    {
+      "id": "sjt-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are asked to carry out a task using a tool you have never been trained on. Your colleague says it is easy and you will pick it up. What should you do?",
+      "options": [
+        "Watch a video on your phone and then use it",
+        "Refuse to do the task at all",
+        "Try it carefully and learn as you go",
+        "Ask to be trained or shown properly before using it"
+      ],
+      "answer": 3,
+      "why": "Competence before work is a core safety rule. Asking for training or supervision is reasonable and quick. Learning by trial risks injury and damage; an online video is no substitute for site-specific training; refusing entirely is unhelpful when a sensible alternative exists."
+    },
+    {
+      "id": "sjt-011",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a toolbox talk, a senior technician says the new lifting procedure is 'paperwork nonsense' and the team will do it the old way. Others nod. What is the most effective response?",
+      "options": [
+        "Follow the old way to fit in with the team",
+        "Argue loudly that he is breaking the rules",
+        "Respectfully ask what concerns he has with the new procedure, and suggest raising them formally while following it in the meantime",
+        "Say nothing and follow the new procedure quietly yourself"
+      ],
+      "answer": 2,
+      "why": "Procedures change for reasons, often after incidents. Engaging with the concerns keeps the team together and opens a route to improve the procedure if it is genuinely flawed, while staying safe now. Going along with the old way breaks the rules; a public argument creates conflict without solving it; staying quiet leaves the whole team exposed."
+    },
+    {
+      "id": "sjt-012",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are the most junior engineer at a meeting where a project manager proposes postponing a safety-critical valve inspection by six months to save cost. Nobody objects. What is the most effective response?",
+      "options": [
+        "Email the CEO after the meeting about the decision",
+        "Stay silent; senior people know what they are doing",
+        "Agree, since cost savings help the project",
+        "Ask what risk assessment supports the delay and whether the technical authority has approved it"
+      ],
+      "answer": 3,
+      "why": "Asking a calm, factual question about the risk assessment and the technical authority's approval is professional and keeps the decision honest without accusing anyone. Silence and agreement leave a possible safety gap unchallenged; jumping to the CEO bypasses the proper route and may be premature if the delay is justified."
+    },
+    {
+      "id": "sjt-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "On a hot day, you see a co-worker on a construction site looking dizzy and confused. He says he is fine and wants to finish the job. What should you do?",
+      "options": [
+        "Get him to stop and rest in shade with water, and call the first-aider",
+        "Report him to the supervisor for being unfit to work",
+        "Tell him to drink some water and keep going",
+        "Respect his decision and let him carry on"
+      ],
+      "answer": 0,
+      "why": "Dizziness and confusion are signs of heat illness, which can become life-threatening, and confused people often underestimate their condition. Stopping work and getting first aid is right. Letting him carry on ignores a medical risk; reporting him as 'unfit' treats a health emergency as a discipline issue."
+    },
+    {
+      "id": "sjt-014",
+      "type": "mcq",
+      "level": 1,
+      "q": "A safety alarm sounds in your office building. You are halfway through an urgent client email. What should you do?",
+      "options": [
+        "Wait to see if others are leaving",
+        "Phone reception to check whether it is a drill",
+        "Leave immediately by the nearest safe exit and go to the assembly point",
+        "Finish the email quickly, then leave"
+      ],
+      "answer": 2,
+      "why": "Alarms must be treated as real. Delays of even a minute can be critical in a fire or gas release, and tying up phone lines hinders responders. The email can wait."
+    },
+    {
+      "id": "sjt-015",
+      "type": "mcq",
+      "level": 3,
+      "q": "After a near miss involving a dropped tool on a platform, the investigation concludes 'worker error: he should have been more careful'. You helped with the job and believe the tool tether design was poor. What is the most effective action?",
+      "options": [
+        "Share your observation with the investigation lead and suggest examining the tether design and work method",
+        "Accept the conclusion, as the investigation is finished",
+        "Tell the worker privately that it was not his fault",
+        "Post your view on the company's internal social channel"
+      ],
+      "answer": 0,
+      "why": "Good investigations look beyond individual blame to the systems and equipment that let errors happen; otherwise the same event recurs. Feeding your observation to the lead improves the outcome. Accepting a shallow finding loses the lesson; private reassurance does not fix the tether; a public post bypasses the process and can damage trust."
+    },
+    {
+      "id": "sjt-016",
+      "type": "mcq",
+      "level": 1,
+      "q": "A supplier offers you two free tickets to a major football match while your team is evaluating their bid. What should you do?",
+      "options": [
+        "Accept but make sure it does not influence you",
+        "Accept and share the tickets with your manager",
+        "Politely decline and record the offer under the company's gifts and hospitality policy",
+        "Ignore the offer and say nothing"
+      ],
+      "answer": 2,
+      "why": "Accepting valuable hospitality during a live tender creates a conflict of interest, or at least the appearance of one. Declining and recording it follows policy and protects you and the company. Trusting yourself not to be influenced is not how conflicts of interest are judged; sharing with your manager spreads the problem; not recording it leaves no audit trail."
+    },
+    {
+      "id": "sjt-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "You discover an error in a spreadsheet you sent to a client last week: a cost estimate is 8% too low. Nobody has noticed. What should you do?",
+      "options": [
+        "Blame a formula copied from a colleague's template",
+        "Tell your manager, correct the figure and send the client a clear update with an explanation",
+        "Wait to see if the client notices",
+        "Fix it quietly in the next version without mentioning it"
+      ],
+      "answer": 1,
+      "why": "Owning a mistake quickly limits the damage and builds trust; clients make decisions on these numbers. Quiet fixes and waiting risk the client finding out later and doubting everything; blaming others avoids responsibility and is unfair."
+    },
+    {
+      "id": "sjt-018",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a negotiation, your manager tells a contractor that the company 'has three other bids that are cheaper', which you know is untrue. Later the contractor asks you directly if that is right. What is the most effective response?",
+      "options": [
+        "Avoid confirming the false claim, tell the contractor you cannot discuss other bids, and raise your concern with your manager privately",
+        "Tell the contractor your manager made it up",
+        "Confirm what your manager said to present a united front",
+        "Tell the contractor the real number of bids and their prices"
+      ],
+      "answer": 0,
+      "why": "You should not repeat a falsehood, but publicly contradicting your manager or disclosing confidential bid details would also be wrong. Declining to discuss other bids is truthful and standard; raising the concern privately lets your manager correct the approach. Confirming the lie makes you part of it."
+    },
+    {
+      "id": "sjt-019",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague asks you to log into the document system using your account so they can download a file they do not have access to, saying their access request is delayed. What do you do?",
+      "options": [
+        "Decline, and offer to help chase their access request or ask the document owner to share the file properly",
+        "Log in for them, since it is only one file",
+        "Download the file and email it to them",
+        "Give them your password so you do not have to be there"
+      ],
+      "answer": 0,
+      "why": "Access controls exist for security and confidentiality, and you are accountable for everything done under your account. Helping them through the proper route solves the real problem. Logging in for them, sharing a password or forwarding the file all bypass the controls."
+    },
+    {
+      "id": "sjt-020",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are filling in a timesheet and realise you forgot to record two hours of overtime last week, which was authorised. What should you do?",
+      "options": [
+        "Add the two hours to this week instead",
+        "Forget about it; it is only two hours",
+        "Add four hours this week to cover the trouble",
+        "Correct last week's timesheet through the normal process and tell your supervisor"
+      ],
+      "answer": 3,
+      "why": "Accurate records matter for pay, project costs and audits. Using the proper correction process keeps records true. Moving hours to the wrong week misstates both weeks; claiming extra is dishonest; dropping it is not a disaster but loses accuracy for no reason."
+    },
+    {
+      "id": "sjt-021",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your team leader asks you to round test results 'in the right direction' so a batch of components just passes the specification. What is the most effective response?",
+      "options": [
+        "Report only the passing results and leave out the others",
+        "Round the numbers as asked; they are close enough",
+        "Explain that you need to report the real results and suggest discussing a retest or a formal concession with the engineer",
+        "Refuse and walk out of the meeting"
+      ],
+      "answer": 2,
+      "why": "Test data must be honest; components that fail specification may fail in service. A retest or a formal engineering concession are legitimate routes. Fudging or omitting results is falsification; walking out removes you from the solution."
+    },
+    {
+      "id": "sjt-022",
+      "type": "mcq",
+      "level": 3,
+      "q": "You overhear in the canteen that your company is about to announce a large acquisition. A friend who trades shares asks if you have heard anything. What should you do?",
+      "options": [
+        "Tell him only because he is a close friend",
+        "Hint that it might be a good time to buy",
+        "Say you cannot discuss company matters, and do not trade on or pass on the information",
+        "Buy a few shares yourself; you only overheard it"
+      ],
+      "answer": 2,
+      "why": "Unannounced price-sensitive information is inside information. Trading on it or passing it on is illegal market abuse in most countries, however it was obtained. Hints and 'small' trades are still offences."
+    },
+    {
+      "id": "sjt-023",
+      "type": "mcq",
+      "level": 2,
+      "q": "You find that a colleague has been claiming taxi fares on expenses for journeys they made by company shuttle. What is the most effective response?",
+      "options": [
+        "Confront the colleague in front of the team",
+        "Ignore it; the amounts are small",
+        "Report it through the proper channel, such as your manager or the ethics line, stating only the facts you know",
+        "Start claiming taxis yourself since it is tolerated"
+      ],
+      "answer": 2,
+      "why": "Expense fraud is a breach of integrity regardless of size. Reporting facts through the right channel lets it be investigated fairly. A public confrontation can be unfair if you are mistaken; ignoring it condones it; copying it makes you complicit."
+    },
+    {
+      "id": "sjt-024",
+      "type": "mcq",
+      "level": 3,
+      "q": "A community leader near a project site offers to 'make permit problems go away' if your company pays a personal fee to his foundation. Your manager says this is how things work locally. What is the most effective response?",
+      "options": [
+        "Ignore the offer but say nothing about it",
+        "Agree but pay a smaller amount through a contractor",
+        "Pay it, since it is a donation to a foundation",
+        "Refuse, and report the request to the compliance or legal team"
+      ],
+      "answer": 3,
+      "why": "Payments to secure permits are bribery under anti-corruption laws such as the UK Bribery Act and the US FCPA, regardless of local custom, and routing them through a foundation or contractor does not change that. Compliance must know so the company can deal with the pressure properly. Staying silent leaves the company exposed if others accept."
+    },
+    {
+      "id": "sjt-025",
+      "type": "mcq",
+      "level": 1,
+      "q": "You realise you accidentally emailed a confidential drawing to the wrong external address. What should you do first?",
+      "options": [
+        "Tell your manager and the IT or data-protection team straight away so they can act",
+        "Hope the recipient does not open it",
+        "Delete the email from your sent folder",
+        "Send a follow-up asking the recipient to ignore it, and tell no one"
+      ],
+      "answer": 0,
+      "why": "Speed matters with data leaks: IT may be able to recall the message, and the company may have legal duties to assess it. Handling it alone or hiding it can make things worse."
+    },
+    {
+      "id": "sjt-026",
+      "type": "mcq",
+      "level": 1,
+      "q": "A teammate in your graduate group project is not contributing, and the deadline is in a week. What is the most effective first step?",
+      "options": [
+        "Complain about them to the rest of the group",
+        "Talk to them privately to understand why and agree specific tasks and dates",
+        "Report them to the programme manager immediately",
+        "Do their part yourself to protect the grade"
+      ],
+      "answer": 1,
+      "why": "A direct, private conversation often reveals a fixable cause (confusion, workload, personal issues) and sets clear expectations. Doing their work hides the problem; going straight to the manager skips the easiest fix; complaining to others damages the team."
+    },
+    {
+      "id": "sjt-027",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a meeting, a colleague presents an idea you developed as their own. What is the most effective response?",
+      "options": [
+        "Interrupt the meeting to say it was your idea",
+        "Talk to the colleague privately afterwards, and make sure your contribution is visible in future through shared notes and updates",
+        "Complain to your manager immediately",
+        "Say nothing and stop sharing ideas with the team"
+      ],
+      "answer": 1,
+      "why": "A private conversation addresses it without public embarrassment, and visible records protect you going forward. Interrupting creates conflict in front of others; escalating first may be premature if it was a misunderstanding; withholding ideas hurts the team."
+    },
+    {
+      "id": "sjt-028",
+      "type": "mcq",
+      "level": 2,
+      "q": "Two senior engineers in your team disagree strongly about a design choice, and the conflict is delaying your work. What is the most effective response?",
+      "options": [
+        "Tell each engineer the other is being unreasonable",
+        "Ask both if they could agree a way to decide, for example a quick review with the lead engineer, and explain the impact on your schedule",
+        "Pick the option you prefer and carry on",
+        "Wait until they sort it out"
+      ],
+      "answer": 1,
+      "why": "You cannot make the decision, but you can make the cost of delay clear and suggest a route to resolve it. Choosing yourself oversteps; waiting lets the delay grow; taking sides worsens the conflict."
+    },
+    {
+      "id": "sjt-029",
+      "type": "mcq",
+      "level": 1,
+      "q": "A new team member from another country seems isolated and rarely speaks in meetings. What is the most effective action?",
+      "options": [
+        "Speak for them in meetings to save them effort",
+        "Tell the manager they are not contributing",
+        "Leave them alone; they will settle in eventually",
+        "Introduce yourself, include them in conversations, and ask for their views in meetings"
+      ],
+      "answer": 3,
+      "why": "Small, inclusive actions help newcomers contribute and benefit the whole team. Ignoring them prolongs isolation; reporting them misreads the situation; speaking for them removes their voice."
+    },
+    {
+      "id": "sjt-030",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are leading a small project team. One member, normally excellent, has missed several deadlines and seems stressed. What is the most effective response?",
+      "options": [
+        "Issue a formal warning to restore standards",
+        "Ignore it, since they are usually reliable",
+        "Have a private, supportive conversation about what is going on, then agree adjusted priorities or support",
+        "Give their tasks to others without discussion"
+      ],
+      "answer": 2,
+      "why": "A sudden change in a strong performer often has a cause (workload, health, personal issues). A supportive conversation finds it and keeps the person engaged, while adjusted priorities protect delivery. Removing work silently or going formal first damages trust; ignoring it lets problems grow."
+    },
+    {
+      "id": "sjt-031",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your team agreed a process for reviewing each other's calculations, but under time pressure people have started skipping reviews. What is the most effective action?",
+      "options": [
+        "Review everyone's work yourself at night",
+        "Skip reviews too, since everyone else does",
+        "Report the team to the manager by email",
+        "Raise it at the next team meeting and suggest a lighter but consistent review step that fits the workload"
+      ],
+      "answer": 3,
+      "why": "Reviews catch errors, but a process people cannot follow will be skipped. Raising it openly and proposing a workable version fixes the root cause. Following the crowd removes a safeguard; doing it all yourself is unsustainable; reporting by email skips a team fix."
+    },
+    {
+      "id": "sjt-032",
+      "type": "mcq",
+      "level": 1,
+      "q": "A colleague asks for help with an urgent task, but you are also busy with your own deadline today. What is the most effective response?",
+      "options": [
+        "Say no without explanation",
+        "Explain your deadline and agree what help you can realistically give, or when",
+        "Drop your work and help them completely",
+        "Promise to help and then not find the time"
+      ],
+      "answer": 1,
+      "why": "Being honest about capacity and offering what you can supports teamwork without missing your own commitments. Dropping everything risks your deadline; a flat no damages the relationship; empty promises are the worst option."
+    },
+    {
+      "id": "sjt-033",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are on a multidisciplinary project. The geologist and the drilling engineer each blame the other for a well coming in deeper than planned. Your manager asks you to write up 'what happened'. What is the most effective approach?",
+      "options": [
+        "Ask the manager to decide who was wrong first",
+        "Gather the facts and timeline from both, focus on what in the process allowed the gap, and present it without assigning personal blame",
+        "Keep the report vague to avoid upsetting anyone",
+        "Write it from the perspective of the person you work with most"
+      ],
+      "answer": 1,
+      "why": "A fact-based, process-focused review finds the real lessons (for example, how prognosis uncertainty was communicated) and keeps both experts engaged. Taking sides or pre-judging blame biases the review; vague reports teach nothing."
+    },
+    {
+      "id": "sjt-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "During a video call, a colleague makes a joke that you notice upsets another team member. What is the most effective response?",
+      "options": [
+        "Check in privately with the person affected, and if appropriate let the colleague know how the joke landed",
+        "Laugh along to keep the mood light",
+        "Ignore it; it was only a joke",
+        "Call the colleague out sharply in front of everyone"
+      ],
+      "answer": 0,
+      "why": "Supporting the affected person and giving the joker honest, private feedback addresses the behaviour without humiliation. Laughing along endorses it; a sharp public rebuke can escalate conflict; ignoring it tells the team it is acceptable. Serious or repeated cases should go to the manager or HR."
+    },
+    {
+      "id": "sjt-035",
+      "type": "mcq",
+      "level": 1,
+      "q": "You finish your assigned tasks two days early. What is the most effective action?",
+      "options": [
+        "Tell your manager and ask what would be most useful next, suggesting something you could take on",
+        "Pick an interesting project from another team without asking",
+        "Start redoing your finished work to make it perfect",
+        "Use the time to relax since you have earned it"
+      ],
+      "answer": 0,
+      "why": "Offering capacity with a suggestion shows initiative while letting the manager steer you to the highest priority. Idling wastes time; endless polishing has little value; taking another team's work without asking causes confusion."
+    },
+    {
+      "id": "sjt-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "You have three tasks due this week from two different managers, and you realise you cannot finish them all. What is the most effective action?",
+      "options": [
+        "Tell both managers early, explain the conflict and ask them to agree the priority",
+        "Do the tasks you find easiest first",
+        "Quietly deliver lower-quality work on all three",
+        "Work late every night and hope to finish"
+      ],
+      "answer": 0,
+      "why": "Raising the conflict early lets the people who own the priorities decide. Hoping it works out often leads to missed deadlines with no warning; picking the easiest work ignores business priorities; silently cutting quality damages trust."
+    },
+    {
+      "id": "sjt-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are asked to produce a report in a format you think is inefficient. You have an idea for a better format. What is the most effective action?",
+      "options": [
+        "Refuse to do the report until the format is changed",
+        "Do it the old way and keep your idea to yourself",
+        "Use your format without asking, since it is better",
+        "Deliver the requested report on time and suggest your alternative format, with its benefits, for future reports"
+      ],
+      "answer": 3,
+      "why": "Meeting the current need while proposing an improvement shows both reliability and initiative. Changing the format unilaterally may break things others rely on; silence wastes a good idea; refusing is unprofessional."
+    },
+    {
+      "id": "sjt-038",
+      "type": "mcq",
+      "level": 3,
+      "q": "You realise that a delay in a task you own will push back another team's critical work, but your manager is away for a week. What is the most effective action?",
+      "options": [
+        "Contact the other team's lead now, explain the impact and options, and copy your manager or the person covering for them",
+        "Ask the other team to find someone else to do your task",
+        "Wait until your manager returns to decide what to say",
+        "Say nothing and work extra hours hoping to catch up"
+      ],
+      "answer": 0,
+      "why": "Ownership means managing the consequences of your work, not just the work. Early, honest notice lets the other team re-plan, and copying the cover person keeps management informed. Waiting or hoping turns a manageable delay into a surprise; passing the task off avoids responsibility."
+    },
+    {
+      "id": "sjt-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "You are given feedback that your presentations are too detailed for senior audiences. What is the most effective response?",
+      "options": [
+        "Explain why the detail is necessary",
+        "Thank the person, ask for an example of what good looks like, and practise a shorter version",
+        "Accept the feedback but change nothing",
+        "Ask other colleagues whether the feedback is fair"
+      ],
+      "answer": 1,
+      "why": "Feedback is most useful when you seek specifics and act on it. Defending yourself closes the conversation; ignoring it wastes the opportunity; canvassing others is mainly seeking reassurance."
+    },
+    {
+      "id": "sjt-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are new and notice that a monthly data report takes your team two days to compile by hand. You can code. What is the most effective action?",
+      "options": [
+        "Build a full automated system and switch the team over without telling them",
+        "Tell the team their process is outdated",
+        "Do it the manual way; it is how things are done",
+        "Ask the report owner about the process, then propose a small automated prototype and test it alongside the manual method"
+      ],
+      "answer": 3,
+      "why": "Understanding the process first, then proving a small improvement in parallel, builds trust and avoids breaking hidden requirements. A surprise switch risks errors nobody can check; staying quiet wastes your skills; criticising the team alienates them."
+    },
+    {
+      "id": "sjt-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "You made a calculation error that a colleague later caught before it reached the client. Your manager did not notice. What is the most effective action?",
+      "options": [
+        "Tell your manager briefly what happened and what you will change to prevent it, and thank your colleague",
+        "Ask your colleague not to mention it",
+        "Mention it only if your manager asks",
+        "Say nothing since no harm was done"
+      ],
+      "answer": 0,
+      "why": "Owning near-misses openly builds credibility and lets the team improve checks. Keeping quiet or asking for secrecy undermines trust if it comes out, and loses the lesson."
+    },
+    {
+      "id": "sjt-042",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are asked to take on a stretch assignment outside your expertise, with a senior engineer available as a mentor. What is the most effective response?",
+      "options": [
+        "Decline because you might fail",
+        "Accept and try to work it out alone to impress",
+        "Accept only if you get a pay rise",
+        "Accept, agree clear goals and check-ins with the mentor, and be open about what you need to learn"
+      ],
+      "answer": 3,
+      "why": "Stretch work is how graduates grow, and structured support reduces the risk. Declining limits development; working alone wastes the mentor and raises the chance of costly mistakes; demanding a raise first sounds transactional."
+    },
+    {
+      "id": "sjt-043",
+      "type": "mcq",
+      "level": 1,
+      "q": "Your manager gives you a task with an unclear goal. What is the most effective first step?",
+      "options": [
+        "Ask a colleague what they think the manager meant",
+        "Start immediately and adjust later",
+        "Wait for the manager to provide more details",
+        "Ask clarifying questions about the purpose, the expected output and the deadline"
+      ],
+      "answer": 3,
+      "why": "A few minutes of clarification saves days of rework. Starting blind risks wasted effort; second-hand guesses may be wrong; waiting passively delays the work."
+    },
+    {
+      "id": "sjt-044",
+      "type": "mcq",
+      "level": 1,
+      "q": "A client calls angry about a delayed delivery that was caused by another department. What is the most effective response?",
+      "options": [
+        "Promise delivery tomorrow to calm them down",
+        "Listen, apologise for the impact, find out the new date from the other department and commit to updating the client",
+        "Transfer them to the other department",
+        "Explain that it was another department's fault"
+      ],
+      "answer": 1,
+      "why": "Customers care about resolution, not internal boundaries. Owning the communication and giving accurate information rebuilds trust. Blaming colleagues looks unprofessional; promising what you cannot guarantee makes it worse; passing them on feels like being brushed off."
+    },
+    {
+      "id": "sjt-045",
+      "type": "mcq",
+      "level": 2,
+      "q": "A long-standing customer asks you to deliver work that falls outside the agreed contract scope, 'as a favour'. It would take several days. What is the most effective response?",
+      "options": [
+        "Acknowledge the request, explain it is outside scope, and offer to discuss a variation with your manager",
+        "Do it for free to keep the customer happy",
+        "Do it and charge them later without warning",
+        "Refuse firmly because it is not in the contract"
+      ],
+      "answer": 0,
+      "why": "Handling scope changes openly protects the relationship and the business. Unpaid work sets expectations you cannot sustain; a blunt refusal damages goodwill; surprise invoices destroy trust."
+    },
+    {
+      "id": "sjt-046",
+      "type": "mcq",
+      "level": 3,
+      "q": "Residents near a gas processing plant complain on social media about flaring noise at night. You work in the community relations team. What is the most effective response?",
+      "options": [
+        "Post technical data showing the noise is within permitted limits and close the matter",
+        "Acknowledge the concern publicly, explain what is being done and when, and arrange direct engagement with community representatives",
+        "Delete the comments to protect the company's image",
+        "Wait for the complaints to die down"
+      ],
+      "answer": 1,
+      "why": "A social licence to operate depends on trust. Acknowledging concerns, explaining actions and meeting people directly shows respect. Deleting comments inflames distrust; quoting compliance alone may be correct but dismisses the lived impact; silence lets misinformation spread."
+    },
+    {
+      "id": "sjt-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "An internal customer (another department) keeps changing their requirements late in a project. What is the most effective response?",
+      "options": [
+        "Accept every change and work overtime",
+        "Complain to their manager",
+        "Meet them to understand what is driving the changes and agree a simple change process with deadlines",
+        "Refuse all further changes"
+      ],
+      "answer": 2,
+      "why": "Understanding the cause (for example their own shifting priorities) and agreeing a process balances flexibility with delivery. Rigid refusal ignores real needs; accepting everything is unsustainable; escalating first skips a simple fix."
+    },
+    {
+      "id": "sjt-048",
+      "type": "mcq",
+      "level": 1,
+      "q": "A customer emails a technical question you cannot answer. What is the most effective response?",
+      "options": [
+        "Ignore it until you have time to research",
+        "Forward the email to a random engineer without replying",
+        "Guess the answer to save time",
+        "Acknowledge the email promptly, say you will find out, and come back with an answer from the right expert by a stated time"
+      ],
+      "answer": 3,
+      "why": "Prompt acknowledgement and a reliable answer show professionalism. Guessing risks giving wrong technical advice; silence frustrates the customer; forwarding without a reply leaves them in the dark."
+    },
+    {
+      "id": "sjt-049",
+      "type": "mcq",
+      "level": 3,
+      "q": "A client asks you to change a report's conclusion so their board will approve a project. The data does not support the change. What is the most effective response?",
+      "options": [
+        "Explain that the conclusion must reflect the data, and offer to present the data more clearly or explore what would make the project viable",
+        "Withdraw from the project immediately",
+        "Change the conclusion, since the client is paying",
+        "Change the wording slightly so it sounds more positive but still accurate-ish"
+      ],
+      "answer": 0,
+      "why": "Your value to the client depends on independence; boards rely on honest analysis. Offering useful alternatives keeps the relationship constructive. Altering or softening conclusions undermines integrity; walking away immediately abandons a client who may accept the honest view."
+    },
+    {
+      "id": "sjt-050",
+      "type": "mcq",
+      "level": 1,
+      "q": "Your company introduces new software that you find confusing. What is the most effective response?",
+      "options": [
+        "Keep using the old system unofficially",
+        "Complain to your manager that the change was unnecessary",
+        "Wait until someone notices you are not using it",
+        "Use the training resources, ask colleagues or support for help, and practise on real tasks"
+      ],
+      "answer": 3,
+      "why": "Adapting to change is expected. Seeking help speeds up learning. Workarounds create data gaps; complaining without trying is unconstructive; waiting delays everyone."
+    },
+    {
+      "id": "sjt-051",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your team is told its project will be cancelled because of a fall in oil prices. Colleagues are demotivated. You still have two weeks of work to wrap up. What is the most effective response?",
+      "options": [
+        "Do the minimum since the project is ending",
+        "Start applying for other jobs during work hours",
+        "Argue with management that the decision is wrong",
+        "Complete the wrap-up properly, document the work and lessons so they can be reused, and stay positive with colleagues"
+      ],
+      "answer": 3,
+      "why": "Projects in the energy industry are often paused and revived when prices recover; good documentation preserves value and your reputation. Coasting or job-hunting on company time harms your credibility; arguing a commercial decision you lack the full picture on is unproductive."
+    },
+    {
+      "id": "sjt-052",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are under pressure to complete a hazard study (HAZOP) report in half the normal time. The lead suggests copying sections from a similar plant's report. What is the most effective response?",
+      "options": [
+        "Copy the sections as suggested; the plants are similar",
+        "Use the old report only as a reference, but make sure each node is reviewed for this plant's actual design, and flag the timeline risk",
+        "Copy the sections but add a disclaimer at the back",
+        "Refuse to work on the report under these conditions"
+      ],
+      "answer": 1,
+      "why": "Hazard studies must reflect the actual design; small differences can create new hazards. Reusing structure saves time without skipping thinking, and flagging the timeline lets management make an informed choice. Copying blindly is dangerous even with a disclaimer; refusing does not help the team."
+    },
+    {
+      "id": "sjt-053",
+      "type": "mcq",
+      "level": 2,
+      "q": "You receive an email that appears to come from your CEO asking you to urgently buy gift cards for a client and send the codes. What should you do?",
+      "options": [
+        "Buy the cards quickly; it is the CEO",
+        "Forward it to colleagues to see if they got it too",
+        "Reply asking the CEO to confirm by email",
+        "Do not respond or act; report it to IT security as a likely phishing attempt"
+      ],
+      "answer": 3,
+      "why": "Urgency, unusual payment methods and authority are classic signs of CEO fraud. Report it so IT can protect others. Replying to the same email may reach the fraudster; forwarding spreads the phishing email."
+    },
+    {
+      "id": "sjt-054",
+      "type": "mcq",
+      "level": 1,
+      "q": "You will be working with colleagues in another time zone who prefer different communication styles. What is the most effective first step?",
+      "options": [
+        "Only communicate by email to avoid problems",
+        "Schedule meetings at whatever time suits your team",
+        "Agree with them how and when you will communicate, including meeting times and response expectations",
+        "Use your usual style and expect them to adapt"
+      ],
+      "answer": 2,
+      "why": "Explicitly agreeing working norms prevents friction. Expecting others to adapt, limiting channels or ignoring their time zones all create avoidable problems."
+    },
+    {
+      "id": "sjt-055",
+      "type": "mcq",
+      "level": 3,
+      "q": "You are on a night shift in a control room as a trainee. An alarm you do not recognise goes off. The experienced operator is on a break nearby. Several other alarms have been nuisance alarms tonight. What is the most effective response?",
+      "options": [
+        "Fetch or call the operator immediately and follow the alarm response procedure while you wait",
+        "Wait until the operator returns from break",
+        "Try to diagnose and fix the cause yourself",
+        "Acknowledge and silence it, assuming it is another nuisance alarm"
+      ],
+      "answer": 0,
+      "why": "Unfamiliar alarms must be assessed by someone competent, immediately. Alarm overload and alarm fatigue (dismissing alarms after many false ones) are recognised factors in major incidents, such as the 1994 Texaco Milford Haven refinery explosion. Silencing, waiting or attempting a fix outside your competence all risk missing a real event."
+    },
+    {
+      "id": "sjt-056",
+      "type": "mcq",
+      "level": 2,
+      "q": "Your manager asks for your opinion on a proposal in a meeting. You think it has a serious flaw. What is the most effective response?",
+      "options": [
+        "Say it looks fine to avoid conflict",
+        "Criticise the proposal strongly to show your expertise",
+        "State your concern respectfully with the evidence, and suggest a way it could be addressed",
+        "Say you will think about it and never follow up"
+      ],
+      "answer": 2,
+      "why": "Honest, constructive input is what the manager asked for, and offering solutions makes it easier to act on. Hiding concerns lets flaws through; harsh criticism puts people on the defensive; dodging gives no value."
+    },
+    {
+      "id": "sjt-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "Offshore, the weather forecast worsens and the helicopter that would take you home for a family event is cancelled. Colleagues suggest asking the pilot to fly anyway. What is the most effective response?",
+      "options": [
+        "Ask the pilot to fly anyway because it is important to you",
+        "Complain to the travel department about the cancellation",
+        "Accept the cancellation, inform your family, and rebook for the next safe flight",
+        "Ask the offshore installation manager to overrule the aviation team"
+      ],
+      "answer": 2,
+      "why": "Helicopter flight decisions are made on safety limits by aviation specialists; pressure to fly in poor conditions has contributed to past accidents. Disappointing as it is, accepting and planning around it is right."
+    },
+    {
+      "id": "sjt-058",
+      "type": "mcq",
+      "level": 2,
+      "q": "A colleague asks you to cover a task while they are on leave, but gives you little information. What is the most effective response?",
+      "options": [
+        "Refuse because you were not given enough information",
+        "Agree, and ask for a short handover note covering status, key contacts and open issues before they go",
+        "Agree and work it out when they are gone",
+        "Agree but tell anyone who asks that it is not your task"
+      ],
+      "answer": 1,
+      "why": "A short structured handover prevents dropped work and is good practice everywhere, from offices to shift changes on plants (poor handovers contributed to Piper Alpha). Working it out later wastes time; refusing is unhelpful; deflecting questions lets things slip."
+    },
+    {
+      "id": "sjt-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "You are on an interview panel helping your manager. A candidate who is a friend of yours applies. What should you do?",
+      "options": [
+        "Declare the relationship to your manager and step back from assessing that candidate",
+        "Give your friend tips on the interview questions",
+        "Assess them as normal, since you can be fair",
+        "Score them slightly lower to avoid looking biased"
+      ],
+      "answer": 0,
+      "why": "Declaring conflicts of interest protects the process and both of you. Even fair assessment looks biased when the relationship is hidden; marking them down is unfair in the other direction; sharing questions is cheating."
+    },
+    {
+      "id": "sjt-060",
+      "type": "mcq",
+      "level": 3,
+      "q": "At an assessment centre group exercise, one participant dominates and dismisses others' ideas. Time is running out and the group is behind. What is the most effective response?",
+      "options": [
+        "Summarise the ideas so far, invite quieter members to add theirs, and propose a time plan to finish the task",
+        "Let the dominant person continue, since they are making progress",
+        "Compete with them by talking louder",
+        "Stay quiet and let the assessors see the problem"
+      ],
+      "answer": 0,
+      "why": "Assessors look for people who help the group perform: structuring, including others and managing time. Letting one person dominate or staying silent shows no contribution; competing for airtime looks combative rather than collaborative."
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "day": 7,
+  "week": 2,
+  "title": "Seeing underground: exploration & seismic",
+  "theme": "Exploration & Geophysics",
+  "minutes": 45,
+  "mindset": "Exploration is not treasure hunting - it is betting with incomplete information, so pros think in probabilities, not certainties.",
+  "cards": [
+    {
+      "title": "Why exploration is a betting business",
+      "body": "Nobody can see oil from the surface. Explorers build a best guess from rocks, old wells and sound waves, then pay to drill and find out. A deepwater exploration well can cost US$50-150 million, and many come up dry. So exploration teams behave like careful investors: they spread bets across many targets, estimate the odds of each, and only drill where the possible reward clearly outweighs the likely loss. Think of a venture-capital fund: most bets fail, a few winners pay for everything."
+    },
+    {
+      "title": "Play, lead, prospect: zooming in",
+      "body": "Explorers use a funnel of words. A **play** is a repeatable geological idea across a region, such as 'deepwater turbidite sands in the Niger Delta'. A **lead** is a spot where that idea might work but the data is too thin to be sure. A **prospect** is a lead that has been mapped well enough to drill, with volumes and odds estimated. Analogy: a play is 'good restaurants cluster near universities', a lead is 'that street looks promising', a prospect is 'this exact building, table booked'."
+    },
+    {
+      "title": "Seismic: an ultrasound for the Earth",
+      "body": "Seismic surveys send sound into the ground and listen for echoes. Each time sound hits a boundary between different rocks, part of it bounces back, like your voice echoing off a wall. Sensors record how long each echo takes. Computers turn millions of echoes into a picture of rock layers kilometres deep. It works like a hospital ultrasound scan of a baby: you never open the body, you read reflections. Seismic is the single most important exploration tool, and a big survey costs tens of millions of dollars."
+    },
+    {
+      "title": "On land and at sea",
+      "body": "On land, crews use small buried explosive charges or 'vibroseis' trucks that shake the ground, with thousands of sensors called geophones laid in lines. At sea, a vessel tows **air guns** that release bursts of compressed air, plus streamers (cables up to about 10 km long) packed with hydrophones. Ocean-bottom nodes placed on the seabed give even sharper images. In the Niger Delta swamps, land seismic is slow and hard: mangroves, creeks, security risks and community agreements all shape the plan."
+    },
+    {
+      "title": "2D, 3D and 4D",
+      "body": "**2D seismic** records single lines, like slicing a loaf of bread once: cheap, good for regional screening. **3D seismic** records a dense grid, giving a full cube you can slice in any direction, like a CT scan. It transformed success rates from the 1980s onward. **4D seismic** repeats a 3D survey over the same field years apart to see how fluids moved during production, like comparing two scans of a patient. Norway's North Sea fields are world leaders in 4D monitoring."
+    },
+    {
+      "title": "Interpretation: reading the picture",
+      "body": "Seismic images measure time, not depth. Interpreters (geophysicists and geologists) trace reflecting layers called horizons, mark faults, and look for traps such as domes. Then they convert time to depth using rock velocities from nearby wells. A classic clue is a **bright spot**: an unusually strong reflection that can signal gas in a sand, though wet sands and other rocks can fool you. Pros always ask: 'Does this anomaly make geological sense, and has it been tested by a well nearby?'"
+    },
+    {
+      "title": "Chance of success and dry holes",
+      "body": "Before drilling, teams estimate the **chance of geological success (Pg)** by multiplying the odds that each element works: source, reservoir, trap, seal. Four elements at 70-90% each quickly multiply down to about 20-40%. Frontier wells in new basins often carry 10-20%. A **dry hole** is a well that finds no commercial hydrocarbons, and it is normal, not shameful. Even a dry well delivers data: rock samples, pressures and logs that sharpen the next guess. The industry calls this 'buying information'."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Marine seismic acquisition",
+      "analogy": "Like a ship-borne fish-finder, but aimed kilometres below the seabed and recording with thousands of microphones at once.",
+      "how": [
+        "A seismic vessel sails pre-planned lines over the area, towing an air-gun array and 8-16 long streamers.",
+        "Every few seconds the air guns fire; sound travels down, reflects off rock boundaries and returns.",
+        "Hydrophones in the streamers record the returning echoes for several seconds per shot.",
+        "Data processors remove noise, correct for water depth and move each reflection to its true position (called migration).",
+        "The result is a 2D section or 3D cube that interpreters load into software such as Petrel."
+      ],
+      "thinking": "A pro first asks what question the survey must answer: where is the trap, how deep is it, is there a fluid signal? Then they match survey design (line spacing, offsets, nodes vs streamers) to that question and budget. Rule of thumb: better data costs money now but saves a dry well later.",
+      "risks": "Poor imaging under salt or gas clouds, bad weather days burning ship time, fishing-gear clashes, and marine-mammal disturbance. Processing errors can shift a trap's depth by tens of metres, turning a 'sure' prospect into a miss.",
+      "best": "Run environmental impact studies and marine-mammal observers, use soft-start of air guns, engage fishing communities early, reprocess old data with modern algorithms, and calibrate time-to-depth with every available well."
+    },
+    {
+      "name": "Prospect risking and expected value",
+      "analogy": "Like deciding whether to buy a lottery ticket where you know the odds and the prize: worth it only if odds x prize beats the ticket price.",
+      "how": [
+        "List the petroleum-system elements (source, reservoir, trap, seal) and give each a probability based on evidence.",
+        "Multiply them to get the chance of geological success, Pg.",
+        "Estimate the range of volumes and the value (NPV) if the well succeeds.",
+        "Compute expected monetary value: EMV = Pg x success value - (1 - Pg) x dry-hole cost.",
+        "Rank prospects across the portfolio and drill the best risk-reward ones first."
+      ],
+      "thinking": "Seasoned explorers distrust single numbers. They ask: 'Which element is the weakest link, and can more data (seismic reprocessing, a cheaper nearby well) improve that odds before we spend US$100 million?' They also check for optimism bias: post-drill reviews often show volumes were overestimated.",
+      "risks": "Treating dependent risks as independent, inflating volumes to win budget, ignoring the cost of a commercial failure (oil found but too small to develop), and 'anchoring' on a pretty seismic picture.",
+      "best": "Use peer-assurance panels, consistent company-wide risking guidelines, post-drill look-backs comparing prediction to outcome, and portfolio thinking so one dry hole does not sink the programme."
+    }
+  ],
+  "story": {
+    "title": "Johan Sverdrup, Norway (2010-2011)",
+    "body": "The Utsira High in the Norwegian North Sea had been explored since the 1960s and was considered mostly picked over. In 2010 Lundin's well 16/2-6 (Avaldsnes) found oil, and in 2011 Statoil (now Equinor) proved a neighbouring discovery; the two turned out to be one giant field, named Johan Sverdrup. With reserves of roughly 2.7 billion barrels of oil equivalent, it started producing in 2019 and became one of Western Europe's largest fields. Lesson: a fresh play idea plus good seismic can unlock giants even in 'mature' basins. Never assume an area is finished."
+  },
+  "hunt": "An exploration team presents a new prospect offshore West Africa. Slide 3: 'Pg: source 95%, reservoir 90%, trap 90%, seal 90% - overall chance of success 90%.' Slide 4: 'The trap sits in an area with no wells within 80 km; we have 2D seismic only, lines 5 km apart.' The manager is asked to approve a US$90 million well. What is the problem?\nAnswer: Two problems. First, the maths: 0.95 x 0.90 x 0.90 x 0.90 is about 69%, not 90% - the elements must be multiplied. Second, the inputs are wildly optimistic for a frontier area with sparse 2D data and no nearby well control; realistic frontier odds are often 10-25%. The right move is to challenge the risking, and probably shoot 3D seismic before committing.",
+  "lab": {
+    "title": "Convert a seismic echo to depth and decide whether to drill",
+    "goal": "Turn seismic travel time into depth and calculate a prospect's expected monetary value like an exploration manager.",
+    "steps": [
+      "Note that seismic records two-way time (TWT): the sound goes down and comes back.",
+      "Convert TWT to depth using depth = average velocity x TWT / 2.",
+      "Multiply the four risk elements to get the chance of success.",
+      "Calculate EMV and decide: drill, buy more data, or walk away."
+    ],
+    "numbers": [
+      {
+        "label": "Depth of the target horizon",
+        "calc": "2,500 m/s x 2.0 s / 2 = 2,500 m",
+        "explain": "Sound travels at about 2,500 m/s through these rocks and takes 2.0 s for the round trip, so the reflector is about 2,500 m below the surface. Divide by 2 because the echo went down and back."
+      },
+      {
+        "label": "Chance of geological success (Pg)",
+        "calc": "0.9 (source) x 0.7 (reservoir) x 0.6 (trap) x 0.8 (seal) = 0.30",
+        "explain": "Each element must work. Multiplying gives about a 30% chance of finding hydrocarbons - a typical value for a decent prospect near existing fields."
+      },
+      {
+        "label": "Expected monetary value",
+        "calc": "0.30 x US$500 million - 0.70 x US$60 million = 150 - 42 = US$108 million",
+        "explain": "If it works the field is worth about US$500 million (NPV); if dry we lose the US$60 million well. Weighted by the odds, the bet is worth about +US$108 million, so it is worth drilling."
+      }
+    ],
+    "answer": "The target is about 2,500 m deep, Pg is about 30%, and EMV is about +US$108 million. Positive EMV means drill, but a pro would also check: can we afford the 70% chance of losing US$60 million, and is the trap (the weakest element at 60%) worth de-risking with better seismic first?"
+  },
+  "tech": {
+    "title": "Tech edge: a Monte Carlo prospect evaluator",
+    "why": "Exploration teams live on probabilities, and many still use spreadsheets. A programmer who can build transparent risking and Monte Carlo tools, or automate seismic data handling, is valuable. Geophysical data scientists use Python with libraries such as segyio (for SEG-Y seismic files) alongside Petrel. Public practice data exists: Equinor's Volve dataset and the Dutch NLOG portal both publish real seismic and well data.",
+    "lang": "python",
+    "explain": "The script multiplies risk elements into Pg, then simulates 10,000 drilling outcomes: success draws a random field value, failure loses the dry-hole cost. The average is the expected monetary value. It also converts seismic two-way time to depth. Extend it by reading real velocities from a well, adding commercial-success risk, or ranking a list of prospects.",
+    "code": "import random\nrandom.seed(7)\n# Prospect risking: chance of geologic success = product of independent factors\nfactors = {\"source\": 0.9, \"reservoir\": 0.7, \"trap\": 0.6, \"seal\": 0.8}\npg = 1.0\nfor name, p in factors.items():\n    pg *= p\nprint(f\"Chance of success (Pg): {pg:.0%}\")\ndry_hole_cost = 60          # US$ million, lost if the well is dry\ntrials, total = 10000, 0.0\nfor _ in range(trials):\n    if random.random() < pg:\n        total += random.lognormvariate(6.2, 0.6)   # success NPV, US$ million\n    else:\n        total -= dry_hole_cost\nemv = total / trials\nprint(f\"Expected monetary value: US${emv:,.0f} million\")\nprint(\"Drill it\" if emv > 0 else \"Walk away or buy more data\")\n# Seismic time-to-depth: depth = velocity x two-way time / 2\nfor twt in (1.0, 2.0, 3.0):\n    print(f\"TWT {twt} s at 2,500 m/s -> {2500 * twt / 2:,.0f} m deep\")"
+  },
+  "terms": [
+    {
+      "term": "Play",
+      "def": "A geological idea that can be repeated across a region, e.g. 'deepwater sands sealed by shale in this basin'. Many prospects can belong to one play.",
+      "use": "Since the play was proven by the first discovery, every prospect on trend just got less risky."
+    },
+    {
+      "term": "Prospect",
+      "def": "A specific mapped target, ready to drill, with estimated volumes and chance of success.",
+      "use": "We have three prospects in the block; the northern one has the best risk-reward, so it goes first."
+    },
+    {
+      "term": "Seismic survey",
+      "def": "Sending sound waves into the ground and recording the echoes to build a picture of rock layers below.",
+      "use": "We will not drill until the new 3D seismic survey is processed and the trap is properly imaged."
+    },
+    {
+      "term": "Bright spot",
+      "def": "An unusually strong seismic reflection that can indicate gas or light oil in a sand, but can also be a false alarm.",
+      "use": "The bright spot conforms to structure, which is encouraging, but we have been fooled by low-saturation gas before."
+    },
+    {
+      "term": "Chance of geological success (Pg)",
+      "def": "The probability that a well finds hydrocarbons, calculated by multiplying the odds of source, reservoir, trap and seal all working.",
+      "use": "Our Pg is 28%, and the seal is the weakest link."
+    },
+    {
+      "term": "Dry hole",
+      "def": "A well that finds no hydrocarbons, or not enough to be worth producing. It is plugged and abandoned.",
+      "use": "It was a dry hole, but the pressure data told us the seal works, so the play is still alive."
+    },
+    {
+      "term": "Wildcat well",
+      "def": "An exploration well drilled in an area with no existing production nearby, carrying high risk and high potential reward.",
+      "use": "This is a true wildcat: the nearest well is 120 km away, so budget for a low chance of success."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A prospect has source 0.9, reservoir 0.8, trap 0.5, seal 0.9. What is its chance of geological success?",
+      "options": [
+        "About 78%",
+        "About 50%",
+        "About 32%",
+        "About 90%"
+      ],
+      "answer": 2,
+      "why": "Multiply: 0.9 x 0.8 x 0.5 x 0.9 = 0.324. All elements must work, so the combined odds are lower than any single one."
+    },
+    {
+      "q": "Why do explorers still value a dry hole?",
+      "options": [
+        "It provides rock, pressure and log data that improve future predictions",
+        "Regulators refund the full cost of dry holes",
+        "Dry holes can always be converted to water wells for profit",
+        "It proves the whole basin has no oil"
+      ],
+      "answer": 0,
+      "why": "A dry hole 'buys information'. One dry well rarely condemns a basin, and the cost is not refunded, but the data sharpens the next decision."
+    },
+    {
+      "q": "What does 4D seismic add compared to 3D seismic?",
+      "options": [
+        "A higher-frequency sound source",
+        "Imaging below salt layers",
+        "Repeated 3D surveys over time to see how fluids moved during production",
+        "A fourth sensor type on the seabed"
+      ],
+      "answer": 2,
+      "why": "The fourth dimension is time. Comparing surveys years apart shows swept and unswept zones, guiding where to drill new wells."
+    },
+    {
+      "q": "Seismic shows a strong bright spot, but the nearest well is 100 km away and the anomaly does not follow the shape of the trap. What is the professional reaction?",
+      "options": [
+        "Drill immediately - bright spots mean gas",
+        "Be cautious: it may be a false indicator, so check if it fits geology and consider more data",
+        "Ignore seismic and rely on surface oil seeps",
+        "Double the volume estimate"
+      ],
+      "answer": 1,
+      "why": "Bright spots can be caused by low-saturation gas or other rock contrasts. An anomaly that does not conform to the structure is a red flag."
+    },
+    {
+      "q": "An exploration well costs US$80 million; success value is US$300 million with Pg 20%. What is the EMV?",
+      "options": [
+        "+US$60 million",
+        "+US$220 million",
+        "-US$4 million",
+        "-US$80 million"
+      ],
+      "answer": 2,
+      "why": "EMV = 0.2 x 300 - 0.8 x 80 = 60 - 64 = -US$4 million. Slightly negative: improve the odds or the value, or pass."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a graduate role at an exploration company asks: 'How would you decide whether a prospect is worth drilling?'",
+    "model": "I would start with the geology: is it part of a proven play, and how well is the trap imaged on 3D seismic? Then I would risk the elements - source, reservoir, trap and seal - and multiply them to get the chance of geological success. Combining that with the volume range and the dry-hole cost gives an expected monetary value. If the EMV is positive and the company can absorb the downside, drill; if one element is very uncertain, I would ask whether cheaper data, like reprocessing seismic, could de-risk it first."
+  },
+  "reflect": "Think of a decision in your own life where you acted with incomplete information. How would writing down the separate 'risk elements' and multiplying them have changed your choice?"
+}

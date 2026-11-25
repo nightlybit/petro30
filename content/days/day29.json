@@ -1,0 +1,226 @@
+{
+  "day": 29,
+  "week": 5,
+  "title": "Getting in: roles, routes, CVs and beating aptitude tests",
+  "theme": "Careers & Aptitude Tests",
+  "minutes": 60,
+  "mindset": "Hiring is a funnel of filters - CV screen, aptitude tests, interviews, assessment day - and you get hired by preparing for each filter on purpose, not by hoping.",
+  "cards": [
+    {
+      "title": "The map of jobs",
+      "body": "Oil and gas hires far more than engineers. **Technical**: geoscientists, petroleum, reservoir, drilling, production, process and facilities engineers. **Operations**: control room operators, technicians, maintenance crews. **HSE**: safety, environment and occupational health specialists. **Commercial**: economists, planners, contracts and procurement, traders, gas marketers. **Corporate**: finance, HR, legal, community relations. **Digital**: data analysts, data engineers, OT and cyber specialists, digital twin and software teams. Analogy: a hospital needs surgeons, but also nurses, pharmacists, IT and accountants. As a programmer, data and digital roles are your front door; operations knowledge makes you stand out."
+    },
+    {
+      "title": "Who hires, and the routes in",
+      "body": "Employers: IOCs (Shell, ExxonMobil, Chevron, TotalEnergies, bp), NOCs (NNPC Ltd, Saudi Aramco, Petrobras), independents (in Nigeria, firms such as Seplat Energy), service companies (SLB, Halliburton, Baker Hughes), engineering contractors, traders and regulators. Routes: **graduate programmes**, **internships** (in Nigeria, SIWES for students and NYSC placements for graduates), **experienced hires**, and **contract roles** through agencies. Service companies often hire more people than operators and give tough, fast field experience. Analogy: there are many doors into a stadium; the main gate has the longest queue."
+    },
+    {
+      "title": "Graduate trainee programmes",
+      "body": "A **graduate trainee programme** is a structured 1-3 year entry scheme: rotations through departments, a mentor, formal training and a permanent job at the end. Shell, bp, TotalEnergies, ExxonMobil, Chevron, SLB and many NOCs run them. In Europe, many open in autumn for start dates the next year; in Nigeria, intakes are irregular and draw huge numbers of applicants, so tests are the main filter. Warning: fake recruitment adverts asking for 'form fees' are common; NNPC has repeatedly warned that it does not charge applicants. Apply only through official careers sites."
+    },
+    {
+      "title": "A CV that gets past robots and humans",
+      "body": "Large employers screen CVs with an **applicant tracking system** (ATS) that searches for keywords, then a recruiter skims for seconds. So: one to two pages, simple layout (no tables or text inside images), keywords copied honestly from the job advert, and bullets with numbers: \"Built a Python tool to forecast decline on 24 wells from public Volve data, cutting analysis time from 2 days to 20 minutes.\" Add relevant certificates (for example NEBOSH for HSE), a project portfolio link and a clean LinkedIn profile. Delete 'hardworking team player'; show evidence instead."
+    },
+    {
+      "title": "How aptitude tests work",
+      "body": "Aptitude (psychometric) tests measure how you reason, not what you studied. Common types: **numerical**, **verbal**, **logical/abstract**, **mechanical** and **situational judgement**, sometimes with personality questionnaires or game-based tests. Big publishers include SHL, Saville Assessment, Korn Ferry (formerly Talent Q), Aon (cut-e), Cappfinity and Pearson TalentLens (Watson-Glaser, Bennett Mechanical). Your score is compared with a **norm group** of similar candidates, and the employer sets a cut-off. Some tests are adaptive: questions get harder as you succeed. Many firms retest shortlisted candidates in person to verify scores."
+    },
+    {
+      "title": "Timing strategy: speed with accuracy",
+      "body": "Most tests give roughly 45-90 seconds per question; divide total time by question count before starting. Rules that work: read the question before the data, estimate to eliminate silly options, never spend more than double your average time on one item, and flag-and-move if the test allows going back. Check whether wrong answers lose marks; most online tests do not, so never leave blanks at the end. Use a basic calculator you know well. Analogy: an exam is a race with hurdles; jumping each hurdle cleanly beats stopping to polish one."
+    },
+    {
+      "title": "A four-week practice plan",
+      "body": "Week 1: take a timed diagnostic of each test type and log every error by cause (concept, misreading, time). Week 2-3: drill your weakest types for 30 minutes a day, untimed first, then timed. Twice a week, sit a full timed mock in test conditions: quiet room, stable internet, phone away. Week 4: mixed mocks and a review of your error log. Use the **Practice tab** in this app: it has a bank of 1,000+ questions across aptitude, industry and interview topics, plus timed mock tests that simulate the real pressure. Scores improve fast with deliberate practice."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Numerical reasoning tests",
+      "analogy": "Like reading a bank statement under time pressure: the maths is school-level, but you must find the right row fast and avoid silly slips.",
+      "how": [
+        "You get tables or charts (production by quarter, costs by region, exchange rates) and several questions on each.",
+        "Typical skills: percentages and percentage change, ratios, averages, unit and currency conversion, reading the right year or column.",
+        "Answers are multiple choice, often with traps built in, such as the percentage calculated on the wrong base.",
+        "A calculator is usually allowed online; many tests give around a minute per question."
+      ],
+      "thinking": "Strong candidates read the question first, then go to only the data needed. They estimate before calculating (\"about 15%, so 17.6% must be the trap\") and check units: thousands vs millions, bbl/d vs bbl per year.",
+      "risks": "Percentage change on the wrong base, mixing up 'percentage points' and 'percent', reading the wrong year, rounding too early, and running out of time on one hard chart.",
+      "best": "Master the core formulas (change = new - old, divided by old; ratio splits; weighted averages), practise mental estimation, and drill timed sets from the Practice tab until a minute per question feels normal."
+    },
+    {
+      "name": "Verbal, logical and abstract reasoning tests",
+      "analogy": "Verbal tests are like being a careful referee: you only call what the rule book (the passage) says. Abstract tests are like spotting the pattern in a sequence of dance moves to predict the next one.",
+      "how": [
+        "Verbal: read a short passage, then judge statements as True (follows from the passage), False (contradicts it) or Cannot Say (not enough information).",
+        "Critical thinking versions (such as Watson-Glaser) test assumptions, inferences and whether arguments are strong.",
+        "Logical/deductive: syllogisms and rules (\"All A are B; some B are C\") where you decide what must follow.",
+        "Abstract/inductive (also called diagrammatic): sequences or grids of shapes; find the rule (rotation, count, colour, position) and choose the next item.",
+        "Number series (2, 6, 12, 20...) test the same pattern-finding skill."
+      ],
+      "thinking": "In verbal tests, pros switch off their own knowledge: if the passage does not say it, the answer is Cannot Say, even if you know it is true in real life. In abstract tests, they check one feature at a time: number of shapes, then rotation, then shading.",
+      "risks": "Using outside knowledge, confusing 'some' with 'all', missing words like 'only' or 'always', and trying to spot every rule at once in shape puzzles.",
+      "best": "Underline qualifiers (all, some, only, never), practise a checklist of common shape rules, and review why each wrong answer was wrong, not just the right one."
+    },
+    {
+      "name": "Mechanical reasoning and situational judgement tests",
+      "analogy": "Mechanical tests are like playground physics: seesaws, pulleys and spinning gears. Situational judgement tests are like 'what would you do?' scenes from a workplace drama, scored against what the company values.",
+      "how": [
+        "Mechanical: pictures of gears, levers, pulleys, springs, fluids and electrical circuits; questions about direction, speed, force or balance. Common for engineering, technician and field roles; the Bennett test is a well-known example.",
+        "Key rules: meshing gears turn in opposite directions and speed scales with tooth ratio; levers balance when force x distance is equal on both sides; more pulley ropes supporting a load means less force needed.",
+        "Situational judgement (SJT): realistic workplace scenarios with several responses to rate or rank, from most to least effective.",
+        "SJTs are built around the employer's values; in oil and gas, safety, integrity, teamwork and ownership dominate."
+      ],
+      "thinking": "For mechanical items, pros sketch quickly and reason step by step (gear 1 clockwise, gear 2 anticlockwise...). For SJTs they ask: \"What keeps people safe, follows the process, and solves the problem at the right level?\" Safety beats speed every time.",
+      "risks": "In SJTs, picking the 'heroic' answer (doing it yourself without authority), passing every problem to the boss, or ignoring a safety issue to please a senior colleague. In mechanical tests, rushing direction questions.",
+      "best": "Read the company's values and Life-Saving Rules before an SJT, learn the five or six core mechanical rules, and practise with timed sets."
+    }
+  ],
+  "story": {
+    "title": "The 2014-2016 oil price crash and the hiring freeze",
+    "body": "Brent crude fell from over US$110 a barrel in mid-2014 to below US$30 in early 2016, as US shale output soared and OPEC chose not to cut. Companies slashed spending; consultancy Graves & Co estimated that well over 400,000 oil and gas jobs were lost worldwide by 2016. Many graduate programmes paused intakes, and new graduates in Aberdeen, Houston and Lagos faced closed doors. When the industry recovered, it worried about a skills gap as experienced staff retired. Lesson for job seekers: hiring is cyclical. Apply widely (operators, service companies, contractors, digital), keep transferable skills such as data, HSE and commercial knowledge, and be ready when the cycle turns."
+  },
+  "hunt": "Tunde is preparing for a graduate test. His plan: \"My CV is five pages with a photo collage and the line 'hardworking, passionate team player'. I'll take the numerical test in a busy cyber cafe. I never move on until I'm sure, even if one question takes four minutes. A WhatsApp group says paying ₦20,000 to an 'agent' guarantees a slot in the NNPC test, so I've paid.\" What is the problem?\n\nAnswer: Four problems. The paid 'agent' is a classic recruitment scam: genuine employers do not charge to apply. The CV is too long, unreadable by an ATS and has no evidence. Four minutes on one question wrecks his timing. A noisy cafe with unreliable internet hurts performance. Fix: official sites only, a two-page evidence-based CV, a per-question time budget, and a quiet setting.",
+  "lab": {
+    "title": "Mini timed aptitude drill (12 minutes)",
+    "goal": "Experience real test pressure across five test types, then mark yourself and learn the method behind each answer.",
+    "steps": [
+      "Set a 12-minute timer (9 questions, about 80 seconds each). Use pen, paper and a basic calculator. No pausing; flag and move if stuck.",
+      "NUMERICAL. Q1: Output fell from 80,000 to 68,000 bbl/d. Percentage fall? (A) 12% (B) 15% (C) 17.6% (D) 18%. Q2: Rig hire at US$350,000/day for 40 days is 60% of a well's total cost. Total cost? (A) US$22.4m (B) US$8.4m (C) US$23.3m (D) US$35.0m. Q3: A field's liquids are oil and water in the ratio 5:3, total 40,000 bbl/d. Water rate? (A) 15,000 (B) 24,000 (C) 13,333 (D) 25,000.",
+      "VERBAL. Passage: \"The Bonga field lies in more than 1,000 m of water off Nigeria. It began producing in 2005 through an FPSO, and its oil is exported by tanker.\" Q4: 'Bonga oil reaches shore by pipeline.' True, False or Cannot Say? Q5: 'Bonga was the first deepwater field in Nigeria.' True, False or Cannot Say?",
+      "LOGICAL. Q6: Next number: 2, 6, 12, 20, 30, ? (A) 40 (B) 42 (C) 44 (D) 36. Q7: 'All FPSOs are floating facilities. Some floating facilities are drillships.' Does it follow that some FPSOs are drillships? (A) Yes (B) No, not necessarily.",
+      "MECHANICAL. Q8: A lever carries a 600 N load 0.5 m from the pivot. What force at 1.5 m on the other side balances it? (A) 1,800 N (B) 300 N (C) 200 N (D) 100 N. (Bonus: gear A, 20 teeth, turns clockwise at 60 rpm and drives gear B, 40 teeth. Direction and speed of B?)",
+      "SITUATIONAL JUDGEMENT. Q9: A senior technician is about to start welding; the gas test on the permit is from yesterday and he says he is in a hurry. Most effective response? (A) Say nothing: he is senior (B) Report him to HR next week (C) Politely stop the job using stop work authority, ask for a fresh gas test, and inform the supervisor (D) Do the gas test yourself although you are not trained. Then stop the timer and mark."
+    ],
+    "numbers": [
+      {
+        "label": "Q1 percentage fall",
+        "calc": "(80,000 - 68,000) / 80,000 = 12,000 / 80,000 = 15%",
+        "explain": "Answer B. Always divide by the OLD value. 17.6% is the trap: 12,000 divided by the new value 68,000."
+      },
+      {
+        "label": "Q2 total well cost",
+        "calc": "350,000 x 40 = US$14.0m;  14.0 / 0.60 = US$23.3m",
+        "explain": "Answer C. If a part is 60% of the whole, the whole = part / 0.6. US$22.4m is the trap of adding 60% to US$14m."
+      },
+      {
+        "label": "Q3 water rate",
+        "calc": "5 + 3 = 8 parts;  40,000 / 8 = 5,000 per part;  3 x 5,000 = 15,000 bbl/d",
+        "explain": "Answer A. Ratio questions: add the parts, find one part, multiply."
+      },
+      {
+        "label": "Q8 lever balance",
+        "calc": "600 N x 0.5 m = F x 1.5 m  ->  F = 300 / 1.5 = 200 N",
+        "explain": "Answer C. Moments balance: force x distance is equal on both sides. A longer arm needs less force."
+      }
+    ],
+    "answer": "Q1 B (15%). Q2 C (US$23.3m). Q3 A (15,000 bbl/d). Q4 False: the passage says it is exported by tanker. Q5 Cannot Say: the passage does not say whether it was the first, even if you have read that elsewhere; outside knowledge does not count. Q6 B (42): the gaps grow 4, 6, 8, 10, 12. Q7 B: the drillships could be entirely separate from the FPSOs. Q8 C (200 N); bonus: gear B turns anticlockwise at 30 rpm (meshing gears reverse direction; speed x teeth is equal: 60 x 20 = 30 x 40). Q9 C: safety first, using your authority at the right level; A ignores the hazard, B is too late, D is unsafe. Scoring: 8-9 is strong; below 6, drill your weakest type daily in the Practice tab and retake a timed mock in a week."
+  },
+  "tech": {
+    "title": "Tech edge: build your own drill generator",
+    "why": "Programmers have an unfair advantage in test prep: you can generate unlimited practice in exactly your weak spots. The same habit (automating repetitive analysis) is what employers want in petroleum data analysts and production engineers who code. Mention a tool like this in interviews as evidence of self-directed learning, then use the app's Practice tab for curated questions and timed mocks.",
+    "lang": "python",
+    "code": "# Numerical-reasoning drill generator: percentage change, ratios, and pacing\nimport random\nrandom.seed(29)                     # change the seed for a fresh set\ndef pct_change():\n    a = random.randrange(20_000, 90_000, 500); b = a + random.randrange(-8_000, 12_000, 500)\n    return (f\"Output went from {a:,} to {b:,} bbl/d. Percentage change?\", f\"{(b-a)/a:+.1%}\")\ndef ratio():\n    oil, water = random.randint(2, 9) * 1000, random.randint(1, 9) * 1000\n    return (f\"A well makes {oil:,} bbl/d oil and {water:,} bbl/d water. Water cut?\",\n            f\"{water/(oil+water):.1%}  (water / total liquid)\")\ndef unit_cost():\n    capex, bbl = random.choice([600, 900, 1_200, 2_400]), random.choice([40, 60, 80, 120])\n    return (f\"Capex US${capex:,}m, reserves {bbl} million bbl. Capex per barrel?\", f\"US${capex/bbl:.2f}\")\nquestions = [random.choice([pct_change, ratio, unit_cost])() for _ in range(6)]\nminutes = 8\nprint(f\"Pace: {minutes*60/len(questions):.0f} seconds per question\\n\")\nfor i, (q, _) in enumerate(questions, 1):\n    print(f\"Q{i}. {q}\")\nprint(\"\\nAnswers:\")\nfor i, (_, a) in enumerate(questions, 1):\n    print(f\"Q{i}. {a}\")",
+    "explain": "The script randomly builds six industry-flavoured numerical questions (percentage change, water cut, capex per barrel), prints a pacing target, then the questions, then the answers so you can self-mark. Change the seed for a fresh set. Extend it with ratio-split questions, currency conversion, or a timer using the time module that records how long you took per question."
+  },
+  "terms": [
+    {
+      "term": "Graduate trainee programme",
+      "def": "A structured entry scheme (usually 1-3 years) where new graduates rotate through roles with training and mentoring before a permanent position.",
+      "use": "\"Our graduate trainee programme takes about 30 people a year, mostly through online tests and an assessment day.\""
+    },
+    {
+      "term": "Applicant tracking system",
+      "def": "Software that collects job applications and screens CVs automatically, often by keywords, before a human reads them.",
+      "use": "\"Your CV used tables and graphics, so the applicant tracking system couldn't read half of it.\""
+    },
+    {
+      "term": "Psychometric test",
+      "def": "A standardised test of reasoning ability or personality, used by employers to compare candidates fairly.",
+      "use": "\"The psychometric tests cut 12,000 applicants to 600 before any interview.\""
+    },
+    {
+      "term": "Norm group",
+      "def": "The comparison group of previous test-takers against which your score is converted into a percentile.",
+      "use": "\"A raw score of 15 out of 20 put her in the 85th percentile of the graduate norm group.\""
+    },
+    {
+      "term": "Cannot Say",
+      "def": "In verbal reasoning tests, the answer when the passage gives too little information to decide whether a statement is true or false.",
+      "use": "\"Remember: if the text doesn't state it, the answer is Cannot Say, even if you know it from real life.\""
+    },
+    {
+      "term": "Abstract reasoning",
+      "def": "A test of finding patterns and rules in sequences of shapes or symbols, independent of language or maths knowledge; also called diagrammatic or inductive reasoning.",
+      "use": "\"For abstract reasoning, check one feature at a time: count, rotation, then shading.\""
+    },
+    {
+      "term": "Situational judgement test",
+      "def": "A test presenting realistic work scenarios with possible responses to rate or rank, scored against the employer's values.",
+      "use": "\"In the situational judgement test, the safety-first answer was always ranked most effective.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A numerical test question asks for the percentage increase from 50 to 60. A candidate divides 10 by 60. What mistake did they make?",
+      "options": [
+        "Wrong subtraction",
+        "Dividing by the new value instead of the old value",
+        "Rounding too early",
+        "Using the wrong units"
+      ],
+      "answer": 1,
+      "why": "Percentage change = (new - old) / old. 10/50 = 20%, while 10/60 = 16.7% is the classic trap answer."
+    },
+    {
+      "q": "A verbal passage says production started in 2005. The statement says 'the field was discovered in 1996.' You know from news that this is true. What is the correct answer?",
+      "options": [
+        "True",
+        "False",
+        "Cannot Say",
+        "Skip it"
+      ],
+      "answer": 2,
+      "why": "Verbal reasoning tests only what the passage states. Discovery date is not mentioned, so the answer is Cannot Say, whatever you know from elsewhere."
+    },
+    {
+      "q": "A test has 24 questions in 20 minutes. After 10 minutes you are on question 8. What is the best move?",
+      "options": [
+        "Speed up: you are behind pace, so flag hard items and move on",
+        "Slow down to make sure every answer is perfect",
+        "Stop and restart the test",
+        "Answer only the remaining easy questions and leave the rest blank"
+      ],
+      "answer": 0,
+      "why": "Pace is 50 seconds per question, so by 10 minutes you should be near question 12. Keep moving, flag hard items, and guess at the end if there is no negative marking."
+    },
+    {
+      "q": "In an SJT, you see a contractor working at height without a harness. Which response is most likely rated best?",
+      "options": [
+        "Take a photo and post it in the team chat later",
+        "Ignore it, because contractors manage their own safety",
+        "Climb up and fix the harness for him",
+        "Stop the work safely, make sure he is protected, and report it to the supervisor"
+      ],
+      "answer": 3,
+      "why": "Oil and gas SJTs reward immediate, safe intervention through stop work authority plus correct reporting. Ignoring, delaying or acting outside your competence score low."
+    },
+    {
+      "q": "Why do some employers retest shortlisted candidates at an assessment centre?",
+      "options": [
+        "To verify the online score was achieved by the candidate",
+        "To make the process longer",
+        "Because online tests are always inaccurate",
+        "To test typing speed"
+      ],
+      "answer": 0,
+      "why": "Verification tests check that online scores were genuine. If you prepared honestly, a shorter retest is no problem."
+    }
+  ],
+  "talk": {
+    "scenario": "A recruiter on a 15-minute screening call says: \"Walk me through your background, and tell me which role in our graduate programme you're aiming for and why.\"",
+    "model": "I'm a programmer with experience building data tools, and over the past month I've studied the oil and gas value chain end to end, from petroleum systems and reservoir engineering to production, HSE, markets and project economics. I'm aiming for the production or subsurface data track, because that's where data drives daily decisions: well surveillance, predictive maintenance and production forecasting. As evidence, I built a Python decline-curve and production dashboard on Equinor's public Volve dataset, and I understand why process safety and OT boundaries come first. I'd bring strong analytical and coding skills, and I'm ready to learn the operation from the engineers and operators."
+  },
+  "reflect": "Write your own 60-second 'walk me through your background' answer. Then list your three weakest aptitude test types from today's drill and schedule 30 minutes a day in the Practice tab for the next two weeks."
+}

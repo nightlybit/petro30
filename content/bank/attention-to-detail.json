@@ -1,0 +1,650 @@
+{
+  "category": "attention-to-detail",
+  "title": "Attention to detail (error checking)",
+  "group": "Aptitude",
+  "about": "Measures how quickly and accurately you spot differences between records, codes and figures. Used for administrative, finance, operations, data and control-room roles (SHL Checking, Kenexa and similar error-checking tests).",
+  "tips": [
+    "Compare in small chunks of 2-4 characters; whole-word reading lets your brain auto-correct errors.",
+    "Look for the classic errors: transposed digits (47/74), look-alikes (0/O, 1/I, 5/S, 8/B, rn/m) and missing characters.",
+    "Use a finger or cursor as a guide so you do not skip a line.",
+    "Never assume there must be an error - 'all identical' and '0 differences' are sometimes correct.",
+    "Accuracy beats speed: these tests often penalise wrong answers more than unanswered ones."
+  ],
+  "seconds": 40,
+  "questions": [
+    {
+      "id": "atd-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "ORIGINAL FORM\nName:         Oliver Mensah\nAddress:      158 Juniper Road, Northam\nPostcode:     WG4 0NN\nPhone:        0217 083 0129\nCustomer ref: SN-58160-H\n\nSYSTEM COPY\nName:         Oliver Mensah\nAddress:      158 Juniper Road, Northam\nPostcode:     WG4 0NN\nPhone:        0217 083 0129\nCustomer ref: SN-58610-H",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "why": "1 field(s) differ. Customer ref: 'SN-58160-H' vs 'SN-58610-H' ('16' swapped to '61'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "ORIGINAL FORM\nName:         Oliver Kowalski\nAddress:      159 Wexford Drive, Elmsworth\nPostcode:     EK4 4SC\nPhone:        0235 106 8428\nCustomer ref: WF-75875-S\n\nSYSTEM COPY\nName:         Oliver Kowalski\nAddress:      159 Wexfod Drive, Elmsworth\nPostcode:     EK4 4SC\nPhone:        0235 106 842B\nCustomer ref: WF-15875-S",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "why": "3 field(s) differ. Address: '159 Wexford Drive, Elmsworth' vs '159 Wexfod Drive, Elmsworth' ('r' missing); Phone: '0235 106 8428' vs '0235 106 842B' ('8' changed to 'B'); Customer ref: 'WF-75875-S' vs 'WF-15875-S' ('7' changed to '1'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-003",
+      "type": "mcq",
+      "level": 1,
+      "passage": "ORIGINAL FORM\nName:         Hiroshi Nwachukwu\nAddress:      74 Station Approach, Dunmore\nPostcode:     GR5 6ZV\nPhone:        0486 647 5482\nCustomer ref: ZF-48503-D\n\nSYSTEM COPY\nName:         Hiroshi Nwachukwu\nAddress:      74 Station Approach, Dunmore\nPostcode:     GR5 6ZV\nPhone:        0486 647 5482\nCustomer ref: ZF-48503-D",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "why": "No fields differ - every field in the system copy matches the original character for character. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "ORIGINAL FORM\nName:          Oliver Lindqvist\nAddress:       218 Station Approach, Kelburn\nPostcode:      BY7 0EV\nPhone:         0795 478 2268\nCustomer ref:  CZ-50369-R\nDate of order: 01/03/2024\n\nSYSTEM COPY\nName:          Oliver Lindqvist\nAddress:       218 Station Approach, Kelburm\nPostcode:      8Y7 0EV\nPhone:         0795 478 2268\nCustomer ref:  CZ-50369-R\nDate of order: 01/03/2024",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "why": "2 field(s) differ. Address: '218 Station Approach, Kelburn' vs '218 Station Approach, Kelburm' ('n' changed to 'm'); Postcode: 'BY7 0EV' vs '8Y7 0EV' ('B' changed to '8'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-005",
+      "type": "mcq",
+      "level": 2,
+      "passage": "ORIGINAL FORM\nName:          Pedro Brennan\nAddress:       168 Mill Lane, Fairhaven\nPostcode:      RR9 2DH\nPhone:         0576 133 7116\nCustomer ref:  DF-28509-F\nDate of order: 25/12/2023\n\nSYSTEM COPY\nName:          Pedno Brennan\nAddress:       168 Mlll Lane, Fairhaven\nPostcode:      RR4 2DH\nPhone:         0576 133 7116\nCustomer ref:  DF-28509-F\nDate of order: 25/1Z/2023",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "why": "4 field(s) differ. Name: 'Pedro Brennan' vs 'Pedno Brennan' ('r' changed to 'n'); Address: '168 Mill Lane, Fairhaven' vs '168 Mlll Lane, Fairhaven' ('i' changed to 'l'); Postcode: 'RR9 2DH' vs 'RR4 2DH' ('9' changed to '4'); Date of order: '25/12/2023' vs '25/1Z/2023' ('2' changed to 'Z'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "ORIGINAL FORM\nName:          Hiroshi Mensah\nAddress:       108 Crescent Avenue, Elmsworth\nPostcode:      AZ6 4AN\nPhone:         0417 416 7817\nCustomer ref:  CH-08793-U\nDate of order: 01/03/2019\n\nSYSTEM COPY\nName:          Hiroshi Mensah\nAddress:       108 Crescent Avenue, Elmsworth\nPostcode:      AZ6 4NA\nPhone:         0417 416 7817\nCustomer ref:  CH-08793-U\nDate of order: 01/03/2019",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "why": "1 field(s) differ. Postcode: 'AZ6 4AN' vs 'AZ6 4NA' ('AN' swapped to 'NA'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-007",
+      "type": "mcq",
+      "level": 2,
+      "passage": "ORIGINAL FORM\nName:          Leila Varma\nAddress:       48 Beacon Hill Road, Hartwell\nPostcode:      LZ7 7PC\nPhone:         0312 099 0115\nCustomer ref:  WF-40975-Y\nDate of order: 18/07/2021\n\nSYSTEM COPY\nName:          Leil Varma\nAddress:       48 Beacon Hill Road, Hartwell\nPostcode:      LZ7 7PC\nPhone:         0312 099 0115\nCustomer ref:  WF-0975-Y\nDate of order: 1B/07/2021",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 3,
+      "why": "3 field(s) differ. Name: 'Leila Varma' vs 'Leil Varma' ('a' missing); Customer ref: 'WF-40975-Y' vs 'WF-0975-Y' ('4' missing); Date of order: '18/07/2021' vs '1B/07/2021' ('8' changed to 'B'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-008",
+      "type": "mcq",
+      "level": 3,
+      "passage": "ORIGINAL FORM\nName:          Tomasz Whitfield\nAddress:       110 Harbour View, Kelburn\nPostcode:      UM5 6CB\nPhone:         0992 705 2756\nCustomer ref:  XF-82853-L\nDate of order: 09/01/2018\nEmail:         tomasz.whitfield84@webmail.example\n\nSYSTEM COPY\nName:          Tomasz Whtifield\nAddress:       110 Harbour View, Kelbunn\nPostcode:      UM5 6CB\nPhone:         0992 705 2756\nCustomer ref:  XF-82853-L\nDate of order: 09/01/2018\nEmail:         tomasz.whitfield84@webmail.example",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "why": "2 field(s) differ. Name: 'Tomasz Whitfield' vs 'Tomasz Whtifield' ('it' swapped to 'ti'); Address: '110 Harbour View, Kelburn' vs '110 Harbour View, Kelbunn' ('r' changed to 'n'). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-009",
+      "type": "mcq",
+      "level": 3,
+      "passage": "ORIGINAL FORM\nName:          Pedro Fairbanks\nAddress:       198 Larkspur Way, Carrick\nPostcode:      EV2 3CW\nPhone:         0158 030 8058\nCustomer ref:  PD-83424-D\nDate of order: 28/06/2020\nEmail:         pedro.fairbanks3@mailbox.example\n\nSYSTEM COPY\nName:          Pedno Fairbanks\nAddress:       198 Larkspur Way, Carnick\nPostcode:      E2V 3CW\nPhone:         015 030 8058\nCustomer ref:  PD-83424-D\nDate of order: 28/06/2020\nEmail:         pedro.fairbanks3@mailbox.example",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 4,
+      "why": "4 field(s) differ. Name: 'Pedro Fairbanks' vs 'Pedno Fairbanks' ('r' changed to 'n'); Address: '198 Larkspur Way, Carrick' vs '198 Larkspur Way, Carnick' ('r' changed to 'n'); Postcode: 'EV2 3CW' vs 'E2V 3CW' ('V2' swapped to '2V'); Phone: '0158 030 8058' vs '015 030 8058' ('8' missing). All other fields match exactly. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-010",
+      "type": "mcq",
+      "level": 3,
+      "passage": "ORIGINAL FORM\nName:          Nadia Mensah\nAddress:       248 Station Approach, Northam\nPostcode:      RL0 1QB\nPhone:         0377 792 9941\nCustomer ref:  RW-62221-A\nDate of order: 22/05/2024\nEmail:         nadia.mensah51@mailbox.example\n\nSYSTEM COPY\nName:          Nadia Mensah\nAddress:       248 Station Approach, Northam\nPostcode:      RL0 1QB\nPhone:         0377 792 9941\nCustomer ref:  RW-62221-A\nDate of order: 22/05/2024\nEmail:         nadia.mensah51@mailbox.example",
+      "q": "A customer's details were re-typed from the original form into the system. In how many fields does the system copy differ from the original?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "why": "No fields differ - every field in the system copy matches the original character for character. Method: compare field by field, reading in small chunks (2-4 characters) rather than whole words."
+    },
+    {
+      "id": "atd-011",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A.  TX-3028-B1   |   TX-3028-81\nB.  RF-7109-L9   |   RF-7109-L9\nC.  JM-2612-P4   |   JM-2612-P4\nD.  NK-4755-E1   |   NK-4755-E1",
+      "q": "Compare each product code on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 0,
+      "why": "Pair A differs: 'TX-3028-B1' vs 'TX-3028-81' ('B' changed to '8'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-012",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A.  32XB-1656-LF76   |   32XB-1656-LF76\nB.  81PP-7166-YR46   |   81PP-7166-YR46\nC.  56HK-5118-NX60   |   56HK-511B-NX60\nD.  08RC-8620-ZN31   |   08RC-8620-ZN31",
+      "q": "Compare each serial number on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 2,
+      "why": "Pair C differs: '56HK-5118-NX60' vs '56HK-511B-NX60' ('8' changed to 'B'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-013",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A.  LSV/56065/R   |   LSV/56065/R\nB.  YRP/12291/W   |   YRP/12921/W\nC.  ZBZ/13391/A   |   ZBZ/13391/A\nD.  PRZ/58315/S   |   PRZ/58315/S",
+      "q": "Compare each part number on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 1,
+      "why": "Pair B differs: 'YRP/12291/W' vs 'YRP/12921/W' ('29' swapped to '92'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-014",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A.  NHSQ-3336-MMJD-10   |   NHSQ-3336-MMJD-10\nB.  NDWD-8460-PCKA-17   |   NDWD-8460-PCKA-17\nC.  UXQT-9407-CWEK-80   |   UXQT-9407-CWEK-80\nD.  AWZK-7113-XEDV-97   |   AWZK-7I13-XEDV-97",
+      "q": "Compare each licence key on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 3,
+      "why": "Pair D differs: 'AWZK-7113-XEDV-97' vs 'AWZK-7I13-XEDV-97' ('1' changed to 'I'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-015",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A.  J96-169772-PN   |   J96-169772-PN\nB.  K13-874563-KV   |   K13-874563-KV\nC.  L03-490065-EL   |   L03-490065-EL\nD.  Q14-482512-FW   |   Q14-482512-FW",
+      "q": "Compare each batch number on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 4,
+      "why": "All four pairs are identical when compared character by character - do not invent a difference."
+    },
+    {
+      "id": "atd-016",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A.  YX659454   |   YX659454\nB.  CV037340   |   CV033740\nC.  LW474900   |   LW474900\nD.  DR682922   |   DR682922",
+      "q": "Compare each employee ID on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 1,
+      "why": "Pair B differs: 'CV037340' vs 'CV033740' ('73' swapped to '37'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-017",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A.  FPR-05-07140   |   FPR-50-07140\nB.  GZJ-17-80670   |   GZJ-17-80670\nC.  LWQ-15-92211   |   LWQ-15-92211\nD.  GDA-39-40931   |   GDA-39-40931",
+      "q": "Compare each invoice ref on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 0,
+      "why": "Pair A differs: 'FPR-05-07140' vs 'FPR-50-07140' ('05' swapped to '50'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-018",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A.  KB678757837BP   |   KB678757837BP\nB.  EL471343112GS   |   EL471343112GS\nC.  VY723666809SQ   |   VY723666809SQ\nD.  XF605916204WQ   |   XF605916024WQ",
+      "q": "Compare each tracking number on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 3,
+      "why": "Pair D differs: 'XF605916204WQ' vs 'XF605916024WQ' ('20' swapped to '02'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-019",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A.  8292-VF-4420-50-Y8E5   |   8292-VF-4420-50-Y8E5\nB.  3195-YH-7893-62-R5W4   |   3195-YH-7893-62-R5W4\nC.  8400-YL-7154-13-H6D5   |   8400-YL-7145-13-H6D5\nD.  8646-NX-7954-71-U8E1   |   8646-NX-7954-71-U8E1",
+      "q": "Compare each account ref on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 2,
+      "why": "Pair C differs: '8400-YL-7154-13-H6D5' vs '8400-YL-7145-13-H6D5' ('54' swapped to '45'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-020",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A.  FG0-SR61-59R0-P0K3   |   FG0-SR16-59R0-P0K3\nB.  VL8-YP98-38X6-W5J2   |   VL8-YP98-38X6-W5J2\nC.  BR6-UR58-63M4-D0R1   |   BR6-UR58-63M4-D0R1\nD.  AU4-UM46-15Y8-F5A3   |   AU4-UM46-15Y8-F5A3",
+      "q": "Compare each asset tag on the left with the one on the right. Which pair is NOT identical?",
+      "options": [
+        "Pair A",
+        "Pair B",
+        "Pair C",
+        "Pair D",
+        "All four pairs are identical"
+      ],
+      "answer": 0,
+      "why": "Pair A differs: 'FG0-SR61-59R0-P0K3' vs 'FG0-SR16-59R0-P0K3' ('61' swapped to '16'). The other three pairs match exactly."
+    },
+    {
+      "id": "atd-021",
+      "type": "mcq",
+      "level": 1,
+      "passage": "1.  3920 6389   |   3921 6389\n2.  4401 0765   |   4401 0765\n3.  9052 2214   |   9012 2214\n4.  4853 5709   |   4853 5709\n5.  2055 7432   |   2055 7432",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "why": "3 of the 5 pairs are identical. Pairs that differ: row 1 ('3920 6389' vs '3921 6389'); row 3 ('9052 2214' vs '9012 2214'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-022",
+      "type": "mcq",
+      "level": 1,
+      "passage": "1.  8223 4743   |   8223 4743\n2.  4441 7687   |   4481 7687\n3.  7161 2726   |   9161 2726\n4.  9211 5527   |   9121 5527\n5.  3757 9227   |   7357 9227",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "why": "1 of the 5 pairs is identical. Pairs that differ: row 2 ('4441 7687' vs '4481 7687'); row 3 ('7161 2726' vs '9161 2726'); row 4 ('9211 5527' vs '9121 5527'); row 5 ('3757 9227' vs '7357 9227'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-023",
+      "type": "mcq",
+      "level": 1,
+      "passage": "1.  6056 3960   |   6056 3960\n2.  3758 2355   |   3758 2355\n3.  3625 7422   |   3625 7422\n4.  5146 9872   |   5146 9272\n5.  6675 1825   |   6675 1825",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 3,
+      "why": "4 of the 5 pairs are identical. Pairs that differ: row 4 ('5146 9872' vs '5146 9272'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-024",
+      "type": "mcq",
+      "level": 2,
+      "passage": "1.  1576 4216 59   |   1576 4216 57\n2.  9019 8305 47   |   9019 8305 47\n3.  8791 9185 31   |   8791 9185 31\n4.  9893 6926 99   |   9893 6926 29\n5.  3020 3571 82   |   3002 3571 82",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "why": "2 of the 5 pairs are identical. Pairs that differ: row 1 ('1576 4216 59' vs '1576 4216 57'); row 4 ('9893 6926 99' vs '9893 6926 29'); row 5 ('3020 3571 82' vs '3002 3571 82'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "1.  6159 8569 76   |   6159 6569 76\n2.  2461 9594 31   |   2461 9599 31\n3.  3310 6354 00   |   3301 6354 00\n4.  2936 3586 43   |   2936 3886 43\n5.  1765 8049 72   |   8765 8049 72",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 0,
+      "why": "0 of the 5 pairs are identical. Pairs that differ: row 1 ('6159 8569 76' vs '6159 6569 76'); row 2 ('2461 9594 31' vs '2461 9599 31'); row 3 ('3310 6354 00' vs '3301 6354 00'); row 4 ('2936 3586 43' vs '2936 3886 43'); row 5 ('1765 8049 72' vs '8765 8049 72'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-026",
+      "type": "mcq",
+      "level": 2,
+      "passage": "1.  3288 9740 97   |   3208 9740 97\n2.  1321 3220 64   |   1321 2320 64\n3.  5156 7975 32   |   5156 7975 32\n4.  7249 4494 19   |   7249 4494 19\n5.  6940 2858 90   |   6940 2858 90",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answer": 2,
+      "why": "3 of the 5 pairs are identical. Pairs that differ: row 1 ('3288 9740 97' vs '3208 9740 97'); row 2 ('1321 3220 64' vs '1321 2320 64'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-027",
+      "type": "mcq",
+      "level": 3,
+      "passage": "1.  092132481209   |   092132481209\n2.  604544910864   |   604544910846\n3.  857952124054   |   857952214054\n4.  962520761115   |   962520761125\n5.  426198800852   |   426198800842",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "why": "1 of the 5 pairs is identical. Pairs that differ: row 2 ('604544910864' vs '604544910846'); row 3 ('857952124054' vs '857952214054'); row 4 ('962520761115' vs '962520761125'); row 5 ('426198800852' vs '426198800842'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-028",
+      "type": "mcq",
+      "level": 3,
+      "passage": "1.  885688008818   |   885688008818\n2.  449693030235   |   449693030235\n3.  508841594917   |   508841594937\n4.  452168577075   |   452468577075\n5.  969711544199   |   969710544199",
+      "q": "How many of the following pairs of numbers are EXACTLY the same?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": 2,
+      "why": "2 of the 5 pairs are identical. Pairs that differ: row 3 ('508841594917' vs '508841594937'); row 4 ('452168577075' vs '452468577075'); row 5 ('969711544199' vs '969710544199'). Check digit by digit in groups - transposed neighbours (e.g. 47 vs 74) are the easiest errors to miss."
+    },
+    {
+      "id": "atd-029",
+      "type": "mcq",
+      "level": 1,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-25957    71,381.68       INV-25957    71,381.68\nINV-20118    65,083.26       INV-20118    65,083.26\nINV-28244    51,235.97       INV-28244    51,253.97\nINV-22742    62,382.28       INV-22742    62,382.28\nINV-22048    82,448.96       INV-22048    82,448.96",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-25957)",
+        "Row 2 (INV-20118)",
+        "Row 3 (INV-28244)",
+        "Row 4 (INV-22742)",
+        "Row 5 (INV-22048)"
+      ],
+      "answer": 2,
+      "why": "Row 3 does not match: amount 51,235.97 vs 51,253.97 (digits transposed). Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-030",
+      "type": "mcq",
+      "level": 2,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-25805    49,626.98       INV-25805    49,266.98\nINV-20221    66,102.22       INV-20221    66,102.22\nINV-27782    28,843.73       INV-27782    28,843.73\nINV-25076    13,342.10       INV-25076    13,342.10\nINV-24450    94,955.02       INV-24450    94,955.02",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-25805)",
+        "Row 2 (INV-20221)",
+        "Row 3 (INV-27782)",
+        "Row 4 (INV-25076)",
+        "Row 5 (INV-24450)"
+      ],
+      "answer": 0,
+      "why": "Row 1 does not match: amount 49,626.98 vs 49,266.98 (digits transposed). Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-031",
+      "type": "mcq",
+      "level": 2,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-29687    39,928.79       INV-29687    39,928.79\nINV-29775    85,399.40       INV-29775    85,399.40\nINV-24201    81,077.07       INV-24201    81,077.07\nINV-26141    34,910.39       INV-26141    34,910.39\nINV-25376    52,110.62       INV-24376    52,110.62",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-29687)",
+        "Row 2 (INV-29775)",
+        "Row 3 (INV-24201)",
+        "Row 4 (INV-26141)",
+        "Row 5 (INV-25376)"
+      ],
+      "answer": 4,
+      "why": "Row 5 does not match: invoice number INV-25376 vs INV-24376. Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-032",
+      "type": "mcq",
+      "level": 2,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-25731    89,226.06       INV-25731    89,226.06\nINV-28260    80,943.44       INV-28260    80,934.44\nINV-26214    78,830.94       INV-26214    78,830.94\nINV-20254    82,900.45       INV-20254    82,900.45\nINV-26130    88,669.90       INV-26130    88,669.90",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-25731)",
+        "Row 2 (INV-28260)",
+        "Row 3 (INV-26214)",
+        "Row 4 (INV-20254)",
+        "Row 5 (INV-26130)"
+      ],
+      "answer": 1,
+      "why": "Row 2 does not match: amount 80,943.44 vs 80,934.44 (digits transposed). Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-033",
+      "type": "mcq",
+      "level": 2,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-27072    47,079.05       INV-27072    47,079.05\nINV-25350    60,381.45       INV-25350    60,381.45\nINV-28822    72,208.85       INV-28822    72,208.85\nINV-25561    34,735.25       INV-45561    34,735.25\nINV-25148    10,580.66       INV-25148    10,580.66",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-27072)",
+        "Row 2 (INV-25350)",
+        "Row 3 (INV-28822)",
+        "Row 4 (INV-25561)",
+        "Row 5 (INV-25148)"
+      ],
+      "answer": 3,
+      "why": "Row 4 does not match: invoice number INV-25561 vs INV-45561. Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-034",
+      "type": "mcq",
+      "level": 3,
+      "passage": "PURCHASE LEDGER                 BANK STATEMENT\nINV-26397    64,896.81       INV-26397    64,896.81\nINV-25326    48,297.11       INV-25326    48,297.11\nINV-26596    20,323.92       INV-26596    20,233.92\nINV-27549    93,772.96       INV-27549    93,772.96\nINV-26573    12,393.94       INV-26573    12,393.94",
+      "q": "Each row should show the same invoice number and amount in the ledger and on the bank statement. Which row contains a mismatch?",
+      "options": [
+        "Row 1 (INV-26397)",
+        "Row 2 (INV-25326)",
+        "Row 3 (INV-26596)",
+        "Row 4 (INV-27549)",
+        "Row 5 (INV-26573)"
+      ],
+      "answer": 2,
+      "why": "Row 3 does not match: amount 20,323.92 vs 20,233.92 (digits transposed). Every other row agrees in both invoice number and amount. Check the reference AND the amount on each row."
+    },
+    {
+      "id": "atd-035",
+      "type": "mcq",
+      "level": 1,
+      "passage": "786997 375792 453441 679864",
+      "q": "How many times does the digit 3 appear in the string below?",
+      "options": [
+        "3",
+        "1",
+        "5",
+        "2"
+      ],
+      "answer": 3,
+      "why": "The digit 3 appears 2 times. Counting block by block: 0 + 1 + 1 + 0 = 2. Counting in fixed blocks and adding the subtotals prevents losing your place."
+    },
+    {
+      "id": "atd-036",
+      "type": "mcq",
+      "level": 1,
+      "passage": "007795 026540 950286 329957",
+      "q": "How many times does the digit 7 appear in the string below?",
+      "options": [
+        "3",
+        "2",
+        "6",
+        "4"
+      ],
+      "answer": 0,
+      "why": "The digit 7 appears 3 times. Counting block by block: 2 + 0 + 0 + 1 = 3. Counting in fixed blocks and adding the subtotals prevents losing your place."
+    },
+    {
+      "id": "atd-037",
+      "type": "mcq",
+      "level": 2,
+      "passage": "945266 749027 341654 351352 293559 623344",
+      "q": "How many times does the digit 3 appear in the string below?",
+      "options": [
+        "9",
+        "5",
+        "6",
+        "7"
+      ],
+      "answer": 2,
+      "why": "The digit 3 appears 6 times. Counting block by block: 0 + 0 + 1 + 2 + 1 + 2 = 6. Counting in fixed blocks and adding the subtotals prevents losing your place."
+    },
+    {
+      "id": "atd-038",
+      "type": "mcq",
+      "level": 2,
+      "passage": "719422 690073 233433 975328 521713 694314",
+      "q": "How many times does the digit 8 appear in the string below?",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "4"
+      ],
+      "answer": 1,
+      "why": "The digit 8 appears 1 times. Counting block by block: 0 + 0 + 0 + 1 + 0 + 0 = 1. Counting in fixed blocks and adding the subtotals prevents losing your place."
+    },
+    {
+      "id": "atd-039",
+      "type": "mcq",
+      "level": 3,
+      "passage": "855558 3S833S 55B5BE S883B5 B8E3B3 S3E5SB BSEBEE 583BE8",
+      "q": "How many times does the character '8' appear in the string below?",
+      "options": [
+        "8",
+        "7",
+        "10",
+        "9"
+      ],
+      "answer": 0,
+      "why": "The character '8' appears 8 times. Counting block by block: 2 + 1 + 0 + 2 + 1 + 0 + 0 + 2 = 8. Counting in fixed blocks and adding the subtotals prevents losing your place. Do not confuse '8' with its look-alike ('B')."
+    },
+    {
+      "id": "atd-040",
+      "type": "mcq",
+      "level": 3,
+      "passage": "E3S385 8SE533 33S8B5 5838B8 BESS38 BB555E E5SSE3 85SBBE",
+      "q": "How many times does the character '8' appear in the string below?",
+      "options": [
+        "11",
+        "6",
+        "7",
+        "8"
+      ],
+      "answer": 3,
+      "why": "The character '8' appears 8 times. Counting block by block: 1 + 1 + 1 + 3 + 1 + 0 + 0 + 1 = 8. Counting in fixed blocks and adding the subtotals prevents losing your place. Do not confuse '8' with its look-alike ('B')."
+    }
+  ]
+}

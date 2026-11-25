@@ -1,0 +1,206 @@
+{
+  "day": 11,
+  "week": 2,
+  "title": "Drilling 101: making a hole kilometres deep",
+  "theme": "Drilling",
+  "minutes": 45,
+  "mindset": "Drilling is a race against time in a hostile, invisible place - every day of rig time is money, but every shortcut is a risk.",
+  "cards": [
+    {
+      "title": "Why drilling is the industry's biggest bill",
+      "body": "Drilling is often the largest single cost in upstream oil and gas. An onshore US shale well costs roughly US$6-10 million; a deepwater well US$50-200 million. Most of that cost is time: rigs and services are hired by the day. So drillers obsess over speed and avoiding trouble. Analogy: it is like renting a very expensive film studio by the hour - every hour the crew waits for a missing part, the meter keeps running."
+    },
+    {
+      "title": "Choosing the right rig",
+      "body": "**Land rigs** move between pads on trucks. Offshore, a **jackup** stands on legs lowered to the seabed, in water up to about 120-150 m, common in Nigeria's shallow offshore and the Middle East. A **semisubmersible** floats on submerged pontoons, held by anchors or thrusters, for deep water. A **drillship** is a ship with a derrick in the middle, ideal for ultra-deep water beyond 3,000 m. In 2024, offshore day rates ran from roughly US$100,000-200,000 for jackups to around US$400,000-500,000 for top drillships."
+    },
+    {
+      "title": "The drill string: a long spinning straw",
+      "body": "The **drill string** is a chain of steel pipes, each about 9-10 m long, screwed together and turned from surface by a top drive. At the bottom sits the bottom-hole assembly: heavy drill collars for weight, sensors, often a downhole motor or steering tool, and the bit. A 5 km string is proportionally thinner than spaghetti, so it bends, twists and vibrates. The driller 'feels' downhole conditions through surface readings like torque, weight and pump pressure."
+    },
+    {
+      "title": "Bits: chewing through rock",
+      "body": "Two main bit types. **Roller cone bits** have rotating toothed cones that crush rock, like a pestle. **PDC bits** (polycrystalline diamond compact) have fixed synthetic-diamond cutters that shear rock, like a plane on wood; they now drill most footage worldwide. Speed is measured as **rate of penetration** (ROP), in metres or feet per hour. Soft shale may drill at 50+ m/hour; hard rock at a few m/hour. Each trip to change a worn bit can cost a day."
+    },
+    {
+      "title": "Drilling mud: the well's blood",
+      "body": "**Drilling mud** (drilling fluid) is pumped down the drill string, out through the bit and back up the annulus (the gap between pipe and hole). It cools the bit, carries cuttings to surface, holds the hole open and, crucially, its weight presses on formation fluids to stop them flowing in. Mud is water-based, oil-based or synthetic, weighted with barite. **Mud weight** is measured in pounds per gallon (ppg); water is about 8.3 ppg. Mud engineers tune it constantly."
+    },
+    {
+      "title": "Casing and cementing: building the well in sections",
+      "body": "A well is drilled like a telescope in reverse: a wide hole first, then progressively narrower sections. After each section, steel pipe called **casing** is run in and **cemented** in the gap behind it. Casing stops the hole collapsing, isolates water aquifers and high-pressure zones, and lets the next section be drilled with a different mud weight. A deep well may have 5-7 casing strings, from about 30-inch conductor down to 7-inch liner. Bad cement is a leading cause of well-integrity problems."
+    },
+    {
+      "title": "Well design and directional drilling",
+      "body": "Before spudding (starting to drill), engineers write a well design: target, trajectory, casing depths, mud plan, expected pressures and contingencies. Wells need not be vertical. **Directional drilling** steers the bit with downhole motors or rotary steerable systems, reaching targets kilometres sideways from the rig. This lets one offshore platform drain a whole field, or reach under towns and lakes. Extended-reach wells at Russia's Sakhalin and the UK's Wytch Farm reach over 10 km horizontally."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The drilling cycle and circulating system",
+      "analogy": "Like a dentist's drill with a water jet: spin the cutter, pump fluid through it to cool and wash away debris, and suck everything back out.",
+      "how": [
+        "Mud pumps push drilling fluid down the drill string at high pressure (often 2,000-5,000 psi).",
+        "The fluid jets out of nozzles in the bit, cleaning and cooling it while the string rotates.",
+        "Mud and cuttings rise up the annulus to surface, where shale shakers sieve out the cuttings for the mud logger.",
+        "Cleaned mud returns to the mud pits, is re-weighted and recirculated; pit volumes are monitored constantly.",
+        "When a section reaches casing depth, the string is pulled out, casing is run and cemented, and drilling resumes with a smaller bit."
+      ],
+      "thinking": "A pro reads the well as a pressure system: is hole cleaning good (cuttings coming back at the right rate)? Are torque and drag rising (a sign of a sticking hole)? Are pit volumes stable? They plan to drill fast but never at the expense of hole condition.",
+      "risks": "Stuck pipe (the string gets trapped), lost circulation (mud escapes into fractured rock), hole collapse, bit balling in sticky shale, and equipment failures - all creating non-productive time costing hundreds of thousands to millions of dollars.",
+      "best": "Use offset well data to anticipate hazards, real-time monitoring centres, drilling optimisation (weight, RPM and flow tuned per formation), and 'drill the well on paper' sessions with the whole crew before spud."
+    },
+    {
+      "name": "Casing design and cementing",
+      "analogy": "Like lining a tunnel with concrete rings in sections, each ring sealed to the rock so water cannot leak from one level to another.",
+      "how": [
+        "Engineers plot pore pressure and fracture pressure against depth to choose where each casing string must be set.",
+        "Each casing is sized for burst (internal pressure), collapse (external pressure) and tension (its own weight).",
+        "Casing is run into the hole; cement slurry is pumped down inside and up into the annulus behind it.",
+        "After the cement sets, a pressure test and sometimes a cement evaluation log confirm the seal."
+      ],
+      "thinking": "Pros ask 'What does this barrier have to hold back, and how will we prove it works?' They never assume cement is good: they verify by testing, returns observed during the job and logs.",
+      "risks": "Channelled or contaminated cement, mud not fully displaced, gas migration while cement sets, casing worn by drilling, and skipping verification under schedule pressure (a factor at Macondo, Day 12).",
+      "best": "Use centralisers to centre casing, condition mud before cementing, lab-test slurries at well conditions, follow industry standards (e.g. API guidance), and treat cement as an unverified barrier until tested."
+    }
+  ],
+  "story": {
+    "title": "Spindletop and rotary drilling, Texas (1901)",
+    "body": "On 10 January 1901, the Lucas well at Spindletop, near Beaumont, Texas, blew oil over 40 m into the air, flowing an estimated 100,000 barrels per day for days before it was controlled. Cable-tool rigs, which pound rock, struggled in the area's loose sands. The drillers, the Hamill brothers, used a rotary rig and circulated muddy water to hold the hole open and lift cuttings - an early form of drilling mud. Spindletop launched the Texas oil boom and companies that became Texaco and Gulf Oil. Lesson: rotary drilling with mud became the industry standard, and the gusher itself showed why controlling well pressure matters."
+  },
+  "hunt": "A drilling plan for a deepwater well offshore Angola shows: 'Total time 45 days at US$1.1 million/day spread rate. Contingency: 0 days. Offset wells in the block averaged 22% non-productive time (stuck pipe, lost circulation). Budget: US$49.5 million.' The finance team is happy. What is the problem?\nAnswer: The plan assumes a perfect well. Offset wells lost about 22% of their time to trouble, so a realistic estimate is roughly 45 x 1.22 = about 55 days, costing about US$60 million - over US$10 million above budget. Good drilling plans use offset data to include contingency (often 10-20%) and mitigation plans for known hazards like stuck pipe and lost circulation.",
+  "lab": {
+    "title": "Estimate a well's time, cost and mud pressure",
+    "goal": "Use rig time and the hydrostatic pressure formula to reason like a drilling engineer.",
+    "steps": [
+      "Estimate drilling hours: 3,000 m of hole at an average ROP of 20 m/hour, plus flat time for casing, logging and trips.",
+      "Convert to days and multiply by the spread rate to get cost.",
+      "Calculate the hydrostatic pressure of 12 ppg mud at 10,000 ft true vertical depth.",
+      "Compare that pressure with the expected formation pressure."
+    ],
+    "numbers": [
+      {
+        "label": "Drilling time",
+        "calc": "3,000 m / 20 m per hour = 150 hours = about 6 days on bottom; plus 14 days flat time = 20 days",
+        "explain": "On-bottom drilling is often less than half the total time. Running casing, cementing, logging and tripping pipe (flat time) take the rest."
+      },
+      {
+        "label": "Well cost",
+        "calc": "20 days x US$1 million/day spread rate + US$15 million materials = about US$35 million",
+        "explain": "The spread rate includes the rig, crew, mud, services and boats. Materials include casing, wellhead and cement. Every extra day adds about US$1 million."
+      },
+      {
+        "label": "Mud hydrostatic pressure",
+        "calc": "0.052 x 12 ppg x 10,000 ft = 6,240 psi",
+        "explain": "0.052 converts ppg and feet into psi. If formation pressure is 5,900 psi, the mud overbalances it by about 340 psi, keeping fluids out of the well."
+      }
+    ],
+    "answer": "About 20 days and US$35 million, and the 12 ppg mud exerts about 6,240 psi at 10,000 ft. A drilling engineer would add contingency from offset wells and check that 6,240 psi stays below the fracture pressure of the weakest rock."
+  },
+  "tech": {
+    "title": "Tech edge: summarise daily drilling reports",
+    "why": "Every rig sends a daily drilling report (DDR) plus real-time sensor streams in the WITSML standard. Operators and service companies hire data engineers to build depth-versus-days dashboards, detect non-productive time, and optimise ROP with machine learning. Public practice data: Equinor's Volve dataset includes real drilling reports and WITSML data. Roles include drilling data analyst and real-time operations centre engineer.",
+    "lang": "python",
+    "explain": "The script reads 10 days of report data (depth and lost hours), draws a text depth-progress chart, and totals non-productive time and its cost at a US$1 million/day spread rate. Extend it to parse real DDR text, classify NPT causes (stuck pipe, weather, waiting on equipment) and plot days vs depth with matplotlib.",
+    "code": "# Daily drilling report summary: (day, depth reached m, hours of non-productive time)\nddr = [(1, 450, 0), (2, 1100, 0), (3, 1500, 2), (4, 1500, 24), (5, 1850, 4),\n       (6, 2300, 0), (7, 2300, 18), (8, 2700, 0), (9, 3050, 6), (10, 3200, 12)]\nspread_rate = 1.0e6                       # US$/day: rig + services + support, deepwater-ish\nplanned_days = 8\nprev = 0\nfor day, depth, npt in ddr:\n    bar = \"#\" * int((depth - prev) / 50)  # metres drilled that day, 1 # = 50 m\n    print(f\"Day {day:2d} {depth:5d} m  {bar}{'  NPT ' + str(npt) + 'h' if npt else ''}\")\n    prev = depth\ntotal_npt_h = sum(n for _, _, n in ddr)\ndays = len(ddr)\nprint(f\"NPT: {total_npt_h} h = {total_npt_h / (24 * days):.0%} of rig time\")\nprint(f\"Cost of NPT: US${total_npt_h / 24 * spread_rate / 1e6:.1f} million\")\nprint(f\"Over plan by {days - planned_days} days = US${(days - planned_days) * spread_rate / 1e6:.0f} million\")"
+  },
+  "terms": [
+    {
+      "term": "Jackup rig",
+      "def": "A mobile offshore rig whose legs are lowered to the seabed to lift the hull above the waves; used in shallow water up to roughly 120-150 m.",
+      "use": "We will use a jackup for the shallow-water infill wells; the semisub is reserved for the deepwater block."
+    },
+    {
+      "term": "Drillship",
+      "def": "A ship with a drilling derrick and dynamic positioning thrusters, used for the deepest water and remote locations.",
+      "use": "Only a drillship can handle 2,500 m of water and stay on station without anchors."
+    },
+    {
+      "term": "Drill string",
+      "def": "The column of steel drill pipe, heavy collars, tools and bit that runs from the rig down to the bottom of the hole.",
+      "use": "We saw torque spikes, so we pulled the drill string to inspect the bottom-hole assembly."
+    },
+    {
+      "term": "Drilling mud",
+      "def": "The fluid pumped through the drill string to cool the bit, carry cuttings and use its weight to control formation pressure.",
+      "use": "The mud engineer raised the mud weight to 13.5 ppg before drilling into the pressured sands."
+    },
+    {
+      "term": "Casing",
+      "def": "Steel pipe run into a drilled hole and cemented in place to hold the hole open and isolate rock layers and pressures.",
+      "use": "We set the 13-3/8 inch casing above the overpressured zone before drilling ahead."
+    },
+    {
+      "term": "Rate of penetration (ROP)",
+      "def": "How fast the bit drills deeper, usually in metres or feet per hour.",
+      "use": "ROP dropped from 40 to 5 m/hr, so either the bit is worn or we hit hard limestone."
+    },
+    {
+      "term": "Non-productive time (NPT)",
+      "def": "Rig time spent not progressing the well because of problems such as stuck pipe, equipment failures or weather.",
+      "use": "NPT on this campaign is 18%, costing us about a week of rig time per well."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An operator plans a well in 2,000 m of water. Which rig type is suitable?",
+      "options": [
+        "Land rig",
+        "Jackup",
+        "Drillship or semisubmersible",
+        "Any rig - water depth does not matter"
+      ],
+      "answer": 2,
+      "why": "Jackups stand on the seabed and only work in shallow water. Deep water needs floating rigs: semisubmersibles or drillships."
+    },
+    {
+      "q": "Which is NOT a main job of drilling mud?",
+      "options": [
+        "Carrying cuttings to surface",
+        "Controlling formation pressure with its weight",
+        "Cooling and cleaning the bit",
+        "Permanently sealing the reservoir for production"
+      ],
+      "answer": 3,
+      "why": "Mud is temporary. Permanent isolation comes from casing and cement, and later completion equipment."
+    },
+    {
+      "q": "Why are wells drilled in sections with several casing strings?",
+      "options": [
+        "To save steel",
+        "Because each section may need different mud weights; casing isolates zones so the next section can be drilled safely",
+        "Regulators require exactly five strings",
+        "To make the well look like a telescope"
+      ],
+      "answer": 1,
+      "why": "Shallow weak rocks cannot hold the heavy mud needed for deeper high-pressure zones, so casing protects them before going deeper."
+    },
+    {
+      "q": "A deepwater rig costs US$1 million per day. Offset wells show 20% NPT on a 40-day plan. What is a realistic extra cost to budget?",
+      "options": [
+        "About US$8 million",
+        "About US$0.2 million",
+        "About US$40 million",
+        "Nothing - plans should assume no problems"
+      ],
+      "answer": 0,
+      "why": "20% of 40 days is 8 days, at US$1 million/day = about US$8 million. Ignoring offset NPT produces unrealistic budgets."
+    },
+    {
+      "q": "What is 12 ppg mud's hydrostatic pressure at 8,000 ft TVD?",
+      "options": [
+        "About 960 psi",
+        "About 4,990 psi",
+        "About 3,460 psi",
+        "About 12,000 psi"
+      ],
+      "answer": 1,
+      "why": "0.052 x 12 x 8,000 = 4,992 psi. The 0.052 constant converts ppg and feet to psi."
+    }
+  ],
+  "talk": {
+    "scenario": "A hiring manager at a drilling contractor asks: 'Why does a deepwater well cost so much more than a land well?'",
+    "model": "Mostly time and spread rate. A land rig might cost tens of thousands of dollars a day, while a deepwater drillship with its services and support vessels can run around a million dollars a day all-in. Deepwater wells are also deeper and more complex: more casing strings, narrow pressure margins, and riser and subsea equipment. Any non-productive time, like stuck pipe or waiting on weather, is multiplied by that spread rate, which is why we invest so much in planning and real-time monitoring."
+  },
+  "reflect": "Drilling balances speed against safety and hole quality. Think of a project where 'moving fast' created hidden problems later. How would a 'drill it on paper first' review have helped?"
+}

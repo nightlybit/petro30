@@ -1,0 +1,226 @@
+{
+  "day": 26,
+  "week": 5,
+  "title": "Environment & communities: the licence you can't buy",
+  "theme": "Environment & Communities",
+  "minutes": 45,
+  "mindset": "A government licence lets you start operating; the trust of the people next door and of investors decides whether you can keep operating.",
+  "cards": [
+    {
+      "title": "Why this decides projects",
+      "body": "Environmental and community issues are not side topics: they stop projects, close fields and move share prices. Shell stopped producing in Ogoniland, Nigeria, in 1993 after mass protests. Communities have taken oil companies to court in London and The Hague over Niger Delta spills. In the USA, the Dakota Access pipeline faced months of protest in 2016. Analogy: you can own your house legally, but if you throw loud parties and dump rubbish in the street every night, the neighbours will make your life impossible. Pros treat environment and people as core project risks."
+    },
+    {
+      "title": "Oil spills: where they come from",
+      "body": "Spills come from corroded or damaged pipelines, equipment failure, operator error, tanker accidents, well blowouts and, in some regions, theft and sabotage. Scale varies hugely. The Exxon Valdez tanker spilled about 260,000 barrels in Alaska in 1989; Deepwater Horizon released roughly 3-5 million barrels into the Gulf of Mexico in 2010. Spilled oil spreads into a thin sheen, its light parts evaporate, and waves churn the rest into a sticky 'chocolate mousse' emulsion. Like cooking oil on a tiled floor, it spreads fast and is far harder to remove than to prevent."
+    },
+    {
+      "title": "Cleaning up: the response toolkit",
+      "body": "Responders contain oil with floating **booms** (like a fence on water), pick it up with **skimmers**, break it into droplets with **dispersants**, or burn it on the surface in calm conditions. On shore they wash, scrape or leave nature to work when cleaning would cause more harm. Mangroves and marshes, common in the Niger Delta, are among the hardest places to clean. Honest numbers: at sea, mechanical recovery often collects only a small fraction of the spill. That is why prevention, early leak detection and fast response matter far more than clean-up heroics."
+    },
+    {
+      "title": "The Niger Delta and Ogoniland",
+      "body": "The Niger Delta is one of the world's largest wetlands and Nigeria's oil heartland since the first commercial find at Oloibiri in 1956. Decades of spills from ageing pipelines, operational failures, crude theft and illegal refining have polluted creeks, farmland and drinking water. Ogoni protests led by Ken Saro-Wiwa's MOSOP gained world attention; he was executed by the military government in 1995. The 2011 UNEP Ogoniland report documented the damage scientifically. Nigeria's regulator for spills is **NOSDRA** (National Oil Spill Detection and Response Agency). Clean-up under HYPREP is still ongoing."
+    },
+    {
+      "title": "Methane and flaring: the invisible problem",
+      "body": "Methane, the main part of natural gas, traps about 80 times more heat than CO2 over 20 years (about 28-30 times over 100 years). It escapes through **venting** (deliberate release), **fugitive leaks** from valves and seals, and flares that burn badly. **Flaring** burns unwanted gas, wasting energy and emitting CO2. World Bank data has long ranked Nigeria among the top flaring countries, alongside Russia, Iraq, Iran and the USA. Satellites such as Sentinel-5P now spot large methane plumes from space, so leaks are no longer secret. The 2021 Global Methane Pledge targets a 30% cut by 2030."
+    },
+    {
+      "title": "Rules, regulators and ESG",
+      "body": "Before a project, most countries require an **Environmental Impact Assessment** (in Nigeria, under the EIA Act of 1992). Regulators set limits for discharges, flaring and spill reporting: NOSDRA and NUPRC in Nigeria, the EPA and BSEE in the USA, and Norway has taxed offshore CO2 since 1991. The EU adopted a methane regulation in 2024 covering imported gas too. Investors score companies on **ESG** (environmental, social, governance) and ask for climate disclosure. Bad scores raise the cost of capital. Analogy: a bank charges a careless driver higher insurance."
+    },
+    {
+      "title": "Communities and the social licence",
+      "body": "Host communities want jobs, contracts, roads, clean water and respect. Nigeria's Petroleum Industry Act 2021 requires operators to fund Host Community Development Trusts with 3% of the previous year's operating expenditure. Good companies hire and buy locally, set up a **grievance mechanism** so complaints are logged and answered, and include community representatives in spill investigations. Bad practice, such as dealing only with a few chiefs or promising projects that never arrive, breeds anger, protests and shutdowns. Like any relationship, trust builds slowly and breaks in one day."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Tiered oil spill response",
+      "analogy": "Like fire services: a kitchen fire is handled with your own extinguisher, a house fire needs the local fire brigade, a forest fire needs national and international help.",
+      "how": [
+        "Tier 1: a small spill handled by the operator's own on-site equipment and trained crew within hours.",
+        "Tier 2: a larger spill needing regional resources, shared industry stockpiles and contractors.",
+        "Tier 3: a major spill needing national and international help, for example from Oil Spill Response Limited (OSRL), an industry-owned cooperative.",
+        "For each tier, the oil spill contingency plan lists equipment, people, call-out times and who notifies the regulator (NOSDRA in Nigeria, the US Coast Guard in American waters).",
+        "Responders model where the oil will drift (wind, currents), protect sensitive sites first (mangroves, fisheries, water intakes), then recover and clean."
+      ],
+      "thinking": "A pro asks: \"What is my worst credible spill, how fast can I get the right tier of equipment there, and which shorelines must I protect first?\" They plan for the worst case, then exercise the plan with drills.",
+      "risks": "Plans that exist only on paper, equipment that is missing or broken, slow notification, poor community communication, and arguments over the cause (operational failure or sabotage) delaying clean-up.",
+      "best": "Regular drills, pre-agreed contracts with Tier 2/3 responders, shoreline sensitivity maps, transparent joint investigation visits with regulators and communities, and fast public reporting."
+    },
+    {
+      "name": "Environmental Impact Assessment (EIA)",
+      "analogy": "Like a doctor's check-up before major surgery: measure the patient's health first, predict how the operation will affect them, and plan the recovery.",
+      "how": [
+        "Screening and scoping: decide if a full EIA is needed and which impacts matter (air, water, wildlife, fishing, health, livelihoods).",
+        "Baseline survey: measure the environment and social conditions before any work, so later change can be proven.",
+        "Impact prediction: model emissions, discharges, noise, land take, traffic and spill scenarios.",
+        "Mitigation: redesign, monitoring and compensation measures, written into an environmental management plan.",
+        "Public consultation and regulator review, then approval with conditions and ongoing monitoring."
+      ],
+      "thinking": "Pros see the baseline as gold: without it, you cannot defend yourself against false claims or prove that you cleaned up properly. They also start the EIA early, because it often sits on the critical path to approval.",
+      "risks": "Copy-paste EIAs, rushed consultation that misses affected groups, baselines done after work starts, and mitigation promises nobody budgets for.",
+      "best": "Independent experts, real community input in local languages, published results, and an environmental management plan with owners, budgets and monitoring data that are reviewed during operations."
+    },
+    {
+      "name": "Leak detection and repair (LDAR)",
+      "analogy": "Like finding a slow puncture in a bicycle tyre: you cannot fix what you cannot find, so you go round systematically with the right tool.",
+      "how": [
+        "Make an inventory of components that can leak: valves, flanges, compressor seals, tank hatches, pneumatic controllers.",
+        "Survey them with optical gas imaging cameras (which make methane visible), handheld sniffers, drones, aircraft or satellites.",
+        "Tag, rank and repair leaks within set deadlines; re-check after repair.",
+        "Replace high-bleed pneumatic devices with low- or zero-bleed ones, and route vented gas to use or to a flare.",
+        "Report measured emissions; frameworks such as UNEP's OGMP 2.0 push companies from estimates towards real measurements."
+      ],
+      "thinking": "Pros know a small number of 'super-emitters' (big leaks) often cause a large share of methane emissions, so frequent wide-area surveys pay off. They also know captured gas has sales value, so LDAR can pay for itself.",
+      "risks": "Relying on emission factors from a spreadsheet instead of measuring, infrequent surveys, slow repairs, and ignoring tanks and flares that are not burning properly.",
+      "best": "Frequent measurement, fast repair targets, continuous monitors at high-risk sites, linking LDAR data to maintenance systems, and publishing methane intensity with independent verification."
+    }
+  ],
+  "story": {
+    "title": "UNEP Ogoniland report, Nigeria, 2011",
+    "body": "At the Nigerian government's request, the UN Environment Programme spent 14 months studying oil contamination in Ogoniland, in Rivers State. Published in August 2011, the report found pollution in soil and groundwater at many sites, often deeper than previously thought. In one community, Nisisioken Ogale, drinking-water wells contained benzene, a cancer-causing chemical, at about 900 times the WHO guideline. UNEP estimated clean-up could take 25 to 30 years and recommended an initial fund of US$1 billion. The government set up HYPREP to implement it, relaunched in 2016. Lesson: pollution left unaddressed becomes a decades-long liability, and independent science is key to restoring trust."
+  },
+  "hunt": "After a pipeline leak near a Niger Delta village, a company plans its response: \"We will meet the paramount ruler at a hotel in the state capital. Our team will determine the cause and send the report to the regulator. Clean-up workers will be brought in from Lagos to save time. No need for a complaints line; people can write to head office.\" What is the problem?\n\nAnswer: Almost everything undermines the social licence. Engagement is narrow (one ruler, far away) instead of with the affected community, women, fishermen and youth. The cause investigation should be a joint investigation visit including the regulator and community representatives, or nobody will trust the result. Local hiring is skipped, and there is no grievance mechanism. Expect anger, disputes and possibly blocked access.",
+  "lab": {
+    "title": "Spills, methane and community money in numbers",
+    "goal": "Size a spill, convert methane to CO2-equivalent, and compute a community trust contribution like an environmental or community-relations professional.",
+    "steps": [
+      "A pipeline leaks 50 barrels per hour. Compare the spill if it is found after 18 hours (manual patrol) versus 1 hour (automatic leak detection).",
+      "An onshore field emits 6,000 tonnes of methane a year. Convert to CO2-equivalent using a 100-year and a 20-year GWP.",
+      "The same field produces 30 million Mcf of gas a year (about 90% methane; 1 Mcf of methane weighs about 0.0192 tonnes). Work out its methane intensity.",
+      "Under the PIA 2021, compute the host community trust contribution for an operator whose previous-year opex was US$400 million."
+    ],
+    "numbers": [
+      {
+        "label": "Spill volume: slow vs fast detection",
+        "calc": "50 bbl/h x 18 h = 900 bbl;  50 bbl/h x 1 h = 50 bbl",
+        "explain": "Fast detection makes the spill 18 times smaller. Leak detection systems often pay for themselves after one avoided spill."
+      },
+      {
+        "label": "Methane as CO2-equivalent",
+        "calc": "6,000 t x 28 = 168,000 t CO2e (100-yr);  6,000 t x 80 = 480,000 t CO2e (20-yr)",
+        "explain": "The same leak looks almost three times worse on the 20-year view, which is why methane cuts are the fastest climate win for the industry."
+      },
+      {
+        "label": "Methane intensity",
+        "calc": "6,000 / (30,000,000 x 0.0192 x 0.9) = 6,000 / 518,400 = 1.16%",
+        "explain": "About 1.2% of the methane produced is lost. Leading operators target around 0.2% or lower, so this field has a big improvement opportunity."
+      },
+      {
+        "label": "Host community trust contribution",
+        "calc": "3% x US$400 million = US$12 million per year",
+        "explain": "A real, recurring budget line. Managed well, it builds roads, clinics and trust; managed badly, it fuels disputes over who controls it."
+      }
+    ],
+    "answer": "Detection time drives spill size: 900 bbl vs 50 bbl. 6,000 t of methane equals about 0.17 Mt CO2e over 100 years or 0.48 Mt over 20 years. Methane intensity is about 1.2%, roughly six times worse than a 0.2% target. The trust contribution is about US$12 million a year. Environmental and social numbers are business numbers."
+  },
+  "tech": {
+    "title": "Tech edge: methane intensity calculator",
+    "why": "Emissions reporting has become a data job. Companies must report methane under frameworks like OGMP 2.0, the EU methane regulation and US EPA rules, combining sensor, drone and satellite data. Emissions analysts and environmental data engineers who can clean measurements, compute intensities and build dashboards are in demand. Public data to practise with: IEA Methane Tracker, World Bank Global Gas Flaring Tracker, and NOSDRA's spill monitor for Nigeria.",
+    "lang": "python",
+    "code": "# Methane intensity and CO2-equivalent for three (hypothetical) assets\nGWP100, GWP20 = 28, 80             # warming power of methane vs CO2 (approx., IPCC AR5/AR6 ranges)\nGAS_DENSITY = 0.0192               # tonnes of CH4 per thousand cubic feet (Mcf) at standard conditions\nassets = {   # name: (gas produced Mcf/yr, methane emitted tonnes/yr, CO2 emitted tonnes/yr)\n    \"Onshore field, old flare\":  (30_000_000, 6_000, 900_000),\n    \"Offshore hub\":              (80_000_000, 1_500, 600_000),\n    \"New LNG-feed field\":        (150_000_000, 900, 450_000),\n}\nfor name, (gas_mcf, ch4_t, co2_t) in assets.items():\n    produced_ch4_t = gas_mcf * GAS_DENSITY * 0.9      # assume gas is ~90% methane\n    intensity = ch4_t / produced_ch4_t * 100           # % of methane produced that leaks/vents\n    co2e100 = co2_t + ch4_t * GWP100\n    co2e20 = co2_t + ch4_t * GWP20\n    print(f\"{name:<26} methane intensity {intensity:.2f}%  \"\n          f\"CO2e(100y) {co2e100/1e6:.2f} Mt  CO2e(20y) {co2e20/1e6:.2f} Mt\")\nprint(\"Benchmark: OGCI members aimed for 0.2% by 2025; best-in-class is below 0.1%\")",
+    "explain": "For each asset, the script converts gas produced into tonnes of methane, divides emitted methane by produced methane to get methane intensity, and adds CO2 to methane times its global warming potential (GWP) for 100-year and 20-year CO2-equivalent. Extend it by loading flaring volumes from the World Bank tracker for several countries, or ranking assets by the cost per tonne of CO2e abated."
+  },
+  "terms": [
+    {
+      "term": "Social licence to operate",
+      "def": "The ongoing acceptance of a project by local communities and wider society, earned through trust and behaviour rather than granted by law.",
+      "use": "\"We have the government licence, but without a social licence to operate those wells will be blocked again.\""
+    },
+    {
+      "term": "Environmental Impact Assessment",
+      "def": "A formal study, required before major projects, that measures the existing environment, predicts a project's impacts and sets out how to reduce them.",
+      "use": "\"The Environmental Impact Assessment needs a wet-season baseline, so start sampling now or we'll miss FID.\""
+    },
+    {
+      "term": "ESG",
+      "def": "Environmental, Social and Governance: how investors and lenders score a company's handling of pollution, communities, safety and ethics.",
+      "use": "\"Our ESG rating dropped after the spill, and two lenders now want a methane plan before they refinance.\""
+    },
+    {
+      "term": "Methane intensity",
+      "def": "Methane emitted as a percentage of the gas (or methane) an operation produces or handles: a key benchmark for gas leakage.",
+      "use": "\"Our methane intensity is 0.8%; peers are under 0.2%, so LDAR on the old compressor station is the priority.\""
+    },
+    {
+      "term": "NOSDRA",
+      "def": "Nigeria's National Oil Spill Detection and Response Agency, which oversees spill reporting, investigation and response.",
+      "use": "\"We must notify NOSDRA within the required time and invite them to the joint investigation visit.\""
+    },
+    {
+      "term": "Remediation",
+      "def": "The clean-up and restoration of polluted soil, water or sediment until it is safe and meets agreed standards.",
+      "use": "\"Surface clean-up was quick, but remediation of the groundwater will take years.\""
+    },
+    {
+      "term": "Grievance mechanism",
+      "def": "A formal, accessible process for community members to raise complaints and get a tracked, timely response from a company.",
+      "use": "\"Most of last year's protests started as small complaints; a working grievance mechanism would have caught them.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A spill occurs in a mangrove creek. Why do responders often prioritise protecting it before the oil arrives?",
+      "options": [
+        "Mangroves are cheap to clean",
+        "Oil sinks immediately in mangroves",
+        "Mangroves are very hard to clean once oiled, and support fisheries and livelihoods",
+        "Regulators ignore open-water spills"
+      ],
+      "answer": 2,
+      "why": "Sensitive shorelines like mangroves trap oil in roots and sediment and are among the hardest to clean. Protecting them first with booms limits long-term damage."
+    },
+    {
+      "q": "Why does methane get so much attention compared with CO2 in oil and gas?",
+      "options": [
+        "It is far more potent in the short term, and many leaks are cheap to fix",
+        "It is the only greenhouse gas companies must report",
+        "It stays in the atmosphere longer than CO2",
+        "It is not produced by oil fields, only by farms"
+      ],
+      "answer": 0,
+      "why": "Methane traps about 80 times more heat than CO2 over 20 years, and fixing leaks or stopping venting is often cheap or even profitable because the gas can be sold."
+    },
+    {
+      "q": "A company's EIA baseline survey was done six months after construction began. Why is that a problem?",
+      "options": [
+        "Baselines are not legally required",
+        "It makes the EIA cheaper",
+        "Weather does not matter for baselines",
+        "The 'before' picture is already changed, so impacts and later clean-up cannot be proven"
+      ],
+      "answer": 3,
+      "why": "A baseline must capture conditions before any work. Otherwise the company cannot show what changed, defend against false claims or prove restoration."
+    },
+    {
+      "q": "A community complains that its trust fund is controlled by a few elites and benefits nobody. What should the operator do first?",
+      "options": [
+        "Ignore it: the money was paid, so the legal duty is done",
+        "Use the grievance mechanism and governance rules to review how the trust is run, with broad community representation",
+        "Stop paying the fund",
+        "Hire more security for the site"
+      ],
+      "answer": 1,
+      "why": "Paying is not enough; the social licence depends on fair, transparent use. Listening, reviewing governance and widening representation addresses the root cause."
+    },
+    {
+      "q": "Which statement about oil spill clean-up at sea is most realistic?",
+      "options": [
+        "Mechanical recovery usually removes over 90% of spilled oil",
+        "Dispersants make oil disappear completely",
+        "Burning oil is safe in any weather",
+        "Recovery often collects only a small fraction, so prevention and fast detection matter most"
+      ],
+      "answer": 3,
+      "why": "Weather, spreading and evaporation limit what booms and skimmers can collect. The best spill is the one that never happens or is stopped within minutes."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer at a company operating in the Niger Delta asks: \"How would you describe our biggest environmental and community challenges, and what would good look like?\"",
+    "model": "The biggest challenges are spills, from ageing infrastructure and also from crude theft and sabotage, plus gas flaring and methane, and a trust deficit with host communities that goes back decades, as the 2011 UNEP Ogoniland report showed. Good looks like fast leak detection and Tier 1 response, transparent joint investigation visits with NOSDRA and community members, and real remediation rather than surface clean-up. On emissions, it means measuring methane, running LDAR, and turning flared gas into power or sales. On the social licence, it means a Host Community Development Trust that is run transparently under the PIA, local hiring, and a grievance mechanism people actually use. Done well, this protects both production and reputation."
+  },
+  "reflect": "Think of a business or institution in your own town that you either trust or distrust. What did it do (or fail to do) to earn that? How would you apply that lesson to an oil company operating next to a fishing village?"
+}

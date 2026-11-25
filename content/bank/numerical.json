@@ -1,0 +1,1969 @@
+{
+ "category": "numerical",
+ "title": "Numerical reasoning",
+ "group": "Aptitude",
+ "about": "Tests how quickly and accurately you work with percentages, ratios, rates, averages, money and number patterns. Used by SHL, Kenexa, Cubiks, Talent Q and Saville tests for graduate and experienced-hire roles across banking, consulting, engineering and energy.",
+ "tips": [
+  "Estimate first: round the numbers to rule out options that are the wrong size before calculating.",
+  "Percentage change always divides by the ORIGINAL value.",
+  "Reverse percentages: divide by the multiplier (e.g. ÷ 1.2 to remove 20% VAT) — never subtract 20%.",
+  "Successive changes multiply: +10% then −10% = 1.1 × 0.9 = 0.99, a 1% fall.",
+  "For ratios, find the value of ONE part first.",
+  "Convert minutes to decimal hours carefully: 15 min = 0.25 h, not 0.15 h.",
+  "Number series: check differences, then ratios, then alternating patterns.",
+  "Don't get stuck — skip a slow question and come back if time allows."
+ ],
+ "seconds": 75,
+ "questions": [
+  {
+   "id": "num-001",
+   "type": "mcq",
+   "level": 1,
+   "q": "A company employs 2,400 people and 35% of them work in operations. How many people work in operations?",
+   "options": [
+    "1,560",
+    "840",
+    "960",
+    "84",
+    "720"
+   ],
+   "answer": 1,
+   "why": "35% of 2,400 = 35/100 × 2,400 = 840. Shortcut: 10% of 2,400 is 240; build 35% from 10%, 5% and 1% blocks (e.g. 35% = 3 × 10% + 5 × 1%). Watch out for answering with the remaining 65% instead."
+  },
+  {
+   "id": "num-002",
+   "type": "mcq",
+   "level": 1,
+   "q": "A laptop priced at £860 is reduced by 15% in a sale. By how much is the price reduced?",
+   "options": [
+    "£86.00",
+    "£12.90",
+    "£129.00",
+    "£731.00",
+    "£172.00"
+   ],
+   "answer": 2,
+   "why": "15% of 860 = 15/100 × 860 = £129.00. Shortcut: 10% of 860 is 86; build 15% from 10%, 5% and 1% blocks (e.g. 15% = 1 × 10% + 5 × 1%). Watch out for answering with the remaining 85% instead."
+  },
+  {
+   "id": "num-003",
+   "type": "mcq",
+   "level": 1,
+   "q": "A survey of 1,250 customers found that 64% were satisfied with the service. How many customers were satisfied?",
+   "options": [
+    "450",
+    "738",
+    "862",
+    "800",
+    "80"
+   ],
+   "answer": 3,
+   "why": "64% of 1,250 = 64/100 × 1,250 = 800. Shortcut: 10% of 1,250 is 125; build 64% from 10%, 5% and 1% blocks (e.g. 64% = 6 × 10% + 4 × 1%). Watch out for answering with the remaining 36% instead."
+  },
+  {
+   "id": "num-004",
+   "type": "mcq",
+   "level": 1,
+   "q": "A 750 ml bottle of cleaning fluid is 12% concentrate. How much concentrate does it contain?",
+   "options": [
+    "9 ml",
+    "660 ml",
+    "127.5 ml",
+    "52.5 ml",
+    "90 ml"
+   ],
+   "answer": 4,
+   "why": "12% of 750 = 12/100 × 750 = 90 ml. Shortcut: 10% of 750 is 75; build 12% from 10%, 5% and 1% blocks (e.g. 12% = 1 × 10% + 2 × 1%). Watch out for answering with the remaining 88% instead."
+  },
+  {
+   "id": "num-005",
+   "type": "mcq",
+   "level": 1,
+   "q": "A charity raised $18,500 and spent 8% of it on administration. How much was spent on administration?",
+   "options": [
+    "$1,480.00",
+    "$2,405.00",
+    "$17,020.00",
+    "$148.00",
+    "$555.00"
+   ],
+   "answer": 0,
+   "why": "8% of 18,500 = 8/100 × 18,500 = $1,480.00. Shortcut: 10% of 18,500 is 1,850; build 8% from 10%, 5% and 1% blocks (e.g. 8% = 0 × 10% + 8 × 1%). Watch out for answering with the remaining 92% instead."
+  },
+  {
+   "id": "num-006",
+   "type": "mcq",
+   "level": 1,
+   "q": "Monthly website visits rose from 48,000 to 57,600. What was the percentage increase?",
+   "options": [
+    "25%",
+    "20%",
+    "16.7%",
+    "16%",
+    "120%"
+   ],
+   "answer": 1,
+   "why": "Change = 9,600. Percentage change = change ÷ ORIGINAL value × 100 = 9,600 ÷ 48,000 × 100 = 20%. Shortcut: new ÷ old = 1.2, so the change is 20%. Dividing by the new value (16.7%) is the classic trap."
+  },
+  {
+   "id": "num-007",
+   "type": "mcq",
+   "level": 1,
+   "q": "A factory's monthly energy use fell from 3,200 MWh to 2,720 MWh. What was the percentage decrease?",
+   "options": [
+    "20%",
+    "11%",
+    "15%",
+    "85%",
+    "17.6%"
+   ],
+   "answer": 2,
+   "why": "Change = 480. Percentage change = change ÷ ORIGINAL value × 100 = 480 ÷ 3,200 × 100 = 15%. Shortcut: new ÷ old = 0.85, so the change is 15%. Dividing by the new value (17.6%) is the classic trap."
+  },
+  {
+   "id": "num-008",
+   "type": "mcq",
+   "level": 2,
+   "q": "A share price fell from $42.50 to $35.70. What was the percentage fall?",
+   "options": [
+    "21%",
+    "19%",
+    "84%",
+    "16%",
+    "12%"
+   ],
+   "answer": 3,
+   "why": "Change = 6.8. Percentage change = change ÷ ORIGINAL value × 100 = 6.8 ÷ 42.5 × 100 = 16%. Shortcut: new ÷ old = 0.84, so the change is 16%. Dividing by the new value (19%) is the classic trap."
+  },
+  {
+   "id": "num-009",
+   "type": "mcq",
+   "level": 1,
+   "q": "The price of a product rose from €75 to €93. What was the percentage increase?",
+   "options": [
+    "20%",
+    "29%",
+    "124%",
+    "19.4%",
+    "24%"
+   ],
+   "answer": 4,
+   "why": "Change = 18. Percentage change = change ÷ ORIGINAL value × 100 = 18 ÷ 75 × 100 = 24%. Shortcut: new ÷ old = 1.24, so the change is 24%. Dividing by the new value (19.4%) is the classic trap."
+  },
+  {
+   "id": "num-010",
+   "type": "mcq",
+   "level": 2,
+   "q": "Applications for a graduate scheme rose from 1,850 to 2,405. What was the percentage increase?",
+   "options": [
+    "30%",
+    "23.1%",
+    "130%",
+    "35%",
+    "26%"
+   ],
+   "answer": 0,
+   "why": "Change = 555. Percentage change = change ÷ ORIGINAL value × 100 = 555 ÷ 1,850 × 100 = 30%. Shortcut: new ÷ old = 1.3, so the change is 30%. Dividing by the new value (23.1%) is the classic trap."
+  },
+  {
+   "id": "num-011",
+   "type": "mcq",
+   "level": 2,
+   "q": "Average delivery time fell from 5.0 days to 3.8 days. What was the percentage reduction?",
+   "options": [
+    "29%",
+    "24%",
+    "20%",
+    "31.6%",
+    "76%"
+   ],
+   "answer": 1,
+   "why": "Change = 1.2. Percentage change = change ÷ ORIGINAL value × 100 = 1.2 ÷ 5 × 100 = 24%. Shortcut: new ÷ old = 0.76, so the change is 24%. Dividing by the new value (31.6%) is the classic trap."
+  },
+  {
+   "id": "num-012",
+   "type": "mcq",
+   "level": 2,
+   "q": "A salary is increased by 10% and then, a year later, cut by 10%. What is the overall percentage change from the original salary?",
+   "options": [
+    "0%",
+    "+2%",
+    "-1%",
+    "-3%",
+    "+1%"
+   ],
+   "answer": 2,
+   "why": "Multiply the factors: 1.1 × 0.9 = 0.99, i.e. an overall change of -1%. Shortcut: for changes a% and b%, overall = a + b + (a×b)/100 = (10) + (-10) + (10×-10)/100 = -1%. Simply adding gives 0%, which is wrong."
+  },
+  {
+   "id": "num-013",
+   "type": "mcq",
+   "level": 2,
+   "q": "A jacket's price is raised by 25% and then reduced by 20% in a sale. What is the overall percentage change in price?",
+   "options": [
+    "+3%",
+    "-2%",
+    "+5%",
+    "0%",
+    "+6%"
+   ],
+   "answer": 3,
+   "why": "Multiply the factors: 1.25 × 0.8 = 1, i.e. an overall change of 0%. Shortcut: for changes a% and b%, overall = a + b + (a×b)/100 = (25) + (-20) + (25×-20)/100 = 0%. Simply adding gives 5%, which is wrong."
+  },
+  {
+   "id": "num-014",
+   "type": "mcq",
+   "level": 2,
+   "q": "A shop's sales fell by 20% in one year and rose by 15% the next. What is the overall percentage change over the two years?",
+   "options": [
+    "-5%",
+    "-4%",
+    "-10%",
+    "+3%",
+    "-8%"
+   ],
+   "answer": 4,
+   "why": "Multiply the factors: 0.8 × 1.15 = 0.92, i.e. an overall change of -8%. Shortcut: for changes a% and b%, overall = a + b + (a×b)/100 = (-20) + (15) + (-20×15)/100 = -8%. Simply adding gives -5%, which is wrong."
+  },
+  {
+   "id": "num-015",
+   "type": "mcq",
+   "level": 2,
+   "q": "A town's population grew by 5% in each of two consecutive years. What is the total percentage growth over the two years?",
+   "options": [
+    "+10.25%",
+    "+11%",
+    "+12%",
+    "+8.25%",
+    "+10%"
+   ],
+   "answer": 0,
+   "why": "Multiply the factors: 1.05 × 1.05 = 1.1025, i.e. an overall change of +10.25%. Shortcut: for changes a% and b%, overall = a + b + (a×b)/100 = (5) + (5) + (5×5)/100 = 10.25%. Simply adding gives 10%, which is wrong."
+  },
+  {
+   "id": "num-016",
+   "type": "mcq",
+   "level": 2,
+   "q": "A share rose 30% in January and fell 30% in February. What is the overall percentage change?",
+   "options": [
+    "-11%",
+    "-9%",
+    "+1%",
+    "+9%",
+    "0%"
+   ],
+   "answer": 1,
+   "why": "Multiply the factors: 1.3 × 0.7 = 0.91, i.e. an overall change of -9%. Shortcut: for changes a% and b%, overall = a + b + (a×b)/100 = (30) + (-30) + (30×-30)/100 = -9%. Simply adding gives 0%, which is wrong."
+  },
+  {
+   "id": "num-017",
+   "type": "mcq",
+   "level": 2,
+   "q": "A printer costs £270 including VAT at 20%. What is the price before VAT?",
+   "options": [
+    "£337.50",
+    "£216.00",
+    "£225.00",
+    "£324.00",
+    "£213.75"
+   ],
+   "answer": 2,
+   "why": "The final figure is 120% of the original, so original = 270 ÷ 1.2 = £225.00. Check: £225.00 × 1.2 = 270. Trap: taking 20% off (or adding it to) the final figure gives £216.00 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-018",
+   "type": "mcq",
+   "level": 2,
+   "q": "After a 15% discount a jacket costs $68. What was the original price?",
+   "options": [
+    "$76.00",
+    "$57.80",
+    "$78.20",
+    "$80.00",
+    "$59.13"
+   ],
+   "answer": 3,
+   "why": "The final figure is 85% of the original, so original = 68 ÷ 0.85 = $80.00. Check: $80.00 × 0.85 = 68. Trap: taking 15% off (or adding it to) the final figure gives $78.20 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-019",
+   "type": "mcq",
+   "level": 2,
+   "q": "After an 8% pay rise, an engineer's salary is £45,360. What was the salary before the rise?",
+   "options": [
+    "£41,731",
+    "£49,304",
+    "£48,989",
+    "£39,900",
+    "£42,000"
+   ],
+   "answer": 4,
+   "why": "The final figure is 108% of the original, so original = 45,360 ÷ 1.08 = £42,000. Check: £42,000 × 1.08 = 45,360. Trap: taking 8% off (or adding it to) the final figure gives £41,731 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-020",
+   "type": "mcq",
+   "level": 2,
+   "q": "A city's population grew by 12% over a decade to 50,400. What was the population at the start of the decade?",
+   "options": [
+    "45,000",
+    "42,750",
+    "57,273",
+    "44,352",
+    "56,448"
+   ],
+   "answer": 0,
+   "why": "The final figure is 112% of the original, so original = 50,400 ÷ 1.12 = 45,000. Check: 45,000 × 1.12 = 50,400. Trap: taking 12% off (or adding it to) the final figure gives 44,352 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-021",
+   "type": "mcq",
+   "level": 2,
+   "q": "A trader sold a used machine for €240, making a 25% loss on what he paid. How much did he pay for it?",
+   "options": [
+    "€304.00",
+    "€320.00",
+    "€192.00",
+    "€300.00",
+    "€180.00"
+   ],
+   "answer": 1,
+   "why": "The final figure is 75% of the original, so original = 240 ÷ 0.75 = €320.00. Check: €320.00 × 0.75 = 240. Trap: taking 25% off (or adding it to) the final figure gives €300.00 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-022",
+   "type": "mcq",
+   "level": 3,
+   "q": "A season ticket's price rose by 10% in each of two consecutive years and is now £60.50. What did it cost two years ago?",
+   "options": [
+    "£47.79",
+    "£73.21",
+    "£50.00",
+    "£76.58",
+    "£47.50"
+   ],
+   "answer": 2,
+   "why": "The final figure is 121% of the original, so original = 60.5 ÷ 1.21 = £50.00. Check: £50.00 × 1.21 = 60.5. Trap: taking 21% off (or adding it to) the final figure gives £47.79 — the percentage was of the ORIGINAL, not the final value."
+  },
+  {
+   "id": "num-023",
+   "type": "mcq",
+   "level": 1,
+   "q": "A profit of £36,000 is shared between three partners in the ratio 2:3:4. How much does the partner with the largest share receive?",
+   "options": [
+    "£8,000",
+    "£12,000",
+    "£24,000",
+    "£16,000",
+    "£14,400"
+   ],
+   "answer": 3,
+   "why": "Total parts = 2 + 3 + 4 = 9. One part = £36,000 ÷ 9 = £4,000. Largest share = 4 parts = £16,000. Shortcut: always find one part first."
+  },
+  {
+   "id": "num-024",
+   "type": "mcq",
+   "level": 1,
+   "q": "A concrete mix uses cement, sand and gravel in the ratio 1:2:4 by mass. How much sand is in 350 kg of mix?",
+   "options": [
+    "50 kg",
+    "200 kg",
+    "175 kg",
+    "116.67 kg",
+    "100 kg"
+   ],
+   "answer": 4,
+   "why": "Total parts = 1 + 2 + 4 = 7. One part = 350 ÷ 7 = 50 kg. Sand = 2 parts = 100 kg."
+  },
+  {
+   "id": "num-025",
+   "type": "mcq",
+   "level": 2,
+   "q": "A budget is split between marketing and R&D in the ratio 5:3. R&D receives $120,000. What is the total budget?",
+   "options": [
+    "$320,000",
+    "$192,000",
+    "$200,000",
+    "$352,000",
+    "$240,000"
+   ],
+   "answer": 0,
+   "why": "R&D is 3 parts, so 1 part = $120,000 ÷ 3 = $40,000. Total = 5 + 3 = 8 parts = $320,000. Trap: $200,000 is marketing alone."
+  },
+  {
+   "id": "num-026",
+   "type": "mcq",
+   "level": 1,
+   "q": "In a department the ratio of men to women is 7:5. There are 60 women. How many more men than women are there?",
+   "options": [
+    "84",
+    "24",
+    "36",
+    "12",
+    "144"
+   ],
+   "answer": 1,
+   "why": "One part = 60 ÷ 5 = 12. Men = 7 × 12 = 84. Difference = 2 parts = 24."
+  },
+  {
+   "id": "num-027",
+   "type": "mcq",
+   "level": 2,
+   "q": "A fruit squash is mixed with water in the ratio 1:6. How much squash concentrate is needed to make 2.1 litres of drink?",
+   "options": [
+    "350 ml",
+    "525 ml",
+    "300 ml",
+    "420 ml",
+    "262 ml"
+   ],
+   "answer": 2,
+   "why": "Total parts = 1 + 6 = 7. Concentrate = 2,100 ml ÷ 7 = 300 ml. Trap: dividing by 6 (ignoring the concentrate's own part) gives 350 ml."
+  },
+  {
+   "id": "num-028",
+   "type": "mcq",
+   "level": 1,
+   "q": "A map has a scale of 1:25,000. Two villages are 6.4 cm apart on the map. What is the real distance between them?",
+   "options": [
+    "2.56 km",
+    "160 km",
+    "16 km",
+    "1.6 km",
+    "1.76 km"
+   ],
+   "answer": 3,
+   "why": "Real distance = 6.4 × 25,000 = 160,000 cm = 1,600 m = 1.6 km. Shortcut: at 1:25,000, 4 cm = 1 km, so 6.4 ÷ 4 = 1.6 km."
+  },
+  {
+   "id": "num-029",
+   "type": "mcq",
+   "level": 3,
+   "q": "The ratio of boys to girls in a club is 4:5. After 12 more boys join, the numbers of boys and girls are equal. How many boys were there originally?",
+   "options": [
+    "12",
+    "36",
+    "60",
+    "108",
+    "48"
+   ],
+   "answer": 4,
+   "why": "Let boys = 4k and girls = 5k. Then 4k + 12 = 5k, so k = 12. Original boys = 4 × 12 = 48. Shortcut: the 12 boys fill the 1-part gap, so 1 part = 12."
+  },
+  {
+   "id": "num-030",
+   "type": "mcq",
+   "level": 3,
+   "q": "A bag holds red and blue counters in the ratio 3:7. When 10 blue counters are removed the ratio becomes 1:2. How many counters were in the bag originally?",
+   "options": [
+    "100",
+    "30",
+    "50",
+    "70",
+    "90"
+   ],
+   "answer": 0,
+   "why": "Red = 3k, blue = 7k. After removal 3k : (7k − 10) = 1:2, so 6k = 7k − 10, k = 10. Total originally = 10k = 100. Trap: 90 is the total after removal."
+  },
+  {
+   "id": "num-031",
+   "type": "mcq",
+   "level": 3,
+   "q": "Ana and Ben's savings are in the ratio 5:3. If Ana gives Ben £400 they will have equal amounts. How much did Ana have originally?",
+   "options": [
+    "£2,200",
+    "£2,000",
+    "£1,600",
+    "£1,200",
+    "£800"
+   ],
+   "answer": 1,
+   "why": "Ana = 5k, Ben = 3k. 5k − 400 = 3k + 400 → 2k = 800 → k = 400. Ana had 5 × 400 = £2,000. Shortcut: the transfer closes half the 2-part gap, so 1 part = £400."
+  },
+  {
+   "id": "num-032",
+   "type": "mcq",
+   "level": 1,
+   "q": "Kemi has £240. She spends 1/3 of it on rent, then 1/4 of what remains on food. How much does she have left?",
+   "options": [
+    "£180",
+    "£100",
+    "£120",
+    "£20",
+    "£80"
+   ],
+   "answer": 2,
+   "why": "After rent: 240 × 2/3 = £160. Food = 1/4 × 160 = £40. Left = £160 − £40 = £120. Shortcut: 240 × 2/3 × 3/4 = 240 × 1/2. Trap: taking 1/4 of the ORIGINAL £240 gives £100."
+  },
+  {
+   "id": "num-033",
+   "type": "mcq",
+   "level": 2,
+   "q": "A warehouse holds 1,200 units. 2/5 are dispatched on Monday and 1/3 of the remainder on Tuesday. How many units are left?",
+   "options": [
+    "720",
+    "800",
+    "320",
+    "480",
+    "400"
+   ],
+   "answer": 3,
+   "why": "Monday leaves 1,200 × 3/5 = 720. Tuesday dispatches 720 ÷ 3 = 240, leaving 480. Trap: 1/3 of the original 1,200 gives 320 left."
+  },
+  {
+   "id": "num-034",
+   "type": "mcq",
+   "level": 1,
+   "q": "A tank that is 3/4 full contains 54 litres. How many more litres are needed to fill it?",
+   "options": [
+    "72 litres",
+    "13.5 litres",
+    "19.8 litres",
+    "40.5 litres",
+    "18 litres"
+   ],
+   "answer": 4,
+   "why": "3/4 of capacity = 54 L, so 1/4 = 18 L and full capacity = 72 L. Litres still needed = 1/4 = 18 L."
+  },
+  {
+   "id": "num-035",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which of these fractions is the largest?",
+   "options": [
+    "2/3",
+    "7/11",
+    "9/14",
+    "3/5",
+    "5/8"
+   ],
+   "answer": 0,
+   "why": "Convert to decimals: 5/8 = 0.625, 7/11 ≈ 0.636, 3/5 = 0.600, 9/14 ≈ 0.643, 2/3 ≈ 0.667. Largest = 2/3. Shortcut: compare each with 2/3 by cross-multiplying, e.g. 9/14 vs 2/3 → 27 vs 28, so 2/3 is bigger."
+  },
+  {
+   "id": "num-036",
+   "type": "mcq",
+   "level": 1,
+   "q": "What is 3/8 of 2,000 plus 5/12 of 960?",
+   "options": [
+    "1,250",
+    "1,150",
+    "1,650",
+    "750",
+    "1,050"
+   ],
+   "answer": 1,
+   "why": "3/8 × 2,000 = 2,000 ÷ 8 × 3 = 750. 5/12 × 960 = 960 ÷ 12 × 5 = 400. Total = 1,150. Shortcut: divide by the denominator first."
+  },
+  {
+   "id": "num-037",
+   "type": "mcq",
+   "level": 1,
+   "q": "Eight sales staff closed the following numbers of deals last month: 18, 25, 31, 22, 29, 40, 24, 19. What is the mean number of deals?",
+   "options": [
+    "28.6",
+    "24.5",
+    "26",
+    "29.71",
+    "29"
+   ],
+   "answer": 2,
+   "why": "Sum = 208; count = 8; mean = 208 ÷ 8 = 26. Shortcut: guess a central value and average the differences from it. (The median here is 24.5 — a different measure.)"
+  },
+  {
+   "id": "num-038",
+   "type": "mcq",
+   "level": 1,
+   "q": "A café's takings (in £) over six days were 420, 385, 510, 465, 390 and 530. What were the mean daily takings?",
+   "options": [
+    "£442.50",
+    "£457.50",
+    "£495.00",
+    "£450.00",
+    "£540.00"
+   ],
+   "answer": 3,
+   "why": "Sum = 2,700; count = 6; mean = 2,700 ÷ 6 = 450. Shortcut: guess a central value and average the differences from it. (The median here is 442.5 — a different measure.)"
+  },
+  {
+   "id": "num-039",
+   "type": "mcq",
+   "level": 1,
+   "q": "Midday temperatures over a week were −3, 2, 5, −1, 4, 6 and −6 °C. What was the mean temperature?",
+   "options": [
+    "3.86 °C",
+    "2 °C",
+    "0 °C",
+    "1.17 °C",
+    "1 °C"
+   ],
+   "answer": 4,
+   "why": "Sum = 7; count = 7; mean = 7 ÷ 7 = 1. Shortcut: guess a central value and average the differences from it. (The median here is 2 — a different measure.)"
+  },
+  {
+   "id": "num-040",
+   "type": "mcq",
+   "level": 2,
+   "q": "A trainee's average score over four tests is 68. What must she score in the fifth test to raise her average to 72?",
+   "options": [
+    "88",
+    "76",
+    "72",
+    "96.8",
+    "80"
+   ],
+   "answer": 0,
+   "why": "Total needed for 5 tests = 72 × 5 = 360. Current total = 68 × 4 = 272. Required = 360 − 272 = 88. Shortcut: each of 5 tests needs +4, so the 5th must be 72 + 4 × 4 = 88."
+  },
+  {
+   "id": "num-041",
+   "type": "mcq",
+   "level": 2,
+   "q": "The mean of eight numbers is 25. When one number is removed, the mean of the remaining seven is 23. What number was removed?",
+   "options": [
+    "25",
+    "39",
+    "48",
+    "41",
+    "2"
+   ],
+   "answer": 1,
+   "why": "Total of 8 = 25 × 8 = 200. Total of 7 = 23 × 7 = 161. Removed number = 200 − 161 = 39."
+  },
+  {
+   "id": "num-042",
+   "type": "mcq",
+   "level": 2,
+   "q": "The mean age of an 11-player team is 26. When the coach's age is included, the mean becomes 27. How old is the coach?",
+   "options": [
+    "39",
+    "37",
+    "38",
+    "27",
+    "28"
+   ],
+   "answer": 2,
+   "why": "Team total = 26 × 11 = 286. New total = 27 × 12 = 324. Coach = 324 − 286 = 38. Shortcut: coach = new mean + (11 × 1 year raised) = 27 + 11 = 38."
+  },
+  {
+   "id": "num-043",
+   "type": "mcq",
+   "level": 2,
+   "q": "Class A (20 students) averaged 72% in an exam and class B (30 students) averaged 62%. What is the average for all 50 students?",
+   "options": [
+    "65%",
+    "67%",
+    "68%",
+    "66%",
+    "64%"
+   ],
+   "answer": 3,
+   "why": "Weighted mean = (20 × 72 + 30 × 62) ÷ 50 = (1,440 + 1,860) ÷ 50 = 66%. Shortcut: the answer sits 3/5 of the way from 72 to 62 (towards the bigger group). The simple average 67% ignores group sizes."
+  },
+  {
+   "id": "num-044",
+   "type": "mcq",
+   "level": 2,
+   "q": "A shop averaged £1,200 a day in sales on 20 weekdays and £1,900 a day on 8 weekend days. What was the average daily sales figure across all 28 days?",
+   "options": [
+    "£1,500",
+    "£1,350",
+    "£1,550",
+    "£1,450",
+    "£1,400"
+   ],
+   "answer": 4,
+   "why": "Total = 20 × 1,200 + 8 × 1,900 = 24,000 + 15,200 = 39,200. Average = 39,200 ÷ 28 = £1,400. Trap: (1,200 + 1,900) ÷ 2 = £1,550 ignores how many days of each."
+  },
+  {
+   "id": "num-045",
+   "type": "mcq",
+   "level": 2,
+   "q": "A team has 15 staff on an average salary of $32,000 and 5 managers on an average of $52,000. What is the average salary across the whole team?",
+   "options": [
+    "$37,000",
+    "$40,000",
+    "$42,000",
+    "$36,000",
+    "$38,000"
+   ],
+   "answer": 0,
+   "why": "Total = 15 × 32,000 + 5 × 52,000 = 480,000 + 260,000 = 740,000. Average = 740,000 ÷ 20 = $37,000. Shortcut: managers are 1/4 of staff, so add 1/4 of the $20,000 gap to $32,000."
+  },
+  {
+   "id": "num-046",
+   "type": "mcq",
+   "level": 1,
+   "q": "A driver covers 186 km in 2 hours 15 minutes. What is her average speed?",
+   "options": [
+    "93 km/h",
+    "82.7 km/h",
+    "80.9 km/h",
+    "74.4 km/h",
+    "86.5 km/h"
+   ],
+   "answer": 1,
+   "why": "2 h 15 min = 2.25 h (15 min = 0.25 h, not 0.15 h). Speed = 186 ÷ 2.25 = 82.7 km/h. Trap: using 2.15 h gives 86.5 km/h."
+  },
+  {
+   "id": "num-047",
+   "type": "mcq",
+   "level": 1,
+   "q": "A train travels at a constant 96 km/h for 25 minutes. How far does it travel?",
+   "options": [
+    "24 km",
+    "44 km",
+    "40 km",
+    "36 km",
+    "38.4 km"
+   ],
+   "answer": 2,
+   "why": "Distance = speed × time = 96 × 25/60 = 40 km. Shortcut: 96 km/h = 1.6 km per minute; × 25 = 40 km."
+  },
+  {
+   "id": "num-048",
+   "type": "mcq",
+   "level": 1,
+   "q": "A cyclist rides 45 km at an average of 18 km/h. How long does the ride take?",
+   "options": [
+    "2 h 50 min",
+    "2 h 5 min",
+    "3 h",
+    "2 h 30 min",
+    "2 h 15 min"
+   ],
+   "answer": 3,
+   "why": "Time = distance ÷ speed = 45 ÷ 18 = 2.5 h = 2 h 30 min. Trap: reading 2.5 h as '2 h 50 min'."
+  },
+  {
+   "id": "num-049",
+   "type": "mcq",
+   "level": 1,
+   "q": "A vehicle travels at 72 km/h. What is this speed in metres per second?",
+   "options": [
+    "1.2 m/s",
+    "12 m/s",
+    "22 m/s",
+    "259.2 m/s",
+    "20 m/s"
+   ],
+   "answer": 4,
+   "why": "1 km/h = 1,000 m ÷ 3,600 s = 1/3.6 m/s. 72 ÷ 3.6 = 20 m/s."
+  },
+  {
+   "id": "num-050",
+   "type": "mcq",
+   "level": 3,
+   "q": "A delivery van drives to a depot at 60 km/h and returns along the same route at 40 km/h. What is its average speed for the round trip?",
+   "options": [
+    "48 km/h",
+    "52 km/h",
+    "45 km/h",
+    "100 km/h",
+    "50 km/h"
+   ],
+   "answer": 0,
+   "why": "Take a 120 km route: out = 2 h, back = 3 h. Average = 240 km ÷ 5 h = 48 km/h. Shortcut: for equal distances, average = 2uv/(u+v) = 2×60×40/100 = 48. Averaging the speeds (50) is wrong because more time is spent at the slower speed."
+  },
+  {
+   "id": "num-051",
+   "type": "mcq",
+   "level": 3,
+   "q": "A courier drives 20 km at 40 km/h and then 90 km at 60 km/h. What is the average speed for the whole journey?",
+   "options": [
+    "57.5 km/h",
+    "55 km/h",
+    "50 km/h",
+    "52 km/h",
+    "56.4 km/h"
+   ],
+   "answer": 1,
+   "why": "Times: 20/40 = 0.5 h and 90/60 = 1.5 h. Total 110 km in 2 h, so average = 55 km/h. Always use total distance ÷ total time."
+  },
+  {
+   "id": "num-052",
+   "type": "mcq",
+   "level": 3,
+   "q": "Two trains leave cities 330 km apart at 09:00, heading towards each other at 70 km/h and 95 km/h. At what time do they meet?",
+   "options": [
+    "22:12",
+    "13:00",
+    "11:00",
+    "13:43",
+    "12:28"
+   ],
+   "answer": 2,
+   "why": "Closing speed = 70 + 95 = 165 km/h. Time to meet = 330 ÷ 165 = 2 h, so they meet at 11:00."
+  },
+  {
+   "id": "num-053",
+   "type": "mcq",
+   "level": 3,
+   "q": "A lorry leaves a depot at 08:00 travelling at 50 km/h. A car leaves the same depot at 09:30 on the same road at 80 km/h. At what time does the car catch the lorry?",
+   "options": [
+    "11:30",
+    "10:26",
+    "10:30",
+    "12:00",
+    "10:05"
+   ],
+   "answer": 3,
+   "why": "By 09:30 the lorry is 50 × 1.5 = 75 km ahead. The car gains 80 − 50 = 30 km/h, so it needs 75 ÷ 30 = 2.5 h: catch-up at 12:00."
+  },
+  {
+   "id": "num-054",
+   "type": "mcq",
+   "level": 1,
+   "q": "The exchange rate is £1 = €1.16. How many euros will you receive for £850?",
+   "options": [
+    "€901.00",
+    "€732.76",
+    "€966.00",
+    "€136.00",
+    "€986.00"
+   ],
+   "answer": 4,
+   "why": "Pounds → euros: multiply by 1.16. 850 × 1.16 = €986. Sense check: each pound buys more than one euro, so the answer must exceed 850."
+  },
+  {
+   "id": "num-055",
+   "type": "mcq",
+   "level": 1,
+   "q": "The exchange rate is $1 = ¥149.50. A hotel bill is ¥26,910. What is this in US dollars?",
+   "options": [
+    "$180.00",
+    "$1,800.00",
+    "$18.00",
+    "$169.40",
+    "$400.96"
+   ],
+   "answer": 0,
+   "why": "Yen → dollars: divide by 149.50. 26,910 ÷ 149.5 = $180. Estimate: 27,000 ÷ 150 = 180."
+  },
+  {
+   "id": "num-056",
+   "type": "mcq",
+   "level": 2,
+   "q": "A traveller changes $1,500 into pounds at $1 = £0.79. The bureau deducts 2% commission from the pounds. How many pounds does she receive?",
+   "options": [
+    "£1,860.76",
+    "£1,161.30",
+    "£1,185.00",
+    "£1,155.00",
+    "£1,208.70"
+   ],
+   "answer": 1,
+   "why": "Before commission: 1,500 × 0.79 = £1,185.00. Commission = 2% × 1,185 = £23.70. Received = £1,161.3. Shortcut: × 0.98 directly."
+  },
+  {
+   "id": "num-057",
+   "type": "mcq",
+   "level": 2,
+   "q": "£1 = $1.27 and €1 = $1.08. Using these rates, how many euros is £500 worth?",
+   "options": [
+    "€425.20",
+    "€685.80",
+    "€587.96",
+    "€595.00",
+    "€635.00"
+   ],
+   "answer": 2,
+   "why": "£500 = 500 × 1.27 = $635. $635 ÷ 1.08 = €587.96. Cross rate: £1 = 1.27/1.08 = €1.1759. Sense check: the pound is worth more dollars than the euro, so you get more than €500."
+  },
+  {
+   "id": "num-058",
+   "type": "mcq",
+   "level": 3,
+   "q": "Before a trip, Tom buys €400 at £1 = €1.12. He returns with €90 and sells it back at £1 = €1.22. How many pounds does he receive for the €90?",
+   "options": [
+    "£80.36",
+    "£109.80",
+    "£81.15",
+    "£73.77",
+    "£100.80"
+   ],
+   "answer": 3,
+   "why": "Selling euros back: divide by the buy-back rate. 90 ÷ 1.22 = £73.77. (He paid £80.36 for those euros at 1.12 — the spread costs him money.) The €400 purchase is a distractor."
+  },
+  {
+   "id": "num-059",
+   "type": "mcq",
+   "level": 3,
+   "q": "A phone costs $899 plus 7% sales tax in the US, or £749 (tax included) in the UK. At £1 = $1.25, which is cheaper, and by how much in pounds?",
+   "options": [
+    "They cost the same",
+    "UK, by £25.68",
+    "US, by £36.46",
+    "US, by £29.80",
+    "UK, by £20.54"
+   ],
+   "answer": 4,
+   "why": "US price with tax = 899 × 1.07 = $961.93. In pounds: ÷ 1.25 = £769.54. The UK price is £749, so the UK is cheaper by £20.54. Trap: forgetting the sales tax makes the US look £29.8 cheaper."
+  },
+  {
+   "id": "num-060",
+   "type": "mcq",
+   "level": 2,
+   "q": "A retailer buys a lamp for £40, marks it up by 50%, then sells it at 20% off the marked price. What is the percentage profit on cost?",
+   "options": [
+    "20%",
+    "15%",
+    "25%",
+    "10%",
+    "30%"
+   ],
+   "answer": 0,
+   "why": "Marked price = 40 × 1.5 = £60. Sale price = 60 × 0.8 = £48. Profit = £8 on £40 cost = 20%. Shortcut: 1.5 × 0.8 = 1.2 → +20%. Trap: 50 − 20 = 30%."
+  },
+  {
+   "id": "num-061",
+   "type": "mcq",
+   "level": 2,
+   "q": "A trader buys 200 units at $12.50 each. She sells 150 at $20 each and the rest at $9 each. What is her total profit?",
+   "options": [
+    "$1,050",
+    "$950",
+    "$1,125",
+    "$1,500",
+    "$500"
+   ],
+   "answer": 1,
+   "why": "Cost = 200 × 12.50 = $2,500. Revenue = 150 × 20 + 50 × 9 = $3,000 + $450 = $3,450. Profit = $950."
+  },
+  {
+   "id": "num-062",
+   "type": "mcq",
+   "level": 3,
+   "q": "A tool sells for £84, which includes a 40% mark-up on cost. How much profit is made on each tool?",
+   "options": [
+    "£31.50",
+    "£50.40",
+    "£24.00",
+    "£33.60",
+    "£40.00"
+   ],
+   "answer": 2,
+   "why": "Selling price = 140% of cost, so cost = 84 ÷ 1.4 = £60. Profit = 84 − 60 = £24. Trap: 40% of £84 (£33.60) applies the mark-up to the selling price instead of cost."
+  },
+  {
+   "id": "num-063",
+   "type": "mcq",
+   "level": 3,
+   "q": "A company wants a profit MARGIN of 25% of the selling price. An item costs $270 to make. What should the selling price be?",
+   "options": [
+    "$396.00",
+    "$295.00",
+    "$472.50",
+    "$360.00",
+    "$337.50"
+   ],
+   "answer": 3,
+   "why": "If margin = 25% of selling price, cost = 75% of selling price. Selling price = 270 ÷ 0.75 = $360. Check: profit $90 ÷ $360 = 25%. Trap: a 25% MARK-UP on cost gives $337.50 (only a 20% margin)."
+  },
+  {
+   "id": "num-064",
+   "type": "mcq",
+   "level": 3,
+   "q": "A dealer sells two paintings for £120 each. On one he makes a 20% profit and on the other a 20% loss (both on cost). What is his overall result?",
+   "options": [
+    "Profit of £10",
+    "No profit or loss",
+    "Loss of £4.80",
+    "Loss of £24",
+    "Loss of £10"
+   ],
+   "answer": 4,
+   "why": "Costs: 120 ÷ 1.2 = £100 and 120 ÷ 0.8 = £150; total cost £250. Revenue £240. Result: loss of £10. Equal % gains and losses on equal SELLING prices always produce a net loss."
+  },
+  {
+   "id": "num-065",
+   "type": "mcq",
+   "level": 1,
+   "q": "A company had revenue of €2.4 million and cost of sales of €1.56 million. What is its gross margin (gross profit as a percentage of revenue)?",
+   "options": [
+    "35%",
+    "65%",
+    "53.8%",
+    "40%",
+    "84%"
+   ],
+   "answer": 0,
+   "why": "Gross profit = 2.4 − 1.56 = €0.84m. Margin = 0.84 ÷ 2.4 × 100 = 35%. Trap: dividing by cost (53.8%) gives the mark-up, not the margin."
+  },
+  {
+   "id": "num-066",
+   "type": "mcq",
+   "level": 1,
+   "q": "£5,000 is invested at 4% simple interest per year. How much interest is earned in 3 years?",
+   "options": [
+    "£200.00",
+    "£600.00",
+    "£5,600.00",
+    "£624.32",
+    "£1,800.00"
+   ],
+   "answer": 1,
+   "why": "Simple interest = P × r × t = 5,000 × 0.04 × 3 = £600. Shortcut: 4% of 5,000 = £200 a year, × 3."
+  },
+  {
+   "id": "num-067",
+   "type": "mcq",
+   "level": 2,
+   "q": "A deposit of $2,400 earns $360 simple interest over 5 years. What is the annual interest rate?",
+   "options": [
+    "1.5%",
+    "6%",
+    "3%",
+    "7.5%",
+    "15%"
+   ],
+   "answer": 2,
+   "why": "Interest per year = 360 ÷ 5 = $72. Rate = 72 ÷ 2,400 = 3%. Trap: 360 ÷ 2,400 = 15% is the total over 5 years."
+  },
+  {
+   "id": "num-068",
+   "type": "mcq",
+   "level": 2,
+   "q": "€10,000 is invested at 5% per year compound interest. How much interest is earned after 2 years?",
+   "options": [
+    "€11,025.00",
+    "€1,050.00",
+    "€500.00",
+    "€1,025.00",
+    "€1,000.00"
+   ],
+   "answer": 3,
+   "why": "After year 1: 10,000 × 1.05 = 10,500. After year 2: 10,500 × 1.05 = 11,025. Interest = €1,025. Simple interest would give €1,000; the extra €25 is interest on interest."
+  },
+  {
+   "id": "num-069",
+   "type": "mcq",
+   "level": 2,
+   "q": "£8,000 is invested at 3% per year, compounded annually. What is the investment worth after 3 years?",
+   "options": [
+    "£8,487.20",
+    "£10,400.00",
+    "£8,000.22",
+    "£8,720.00",
+    "£8,741.82"
+   ],
+   "answer": 4,
+   "why": "Value = 8,000 × 1.03³ = 8,000 × 1.092727 = £8,741.82. Simple interest would give £8,720."
+  },
+  {
+   "id": "num-070",
+   "type": "mcq",
+   "level": 3,
+   "q": "$20,000 is invested at 8% per year, compounded quarterly. What is it worth after one year?",
+   "options": [
+    "$21,648.64",
+    "$21,632.00",
+    "$81,600.00",
+    "$21,600.00",
+    "$27,209.78"
+   ],
+   "answer": 0,
+   "why": "Quarterly rate = 8% ÷ 4 = 2%, applied 4 times: 20,000 × 1.02⁴ = 20,000 × 1.082432 = $21,648.64. Annual compounding would give $21,600."
+  },
+  {
+   "id": "num-071",
+   "type": "mcq",
+   "level": 3,
+   "q": "Money is invested at 6% per year compound interest. After how many complete years will it first have at least doubled?",
+   "options": [
+    "11 years",
+    "12 years",
+    "10 years",
+    "15 years",
+    "17 years"
+   ],
+   "answer": 1,
+   "why": "1.06¹¹ = 1.898 (not yet double); 1.06¹² = 2.012 — so 12 years. Shortcut (rule of 72): 72 ÷ 6 ≈ 12. Simple interest would need 100/6 ≈ 17 years."
+  },
+  {
+   "id": "num-072",
+   "type": "mcq",
+   "level": 3,
+   "q": "A £15,000 loan can be taken at 7% simple interest or 6.5% compound interest (annual), both over 3 years, repaid at the end. Which costs less interest, and by how much?",
+   "options": [
+    "They cost the same",
+    "Simple loan, by £225.65",
+    "Compound loan, by £30.76",
+    "Compound loan, by £225.00",
+    "Simple loan, by £30.76"
+   ],
+   "answer": 2,
+   "why": "Simple: 15,000 × 0.07 × 3 = £3,150. Compound: 15,000 × (1.065³ − 1) = 15,000 × 0.20795 = £3,119.24. The compound loan is cheaper by £30.76."
+  },
+  {
+   "id": "num-073",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which is the closest estimate of 4,912 × 0.198?",
+   "options": [
+    "10,000",
+    "9,800",
+    "1,200",
+    "1,000",
+    "100"
+   ],
+   "answer": 3,
+   "why": "Round: 4,912 ≈ 5,000 and 0.198 ≈ 0.2. 5,000 × 0.2 = 1,000 (exact value 972.6). Keep track of the decimal point — 10,000 is out by a factor of 10."
+  },
+  {
+   "id": "num-074",
+   "type": "mcq",
+   "level": 2,
+   "q": "Approximately what is 39.7% of 2,018?",
+   "options": [
+    "950",
+    "80",
+    "600",
+    "8,000",
+    "800"
+   ],
+   "answer": 4,
+   "why": "39.7% ≈ 40% and 2,018 ≈ 2,000. 40% of 2,000 = 800 (exact 801.1)."
+  },
+  {
+   "id": "num-075",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which is the closest estimate of 61,450 ÷ 2.97?",
+   "options": [
+    "21,000",
+    "210,000",
+    "2,100",
+    "25,000",
+    "18,000"
+   ],
+   "answer": 0,
+   "why": "2.97 ≈ 3 and 61,450 ≈ 63,000 (a multiple of 3). 63,000 ÷ 3 = 21,000 (exact ≈ 20,690)."
+  },
+  {
+   "id": "num-076",
+   "type": "mcq",
+   "level": 2,
+   "q": "A subscription costs £1,987 a month. Approximately how much is that over 11.9 months?",
+   "options": [
+    "£28,000",
+    "£24,000",
+    "£20,000",
+    "£2,400",
+    "£240,000"
+   ],
+   "answer": 1,
+   "why": "£1,987 ≈ £2,000 and 11.9 ≈ 12. 2,000 × 12 = £24,000 (exact £23,645.30)."
+  },
+  {
+   "id": "num-077",
+   "type": "mcq",
+   "level": 1,
+   "q": "What number comes next in the series?  3,  7,  11,  15,  ?",
+   "options": [
+    "23",
+    "21",
+    "19",
+    "20",
+    "18"
+   ],
+   "answer": 2,
+   "why": "Add 4 each time: 15 + 4 = 19. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-078",
+   "type": "mcq",
+   "level": 1,
+   "q": "What number comes next in the series?  2,  6,  18,  54,  ?",
+   "options": [
+    "108",
+    "216",
+    "158",
+    "162",
+    "72"
+   ],
+   "answer": 3,
+   "why": "Multiply by 3 each time: 54 × 3 = 162. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-079",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  81,  72,  64,  57,  ?",
+   "options": [
+    "49",
+    "50",
+    "48",
+    "52",
+    "51"
+   ],
+   "answer": 4,
+   "why": "Differences are −9, −8, −7, so next is −6: 57 − 6 = 51. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-080",
+   "type": "mcq",
+   "level": 1,
+   "q": "What number comes next in the series?  1,  4,  9,  16,  25,  ?",
+   "options": [
+    "36",
+    "49",
+    "30",
+    "35",
+    "34"
+   ],
+   "answer": 0,
+   "why": "Square numbers 1², 2², … 5², so next is 6² = 36. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-081",
+   "type": "mcq",
+   "level": 1,
+   "q": "What number comes next in the series?  2,  3,  5,  8,  13,  ?",
+   "options": [
+    "20",
+    "21",
+    "19",
+    "26",
+    "18"
+   ],
+   "answer": 1,
+   "why": "Each term is the sum of the previous two: 8 + 13 = 21. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-082",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  5,  11,  23,  47,  ?",
+   "options": [
+    "94",
+    "71",
+    "95",
+    "96",
+    "89"
+   ],
+   "answer": 2,
+   "why": "Each term is double the previous plus 1: 47 × 2 + 1 = 95. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-083",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  4,  9,  19,  34,  54,  ?",
+   "options": [
+    "69",
+    "74",
+    "76",
+    "79",
+    "84"
+   ],
+   "answer": 3,
+   "why": "Differences are 5, 10, 15, 20, so next is +25: 54 + 25 = 79. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-084",
+   "type": "mcq",
+   "level": 1,
+   "q": "What number comes next in the series?  100,  50,  25,  12.5,  ?",
+   "options": [
+    "6.5",
+    "7.5",
+    "6",
+    "2.5",
+    "6.25"
+   ],
+   "answer": 4,
+   "why": "Halve each time: 12.5 ÷ 2 = 6.25. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-085",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  3,  10,  6,  13,  9,  16,  ?",
+   "options": [
+    "12",
+    "19",
+    "20",
+    "23",
+    "13"
+   ],
+   "answer": 0,
+   "why": "Alternately add 7 and subtract 4: 16 − 4 = 12. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-086",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  1,  2,  6,  24,  120,  ?",
+   "options": [
+    "840",
+    "720",
+    "144",
+    "600",
+    "240"
+   ],
+   "answer": 1,
+   "why": "Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-087",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  2,  5,  10,  17,  26,  ?",
+   "options": [
+    "36",
+    "39",
+    "37",
+    "34",
+    "35"
+   ],
+   "answer": 2,
+   "why": "Each term is n² + 1 (1+1, 4+1, 9+1, …): 6² + 1 = 37. Equivalently differences 3, 5, 7, 9, 11. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-088",
+   "type": "mcq",
+   "level": 3,
+   "q": "What number comes next in the series?  7,  8,  11,  20,  47,  ?",
+   "options": [
+    "94",
+    "135",
+    "101",
+    "128",
+    "74"
+   ],
+   "answer": 3,
+   "why": "Differences are 1, 3, 9, 27 (powers of 3), so next difference is 81: 47 + 81 = 128. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-089",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  1,  8,  27,  64,  ?",
+   "options": [
+    "128",
+    "91",
+    "81",
+    "100",
+    "125"
+   ],
+   "answer": 4,
+   "why": "Cube numbers 1³, 2³, 3³, 4³, so next is 5³ = 125. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-090",
+   "type": "mcq",
+   "level": 3,
+   "q": "What number comes next in the series?  2,  3,  7,  16,  32,  ?",
+   "options": [
+    "57",
+    "48",
+    "61",
+    "64",
+    "50"
+   ],
+   "answer": 0,
+   "why": "Differences are 1, 4, 9, 16 (square numbers), so next is +25: 32 + 25 = 57. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-091",
+   "type": "mcq",
+   "level": 3,
+   "q": "What number comes next in the series?  6,  12,  10,  20,  18,  36,  ?",
+   "options": [
+    "32",
+    "34",
+    "38",
+    "40",
+    "72"
+   ],
+   "answer": 1,
+   "why": "Alternately ×2 and −2: 36 − 2 = 34. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-092",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  1,  3,  4,  7,  11,  18,  ?",
+   "options": [
+    "26",
+    "36",
+    "29",
+    "27",
+    "25"
+   ],
+   "answer": 2,
+   "why": "Each term is the sum of the previous two: 11 + 18 = 29. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-093",
+   "type": "mcq",
+   "level": 3,
+   "q": "What number comes next in the series?  128,  64,  96,  48,  72,  ?",
+   "options": [
+    "24",
+    "48",
+    "108",
+    "36",
+    "32"
+   ],
+   "answer": 3,
+   "why": "Alternately ÷2 and ×1.5: 72 ÷ 2 = 36. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-094",
+   "type": "mcq",
+   "level": 2,
+   "q": "What number comes next in the series?  3,  5,  9,  17,  33,  ?",
+   "options": [
+    "64",
+    "57",
+    "49",
+    "66",
+    "65"
+   ],
+   "answer": 4,
+   "why": "Each term is double the previous minus 1 (differences 2, 4, 8, 16, 32): 33 × 2 − 1 = 65. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-095",
+   "type": "mcq",
+   "level": 3,
+   "q": "What number comes next in the series?  2,  4,  12,  48,  240,  ?",
+   "options": [
+    "1,440",
+    "960",
+    "288",
+    "480",
+    "1,200"
+   ],
+   "answer": 0,
+   "why": "Multiply by 2, 3, 4, 5, then 6: 240 × 6 = 1,440. Method: check differences first, then ratios, then alternating or combined patterns."
+  },
+  {
+   "id": "num-096",
+   "type": "mcq",
+   "level": 3,
+   "q": "Pipe A fills a tank in 6 hours and pipe B fills it in 4 hours. How long do they take working together?",
+   "options": [
+    "10 h",
+    "2 h 24 min",
+    "3 h",
+    "2 h 40 min",
+    "5 h"
+   ],
+   "answer": 1,
+   "why": "Rates: A = 1/6, B = 1/4 tank per hour. Together 1/6 + 1/4 = 5/12 per hour, so time = 12/5 = 2.4 h = 2 h 24 min. Shortcut: ab/(a+b) = 24/10. Trap: 2.4 h is NOT 2 h 40 min."
+  },
+  {
+   "id": "num-097",
+   "type": "mcq",
+   "level": 3,
+   "q": "Printer A prints a 1,200-page job in 40 minutes; printer B prints it in 60 minutes. If the job is shared between them, how long does it take?",
+   "options": [
+    "100 minutes",
+    "30 minutes",
+    "24 minutes",
+    "20 minutes",
+    "50 minutes"
+   ],
+   "answer": 2,
+   "why": "A prints 30 pages/min, B prints 20 pages/min; together 50 pages/min. 1,200 ÷ 50 = 24 minutes. Shortcut: 40 × 60 / (40 + 60) = 24."
+  },
+  {
+   "id": "num-098",
+   "type": "mcq",
+   "level": 3,
+   "q": "A tap fills a tank in 5 hours, but a leak would empty a full tank in 8 hours. Starting empty, how long does the tank take to fill with the tap running and the leak open?",
+   "options": [
+    "13 h",
+    "3 h",
+    "3 h 5 min",
+    "13 h 20 min",
+    "6 h 30 min"
+   ],
+   "answer": 3,
+   "why": "Net rate = 1/5 − 1/8 = 3/40 tank per hour. Time = 40/3 h = 13 h 20 min. Trap: adding the rates (as if both helped) gives about 3 h."
+  },
+  {
+   "id": "num-099",
+   "type": "mcq",
+   "level": 1,
+   "q": "Six printer cartridges cost £87. At the same price each, how much do 15 cartridges cost?",
+   "options": [
+    "£213.00",
+    "£174.00",
+    "£261.00",
+    "£208.80",
+    "£217.50"
+   ],
+   "answer": 4,
+   "why": "One cartridge = 87 ÷ 6 = £14.50. 15 × 14.50 = £217.5. Shortcut: 15 is 2.5 × 6, so 2.5 × 87."
+  },
+  {
+   "id": "num-100",
+   "type": "mcq",
+   "level": 2,
+   "q": "A car uses 6.4 litres of fuel per 100 km. Fuel costs €1.80 per litre. What is the fuel cost of a 350 km trip?",
+   "options": [
+    "€40.32",
+    "€34.56",
+    "€98.44",
+    "€44.35",
+    "€4.03"
+   ],
+   "answer": 0,
+   "why": "Fuel = 350 × 6.4 ÷ 100 = 22.4 L. Cost = 22.4 × 1.80 = €40.32."
+  },
+  {
+   "id": "num-101",
+   "type": "mcq",
+   "level": 2,
+   "q": "Three walls each 4.2 m wide and 2.5 m high need two coats of paint. One litre covers 10 m². Paint is sold in 2.5-litre tins. How many tins are needed?",
+   "options": [
+    "6 tins",
+    "3 tins",
+    "4 tins",
+    "2 tins",
+    "7 tins"
+   ],
+   "answer": 1,
+   "why": "Area per coat = 3 × 4.2 × 2.5 = 31.5 m²; two coats = 63 m². Paint = 63 ÷ 10 = 6.3 L. Tins = 6.3 ÷ 2.5 = 2.52, so round UP to 3. Forgetting the second coat gives 2."
+  },
+  {
+   "id": "num-102",
+   "type": "mcq",
+   "level": 1,
+   "q": "A typist works at 65 words per minute. How long will a 3,250-word report take to type?",
+   "options": [
+    "32.5 minutes",
+    "65 minutes",
+    "50 minutes",
+    "45 minutes",
+    "55 minutes"
+   ],
+   "answer": 2,
+   "why": "Time = 3,250 ÷ 65 = 50 minutes. Check: 65 × 50 = 3,250."
+  },
+  {
+   "id": "num-103",
+   "type": "mcq",
+   "level": 1,
+   "q": "A contractor is paid £666 for 37 hours' work. What is the hourly rate?",
+   "options": [
+    "£17.50",
+    "£18.50",
+    "£19.00",
+    "£18.00",
+    "£16.50"
+   ],
+   "answer": 3,
+   "why": "Hourly rate = 666 ÷ 37 = £18. Check: 37 × 18 = 666."
+  },
+  {
+   "id": "num-104",
+   "type": "mcq",
+   "level": 2,
+   "q": "A bank raises its interest rate from 4% to 5%. By what percentage has the rate increased?",
+   "options": [
+    "4%",
+    "1%",
+    "5%",
+    "20%",
+    "25%"
+   ],
+   "answer": 4,
+   "why": "The rate rose by 1 percentage POINT, but as a percentage of the original 4% that is 1 ÷ 4 × 100 = 25%. Don't confuse percentage points with percent."
+  },
+  {
+   "id": "num-105",
+   "type": "mcq",
+   "level": 2,
+   "q": "A region's unemployment rate falls from 8% to 6%. What is the percentage decrease in the unemployment rate?",
+   "options": [
+    "25%",
+    "2%",
+    "75%",
+    "6%",
+    "33.3%"
+   ],
+   "answer": 0,
+   "why": "Fall = 2 percentage points. Percentage decrease = 2 ÷ 8 × 100 = 25%."
+  },
+  {
+   "id": "num-106",
+   "type": "mcq",
+   "level": 3,
+   "q": "A firm's market share rose from 12% to 15% while the total market grew from 2.0 million to 2.4 million units. By what percentage did the firm's unit sales increase?",
+   "options": [
+    "20%",
+    "50%",
+    "45%",
+    "3%",
+    "25%"
+   ],
+   "answer": 1,
+   "why": "Units before = 12% × 2.0m = 240,000. Units after = 15% × 2.4m = 360,000. Increase = 120,000 ÷ 240,000 = 50%. Shortcut: 1.25 (share) × 1.2 (market) = 1.5."
+  },
+  {
+   "id": "num-107",
+   "type": "mcq",
+   "level": 2,
+   "q": "A machine bought for £40,000 loses 20% of its value each year (reducing balance). What is it worth after 3 years?",
+   "options": [
+    "£19,000",
+    "£16,000",
+    "£20,480",
+    "£32,000",
+    "£25,600"
+   ],
+   "answer": 2,
+   "why": "Value = 40,000 × 0.8³ = 40,000 × 0.512 = £20,480. Trap: 3 × 20% = 60% off gives £16,000 (straight-line thinking)."
+  },
+  {
+   "id": "num-108",
+   "type": "mcq",
+   "level": 2,
+   "q": "A car bought for $28,000 loses 15% of its value each year. What is it worth after 2 years?",
+   "options": [
+    "$21,420",
+    "$19,600",
+    "$23,800",
+    "$20,230",
+    "$25,000"
+   ],
+   "answer": 3,
+   "why": "Value = 28,000 × 0.85² = 28,000 × 0.7225 = $20,230. Subtracting 30% at once gives $19,600."
+  },
+  {
+   "id": "num-109",
+   "type": "mcq",
+   "level": 1,
+   "q": "Equipment costs €50,000, has a residual value of €5,000 and a useful life of 6 years. What is the annual straight-line depreciation?",
+   "options": [
+    "€8,333",
+    "€9,000",
+    "€5,000",
+    "€9,167",
+    "€7,500"
+   ],
+   "answer": 4,
+   "why": "Annual depreciation = (cost − residual) ÷ life = (50,000 − 5,000) ÷ 6 = €7,500."
+  },
+  {
+   "id": "num-110",
+   "type": "mcq",
+   "level": 3,
+   "q": "40 litres of a 25% solution are mixed with 60 litres of a 10% solution. What is the concentration of the mixture?",
+   "options": [
+    "16%",
+    "35%",
+    "19%",
+    "17.5%",
+    "15%"
+   ],
+   "answer": 0,
+   "why": "Active ingredient = 40 × 0.25 + 60 × 0.10 = 10 + 6 = 16 L in 100 L, so 16%. Trap: averaging 25% and 10% (17.5%) ignores the volumes."
+  },
+  {
+   "id": "num-111",
+   "type": "mcq",
+   "level": 3,
+   "q": "How much water must be added to 12 litres of a 30% salt solution to dilute it to 20%?",
+   "options": [
+    "4 litres",
+    "6 litres",
+    "2.4 litres",
+    "18 litres",
+    "3 litres"
+   ],
+   "answer": 1,
+   "why": "Salt = 12 × 0.3 = 3.6 L. For 20%, total volume = 3.6 ÷ 0.2 = 18 L. Water to add = 18 − 12 = 6 L. Trap: 18 L is the final volume."
+  },
+  {
+   "id": "num-112",
+   "type": "mcq",
+   "level": 3,
+   "q": "A roaster blends coffee costing £8/kg with coffee costing £14/kg to make 30 kg of blend worth £10/kg. How many kg of the £14 coffee are used?",
+   "options": [
+    "12 kg",
+    "20 kg",
+    "10 kg",
+    "15 kg",
+    "5 kg"
+   ],
+   "answer": 2,
+   "why": "Let x kg be £14 coffee: 14x + 8(30 − x) = 300 → 6x = 60 → x = 10. Shortcut (alligation): distances from £10 are 4 and 2, so the ratio £8:£14 = 4:2 = 2:1 → 20 kg and 10 kg."
+  },
+  {
+   "id": "num-113",
+   "type": "mcq",
+   "level": 2,
+   "q": "An employee earns £15.20 per hour for a 37.5-hour week, plus overtime at time-and-a-half. What is the pay for a week with 6 hours of overtime?",
+   "options": [
+    "£615.60",
+    "£991.80",
+    "£752.40",
+    "£706.80",
+    "£661.20"
+   ],
+   "answer": 3,
+   "why": "Basic = 15.20 × 37.5 = £570.00. Overtime = 15.20 × 1.5 × 6 = £136.80. Total = £706.8."
+  },
+  {
+   "id": "num-114",
+   "type": "mcq",
+   "level": 2,
+   "q": "A technician earns $22 an hour for the first 40 hours, time-and-a-half for the next 4 hours and double time for 3 weekend hours. What is the total pay?",
+   "options": [
+    "$1,034.00",
+    "$1,258.40",
+    "$1,188.00",
+    "$1,111.00",
+    "$1,144.00"
+   ],
+   "answer": 4,
+   "why": "40 × 22 = $880; 4 × 33 = $132; 3 × 44 = $132. Total = $1,144."
+  },
+  {
+   "id": "num-115",
+   "type": "mcq",
+   "level": 2,
+   "q": "A product sells for £45, its variable cost is £30 per unit and fixed costs are £18,000. How many units must be sold to break even?",
+   "options": [
+    "1,200",
+    "1,000",
+    "600",
+    "240",
+    "400"
+   ],
+   "answer": 0,
+   "why": "Contribution per unit = 45 − 30 = £15. Break-even = 18,000 ÷ 15 = 1,200 units."
+  },
+  {
+   "id": "num-116",
+   "type": "mcq",
+   "level": 3,
+   "q": "Fixed costs are $50,000, selling price is $25 and variable cost is $15 per unit. How many units must be sold to make a profit of $30,000?",
+   "options": [
+    "3,000",
+    "8,000",
+    "5,333",
+    "5,000",
+    "3,200"
+   ],
+   "answer": 1,
+   "why": "Units = (fixed costs + target profit) ÷ contribution = (50,000 + 30,000) ÷ (25 − 15) = 8,000. Trap: 5,000 only breaks even."
+  },
+  {
+   "id": "num-117",
+   "type": "mcq",
+   "level": 2,
+   "q": "An event has a venue cost of €6,000 and catering of €35 per guest. Tickets cost €60. How many tickets must be sold to cover costs?",
+   "options": [
+    "100",
+    "200",
+    "240",
+    "171",
+    "63"
+   ],
+   "answer": 2,
+   "why": "Each ticket contributes 60 − 35 = €25. 6,000 ÷ 25 = 240 tickets."
+  },
+  {
+   "id": "num-118",
+   "type": "mcq",
+   "level": 3,
+   "q": "Income tax: the first £12,500 is tax-free, income from £12,501 to £50,000 is taxed at 20%, and income above £50,000 at 40%. How much tax is paid on £62,000?",
+   "options": [
+    "£14,800",
+    "£19,800",
+    "£9,900",
+    "£12,300",
+    "£24,800"
+   ],
+   "answer": 3,
+   "why": "Band 1: £12,500 at 0% = £0. Band 2: £37,500 at 20% = £7,500. Band 3: £12,000 at 40% = £4,800. Total = £12,300. Each rate applies only to the slice within its band."
+  },
+  {
+   "id": "num-119",
+   "type": "mcq",
+   "level": 3,
+   "q": "Electricity is charged at $0.12/kWh for the first 200 kWh, $0.18/kWh for the next 300 kWh and $0.25/kWh beyond that. What is the bill for 640 kWh?",
+   "options": [
+    "$160.00",
+    "$115.20",
+    "$103.20",
+    "$138.00",
+    "$113.00"
+   ],
+   "answer": 4,
+   "why": "200 × 0.12 = $24.00; 300 × 0.18 = $54.00; 140 × 0.25 = $35.00. Total = $113."
+  },
+  {
+   "id": "num-120",
+   "type": "mcq",
+   "level": 2,
+   "q": "A mother is three times as old as her daughter. In 12 years she will be twice as old as her daughter. How old is the daughter now?",
+   "options": [
+    "12 years",
+    "6 years",
+    "18 years",
+    "36 years",
+    "24 years"
+   ],
+   "answer": 0,
+   "why": "Let daughter = d, mother = 3d. 3d + 12 = 2(d + 12) → d = 12. Check: now 12 and 36; in 12 years 24 and 48."
+  },
+  {
+   "id": "num-121",
+   "type": "mcq",
+   "level": 2,
+   "q": "The ages of two colleagues add up to 50. Five years ago the older was four times the age of the younger. How old is the older colleague now?",
+   "options": [
+    "13",
+    "37",
+    "40",
+    "32",
+    "35"
+   ],
+   "answer": 1,
+   "why": "Let younger = y, older = 50 − y. (50 − y) − 5 = 4(y − 5) → 45 − y = 4y − 20 → y = 13. Older = 37. Check: 5 years ago 32 = 4 × 8."
+  },
+  {
+   "id": "num-122",
+   "type": "mcq",
+   "level": 2,
+   "q": "40% of a firm's staff work in sales, and 25% of the sales staff are managers. What percentage of ALL staff are sales managers?",
+   "options": [
+    "65%",
+    "25%",
+    "10%",
+    "30%",
+    "15%"
+   ],
+   "answer": 2,
+   "why": "0.40 × 0.25 = 0.10 = 10%. Multiply the fractions; don't add or subtract them."
+  },
+  {
+   "id": "num-123",
+   "type": "mcq",
+   "level": 2,
+   "q": "400 people apply for a job. 60% pass the online test, and 35% of those pass the interview. How many pass the interview?",
+   "options": [
+    "190",
+    "140",
+    "240",
+    "84",
+    "100"
+   ],
+   "answer": 3,
+   "why": "Pass test = 400 × 0.6 = 240. Pass interview = 240 × 0.35 = 84. Shortcut: 0.6 × 0.35 = 0.21 → 21% of 400."
+  },
+  {
+   "id": "num-124",
+   "type": "mcq",
+   "level": 2,
+   "q": "A $2.4 million budget allocates 30% to staff and 15% of the REMAINDER to IT. How much goes to IT?",
+   "options": [
+    "$198,000",
+    "$108,000",
+    "$1,080,000",
+    "$360,000",
+    "$252,000"
+   ],
+   "answer": 4,
+   "why": "Remainder = 70% × 2.4m = $1,680,000. IT = 15% × 1,680,000 = $252,000. Trap: 15% of the whole budget = $360,000."
+  },
+  {
+   "id": "num-125",
+   "type": "mcq",
+   "level": 2,
+   "q": "Six workers take 10 days to complete a job. Working at the same rate, how long would four workers take?",
+   "options": [
+    "15 days",
+    "20 days",
+    "8 days",
+    "12 days",
+    "6.7 days"
+   ],
+   "answer": 0,
+   "why": "Total work = 6 × 10 = 60 worker-days. Four workers: 60 ÷ 4 = 15 days. Fewer workers → MORE days (inverse proportion)."
+  },
+  {
+   "id": "num-126",
+   "type": "mcq",
+   "level": 2,
+   "q": "A journey takes 3 hours 12 minutes at an average of 50 mph. How long would it take at 60 mph?",
+   "options": [
+    "3 h 2 min",
+    "2 h 40 min",
+    "2 h 12 min",
+    "2 h 24 min",
+    "3 h 50 min"
+   ],
+   "answer": 1,
+   "why": "Distance = 50 × 3.2 h = 160 miles (12 min = 0.2 h). At 60 mph: 160 ÷ 60 = 2.667 h = 2 h 40 min."
+  },
+  {
+   "id": "num-127",
+   "type": "mcq",
+   "level": 3,
+   "q": "A camp has food for 120 people for 25 days. After 5 days, 30 more people arrive. How many more days will the remaining food last?",
+   "options": [
+    "17.6 days",
+    "15 days",
+    "16 days",
+    "20 days",
+    "14.4 days"
+   ],
+   "answer": 2,
+   "why": "After 5 days, food remains for 120 people × 20 days = 2,400 person-days. Now 150 people: 2,400 ÷ 150 = 16 days."
+  },
+  {
+   "id": "num-128",
+   "type": "mcq",
+   "level": 1,
+   "q": "A pump delivers 1.8 m³ of water per hour. What is this in litres per minute? (1 m³ = 1,000 litres)",
+   "options": [
+    "108 L/min",
+    "18 L/min",
+    "3 L/min",
+    "30 L/min",
+    "108,000 L/min"
+   ],
+   "answer": 3,
+   "why": "1.8 m³/h = 1,800 L/h. ÷ 60 = 30 L/min."
+  },
+  {
+   "id": "num-129",
+   "type": "mcq",
+   "level": 1,
+   "q": "A marathon is 26.2 miles. Using 1 mile = 1.609 km, how long is it in kilometres?",
+   "options": [
+    "40 km",
+    "44.28 km",
+    "16.28 km",
+    "39.3 km",
+    "42.16 km"
+   ],
+   "answer": 4,
+   "why": "26.2 × 1.609 = 42.16 km. Sense check: km figures are bigger than mile figures."
+  },
+  {
+   "id": "num-130",
+   "type": "mcq",
+   "level": 2,
+   "q": "A 4.5 GB file is downloaded at 25 megabits per second. Taking 1 GB = 8,000 megabits, how long does the download take?",
+   "options": [
+    "24 min",
+    "14 min",
+    "1 h",
+    "3 min",
+    "3 h"
+   ],
+   "answer": 0,
+   "why": "Size = 4.5 × 8,000 = 36,000 megabits. Time = 36,000 ÷ 25 = 1,440 s = 24 min. Trap: forgetting bytes → bits (×8) gives 3 min."
+  }
+ ]
+}

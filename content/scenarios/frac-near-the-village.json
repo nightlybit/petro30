@@ -1,0 +1,156 @@
+{
+  "id": "frac-near-the-village",
+  "title": "Frac job near the village",
+  "area": "Unconventionals",
+  "after": 14,
+  "days": [
+    14,
+    26
+  ],
+  "minutes": 7,
+  "role": "You are the completions supervisor (the operator's representative on site) for the hydraulic fracturing of a new horizontal shale well.",
+  "setting": "A rural shale basin. Your well pad sits 900 m from a village of 2,000 people. The horizontal well runs 2.5 km sideways at about 2,400 m depth and will be fractured in 40 stages. The frac spread (pumps, sand, water, 60 crew) costs about US$250,000 a day. Your permit includes a seismic traffic-light protocol: GREEN below magnitude 0.0, AMBER 0.0 to 0.5 (proceed with caution), RED 0.5 and above (stop injection and reduce pressure). This is the company's first well in the area, and local opinion is split.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The neighbour's old well",
+      "text": "Pre-job review. The geomechanics model says fractures will grow north-east, along the maximum horizontal stress. About 400 m north-east of stages 5-9 sits an old vertical gas well from the 1970s, operated by another company. The plan says: notify the offset operator and have them shut in and monitor their well. They haven't replied. The frac crew is ready.",
+      "choices": [
+        {
+          "label": "Proceed in planned order; 400 m is a reasonable distance and the model says fractures stop at 300 m.",
+          "next": "n1b",
+          "points": 3,
+          "feedback": "Models are estimates, and fracture length varies a lot. Frac hits on offset wells at 400 m and beyond are well documented. The cost of waiting a day is small; the cost of an old well leaking is large."
+        },
+        {
+          "label": "Cancel stages 5-9 entirely to eliminate the risk.",
+          "next": "n2",
+          "points": 5,
+          "feedback": "Safe, but you've given up a fifth of the well's productive length without trying the simple fix: coordination with the offset operator. Good risk management reduces risk at reasonable cost; it doesn't just delete the activity."
+        },
+        {
+          "label": "Start with stages far from the offset well, and hold stages 5-9 until the offset operator confirms shut-in and pressure monitoring.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Smart sequencing. You keep the crew productive and protect against a 'frac hit', when fractures reach a nearby well. Old wells may have weak casing and cement, so frac pressure arriving there can push fluids to surface."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Pressure next door",
+      "text": "During stage 6, a call comes from the offset operator's field technician, who happened to be on site: their old well's wellhead pressure jumped from 300 psi to 1,500 psi in twenty minutes. Their casing is rated, on paper, to 2,000 psi. Your stage is 70% pumped.",
+      "choices": [
+        {
+          "label": "Stop pumping immediately, flow back to reduce pressure, and coordinate with the offset operator to secure their well.",
+          "next": "n2",
+          "points": 8,
+          "feedback": "Correct. You've had a frac hit. Stopping injection removes the energy pushing fluid toward the old well. A 1970s casing 'rated' to 2,000 psi may be far weaker today after decades of corrosion."
+        },
+        {
+          "label": "Finish the stage at a reduced rate, then pause: stopping mid-stage risks screening out.",
+          "next": "end-offset",
+          "points": 1,
+          "feedback": "A screen-out, sand plugging the fractures, costs time and money. A leaking 1970s well near a village costs far more. When a barrier somewhere else is under threat, the stage's quality is no longer the priority."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Amber",
+      "text": "Day three, stage 14. The seismic monitoring array registers an event of magnitude 0.3, during pumping. AMBER. Nobody on site felt anything. The frac crew leader says: 'Amber just means keep going. We're on schedule for once.' The seismologist on the phone says the event location sits close to a small fault mapped on the seismic survey.",
+      "choices": [
+        {
+          "label": "Continue under the amber plan: reduce rate and stage volume, increase monitoring, and inform the regulator and the company seismologist.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is exactly what the amber light means: proceed with caution and change something. Reducing injected volume and rate lowers the pressure reaching any nearby fault. And informing people early builds trust if things escalate."
+        },
+        {
+          "label": "Stop operations for the day and flow back to be safe.",
+          "next": "n3",
+          "points": 6,
+          "feedback": "Conservative and not wrong, but more than amber requires. Over-reacting has a cost: lost spread days and a team that learns the protocol doesn't mean what it says. Use the plan you agreed; it was designed for this."
+        },
+        {
+          "label": "Keep going at full rate. Amber is a caution, not a stop, and nobody felt it.",
+          "next": "n3",
+          "points": 2,
+          "feedback": "Amber means caution, which requires a change in behaviour. Small events can be early warnings that you're pressurising a fault. Ignoring the protocol's intent invites a red event."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Red",
+      "text": "Stage 16, 4:12pm. The array registers magnitude 0.6. RED. The stage is 80% pumped. The frac crew leader is on the radio: 'Ten more minutes and this stage is done. If we stop now we'll screen out and lose it. Last time we stopped mid-stage it cost us a day.'",
+      "choices": [
+        {
+          "label": "Finish the last 20% of the stage, then stop and flow back.",
+          "next": "end-quake",
+          "points": 1,
+          "feedback": "This is the most tempting mistake in the scenario. Ten minutes feels small, but you're pumping more fluid into a system that has just told you a fault is moving. Larger events often follow a red event when injection continues."
+        },
+        {
+          "label": "Stop pumping and shut the well in, but don't flow back. Keep the pressure for when you restart.",
+          "next": "n4",
+          "points": 5,
+          "feedback": "Stopping is the most important part, so this is partly right. But keeping the well pressurised lets fluid keep moving into the rock. The protocol asks you to reduce pressure for a reason."
+        },
+        {
+          "label": "Stop injection now, flow the well back to reduce pressure, and notify the regulator as the protocol requires.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Right. A red light is a hard stop, not a negotiation. Flowing back reduces the pressure that can keep a fault slipping. Losing one stage is a small price compared with a larger felt earthquake or losing your permit."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The village WhatsApp group",
+      "text": "That evening, the village WhatsApp group lights up. A few people say they felt 'a thud'; one posts a photo of cracked plaster. Local radio calls your company. Head office asks you to draft the first response. Seismologists say a 0.6 event is rarely felt and very unlikely to cause damage, but not impossible near the surface.",
+      "choices": [
+        {
+          "label": "Issue a prompt, factual statement: what happened, the magnitude, that operations stopped as required, plus a phone line, independent assessment of damage claims and a community meeting.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Transparency builds the social licence. People forgive events far more easily than they forgive feeling ignored or misled. Independent assessment of claims takes the company out of the role of judging its own case."
+        },
+        {
+          "label": "Explain that the event was smaller than a passing lorry and cannot have caused any damage.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "The comparison is common and roughly true for vibration, but 'cannot have caused damage' prejudges each claim and sounds dismissive to people who felt something. Share the science, but let independent assessors check the cracked plaster."
+        },
+        {
+          "label": "Say 'no comment until our investigation is complete'.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Silence in a small community gets filled with rumours, and they're always worse than the facts. You can share known facts now and promise the investigation results later."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Paused, explained, trusted",
+      "text": "The regulator reviews your data and lets you resume after a pause, with smaller stages near the mapped fault and stages 15-18 skipped. The independent surveyor finds the cracked plaster was old. Attendance at the community meeting is tense but civil, and villagers notice that you stopped when your own rules said stop. The well is completed with 36 of 40 stages and performs close to forecast. The regulator later cites your log as an example of the protocol working as designed.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Safe job, angry village",
+      "text": "Technically the job was handled correctly, but the communication wasn't. Local media run 'Frack firm stays silent on quake' and the parish council asks the regulator to review your permit. You eventually finish the well after a month of extra meetings, monitoring and legal letters. The company learns that in this business, how you talk to neighbours is part of the operation, not a separate PR task.",
+      "choices": []
+    },
+    "end-quake": {
+      "end": "bad",
+      "title": "The one people felt",
+      "text": "Twelve minutes after the stage ends, a magnitude 2.1 event shakes the village. Plates rattle, people run outside, and videos spread within the hour. The regulator suspends all fracturing on the pad. The investigation finds the crew kept pumping for ten minutes after a red trigger. The company's licence in the area is reviewed, local politicians call for a ban, and the US$20 million well sits incomplete. Ten minutes saved one stage and cost the whole programme.",
+      "choices": []
+    },
+    "end-offset": {
+      "end": "bad",
+      "title": "The old well leaks",
+      "text": "The old well's corroded casing fails. Gas and frac fluid escape around the wellhead into a farmer's field. Emergency crews secure the area while specialists kill the offset well. No one is hurt, but the leak is filmed, the regulator suspends your operations, and both companies face investigation. The root cause list starts with: 'Stages near a known offset well pumped without confirmed shut-in and monitoring.'",
+      "choices": []
+    }
+  },
+  "debrief": "Hydraulic fracturing is a pressure job, and the pressure goes where the rock lets it, sometimes into faults or old wells you didn't design for. Professionals manage three things together: the subsurface (offset wells, faults, stress direction), the protocol (traffic lights mean exactly what they say, especially red), and the community (people near the pad are part of the operation). The most dangerous moment is the one where finishing the stage feels more important than stopping. Write your stop rules before the job, and when they trigger, follow them without negotiation. Then talk openly. Social licence is earned slowly and lost fast.",
+  "real": "In 2011, fracturing at Cuadrilla's Preese Hall well in Lancashire, England, triggered earthquakes up to magnitude 2.3. The UK then introduced a traffic-light system with a red threshold of 0.5. A magnitude 2.9 event near Preston New Road in August 2019 led the UK government to pause fracking that November. In US shale, 'frac hits' between neighbouring wells are a widely documented operational risk."
+}

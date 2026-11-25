@@ -1,0 +1,134 @@
+{
+  "id": "fpso-gas-alarm",
+  "title": "Gas alarm on the FPSO",
+  "area": "Offshore operations & process safety",
+  "after": 18,
+  "days": [
+    17,
+    18,
+    25
+  ],
+  "minutes": 7,
+  "role": "You are the night-shift control room operator (CRO) on an FPSO in deep water off the Niger Delta.",
+  "setting": "1:40am. Your FPSO, a converted tanker turned floating factory, processes 160,000 bbl/d of oil and compresses associated gas for reinjection. There are 118 people on board (POB). Most are asleep; the night shift is spread across the deck. You sit in the central control room facing the distributed control system screens, the fire-and-gas panel and the CCTV wall. The offshore installation manager (OIM) is asleep but on call. A painting crew has a cold-work permit near the gas compression module tonight.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "One detector",
+      "text": "A low gas alarm sounds on the fire-and-gas panel: detector GD-312, in the gas compression module, reads 20% of the lower explosive limit (LEL). This detector has given two false alarms this month after heavy rain. Outside operator Tunde comes on the radio: 'Probably that wet sensor again. I'm close; want me to go in and have a look?'",
+      "choices": [
+        {
+          "label": "Tell Tunde to hold position upwind. Check adjacent detectors, CCTV and compressor trends, restrict access to the module by PA and suspend any work nearby.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "This is how a good CRO thinks: gather the evidence you can from the control room before putting a person into a possible gas cloud. The panel, trends and cameras can confirm or dismiss the alarm in a minute, without exposing anyone."
+        },
+        {
+          "label": "Inhibit GD-312. It's the faulty one, and false alarms wake the whole ship.",
+          "next": "end-ignition",
+          "points": 0,
+          "feedback": "Inhibiting a detector because it 'always' false-alarms is one of the most dangerous habits offshore. A detector with a bad history can still be telling the truth tonight, and you've now blinded yourself to the exact spot where gas may be."
+        },
+        {
+          "label": "Send Tunde into the module with his portable gas detector to find the source.",
+          "next": "n2",
+          "points": 3,
+          "feedback": "Checking with a portable detector is a normal step for a single low alarm, but walking into the module first is not. If this is real gas, you've put a person where ignition would hurt most. Check remotely first, then approach from upwind with care."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Not a false alarm",
+      "text": "1:43am. A second detector, GD-314, a few metres away, now reads 35% LEL. On CCTV you see a faint haze near the second-stage compressor discharge. The discharge pressure trend has dipped slightly. The system will automatically shut down and depressurise the module if two detectors reach the high alarm at 60% LEL. They're not there yet.",
+      "data": "GD-312: 20% -> 28% LEL\nGD-314: 0% -> 35% LEL\n2nd stage discharge: 152 barg -> 149 barg (falling)\nWind: 8 knots from the bow, carrying any gas aft toward the flare, away from the accommodation\nAutomatic ESD + blowdown: 2 detectors at 60% LEL",
+      "choices": [
+        {
+          "label": "Shut down only compressor train 2 and keep the rest of the plant running.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "Better than waiting, but isolating one train still leaves pressurised gas in the module's pipework, and you're not depressurising. With a visible release, shut down and blow down the whole affected area."
+        },
+        {
+          "label": "Manually trigger the emergency shutdown (ESD) and blowdown of the compression module, and sound the general alarm to muster.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Correct. Two detectors, a visible haze and falling pressure confirm a real release. The automatic trip is a backstop, not a reason to wait. Shutting down and depressurising to the flare removes the fuel, the most important thing you can do."
+        },
+        {
+          "label": "Wait for the automatic trip; the system is designed for this, and a manual ESD costs a day of production.",
+          "next": "end-ignition",
+          "points": 2,
+          "feedback": "Automatic systems protect you when people can't react; they aren't a reason to hesitate when you can. Every minute you wait, more gas escapes and the cloud grows. A lost day of production is trivial against an explosion."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Two missing at muster",
+      "text": "The module is depressurising to the flare and gas readings are falling. At the muster stations the count comes back: 116 of 118. Two painters are missing. Their permit puts them on deck beside the compression module. The emergency response team (ERT) leader says: 'Give me the word and we go straight in.'",
+      "choices": [
+        {
+          "label": "Send the ERT straight in now. Every second counts.",
+          "next": "n4",
+          "points": 4,
+          "feedback": "The instinct is human and admirable, but rescuers rushing into a gas cloud is a recurring pattern in offshore disasters. Your search must be fast and controlled, not fast and blind. Here you got lucky."
+        },
+        {
+          "label": "Assume they went back to their cabins; recount in ten minutes.",
+          "next": "end-ignition",
+          "points": 1,
+          "feedback": "Never assume missing people are safe. The permit tells you exactly where they should be: next to the leak. Missing at muster demands an immediate, structured search."
+        },
+        {
+          "label": "Inform the OIM. Try the painters on radio and PA, then send the ERT in breathing apparatus with gas monitors along an upwind route, once readings in the area are falling.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Right balance. You act fast to find people, but you don't create more victims by sending the rescue team blind into gas. Radio first, then a controlled search using the permit location, with gas monitoring and breathing apparatus."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Restart pressure",
+      "text": "The painters are found sheltering on the far side of the deck: they followed their escape route but couldn't reach their muster point. Gas is now at zero. The leak source is found: a cracked small-bore instrument fitting on the compressor discharge, likely vibration fatigue. Onshore production management calls: 'Swap the fitting and restart. We're losing US$12 million a day.'",
+      "choices": [
+        {
+          "label": "Keep the module isolated until the fitting is replaced, leak-tested, and all similar small-bore fittings on vibrating lines are inspected. Report the incident and start the investigation.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Strong call. One cracked fitting from vibration means its neighbours may be close behind. Small-bore tubing failures are a top cause of offshore gas releases. A few hours of checking prevents the repeat that would cost far more."
+        },
+        {
+          "label": "Replace the cracked fitting, leak-test it and restart. Inspect the others at the next planned shutdown.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Fixing and testing the failed part is the minimum. But the root cause, vibration, is still acting on similar fittings. Restarting without checking them accepts a real chance of a second release."
+        },
+        {
+          "label": "Restart now with the gas detection in that module in 'maintenance override' to avoid nuisance trips while the fitting is fixed.",
+          "next": "end-ignition",
+          "points": 0,
+          "feedback": "Running hydrocarbon equipment with its gas detection overridden removes a key barrier at the exact place you just had a leak. No production pressure justifies that."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A near miss, handled",
+      "text": "Production restarts 20 hours later. The inspection finds four more small-bore fittings with early fatigue cracks on vibrating lines, all replaced. The investigation credits the fast manual ESD for keeping the release small: an estimated 40 kg of gas instead of tonnes. The painters' blocked muster route is fixed. The company shares the findings across its other FPSOs. The OIM's report notes that the CRO 'trusted the alarm, checked remotely, and shut down without waiting for the automation'.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Back on, until next time",
+      "text": "The FPSO restarts within eight hours. Three weeks later another small-bore fitting on the same compressor cracks. Detection and ESD work again, and nobody is hurt, but the regulator now wants to know why a known failure mechanism wasn't checked across the plant. The second shutdown, the inspection campaign you postponed, and the regulator's audit together cost far more than the extra day you saved.",
+      "choices": []
+    },
+    "end-ignition": {
+      "end": "bad",
+      "title": "Ignition",
+      "text": "The gas cloud grows unseen until it finds an ignition source near the compression module. The explosion damages the module and starts a fire; the deluge system and fire teams bring it under control, but several people are injured, some seriously. The FPSO is shut down for months and the field stops producing. The investigation focuses on the minutes after the first alarm: what was known, what was assumed, and which barriers were bypassed.",
+      "choices": []
+    }
+  },
+  "debrief": "On an offshore facility, gas detection, emergency shutdown and blowdown are barriers that only work if people trust them. A seasoned CRO never dismisses or inhibits an alarm because of past false alarms; they confirm remotely using adjacent detectors, CCTV and process trends, keep people out of potential gas clouds, and shut down early when the evidence fits a real release. Automatic trips are a backstop, not a reason to wait. In the emergency, account for everyone, but search in a controlled way so rescuers don't become victims. Afterwards, fix the root cause across the plant, not just the part that failed.",
+  "real": "On 11 February 2015 an explosion on the FPSO Cidade de São Mateus off Brazil killed nine people after a condensate leak in a pump room. Brazil's regulator ANP found, among other failings, that people were sent into the area to locate and contain the leak before ignition. UK regulator data has long shown small-bore fittings among the leading sources of offshore hydrocarbon releases."
+}

@@ -1,0 +1,183 @@
+{
+  "id": "kick-at-3am",
+  "title": "Kick at 3am",
+  "area": "Drilling & well control",
+  "after": 12,
+  "days": [
+    11,
+    12
+  ],
+  "minutes": 8,
+  "role": "You are the night-shift driller on a deepwater drillship: the person at the controls, with the authority to shut in the well.",
+  "setting": "Gulf of Guinea, 3:07am. Water depth 5,000 ft. You are drilling the 8½-inch hole section of an exploration well at about 14,500 ft true vertical depth, using 12.0 ppg mud. The section is behind schedule; the rig costs about US$900,000 a day including services. The toolpusher went to bed an hour ago. On your screens: rate of penetration, flow out, pit volumes, gas readings. The mud logger, two decks below, has just picked up the phone.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Something changed",
+      "text": "In the last five minutes the bit has suddenly sped up, from about 40 ft/hr to 110 ft/hr. Flow out of the well has crept up. The mud logger says gas readings are climbing. Your assistant driller says, 'It's just a soft sand. Let's drill the stand down and circulate bottoms up after the connection.'",
+      "data": "03:02 ROP 40 ft/hr | Flow out 100% | Active pit 812 bbl\n03:05 ROP 95 ft/hr | Flow out 104% | Active pit 815 bbl\n03:07 ROP 110 ft/hr | Flow out 108% | Active pit 818 bbl\nBackground gas: 12 units -> 85 units",
+      "choices": [
+        {
+          "label": "Stop drilling, pick up off bottom, stop the pumps and flow-check the well.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Textbook. A drilling break plus rising flow out plus pit gain are three kick indicators at once. The flow check costs a few minutes; ignoring it can cost the rig. Drillers are trained to act on indicators, not wait for proof."
+        },
+        {
+          "label": "Drill the last 20 ft of the stand to confirm it's a sand, then circulate bottoms up.",
+          "next": "n1b",
+          "points": 1,
+          "feedback": "This is how small kicks become big ones. Every foot you drill into a high-pressure sand lets more fluid in, and 'circulating it up' with the well open brings gas toward the rig while it expands. Indicators mean stop now."
+        },
+        {
+          "label": "Call the toolpusher and wait for him to come to the drill floor before doing anything.",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "Calling him is right, but waiting is wrong. The driller has the authority and the duty to secure the well first. A kick can double in size in the minutes it takes someone to wake up and walk to the floor."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "It's getting bigger",
+      "text": "Minutes later the picture is clear and getting worse. With the pumps off, mud is still flowing steadily out of the well. The pit gain is now 20 bbl and rising. The assistant driller is staring at you. The toolpusher is on his way up the stairs.",
+      "choices": [
+        {
+          "label": "Shut the well in now using the rig's standing procedure, then report.",
+          "next": "n3",
+          "points": 7,
+          "feedback": "Correct action, a bit late. The bigger influx means higher casing pressure and less margin at the casing shoe. You've recovered, but the lesson is that kick size depends on how fast you react to the first signs."
+        },
+        {
+          "label": "Keep the pumps running and circulate the gas out through the choke without shutting in, to save time.",
+          "next": "end-blowout",
+          "points": 0,
+          "feedback": "Circulating a kick out with the well not under control means you don't know the formation pressure and can't hold bottom-hole pressure constant. More fluid keeps entering. This is how gas ends up in the riser."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The flow check",
+      "text": "Pumps off, string off bottom. You watch the trip tank. Mud keeps flowing out of the well: about 1.5 bbl every minute, steady, not tapering off. The assistant driller says: 'Could be ballooning. The formation sometimes gives back mud after losses. Give it ten minutes.'",
+      "choices": [
+        {
+          "label": "Shut the well in immediately per the rig's procedure, then call the toolpusher and company representative.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Yes. Ballooning exists, but you prove it with the well shut in, by watching how pressures behave, not by letting it flow. The rule is simple: if in doubt, shut it in. It is the safest state for the well and it gives you the data you need."
+        },
+        {
+          "label": "Watch the flow for another ten minutes to rule out ballooning.",
+          "next": "n1b",
+          "points": 3,
+          "feedback": "A steady, non-decreasing flow is classic kick behaviour. Ballooning usually tapers off. Waiting ten minutes at 1.5 bbl/min means another 15 bbl of influx. The safe way to diagnose is with the well shut in."
+        },
+        {
+          "label": "Line up the diverter and send the flow overboard.",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "The diverter is mainly for shallow gas or gas already above the BOP, in the riser. For a kick at 14,500 ft, the BOP is your barrier: you close it and control the well through the choke. Diverting loses that control."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Shut in: read the gauges",
+      "text": "3:25am. The well is shut in on the BOP. Pressures have stabilised. The toolpusher and the company representative are now beside you. The company man says: 'Right. What kill mud weight do we need? And don't give me a thin margin; let's go heavy to be sure.'",
+      "data": "TVD: 14,500 ft | Current mud weight: 12.0 ppg\nShut-in drillpipe pressure (SIDPP): 520 psi\nShut-in casing pressure (SICP): 780 psi\nPit gain: 12 bbl\nCasing shoe: 11,000 ft TVD | Leak-off test at shoe: 14.0 ppg equivalent\nKill mud weight = MW + SIDPP / (0.052 x TVD)",
+      "choices": [
+        {
+          "label": "14.0 ppg: add a big safety margin so the well definitely can't flow again.",
+          "next": "end-losses",
+          "points": 1,
+          "feedback": "Look at the leak-off test: the formation at the shoe breaks down at 14.0 ppg equivalent. Circulating 14.0 ppg mud, plus friction pressure, will fracture it. Then you lose mud into the formation and may get an underground blowout. Heavier isn't safer."
+        },
+        {
+          "label": "About 13.0 ppg, using the casing pressure: 12.0 + 780 / (0.052 x 14,500).",
+          "next": "n4",
+          "points": 5,
+          "feedback": "Close, but the wrong gauge. Casing pressure is affected by the lighter influx in the annulus, so it overstates what you need. Here it still stays below the shoe limit, but this habit eats your margin on wells with a tight window."
+        },
+        {
+          "label": "About 12.7 ppg: 12.0 + 520 / (0.052 x 14,500) = 12.0 + 0.69. Keep the margin small and controlled.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Correct. You use SIDPP because the drillpipe is full of mud of known weight, so it reads formation pressure cleanly. Going 'heavy to be sure' sounds safe, but the shoe can only take 14.0 ppg equivalent. Well control lives inside a narrow window."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The pressures are creeping",
+      "text": "The mud engineers need about three hours to weight up the mud. While you wait, the pressures start rising slowly, though nothing is being pumped. Forty minutes later SIDPP reads 640 psi and SICP 900 psi. The toolpusher says it's gas migrating up the well. The company man wants a decision.",
+      "data": "Maximum allowable annular surface pressure (MAASP) at the shoe: about 1,140 psi\nSICP trend: 780 -> 840 -> 900 psi (rising about 3 psi/min)",
+      "choices": [
+        {
+          "label": "Bleed the casing back down to 780 psi so the numbers look like they did at shut-in.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Bleeding too much drops bottom-hole pressure below formation pressure, and a second influx enters. The goal isn't to get the gauges back to old numbers; it's to keep bottom-hole pressure constant while the gas moves."
+        },
+        {
+          "label": "Use the volumetric method: bleed small, measured volumes through the choke to hold bottom-hole pressure roughly constant, slightly above the original, and record every bleed.",
+          "next": "n5",
+          "points": 10,
+          "feedback": "Right. Migrating gas carries its pressure up the well, pushing pressure up everywhere, including at the weak shoe. Controlled bleeding lets the gas expand a little while keeping bottom-hole pressure just above formation pressure, so nothing more flows in."
+        },
+        {
+          "label": "Do nothing until the kill mud is ready. The BOP is closed, so the well is safe.",
+          "next": "end-losses",
+          "points": 2,
+          "feedback": "Shut in doesn't mean static. At 3 psi/min, casing pressure will pass the shoe limit of about 1,140 psi in under 90 minutes. Then the formation fractures and you lose control below the BOP. Watch the trend, not just the current value."
+        }
+      ]
+    },
+    "n5": {
+      "title": "Killing the well",
+      "text": "6:20am. Kill mud at 12.7 ppg is ready. The well has been held steady overnight. The company man asks the crew how to circulate the influx out and get the well back to balance. Everyone knows the gas will expand enormously as it rises through the 5,000 ft riser area and must go through the choke and the mud-gas separator.",
+      "choices": [
+        {
+          "label": "Wait-and-weight method: pump kill mud straight away, follow the drillpipe pressure schedule, and route returns through the choke and mud-gas separator.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "A standard, efficient choice. The pre-calculated pressure schedule keeps bottom-hole pressure constant as kill mud replaces the old mud. Doing it in one circulation keeps peak shoe pressure lower than the alternative, which helps given the narrow window."
+        },
+        {
+          "label": "Bullhead: pump down the annulus and push the influx back into the formation.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Bullheading has its place, for example sour gas or when circulation is impossible. Here, with open hole below a weak shoe, pumping against a closed well is likely to fracture the shoe rather than push gas back where it came from."
+        },
+        {
+          "label": "Driller's method: first circulate the influx out with the original 12.0 ppg mud, then circulate the kill mud.",
+          "next": "end-best",
+          "points": 8,
+          "feedback": "Also correct and widely used, especially when crews want simplicity. It takes two circulations and gives slightly higher shoe pressure when the gas reaches it, so with a 14.0 ppg shoe you'd watch that closely."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Well killed, crew safe",
+      "text": "By 1:40pm the influx is circulated out through the mud-gas separator and the well is static with 12.7 ppg mud. Total pit gain was 12 bbl, small because you reacted to the first indicators. No one was hurt and nothing was spilled. The rig lost about 18 hours, roughly US$700,000: tiny compared with the alternative. At the morning call the drilling superintendent reviews your kick sheet and uses it as the example for the next crew training session.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Under control, the long way",
+      "text": "The well is eventually killed, but the extra influx and the extra pressure on the open hole cost two more days of circulating, conditioning mud and checking the shoe. No one was hurt and the BOP held, but losses at the shoe forced the team to set an extra casing string earlier than planned, adding about US$5 million and reducing the final hole size. The incident review praises the early shut-in and flags the pressure management for retraining.",
+      "choices": []
+    },
+    "end-losses": {
+      "end": "bad",
+      "title": "Underground blowout",
+      "text": "The formation at the casing shoe fractures. Mud pours into the rock, the mud level in the well drops, and the high-pressure sand starts flowing into the shallower, fractured zone: an underground blowout. Nothing reaches the rig, but the well is out of control below the BOP. It takes weeks of cement plugs, a relief-well study and, finally, plugging and abandoning the hole. Cost: well over US$60 million and a lost exploration result.",
+      "choices": []
+    },
+    "end-blowout": {
+      "end": "bad",
+      "title": "Gas in the riser",
+      "text": "The influx keeps growing while the well is open. Gas expands rapidly as it rises, unloading mud from the riser onto the drill floor. The crew musters and the BOP's shear rams and emergency disconnect secure the well, but two people are injured and the rig is shut down for months. The regulator's investigation finds three ignored kick indicators in the first five minutes. The well, the contract and several careers are lost.",
+      "choices": []
+    }
+  },
+  "debrief": "Well control is about speed and discipline, not heroics. Learn the kick indicators: drilling break, flow out up, pit gain, flow with pumps off, gas. When they appear, stop, flow-check and, if in doubt, shut in: a shut-in well is the safest well and gives you the data you need. Then let the numbers lead. Use SIDPP for kill weight, respect the shoe's fracture limit (the top of the mud-weight window), and manage migrating gas so bottom-hole pressure stays constant. 'Heavier to be safe' and 'wait and see' are the two most tempting wrong instincts. Small kicks caught early become routine reports; missed kicks become case studies.",
+  "real": "On 20 April 2010 the Macondo well in the Gulf of Mexico blew out under the Deepwater Horizon rig. Investigations found a negative pressure test was misread and kick indicators were missed for roughly 40 minutes; flow was routed to the mud-gas separator, which was overwhelmed. Eleven people died and, per a 2015 US court ruling, about 3.2 million barrels of oil were released."
+}

@@ -1,0 +1,212 @@
+{
+  "day": 2,
+  "week": 1,
+  "title": "Where oil comes from",
+  "theme": "Geology",
+  "minutes": 45,
+  "mindset": "An oilfield is a lucky accident of time: a recipe of source, cooking, journey, container and lid that must happen in the right order over millions of years.",
+  "cards": [
+    {
+      "title": "The recipe: a petroleum system",
+      "body": "Oil does not form where we find it. Geologists use a recipe called the **petroleum system**, and every ingredient must be present: a **source rock** rich in dead organisms; enough heat to cook it (**maturation**); a path for the oil to travel (**migration**); a porous **reservoir rock** to hold it; a **trap** shaped to collect it; and a **seal** on top to stop it leaking. Plus the secret ingredient: **timing**. Miss one, and the well is dry. Explorers spend their careers checking this recipe before spending millions on a well."
+    },
+    {
+      "title": "Source rock: the kitchen",
+      "body": "Oil starts as tiny plankton and algae (and for gas, often land plants) that died and sank into mud where there was little oxygen, so they did not rot away. Buried deeper over millions of years, the mud became dark shale rich in **kerogen**, a waxy solid made from the remains. That shale is the **source rock**. Famous examples: the Kimmeridge Clay, which sourced most North Sea oil, and the Akata and Agbada shales feeding the Niger Delta. Geologists measure total organic carbon (TOC): above roughly 1-2% is promising."
+    },
+    {
+      "title": "The oil window: slow cooking",
+      "body": "Kerogen turns into oil only when cooked. As rocks sink, the Earth's heat rises, typically 25-30°C per kilometre. Between roughly 60°C and 120°C (often 2-4 km deep), kerogen \"cracks\" into liquid oil: the **oil window**. Hotter still, oil breaks into gas: the gas window. Too cold, and the source is immature: raw dough. Like slow-roasting meat, time matters as well as temperature: a rock held warm for 50 million years cooks more than one heated briefly. This is why some basins give oil, others mostly gas."
+    },
+    {
+      "title": "Migration: the long journey up",
+      "body": "Oil and gas are lighter than the salty water filling deep rocks, so once squeezed out of the source rock they float upward, like oil drops rising in a salad dressing. This journey is **migration**. Primary migration is escaping the tight source rock; secondary migration is travelling through porous layers and faults, sometimes tens of kilometres sideways. If nothing stops it, oil reaches the surface as a seep: Pitch Lake in Trinidad and the La Brea Tar Pits in Los Angeles are famous ones. Seeps prove a working kitchen, but also a leaky lid."
+    },
+    {
+      "title": "Reservoir, trap and seal",
+      "body": "To make a field, migrating oil must be caught. The **reservoir rock** is a sponge, usually sandstone or limestone with tiny connected holes. The **trap** is its shape: picture an upside-down bowl under water collecting rising air bubbles. The **seal** is the lid: a tight rock such as shale or salt that fluids cannot pass. Common traps: an **anticline** (rock folded into an arch, like Ghawar), a **fault trap** (rock layers broken and shifted, common in the Niger Delta), a **salt dome** (Spindletop, Texas), or a sand body that simply pinches out."
+    },
+    {
+      "title": "Deep time in one calendar year",
+      "body": "Squeeze Earth's 4.6 billion years into one calendar year. Dinosaurs walk in mid-December; the Jurassic and Cretaceous periods (about 201 to 66 million years ago) laid down many of the world's great source rocks, including those for Ghawar and the North Sea. The Niger Delta is a youngster: it has built up over roughly the last 50 million years, only the last four days or so of December. Humans appear about half an hour before midnight on 31 December. The Drake well in 1859? About one second before midnight."
+    },
+    {
+      "title": "How explorers think: timing kills",
+      "body": "Beginners look for a nice trap shape. Pros ask: \"Did everything happen in the right order?\" The trap and seal must exist **before** oil migrates, or the oil passes by like rain past an umbrella that opens too late. Later earth movements can also break a seal or tilt a trap and spill the oil. That is why exploration teams build a timeline of burial, heating, migration and folding for every prospect. Many expensive dry holes worldwide had a perfect-looking structure that simply formed too late."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The petroleum system (elements and processes)",
+      "analogy": "Like baking bread: you need flour (source rock), an oven at the right temperature (maturation), a way to get the loaf into a tin (migration), the tin itself (reservoir and trap) and a cover so it does not dry out (seal). Put the tin out after the bread is baked and you get nothing.",
+      "how": [
+        "Organic-rich mud is deposited in low-oxygen water (seas, lakes, deltas) and buried, becoming source rock with kerogen.",
+        "Burial heats the source rock into the oil window and then the gas window; generation can last millions of years.",
+        "Generated oil and gas are expelled from the source rock and migrate upward through permeable beds and faults.",
+        "Fluids accumulate in reservoir rock where a trap and seal stop them; the rest leaks to surface or is lost along the way.",
+        "Geologists map where all elements overlap in space and time: that zone is where fields can exist."
+      ],
+      "thinking": "Pros treat each element as a separate risk and ask what evidence supports it: wells, seeps, seismic, rock samples. A proven working source and seal in a nearby field (a proven play) is worth far more than a beautiful but untested idea. They always draw the timing chart.",
+      "risks": "Common failures: immature or overcooked source, migration that never reaches the trap, a leaky seal or fault, a trap formed after migration, or reservoir rock too tight to flow. Each has caused costly dry holes.",
+      "best": "Use analogue fields, basin models of burial and heating, geochemistry of seeps and oil samples, and independent peer review of every prospect before drilling."
+    },
+    {
+      "name": "Traps and seals",
+      "analogy": "An upside-down bowl held under water: air bubbles rising underneath collect inside it. The bowl's shape is the trap; the bowl's solid walls are the seal.",
+      "how": [
+        "Structural traps come from earth movements: anticlines (arches), fault traps, and salt domes that push up and bend the layers above.",
+        "Stratigraphic traps come from how rocks were laid down: a sandstone that pinches out into shale, or an ancient reef buried in tight rock.",
+        "Seals are fine-grained rocks with tiny pores, usually shale, or evaporites such as salt and anhydrite, which are among the best seals on Earth.",
+        "The deepest point of the closure, where any extra oil spills out and moves on, is the spill point; the trap can hold oil from its crest down to that level."
+      ],
+      "thinking": "A pro asks: \"How tall can the oil column be before it spills or breaks the seal?\" A small seal capacity or a low spill point means a thin oil column and a smaller field. In the Niger Delta, rollover anticlines next to growth faults are classic targets, and whether the fault seals or leaks is the key question.",
+      "risks": "Faults can act as a seal on one side and a leak on another. Salt can create fantastic seals but makes seismic images blurry. A trap mapped wrongly because of poor seismic can be smaller than hoped or not exist at all.",
+      "best": "Map traps with good-quality 3D seismic, check fault seal using the rock types on each side, and use nearby wells to calibrate depth and seal quality."
+    }
+  ],
+  "story": {
+    "title": "Ghawar, Saudi Arabia: the giant anticline (discovered 1948)",
+    "body": "In 1948, Aramco drilled at Ain Dar in eastern Saudi Arabia and found oil in the Arab-D limestone of Jurassic age. Later wells to the south showed the discoveries were one gentle anticline about 280 km long: Ghawar, the largest conventional oilfield ever found. Production started in 1951. Every ingredient was ideal: rich Jurassic source rocks below, a thick porous limestone reservoir, a huge simple fold, and a tight anhydrite seal above. In its 2019 bond prospectus, Aramco reported Ghawar's maximum sustainable capacity at about 3.8 million barrels per day. Lesson: when all elements line up, nature makes giants."
+  },
+  "hunt": "A prospect summary reads: \"Excellent source rock, 4% organic carbon, in the oil window since 40 million years ago; oil generation and migration mostly finished 25 million years ago. Reservoir: porous sandstone. Trap: a large anticline, formed by folding about 5 million years ago, sealed by thick shale. Recommend drilling: all elements present.\" What is the problem?\n\nAnswer: Timing. The trap formed about 5 million years ago, long after most oil had already migrated through the area (25+ million years ago). The oil likely passed by before the bowl existed. Unless there is later generation or remigration, the anticline may be empty. All elements present is not enough; they must be in the right order.",
+  "lab": {
+    "title": "Find the oil window depth",
+    "goal": "Estimate how deep a source rock must be buried to make oil, and why hot and cold basins differ.",
+    "steps": [
+      "Assume an average surface temperature of 25°C (a tropical basin like the Niger Delta).",
+      "Use temperature = surface temperature + gradient x depth.",
+      "Solve for the depth where the rock reaches 60°C (top of the oil window) and 120°C (base).",
+      "Repeat for a hotter basin with a 40°C/km gradient and compare.",
+      "Bonus: put the Drake well (1859) on the one-year Earth calendar."
+    ],
+    "numbers": [
+      {
+        "label": "Top of oil window, 30°C/km gradient",
+        "calc": "(60 - 25) / 30 = 1.17 km",
+        "explain": "The source rock needs to be buried at least about 1.2 km before it starts making oil."
+      },
+      {
+        "label": "Base of oil window, 30°C/km gradient",
+        "calc": "(120 - 25) / 30 = 3.17 km",
+        "explain": "Below about 3.2 km, oil starts cracking into gas. Oil window here: roughly 1.2-3.2 km."
+      },
+      {
+        "label": "Oil window in a hot basin, 40°C/km",
+        "calc": "(60 - 25) / 40 = 0.88 km; (120 - 25) / 40 = 2.38 km",
+        "explain": "Hotter basins cook oil at shallower depth, and go to gas sooner. Rift basins are often hot; old cold basins need deeper burial."
+      },
+      {
+        "label": "Drake well on the Earth calendar",
+        "calc": "165 years / 4,600,000,000 years x 31,536,000 seconds per year = about 1.1 seconds",
+        "explain": "The whole modern oil industry fits into the last second of Earth's year. The oil we use took millions of years to make: it is effectively non-renewable on human timescales."
+      }
+    ],
+    "answer": "With 30°C/km, the oil window is about 1.2-3.2 km deep; with 40°C/km it moves up to about 0.9-2.4 km. Real basins vary, and time also matters, so explorers use basin models calibrated with temperatures measured in wells."
+  },
+  "tech": {
+    "title": "Tech edge: a tiny oil-window calculator",
+    "why": "Basin modelling software such as SLB's PetroMod simulates burial, heating and migration across whole basins. Behind it are simple ideas you can code. Geoscience data roles use Python to clean well temperature data, build depth-temperature trends and map maturity. Public well data, for example from the Norwegian Offshore Directorate (Sodir) FactPages or Equinor's Volve dataset, lets you practise on real numbers and show a recruiter you understand the geology, not just the code.",
+    "lang": "python",
+    "code": "surface_c = 25   # average surface temperature, deg C (tropical onshore, e.g. Niger Delta)\ngradient = 30    # geothermal gradient, deg C per km (typical range 20-35)\n\ndef window(temp_c):\n    if temp_c < 60:\n        return \"immature - kerogen not cooked yet\"\n    if temp_c < 120:\n        return \"OIL WINDOW\"\n    if temp_c < 200:\n        return \"gas window - oil cracks into gas\"\n    return \"overcooked - little left to generate\"\n\nfor depth_km in [0.5, 1, 2, 3, 4, 5, 6, 7]:\n    temp = surface_c + gradient * depth_km\n    print(f\"{depth_km:>4} km {temp:5.0f} C  {window(temp)}\")\n\ntop = (60 - surface_c) / gradient\nbase = (120 - surface_c) / gradient\nprint(f\"\\nSource rock must sit roughly {top:.1f}-{base:.1f} km deep to make oil here\")",
+    "explain": "The code assumes a surface temperature and a linear geothermal gradient, calculates temperature at several depths, and labels each depth as immature, oil window, gas window or overcooked. It then solves for the depth range of the oil window. Extend it: read real bottom-hole temperatures from a CSV to fit your own gradient, or add a burial history (depth versus millions of years) to see when the source rock entered the oil window."
+  },
+  "terms": [
+    {
+      "term": "Petroleum system",
+      "def": "The full recipe needed for an oil or gas field: source rock, maturation, migration, reservoir, trap and seal, all in the right order.",
+      "use": "\"The petroleum system is proven in this basin; our risk is mainly the trap.\""
+    },
+    {
+      "term": "Source rock",
+      "def": "A rock, usually dark shale, rich in organic matter that generates oil or gas when heated over time.",
+      "use": "\"The Kimmeridge Clay is the main source rock for most North Sea fields.\""
+    },
+    {
+      "term": "Kerogen",
+      "def": "The solid, waxy organic material in source rock, made from ancient algae, plankton or plants, that turns into oil and gas when cooked.",
+      "use": "\"The kerogen here is land-plant type, so expect mostly gas.\""
+    },
+    {
+      "term": "Oil window",
+      "def": "The temperature range, roughly 60-120°C, in which kerogen turns into liquid oil. Hotter than that, gas forms instead.",
+      "use": "\"The source entered the oil window about 30 million years ago, before the trap formed.\""
+    },
+    {
+      "term": "Migration",
+      "def": "The movement of oil and gas from the source rock, through porous rocks and faults, toward a trap or the surface.",
+      "use": "\"Migration probably came up the fault, so the traps next to it get charged first.\""
+    },
+    {
+      "term": "Trap",
+      "def": "A rock geometry, such as an arch, a fault or a pinched-out sand, that stops rising oil and gas so they accumulate.",
+      "use": "\"The trap is a rollover anticline against a growth fault.\""
+    },
+    {
+      "term": "Seal",
+      "def": "A tight rock layer above the reservoir, usually shale or salt, that fluids cannot pass through; the lid on the container. Also called cap rock.",
+      "use": "\"If the seal is thin, the gas column will be short.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A prospect has a great source rock, reservoir and seal, but the trap formed after oil migration ended. What is the most likely result?",
+      "options": [
+        "A larger field because the oil had time to mature",
+        "An empty or poorly filled trap, because the oil passed by before the trap existed",
+        "A gas field, because late traps always hold gas",
+        "No effect: timing does not matter if all elements exist"
+      ],
+      "answer": 1,
+      "why": "Timing is an element of the petroleum system. A trap must exist before migration to catch the oil."
+    },
+    {
+      "q": "A source rock has been buried to 6 km in a basin with a 30°C/km gradient and 25°C surface temperature (about 205°C). What would you most expect it to have produced recently?",
+      "options": [
+        "Mostly heavy oil",
+        "Nothing yet, because it is immature",
+        "Mostly light oil",
+        "Mostly gas, or little at all, because it is past the oil window"
+      ],
+      "answer": 3,
+      "why": "At about 205°C the rock is well beyond the oil window: remaining oil cracks into gas, and the kerogen may be largely spent."
+    },
+    {
+      "q": "Explorers find active oil seeps at the surface of a basin. How should they read this?",
+      "options": [
+        "Good news and a warning: a working source exists, but some seals are leaking",
+        "The basin has no traps at all",
+        "The oil is too mature to be useful",
+        "Seeps are unrelated to deep oil"
+      ],
+      "answer": 0,
+      "why": "Seeps prove oil has been generated and has migrated. But oil reaching the surface means some traps or seals failed, so seal risk must be checked."
+    },
+    {
+      "q": "Which rock usually makes the best seal?",
+      "options": [
+        "Coarse sandstone",
+        "Fractured limestone",
+        "Salt or thick shale",
+        "Loose gravel"
+      ],
+      "answer": 2,
+      "why": "Seals need tiny pores that fluids cannot pass. Salt and other evaporites and thick shale are classic seals; sandstone and fractured rocks are reservoirs or leak paths."
+    },
+    {
+      "q": "Two basins have the same source rock. Basin A has a geothermal gradient of 40°C/km, Basin B 20°C/km. Where will the oil window be shallower?",
+      "options": [
+        "Basin B, because cold rocks generate faster",
+        "Basin A, because it heats up faster with depth",
+        "The same depth in both",
+        "Neither has an oil window"
+      ],
+      "answer": 1,
+      "why": "A higher gradient means the rock reaches 60-120°C at shallower depth, so oil generation starts closer to the surface."
+    }
+  ],
+  "talk": {
+    "scenario": "The company's finance director asks you after a meeting: \"The geologists said the structure was perfect, yet the well was dry. How can that happen?\"",
+    "model": "A good structure is only one part of the petroleum system. We also need a mature source rock, a migration path that reaches the trap, a reservoir that can hold and flow oil, a seal that did not leak, and the right timing, with the trap in place before the oil migrated. If any one of those fails, the trap can be empty even though its shape is perfect. That is why geologists risk each element separately and why even good prospects often have a chance of success well below 50%."
+  },
+  "reflect": "Explain the petroleum system to a friend using a cooking analogy of your own (not bread). Which element do you think is hardest to prove before drilling, and why?"
+}

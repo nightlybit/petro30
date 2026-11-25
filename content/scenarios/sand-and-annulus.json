@@ -1,0 +1,176 @@
+{
+  "id": "sand-and-annulus",
+  "title": "The well that whispers",
+  "area": "Completions & well integrity",
+  "after": 13,
+  "days": [
+    13,
+    15
+  ],
+  "minutes": 7,
+  "role": "You are the production engineer responsible for twelve wells on a shallow-water platform offshore the Niger Delta.",
+  "setting": "Monday, 7:30am morning call. Your field is about 2,000 bbl/d behind its quarterly target, and the asset manager is under pressure from head office. Your best producer, well A-7, is six years old and completed with standalone sand screens in young, loosely cemented sandstone, typical of the Niger Delta. Two small things have been bothering you for weeks: the sand detector on A-7's flowline, and a pressure on its annulus that the operators say 'always comes back'.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Open the choke?",
+      "text": "The asset manager says: 'A-7 is our best well. Open the choke from 32/64 to 48/64 and we close the gap this week.' You check the data before answering. Everyone on the call is waiting. Opening the choke would add perhaps 1,500 bbl/d, most of the gap, in one easy move.",
+      "data": "Well A-7, last 14 days\nChoke: 32/64 in | Oil rate: 3,100 bbl/d | Water cut: 10% -> 18%\nAcoustic sand detector: baseline 50 -> spikes to 400 counts, rising trend\nErosion probe downstream of choke: metal loss rate doubled\nSeparator: sand jetting needed twice this month (normally quarterly)",
+      "choices": [
+        {
+          "label": "Open the choke as asked, but watch the sand detector closely and cut back if it spikes.",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "It sounds like a careful compromise, but the detector is already spiking. Sand damage is cumulative and fast: by the time the alarm is obvious, the choke trim and pipe bends have already lost metal. You'd be using the well as an experiment."
+        },
+        {
+          "label": "Hold the choke. Run a step-rate sand test to find A-7's maximum sand-free rate, and look for the extra barrels elsewhere.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Right. Rising sand, rising water and faster erosion together say the screens may be failing. Opening the choke increases drawdown, the pressure pull on the rock, which brings more sand. A sand test gives you a safe operating limit instead of a guess."
+        },
+        {
+          "label": "Shut A-7 in until the cause is understood.",
+          "next": "n2",
+          "points": 5,
+          "feedback": "Safe, but you've just lost 3,100 bbl/d without a diagnosis, which the business will feel. Shutting in is right when a barrier is failing; here a controlled rate and a test would tell you more while protecting the well."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "Sand storm",
+      "text": "Two days later production is up, but the sand detector is pinned at maximum. Operators report the choke can't hold its setting, which means its internal trim is eroded. The separator is filling with sand faster than it can be jetted. The asset manager says: 'We'll clean the separator at the end of the month. Keep it flowing.'",
+      "choices": [
+        {
+          "label": "Keep it flowing and schedule an inspection with the month-end separator clean.",
+          "next": "end-washout",
+          "points": 0,
+          "feedback": "Erosion doesn't wait for your schedule. High-velocity sand is like a sandblaster inside the pipe, attacking bends and the choke body first. 'Inspect later' on a hydrocarbon line under pressure is how leaks happen."
+        },
+        {
+          "label": "Cut A-7 back to its old rate immediately, inspect the choke and downstream pipework, and report the erosion.",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Good recovery. Sand-laden flow can cut through steel elbows in days. Reducing rate and inspecting before something fails is exactly what you should do, even against production pressure."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The annulus that comes back",
+      "text": "While reviewing A-7 you pull its well integrity data. The A-annulus, the space between the production tubing and the production casing, should hold close to zero pressure. Operators bled it to zero on Friday. By Sunday it was back at 880 psi. The night supervisor says: 'It's done that for a year. We bleed it weekly. Normal for this well.'",
+      "data": "A-7 annulus pressures\nTubing head pressure: 1,450 psi\nA-annulus: bled to 0 psi Fri -> 880 psi Sun (rebuilds in about 48 h)\nA-annulus max allowable pressure (MAASP): 1,800 psi\nB-annulus (outside production casing): 0 psi\nBleed-off fluid: 'gas with some liquid' (no sample analysed)",
+      "choices": [
+        {
+          "label": "Ask operators to bleed it daily, so the pressure stays low.",
+          "next": "n2b",
+          "points": 3,
+          "feedback": "Bleeding more often lowers the number but feeds the leak; you may be pulling more gas through the failing barrier and making it worse. You're managing the gauge, not the well."
+        },
+        {
+          "label": "Treat it as sustained casing pressure: run a proper bleed-down/build-up test, sample and analyse the fluid, and report it to the well integrity team.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Exactly. Pressure that rebuilds after bleeding means fluid is entering the annulus from somewhere. Matching the fluid to the produced fluid or to another zone tells you which barrier is leaking. 'It's always done that' is how a known problem becomes a normal one."
+        },
+        {
+          "label": "Accept the operators' practice; it stays well under the 1,800 psi limit.",
+          "next": "n2b",
+          "points": 2,
+          "feedback": "Staying below the limit is necessary but not sufficient. A rebuilding annulus means a barrier has failed, so the well now relies on fewer barriers than designed. Normalising a deviation is one of the most dangerous habits in operations."
+        }
+      ]
+    },
+    "n2b": {
+      "title": "The second annulus wakes up",
+      "text": "Three weeks later, a new reading: the B-annulus, outside the production casing, now shows 300 psi. It had been zero for six years. The A-annulus is also rebuilding faster than before, back to 900 psi within a day of each bleed. The night supervisor calls you at home.",
+      "choices": [
+        {
+          "label": "Order the well shut in and secured, escalate to the well integrity lead and asset manager, and plan diagnostics.",
+          "next": "n3",
+          "points": 8,
+          "feedback": "Correct and urgent. Pressure in both annuli suggests both the tubing and the production casing may be leaking: two barriers compromised. At that point shutting in and escalating is not optional."
+        },
+        {
+          "label": "Bleed both annuli and review at the next morning call.",
+          "next": "end-integrity",
+          "points": 0,
+          "feedback": "With two annuli pressured, you may be down to the outer casing and the wellhead as your last barriers. Waiting for a morning meeting while bleeding pressure is gambling with a gas release on a manned platform."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Diagnosis",
+      "text": "The fluid sample from the A-annulus matches the produced gas and condensate. A wireline leak-detection log points to a leaking tubing connection about 1,200 m down, likely corrosion helped by years of sandy flow. The production casing still holds. Head office suggests a risk assessment and a dispensation to keep producing until next year's workover budget.",
+      "choices": [
+        {
+          "label": "Accept the dispensation: produce at a reduced rate, monitor daily, and do the workover next year.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Operating with an approved deviation is allowed by integrity standards when risk is assessed, limits are set and monitoring is strict. It isn't reckless. But you're betting a corroding leak stays small for a year, while the sand keeps eroding."
+        },
+        {
+          "label": "Pump an annular sealant into the A-annulus and return the well to full production.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Sealants can work in specific cases, but they are a patch, not a fix, especially when the root cause, corrosion plus sand, is still active. Returning to full rate removes your safety margin while the repair is unproven."
+        },
+        {
+          "label": "Keep A-7 shut in, or set a deep-set plug, and bring the workover forward to replace the tubing and repair the sand control.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Strong call. The well has lost one of its two barriers on the primary path. A good dispensation process exists for minor, well-understood deviations, but a corroding tubing leak with gas in the annulus tends to get worse, not stay still."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Fix it properly",
+      "text": "A workover rig slot is found in six weeks. You must choose the new sand control design for A-7. The reservoir is unconsolidated sandstone with some fine particles. The workover will cost about US$9 million, and the well should produce for another ten years.",
+      "choices": [
+        {
+          "label": "A gravel pack (or frac-pack) around new screens, sized to the formation sand, plus new corrosion-resistant tubing.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "This is the robust choice for weak, fine-grained sands: the gravel acts as a filter that holds the formation in place, and the screens hold the gravel. Fixing both root causes, sand and corrosion, means you don't come back in two years."
+        },
+        {
+          "label": "Replace the tubing only and leave the sand control as is; set a strict sand-free rate.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "Cheapest today, but you're repairing the symptom. The screens that let sand through will keep doing it, the erosion will continue, and the new tubing will start its own countdown."
+        },
+        {
+          "label": "Chemical sand consolidation: inject resin to glue the sand grains near the well, and rerun new tubing.",
+          "next": "end-best",
+          "points": 6,
+          "feedback": "A real technique, cheaper and sometimes ideal for short intervals or old wells. Over long, variable intervals its coverage can be patchy, so long-term reliability is lower. A reasonable but less robust option for a ten-year well."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Back online, barriers restored",
+      "text": "A-7 comes back after the workover producing 2,700 bbl/d sand-free, with both annuli holding near zero. Meanwhile, your step-rate tests across the field found three other wells that could safely produce more, closing most of the target gap without risking A-7. The well integrity team adds 'rebuilding annulus pressure' as an automatic escalation trigger on all wells. Your asset manager presents the case at the regional integrity forum: what started as two small whispers was caught before it became a shout.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Producing on borrowed time",
+      "text": "A-7 keeps producing under tight limits, and nothing dramatic happens. But annulus pressure creeps up month by month and sand counts never really settle. The workover finally happens a year later, now needing a longer fishing job to recover corroded tubing. It costs twice the original estimate and takes the well off for three months. The approach was legal and documented, but more expensive than fixing it when you first found it.",
+      "choices": []
+    },
+    "end-washout": {
+      "end": "bad",
+      "title": "Sandblasted",
+      "text": "Ten days later the sand-laden flow cuts through a bend in A-7's flowline. Oil and gas spray onto the platform's wellbay deck; the gas detectors trigger a platform shutdown and the crew musters. No one is hurt, but oil reaches the sea, the regulator is notified, and the whole platform is down for two weeks of inspection and repair, losing far more than the 2,000 bbl/d you were trying to gain.",
+      "choices": []
+    },
+    "end-integrity": {
+      "end": "bad",
+      "title": "Gas at the wellhead",
+      "text": "Before the next review, gas reaches the wellhead area through the outer annulus and a corroded seal. Gas detectors trigger a full platform shutdown and the non-essential crew are flown off. Specialists spend weeks killing and securing A-7, and the well is eventually plugged and abandoned. The investigation finds a year of annulus readings that were bled off and logged as 'normal', and asks why no one escalated them.",
+      "choices": []
+    }
+  },
+  "debrief": "Wells rarely fail suddenly; they whisper first. Rising sand counts, rising water cut and faster erosion say the sand control is losing. An annulus that rebuilds after bleeding says a barrier is leaking. The professional habit is to diagnose (test, sample, log), compare against the well's barrier design, and escalate early. Production pressure is real, but the fix is to find safe barrels elsewhere, not to push a failing well harder. Watch for 'normalisation of deviance', when a known problem becomes 'just how this well is'. Good integrity standards let you operate with documented deviations, but only with clear limits and a real repair plan.",
+  "real": "Well integrity standards such as ISO 16530 and NORSOK D-010 require two independent barriers and treat sustained annulus pressure as a warning sign. A 2006 Norwegian regulator survey reported integrity problems in about 18% of the offshore wells it sampled. In March 2012, gas leaked for about seven weeks from a well at Total's Elgin platform in the UK North Sea after a casing failure, forcing evacuation."
+}

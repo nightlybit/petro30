@@ -1,0 +1,201 @@
+{
+  "day": 31,
+  "week": 6,
+  "title": "Python for petroleum data",
+  "theme": "Tech edge",
+  "minutes": 60,
+  "mindset": "In oil and gas, a programmer who understands the barrels behind the numbers is worth more than one who only understands the numbers.",
+  "cards": [
+    {
+      "title": "Why oil companies need coders",
+      "body": "An oil field is a giant data factory. A single offshore platform can stream tens of thousands of sensor readings every second, and every well produces daily rates, pressures and test results. Most engineers still wrangle this in spreadsheets. Think of a busy restaurant where the chef still writes orders on napkins: whoever builds the order system becomes indispensable. A programmer who can clean, model and plot this data saves engineers hours every week, and that is noticed fast."
+    },
+    {
+      "title": "The four data families",
+      "body": "Petroleum data comes in four big families. **Production data**: daily or monthly oil, gas and water volumes per well. **Well logs**: measurements versus depth, like an X-ray of the rock. **Seismic**: huge 3D sound images of the subsurface, often terabytes. **Operations data**: sensor time series from pumps, valves and separators. Think of a hospital: production is the patient's diet log, logs are the X-rays, seismic is the MRI, and operations data is the heart monitor. Each needs different tools."
+    },
+    {
+      "title": "Decline curves in code",
+      "body": "Every well produces less over time, like a fizzy drink that loses pressure once opened. Engineers describe that fall with **Arps decline curves** (J.J. Arps, 1945): exponential, hyperbolic or harmonic. Fit the curve to past rates, extend it into the future, and you get the remaining volume a well should deliver, called **EUR** (estimated ultimate recovery). This is the most common analysis in the industry, and it is a few lines of numpy. Being able to fit and sanity-check it puts you ahead of most applicants."
+    },
+    {
+      "title": "Volumetrics and well logs",
+      "body": "Volumetrics answers 'how much oil is in place?' with a multiplication: rock volume x porosity x oil saturation / formation volume factor. It is like estimating the water in a sponge from its size, how holey it is, and how wet it is. The inputs come from well logs, stored in **LAS files** (plain-text tables of depth versus readings). Open-source Python libraries such as lasio read them. Plotting a gamma ray and resistivity track yourself is a classic portfolio piece."
+    },
+    {
+      "title": "Free, real datasets",
+      "body": "You do not need an employer to practise on real data. **Equinor's Volve dataset** (released 2018) contains production, logs, seismic and reservoir models from a real North Sea field. **Sodir FactPages** (Norwegian Offshore Directorate) give monthly production for every Norwegian field. The **US EIA** publishes prices, production and inventories with a free API key. The **UK NSTA** and the **Texas Railroad Commission** publish well and production data too. It is like a public library of oil-field records."
+    },
+    {
+      "title": "Dashboards that managers use",
+      "body": "A production dashboard is the oil field's car dashboard: today's rate versus target, which wells are down, and the trend in water cut (the share of water in the produced liquid). Companies build them in Spotfire, Power BI or in-house web apps fed by a data historian. The skill is not drawing charts; it is choosing the five numbers a production manager checks at 7 a.m. Start every dashboard by asking: what decision will this help someone make?"
+    },
+    {
+      "title": "A portfolio that gets hired",
+      "body": "Recruiters for petroleum data analyst, production data engineer or digital oilfield roles want proof, not promises. Build three small public projects: a decline-curve forecaster on Volve or Sodir data, a well-log viewer from a LAS file, and a field-level production dashboard. Write a short README for each that explains the oil-and-gas question in plain words, the method and the limitations. That README shows you think like an engineer, which is exactly what interviewers probe."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Building a decline-curve forecaster",
+      "analogy": "It is like predicting how long a phone battery will last by watching how fast the percentage has dropped so far, then assuming the drain follows the same pattern.",
+      "how": [
+        "Load monthly rates per well (e.g. from Volve or Sodir FactPages) into pandas and convert to bbl/d using days on production.",
+        "Clean the data: remove shut-in months (zero days on), flag workovers or choke changes that break the trend.",
+        "Fit Arps parameters: initial rate qi, initial decline Di and the b-exponent (0 = exponential, 0-1 = hyperbolic, 1 = harmonic).",
+        "Forecast forward until the rate hits an economic limit (the rate where revenue no longer covers operating cost).",
+        "Sum the forecast to get remaining reserves and add past cumulative production to get EUR."
+      ],
+      "thinking": "A reservoir engineer first asks: is this decline natural, or caused by operations (a choke change, a pump failure)? They check that b is physically reasonable, often capped near 1 for conventional wells, and switch to a steeper terminal decline late in life for shale wells. They never trust a fit on three months of data.",
+      "risks": "Fitting through shut-ins or workover spikes gives nonsense. Hyperbolic fits with b above 1 can forecast near-infinite reserves, a known cause of over-booking in shale. Ignoring the economic limit overstates EUR. Mixing calendar-day and producing-day rates is a classic beginner error.",
+      "best": "Document every cleaning rule, show the fit next to the raw data, report a low/mid/high range rather than one number, and get an engineer to review the assumptions. Keep code in version control so forecasts are reproducible for auditors."
+    },
+    {
+      "name": "Working with the Volve open dataset",
+      "analogy": "It is like a flight simulator built from a real aircraft's black box: real data from a real field, free for anyone to practise on.",
+      "how": [
+        "Equinor and the Volve licence partners released the data in 2018 under an open licence after the field shut down in 2016.",
+        "Volve is a small oil field in the Norwegian North Sea that produced from 2008 to 2016, much longer than first planned.",
+        "The release includes daily and monthly well production, well logs, seismic, drilling reports and a reservoir simulation model.",
+        "Start with the production spreadsheet: read it with pandas, group by well, plot oil, gas and water over time."
+      ],
+      "thinking": "Data professionals treat Volve as a shared benchmark: interviewers may know it, so a well-documented Volve project is instantly understood. They pick one clear question (which well declined fastest and why?) rather than trying to use all of it.",
+      "risks": "The full dataset is very large (tens of thousands of files), so beginners drown. Some files need specialist software. Column names use industry abbreviations that are easy to misread, such as mixing injection and production volumes.",
+      "best": "Download only what you need, keep a data dictionary of every column you use, credit Equinor and the licence terms in your README, and publish code plus charts, not the raw data."
+    }
+  ],
+  "story": {
+    "title": "Equinor opens the Volve data, 2018",
+    "body": "In June 2018 Equinor and its Volve partners released the complete subsurface and production data from the Volve field, which had stopped producing in 2016. Oil companies normally guard such data as commercially sensitive. The release gave universities, start-ups and job-seekers a real field to study, and it has since been used in research papers, machine-learning competitions and countless student projects. The lesson: open data builds the talent pipeline the industry needs. For a newcomer, it also means there is no excuse for a portfolio without real oil-field data."
+  },
+  "hunt": "A junior analyst presents this to the production manager: 'I fitted a hyperbolic decline to Well A using its last 6 months. The best fit gives b = 2.3, so EUR is 45 million barrels, triple our current booking. The well has been producing for 4 years at around 800 bbl/d.' What is the problem?\n\nAnswer: A b-factor above 1 means the curve flattens so much that cumulative production grows almost without limit, so the EUR is unrealistic. Six months is also too short a window and may include a workover or choke change. A pro would cap b (often at or below 1), use a long clean history, apply an economic limit, and sanity-check EUR against analogue wells.",
+  "lab": {
+    "title": "Forecast a well by hand, then in code",
+    "goal": "Calculate an exponential decline forecast and reserves, so you can check any code you write against a hand answer.",
+    "steps": [
+      "Take a well producing 1,000 bbl/d with an exponential decline of 20% per year (nominal).",
+      "Calculate the rate after one year using q = qi x e^(-Dt).",
+      "Calculate how much oil it will produce until it falls to an economic limit of 100 bbl/d, using Np = (qi - q) / D.",
+      "Run the Tech edge code and compare: does the code's answer behave the same way when you change the limit?"
+    ],
+    "numbers": [
+      {
+        "label": "Rate after 1 year",
+        "calc": "1,000 x e^(-0.2 x 1) = 1,000 x 0.819 = about 819 bbl/d",
+        "explain": "qi is today's rate, D is the decline rate per year, t is time in years. The well loses about 18% of its rate in the first year."
+      },
+      {
+        "label": "Reserves to the economic limit",
+        "calc": "(1,000 - 100) / 0.20 = 4,500 bbl/d-years; x 365 = about 1.64 million bbl",
+        "explain": "Dividing the rate drop by the decline rate gives cumulative production in 'bbl/d-years'; multiply by 365 days to get barrels."
+      },
+      {
+        "label": "Time to economic limit",
+        "calc": "t = ln(1,000 / 100) / 0.20 = 2.303 / 0.20 = about 11.5 years",
+        "explain": "How long until the well is no longer worth running at these assumptions."
+      }
+    ],
+    "answer": "About 819 bbl/d after a year, about 1.64 million barrels of remaining reserves, and about 11.5 years of producing life. If your code disagrees by more than rounding, check your units (per year vs per month, calendar vs producing days)."
+  },
+  "tech": {
+    "title": "Tech edge: fit an Arps decline curve",
+    "why": "Decline-curve analysis is the bread-and-butter job of production and reservoir engineers. Petroleum data analysts at operators, consultancies and reserve auditors automate it for hundreds of wells. Showing a clean, explained fit on public data (Volve, Sodir FactPages, Texas RRC) is a strong portfolio piece and a great interview talking point.",
+    "lang": "python",
+    "code": "import numpy as np\n\n# Monthly oil rate (bbl/d) for one well - shape mimics a Volve-style export\nmonths = np.arange(12)\nrate = np.array([1200, 1095, 988, 915, 832, 779, 715, 672, 620, 588, 545, 518.0])\n\ndef arps(t, qi, di, b):                     # Arps hyperbolic decline\n    return qi / (1 + b * di * t) ** (1 / b)\n\nbest = None                                 # brute-force fit: no SciPy needed\nfor b in np.arange(0.1, 1.01, 0.05):\n    for di in np.arange(0.01, 0.5, 0.005):  # nominal decline per month\n        err = np.sum((arps(months, rate[0], di, b) - rate) ** 2)\n        if best is None or err < best[0]:\n            best = (err, di, b)\n_, di, b = best\nprint(f\"Fit: qi={rate[0]:.0f} bbl/d, Di={di:.3f}/month, b={b:.2f}\")\n\nt = np.arange(0, 360)                       # forecast 30 years monthly\nq = arps(t, rate[0], di, b)\nq = q[q >= 50]                              # stop at economic limit 50 bbl/d\neur = np.sum(q * 30.4)                      # bbl/d x days per month\nprint(f\"Producing life: {len(q)/12:.1f} years, EUR = {eur/1e6:.2f} million bbl\")",
+    "explain": "The code fits the Arps hyperbolic equation to 12 months of rates with a simple grid search (no SciPy), then forecasts monthly until the rate drops below a 50 bbl/d economic limit and sums the volume as EUR. Extend it: load a real well from Volve or Sodir with pandas, plot actual versus fitted rates with matplotlib, cap b at 1, and output low/mid/high cases."
+  },
+  "terms": [
+    {
+      "term": "Arps hyperbolic decline",
+      "def": "A standard equation for how a well's rate falls over time, defined by initial rate, initial decline and a curvature exponent b.",
+      "use": "\"With a b of 0.6 the Arps hyperbolic decline gives us about 0.7 million barrels for this well.\""
+    },
+    {
+      "term": "LAS file",
+      "def": "Log ASCII Standard: a plain-text file format that stores well-log measurements against depth.",
+      "use": "\"Send me the LAS file for the new well and I'll plot the gamma ray and resistivity tracks.\""
+    },
+    {
+      "term": "Volve dataset",
+      "def": "A complete set of real data from Equinor's Volve field in the Norwegian North Sea, released openly in 2018 for research and learning.",
+      "use": "\"My portfolio forecaster was trained and tested on the Volve dataset.\""
+    },
+    {
+      "term": "Sodir FactPages",
+      "def": "The Norwegian Offshore Directorate's public database of fields, wells, licences and monthly production on the Norwegian shelf.",
+      "use": "\"I pulled monthly production for Johan Sverdrup from the Sodir FactPages.\""
+    },
+    {
+      "term": "Production dashboard",
+      "def": "A live screen that shows a field's key numbers, such as rate versus target, wells down and water cut, so managers can act quickly.",
+      "use": "\"The production dashboard showed two wells offline before the morning call even started.\""
+    },
+    {
+      "term": "Petroleum data analyst",
+      "def": "A job that cleans, analyses and visualises oil and gas data (production, logs, costs) to support engineers and managers.",
+      "use": "\"Our petroleum data analyst automated the monthly decline review for all 300 wells.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A fitted Arps curve gives b = 2.5 and an EUR three times higher than similar wells. What should you do first?",
+      "options": [
+        "Book the higher EUR because the maths fitted well",
+        "Treat the result as suspect: check the data window, cap b and compare with analogue wells",
+        "Switch to a straight-line fit through the last two points",
+        "Remove the economic limit to see the full volume"
+      ],
+      "answer": 1,
+      "why": "b above 1 gives near-unbounded cumulative production. A pro checks data quality, constrains b and sanity-checks against analogues before trusting a number."
+    },
+    {
+      "q": "You want monthly production for every field on the Norwegian shelf, free and official. Where do you go?",
+      "options": [
+        "The US EIA",
+        "Texas Railroad Commission",
+        "Sodir FactPages",
+        "OPEC Monthly Oil Market Report"
+      ],
+      "answer": 2,
+      "why": "The Norwegian Offshore Directorate (Sodir) publishes field-level production in its FactPages. EIA and RRC cover the US; OPEC's report covers countries, not fields."
+    },
+    {
+      "q": "Why is it a mistake to fit a decline curve through months when the well was shut in for repairs?",
+      "options": [
+        "Zero or low months reflect operations, not reservoir behaviour, and distort the decline",
+        "Shut-in months make the file too large",
+        "Decline curves only work on gas wells",
+        "Regulators forbid using those months"
+      ],
+      "answer": 0,
+      "why": "The decline curve models the reservoir's natural fall. Shut-ins, choke changes and workovers are operational events that must be cleaned or flagged."
+    },
+    {
+      "q": "A production manager asks for a dashboard. What is the best first question?",
+      "options": [
+        "Which chart library do you prefer?",
+        "Can I use the newest AI model?",
+        "How many colours should it use?",
+        "What decisions do you make each morning, and which numbers drive them?"
+      ],
+      "answer": 3,
+      "why": "Dashboards exist to support decisions. Start with the user's decisions and key numbers (rate vs target, wells down, water cut), then choose the tools."
+    },
+    {
+      "q": "Which portfolio project best signals you can work with geoscientists?",
+      "options": [
+        "A generic to-do app",
+        "A well-log viewer that reads a LAS file and plots gamma ray and resistivity with a short interpretation",
+        "A cryptocurrency price tracker",
+        "A copy of a tutorial notebook with no README"
+      ],
+      "answer": 1,
+      "why": "Reading and plotting LAS logs, plus a plain-language interpretation, shows both coding skill and subsurface understanding."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a petroleum data analyst role asks: 'Tell me about a data project you have done that is relevant to oil and gas.'",
+    "model": "I built a decline-curve forecaster using monthly well data from Equinor's Volve dataset. I cleaned out shut-in months, fitted an Arps hyperbolic decline with b capped at 1, and forecast each well to an economic limit to estimate EUR, giving a low, mid and high case. The biggest lesson was that data cleaning mattered more than the fit: one workover month changed the EUR by about 20%. If I did it again I would compare my results against a type curve from similar wells and have an engineer review the assumptions."
+  },
+  "reflect": "Which of the three portfolio projects (decline forecaster, log viewer, production dashboard) will you build first, which public dataset will you use, and what oil-and-gas question will its README answer?"
+}

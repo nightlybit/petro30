@@ -1,0 +1,227 @@
+{
+  "day": 25,
+  "week": 5,
+  "title": "Safety first, for real: HSE & process safety",
+  "theme": "HSE & Process Safety",
+  "minutes": 45,
+  "mindset": "Big disasters rarely come from one mistake - they come from several weak barriers lining up, so a professional watches the health of the barriers, not just the injury statistics.",
+  "cards": [
+    {
+      "title": "Why every meeting starts with safety",
+      "body": "HSE means **Health, Safety and Environment**. In oil and gas, meetings often open with a \"safety moment\": a short story or lesson. Why? The industry handles flammable hydrocarbons at high pressure, toxic hydrogen sulphide (H2S), heavy lifts, work at height and helicopter flights offshore. Think of a kitchen with a gas cooker, boiling oil and sharp knives, but the size of a town and running 24/7. One slip can kill. That is why almost every interview, from engineer to data analyst, includes an HSE question. Showing you think safety-first is a hiring filter."
+    },
+    {
+      "title": "Personal safety vs process safety",
+      "body": "**Personal safety** covers slips, trips, falls, cuts and dropped objects: usually one person gets hurt. **Process safety** is about keeping hydrocarbons and chemicals inside pipes and vessels: a loss of containment can cause fires, explosions or toxic clouds that kill many people at once. Analogy: personal safety is wearing your seatbelt; process safety is the bus having working brakes. A site can have excellent injury numbers and still be one valve away from disaster. The 2005 Texas City refinery explosion happened at a site proud of its low injury rate."
+    },
+    {
+      "title": "Hazard, risk and ALARP",
+      "body": "A **hazard** is anything that can cause harm: gas under pressure, a suspended load, H2S. **Risk** is likelihood x consequence. A swimming pool is a hazard; the risk depends on whether there is a fence, a lifeguard and children who can swim. Companies plot risks on a **risk matrix** (often 5x5) and colour them green, amber or red. UK law, copied widely, requires risks to be reduced **ALARP**: as low as reasonably practicable. You keep adding protection until the extra cost is grossly out of proportion to the safety gained."
+    },
+    {
+      "title": "The hierarchy of controls",
+      "body": "Pros fight hazards in a fixed order, strongest first. 1) **Eliminate** it (design the plant so nobody must climb up there). 2) **Substitute** something less dangerous. 3) **Engineering controls**: relief valves, gas detectors, automatic shutdowns, fire walls. 4) **Administrative controls**: procedures, permits, training. 5) **PPE**: helmets, gloves, breathing apparatus. Analogy: to stop a toddler getting burned, first remove the heater, then put a guard round it, then tell them not to touch, and only last give them gloves. PPE is the last line, never the first."
+    },
+    {
+      "title": "The Swiss cheese model",
+      "body": "Psychologist James Reason described defences as slices of Swiss cheese stacked in a row. Each slice is a barrier: good design, alarms, automatic trips, relief valves, procedures, emergency response. Each slice has holes. Some holes are **active failures** (an operator opens the wrong valve today). Others are **latent conditions** that sit hidden for years (a cut maintenance budget, a poor design choice). An accident happens when the holes line up and the hazard passes straight through. The lesson: never rely on one barrier, and hunt for latent holes before they line up."
+    },
+    {
+      "title": "Permit to work and stop work authority",
+      "body": "Non-routine jobs (welding, entering tanks, opening pipes that held gas) need a **permit to work**: a written authorisation saying what will be done, what is isolated, which gas tests passed, and who is responsible. Equipment is locked and tagged out (LOTO) so nobody restarts it mid-job. Handover between shifts is a classic weak point. Every worker also has **stop work authority**: the right and duty to stop any job that looks unsafe, with no blame. The IOGP **Life-Saving Rules** summarise the few rules that prevent most fatalities."
+    },
+    {
+      "title": "Measuring safety: lagging vs leading",
+      "body": "**Lagging indicators** count harm after it happens: TRIR (recordable injuries per 200,000 hours worked, the US OSHA convention) or LTIF (lost-time injuries per million hours). **Leading indicators** show barrier health before harm: overdue safety-critical maintenance, alarms bypassed, permit audit failures, drills done. For process safety, the API RP 754 standard ranks leaks as Tier 1 and Tier 2 events by size and consequence. Analogy: lagging is counting car crashes; leading is checking tyres and brakes. Good managers act on leading indicators."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Bow-tie analysis",
+      "analogy": "Picture a bow tie. The knot in the middle is the moment you lose control (for example, gas escapes). Everything on the left tries to stop the knot happening; everything on the right limits the damage if it does.",
+      "how": [
+        "Name the hazard (gas at 100 bar in a separator) and the top event in the knot (loss of containment).",
+        "List threats on the left: corrosion, overpressure, dropped object, wrong valve operated.",
+        "For each threat, add prevention barriers: corrosion inspection, pressure trip, lifting procedures.",
+        "List consequences on the right: jet fire, explosion, toxic exposure, spill to sea.",
+        "Add mitigation barriers: gas detection, emergency shutdown, firewater deluge, lifeboats.",
+        "Add escalation factors that weaken barriers (a bypassed trip) and name an owner for each barrier."
+      ],
+      "thinking": "A pro asks: \"Which barriers are safety-critical, who owns each one, and how do I know it works today?\" A barrier that is not tested, maintained and owned is just a drawing. Shell helped popularise bow-ties in the 1990s, and many regulators now expect them in safety cases.",
+      "risks": "Bow-ties that list vague barriers like \"training\" or \"good culture\", diagrams made once for an audit and never updated, and counting two barriers that share a single weakness (same power supply, same sensor) as independent.",
+      "best": "Keep barriers specific and testable, link each one to maintenance and inspection records, review the bow-tie after every incident or modification, and show barrier status on a live dashboard."
+    },
+    {
+      "name": "HAZOP study",
+      "analogy": "Like a group of friends proof-reading a recipe line by line, asking \"what if the oven is too hot? what if we forget the salt?\" before anyone cooks.",
+      "how": [
+        "A multi-discipline team (process, instruments, operations, safety) sits with the engineering drawings (P&IDs).",
+        "The plant is split into sections called nodes, such as one vessel and its pipes.",
+        "For each node, guide words are applied to each parameter: MORE pressure, LESS flow, NO flow, REVERSE flow, OTHER THAN normal composition.",
+        "For each deviation the team records causes, consequences and existing safeguards.",
+        "If safeguards are weak, an action is raised and assigned to a person with a deadline."
+      ],
+      "thinking": "HAZOP was developed by ICI in the UK chemical industry in the 1960s. Pros value it because it is systematic: it forces people to imagine failures they would never think of alone. The quality depends on the chairperson and on having experienced operators in the room.",
+      "risks": "Rushed sessions, missing operations staff, actions never closed out, and changes made to the plant later without a fresh review (poor management of change).",
+      "best": "Run HAZOP at design and again before major changes, track every action to closure, and repeat a revalidation every few years."
+    },
+    {
+      "name": "Permit to work system",
+      "analogy": "Like a hospital checklist before surgery: right patient, right operation, instruments counted, everyone signs, and nobody starts until all boxes are ticked.",
+      "how": [
+        "The person doing the job requests a permit describing the task, location and hazards.",
+        "An authority checks isolations: valves closed and locked, power isolated, equipment drained and purged.",
+        "A gas test confirms the area is safe for hot work or entry; results are written on the permit.",
+        "The permit is displayed at the worksite and cross-referenced with any other permits on the same equipment.",
+        "At shift change the permit status is handed over face-to-face; when work ends the permit is closed and isolations removed in a controlled order."
+      ],
+      "thinking": "Pros look for conflicts: two permits on the same system, or equipment that looks ready but is not. Their key question is: \"Does the control room know exactly what is open, isolated or out of service right now?\"",
+      "risks": "Piper Alpha in 1988: a pump with its relief valve removed was restarted because the permit information was not passed on at shift change. Other failures: permits signed without visiting the site, stale gas tests, and 'just a quick job' done without a permit.",
+      "best": "Electronic permit systems linked to isolation records, site visits before signing, face-to-face handovers, and regular permit audits reported as a leading indicator."
+    }
+  ],
+  "story": {
+    "title": "Piper Alpha, North Sea, 6 July 1988",
+    "body": "Piper Alpha, operated by Occidental in the UK North Sea, was destroyed by fire and explosions in July 1988, killing 167 people. During the day, a relief valve was removed from a condensate pump and the opening closed with a temporary cover. The night shift, unaware, started that pump when its twin tripped. Gas leaked and exploded. Firewalls were not built for blasts, and connected platforms kept pumping hydrocarbons into the burning pipelines. Lord Cullen's 1990 inquiry made 106 recommendations, leading to the UK **safety case** regime: operators must prove to the regulator that their major-accident risks are controlled. Lesson: permits, handovers and barrier design save lives."
+  },
+  "hunt": "A monthly HSE dashboard for an onshore gas plant reads: \"900 days without a lost-time injury. TRIR 0.2, best in company.\" Further down, in small print: 14 safety-critical maintenance jobs overdue, 3 gas trips bypassed for more than 30 days, 20% of audited permits had missing gas tests. The plant manager proposes a celebration and a 15% cut to the inspection budget. What is the problem?\n\nAnswer: The personal-safety numbers (lagging) look great, but the leading process-safety indicators show the barriers are degrading: holes in the Swiss cheese are opening. This is the Texas City pattern. The right call is to fix the overdue maintenance and bypasses first and keep inspection funded.",
+  "lab": {
+    "title": "Put numbers on safety",
+    "goal": "Calculate the safety statistics an HSE manager reports, and see in numbers why barriers must stay independent and healthy.",
+    "steps": [
+      "Calculate TRIR and LTIF for a site that worked 3.2 million hours with 6 recordable injuries, 2 of them lost-time.",
+      "Score a risk on a 5x5 matrix: likelihood 3 (possible) and consequence 5 (multiple fatalities).",
+      "Chain three barriers: an alarm with operator response fails 1 time in 10, an automatic trip 1 in 100, a relief valve 1 in 100. The process goes out of control twice a year.",
+      "Repeat with the trip and relief valve 'temporarily' out of service and compare."
+    ],
+    "numbers": [
+      {
+        "label": "TRIR (recordable injury rate)",
+        "calc": "6 x 200,000 / 3,200,000 = 0.375",
+        "explain": "About 0.4 recordable injuries per 100 workers per year (200,000 hours is roughly 100 people working 2,000 hours each)."
+      },
+      {
+        "label": "LTIF (lost-time injury frequency)",
+        "calc": "2 x 1,000,000 / 3,200,000 = 0.625",
+        "explain": "About 0.6 lost-time injuries per million hours. Always check which convention a company uses before comparing numbers."
+      },
+      {
+        "label": "Major accident frequency with all barriers working",
+        "calc": "2 per year x 0.1 x 0.01 x 0.01 = 0.00002 per year",
+        "explain": "Roughly once in 50,000 years: tolerable if the barriers really are independent and tested."
+      },
+      {
+        "label": "With two barriers bypassed",
+        "calc": "2 per year x 0.1 x 1 x 1 = 0.2 per year",
+        "explain": "Once every 5 years: 10,000 times more likely. Bypassing barriers 'just for now' is how disasters are built."
+      }
+    ],
+    "answer": "TRIR is about 0.38 and LTIF about 0.63. The risk scores 3 x 5 = 15, red on most matrices: it needs more barriers or a design change before work goes on. Three healthy independent barriers make a major accident extremely rare; removing two turns a once-in-50,000-years event into a once-in-5-years event. That is why pros track barrier health (leading indicators) and treat bypasses as serious decisions needing approval."
+  },
+  "tech": {
+    "title": "Tech edge: barrier maths and safety KPIs in Python",
+    "why": "HSE teams drown in spreadsheets: incident logs, permit records, maintenance backlogs. A programmer who can turn these into live barrier-health dashboards (in Power BI or Spotfire, fed by Python) or text-mine thousands of near-miss reports for patterns is valuable. Process safety engineers also use layer of protection analysis (LOPA), which is exactly the probability chain below.",
+    "lang": "python",
+    "code": "# Swiss cheese maths: how often does a hazard get through ALL barriers?\nbarriers = {                       # probability each barrier FAILS when needed (PFD)\n    \"Alarm + operator response\": 0.1,\n    \"Safety instrumented trip\": 0.01,\n    \"Pressure safety valve\": 0.01,\n}\ndemands_per_year = 2               # how often the process goes out of control\np_all_fail = 1.0\nfor name, pfd in barriers.items():\n    p_all_fail *= pfd\n    print(f\"after {name:<28} chance hazard still gets through = {p_all_fail:.0e}\")\nfreq = demands_per_year * p_all_fail\nprint(f\"Major-accident frequency: {freq:.0e}/yr = once every {1/freq:,.0f} years\")\n# The catch: barriers are NOT independent if they share a cause.\n# Example: valve bypassed during maintenance AND trip disabled (\"temporarily\")\ndegraded = dict(barriers, **{\"Safety instrumented trip\": 1.0, \"Pressure safety valve\": 1.0})\np = 1.0\nfor pfd in degraded.values():\n    p *= pfd\nprint(f\"With two barriers 'temporarily' out: once every {1/(demands_per_year*p):,.0f} years\")\n# Personal safety stats: injuries per 200,000 hours (TRIR) and per 1m hours (LTIF)\nhours, recordables, lost_time = 3_200_000, 6, 2\nprint(f\"TRIR = {recordables*200_000/hours:.2f}, LTIF = {lost_time*1_000_000/hours:.2f}\")",
+    "explain": "The script multiplies each barrier's probability of failure on demand (PFD) to get how often a hazard slips through all of them, then shows the effect of bypassing two barriers, and finally computes TRIR and LTIF. Extend it by reading a CSV of real barrier test results, flagging any barrier overdue for testing, or adding a 'common cause' factor when two barriers share a sensor."
+  },
+  "terms": [
+    {
+      "term": "Process safety",
+      "def": "Managing the design, operation and maintenance of plants so that hydrocarbons and chemicals stay contained, preventing fires, explosions and toxic releases.",
+      "use": "\"Our injury rate is fine, but process safety is where the big risk sits: we had two Tier 1 leaks this year.\""
+    },
+    {
+      "term": "Swiss cheese model",
+      "def": "James Reason's picture of safety defences as cheese slices with holes; an accident happens when the holes in several barriers line up.",
+      "use": "\"Using the Swiss cheese model, three holes lined up: a bypassed trip, a missed handover and a faulty detector.\""
+    },
+    {
+      "term": "Bow-tie analysis",
+      "def": "A diagram showing threats and prevention barriers on the left of a central top event, and consequences and mitigation barriers on the right.",
+      "use": "\"Before the shutdown, let's walk the bow-tie and confirm every safety-critical barrier has an owner.\""
+    },
+    {
+      "term": "HAZOP",
+      "def": "Hazard and Operability study: a structured team review of design drawings using guide words (more, less, no, reverse) to find what could go wrong.",
+      "use": "\"That bypass line wasn't in the original design, so it needs a HAZOP before we commission it.\""
+    },
+    {
+      "term": "Permit to work",
+      "def": "A formal written system that authorises non-routine or hazardous work, recording isolations, gas tests and responsibilities.",
+      "use": "\"No permit to work, no job: the gas test on this hot-work permit is from yesterday.\""
+    },
+    {
+      "term": "ALARP",
+      "def": "As Low As Reasonably Practicable: the principle that risk must be cut until further reduction would cost grossly more than the benefit.",
+      "use": "\"Can we show the regulator this risk is ALARP, or is there a reasonable extra barrier we haven't added?\""
+    },
+    {
+      "term": "Hierarchy of controls",
+      "def": "The ranked order for tackling a hazard: eliminate, substitute, engineering controls, administrative controls, and personal protective equipment (PPE) last.",
+      "use": "\"Going straight to more PPE skips the hierarchy of controls: can we eliminate the manual sampling point instead?\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A refinery has gone 3 years without a lost-time injury, but several safety-critical alarms are bypassed and maintenance is badly overdue. What is the best judgement?",
+      "options": [
+        "The site is safe: three years without injury proves it",
+        "Process safety risk may be high: lagging injury stats do not show barrier health",
+        "Only personal safety matters for a refinery",
+        "The bypassed alarms are fine as long as operators are experienced"
+      ],
+      "answer": 1,
+      "why": "Injury rates measure personal safety. Bypassed alarms and overdue maintenance are leading indicators of degraded process-safety barriers: exactly the Texas City 2005 pattern."
+    },
+    {
+      "q": "Workers are exposed to H2S near a tank. Which control should be considered FIRST in the hierarchy of controls?",
+      "options": [
+        "Issue breathing apparatus to everyone",
+        "Write a new procedure and train staff",
+        "Fit more gas detectors",
+        "Redesign so the tank vents are routed away and nobody needs to work there"
+      ],
+      "answer": 3,
+      "why": "Elimination (removing the exposure by design) comes first. Engineering controls, procedures and PPE follow, with PPE as the last line of defence."
+    },
+    {
+      "q": "In the Swiss cheese model, which is a 'latent condition'?",
+      "options": [
+        "A maintenance budget cut two years ago that left inspections overdue",
+        "An operator opening the wrong valve this morning",
+        "A gas cloud igniting",
+        "A fire alarm sounding"
+      ],
+      "answer": 0,
+      "why": "Latent conditions are hidden weaknesses created earlier, often by management or design decisions. They lie dormant until an active failure lines up with them."
+    },
+    {
+      "q": "What was a key permit-to-work failure at Piper Alpha in 1988?",
+      "options": [
+        "Workers had no PPE",
+        "The platform had no permit system at all",
+        "Information that a pump's relief valve had been removed was not passed to the next shift",
+        "The helicopter deck was closed"
+      ],
+      "answer": 2,
+      "why": "A pump with its relief valve removed was restarted by the night shift, who did not know. Handover and permit cross-referencing failed."
+    },
+    {
+      "q": "Two barriers in a bow-tie both rely on the same pressure sensor. How should you treat them?",
+      "options": [
+        "As two fully independent barriers",
+        "As not fully independent: one sensor failure defeats both",
+        "As a stronger barrier because there are two",
+        "It does not matter for risk calculations"
+      ],
+      "answer": 1,
+      "why": "Barriers that share a component have a common-cause failure. Multiplying their failure probabilities as if independent overstates safety."
+    }
+  ],
+  "talk": {
+    "scenario": "In a graduate interview, the interviewer asks: \"You're applying for a data role. Why should you care about process safety, and give me an example of it going wrong.\"",
+    "model": "Process safety is about keeping hydrocarbons contained, and its failures are the ones that kill many people at once, unlike most personal injuries. At Texas City in 2005, BP's refinery had good injury statistics, but a tower was overfilled during start-up and vapour exploded, killing 15 people; the Baker Panel found leadership had focused on personal safety metrics. For me as a data person, that is the key lesson: lagging indicators can hide degrading barriers. I would want to build dashboards on leading indicators such as overdue safety-critical maintenance, bypassed trips and permit audit results, so that managers see the holes in the Swiss cheese before they line up. And I would always respect stop work authority, mine and everyone else's."
+  },
+  "reflect": "Think of a 'barrier' you rely on in daily life (a car's brakes, a backup of your laptop, a password manager). How do you know it works today, not just that it exists? What would a 'leading indicator' for it look like?"
+}

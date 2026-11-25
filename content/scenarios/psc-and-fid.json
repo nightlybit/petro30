@@ -1,0 +1,140 @@
+{
+  "id": "psc-and-fid",
+  "title": "The FID memo",
+  "area": "Project economics & contracts",
+  "after": 24,
+  "days": [
+    24,
+    6
+  ],
+  "minutes": 8,
+  "role": "You are the economics analyst on a deepwater development team, preparing the final investment decision (FID) for a field in a West African production sharing contract (PSC).",
+  "setting": "Your company and its partners discovered a 400-million-barrel deepwater field five years ago. The concept is an FPSO with 30 subsea wells, first oil in 2031, plateau 120,000 bbl/d, capex about US$6 billion. The host government owns the oil; under the PSC your company recovers its costs from 'cost oil' and splits the remaining 'profit oil' with the state. Oil prices have been volatile and recently high, and the government is renegotiating terms before it signs the development approval. The board meets in six weeks.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Which oil price?",
+      "text": "The project manager wants the economics run at US$95 Brent: 'That's roughly where the market is today; anything lower is pessimistic.' The company's official planning price is US$65 long-term. The board will ask which number you used and why. Several partners have already asked informally which price you're using.",
+      "data": "NPV10 / IRR by flat Brent price\nUS$50: -US$600m / 7%\nUS$65: +US$420m / 13%\nUS$95: +US$2.6bn / 24%\nBreakeven (NPV10 = 0): about US$54\nCompany hurdle: IRR at least 12% at planning price",
+      "choices": [
+        {
+          "label": "Use the futures curve, which averages about US$75 over the next five years.",
+          "next": "n2",
+          "points": 6,
+          "feedback": "The forward curve is real market information and worth showing, but it only covers a few liquid years and this field produces for decades. Use the company deck as the base for consistency, and show the curve as a sensitivity."
+        },
+        {
+          "label": "Use the US$65 planning price as the base case, and show US$50 and US$95 as sensitivities.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Correct. Projects producing from 2031 for 20+ years must survive the whole price cycle, not today's spike. Companies use a consistent planning price so every project is judged on the same basis, and sensitivities show the board the range."
+        },
+        {
+          "label": "Use US$95: it's today's real market price.",
+          "next": "n2",
+          "points": 1,
+          "feedback": "Prices in 2020 were negative for a day; in 2022 Brent topped US$120. Sanctioning a 25-year project on a short-term spike is how companies end up with expensive assets when prices fall back."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The government's demand",
+      "text": "The ministry's negotiators want the government's share of profit oil raised from 50% to 65%, citing 'today's high prices'. At US$65, that drops your NPV to about minus US$150 million. Your country manager says: 'We've waited five years. Just accept it; we can't lose this project.'",
+      "choices": [
+        {
+          "label": "Propose progressive terms: a sliding scale or 'R-factor' where the government's share rises as prices or profitability rise, but stays lower until the investment is paid back.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is the classic win-win. The government gets a much bigger share if prices stay high, which is what it really wants, while the project remains investable at planning prices. Progressive fiscal terms are common in modern PSCs."
+        },
+        {
+          "label": "Accept 65% to secure the deal; we'll find savings elsewhere.",
+          "next": "end-baddeal",
+          "points": 2,
+          "feedback": "Accepting terms that make the project negative at your planning price means you're betting on high prices. 'We'll find savings later' is not a plan. A deal that destroys value is worse than no deal."
+        },
+        {
+          "label": "Brief the press that the project will be cancelled unless terms stay at 50%.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Public pressure tactics can harden positions and damage a relationship that will last decades. Governments have their own politics; give the negotiators a solution they can defend, not a public fight."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The bids come in",
+      "text": "The government agrees to a sliding scale. Then the FPSO and subsea contractor bids arrive 18% above the estimate, adding about US$1.1 billion. The project manager says: 'Keep the old capex number for FID. We'll find savings during execution. If we re-run everything, we miss the board.'",
+      "choices": [
+        {
+          "label": "Keep the old capex but add a 10% extra contingency line.",
+          "next": "n4",
+          "points": 5,
+          "feedback": "Contingency is meant for unknowns, not for costs you already know. You'd still be understating the bid by about 8%, and you'd have eaten the buffer for real surprises. Put known costs in the base."
+        },
+        {
+          "label": "Update the economics with the real bid numbers, then look for genuine value engineering: a standardised FPSO design, fewer initial wells, phased drilling.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Right. FID numbers must reflect what you actually know. Hoping for savings later is how overruns start. Value engineering with contractors, such as standard hull designs or phased wells, can recover value honestly."
+        },
+        {
+          "label": "Keep the old capex number for FID as the project manager suggests.",
+          "next": "end-overrun",
+          "points": 0,
+          "feedback": "Presenting a number you know is wrong to the board is a serious integrity failure, and it guarantees an 'overrun' from day one. Large projects already tend to overrun; starting below known costs makes it certain."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The recommendation",
+      "text": "After value engineering, the numbers at US$65 are positive but thinner than before. You must write the recommendation paragraph for the FID memo. The CFO has said the board 'likes clear answers'. The partners' representatives will read every word, and the government will receive a summary.",
+      "data": "Updated base case at US$65\nCapex: US$6.6bn | NPV10: +US$260m | IRR: 12.6% (hurdle 12%)\nBreakeven: about US$58\nProbability of NPV < 0 across price and cost scenarios: about 30%\nKey risks: oil price, schedule, reservoir connectivity",
+      "choices": [
+        {
+          "label": "Recommend FID, clearly stating the thin margin, the ~30% chance of a negative outcome, the key risks and how they are mitigated.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Clear and honest. The project meets the hurdle on a consistent basis, so a 'go' is defensible. Stating the downside openly lets the board decide with full knowledge and protects everyone when conditions change."
+        },
+        {
+          "label": "Recommend delaying FID a year in the hope that contractor prices fall.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "A legitimate option to consider, but a delay costs a year of cash flow, keeps the team waiting and may lose the contractor slots and the government's goodwill. Waiting is a choice with a cost, not a free option."
+        },
+        {
+          "label": "Recommend FID and lead with the US$95 case to make the answer clear.",
+          "next": "end-overrun",
+          "points": 1,
+          "feedback": "Leading with the high-price case after agreeing a US$65 base is presentation spin. If the board approves on that impression and prices fall, the post-investment review will find that the memo told a story, not the truth."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Sanctioned with eyes open",
+      "text": "The board approves FID, with a condition that the first wells are drilled before committing to the full programme. The progressive terms mean the government earns more in high-price years, which makes the deal politically durable. Prices swing above and below US$65 over the next five years, but the project was never dependent on a spike. First oil arrives in 2031, three months late but close to budget. Your FID memo becomes the template for the region.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "One more year",
+      "text": "The board delays FID by a year. Contractor prices fall slightly, but the FPSO yard slot is lost and the government, frustrated by the delay, adds a new local-content requirement. FID finally happens with economics similar to before, but first oil slips to 2032. The project is still good, though a year of value, and some trust, was lost while waiting for a better moment.",
+      "choices": []
+    },
+    "end-overrun": {
+      "end": "bad",
+      "title": "Overrun from day one",
+      "text": "The board approves FID on numbers that were too optimistic from the start. Within a year, the project reports a US$1.1 billion overrun that everyone at working level already knew about. Then oil prices fall back to the mid-60s. The project's return falls below the cost of capital, and the company writes down part of the investment. The internal review traces it to the FID memo, and to the people who knew.",
+      "choices": []
+    },
+    "end-baddeal": {
+      "end": "bad",
+      "title": "The deal that couldn't pay",
+      "text": "The company signs at 65% government profit share. Prices fall back to the planning range and the project never earns its cost of capital. The company slows spending, partners argue over budgets, and the government accuses the operator of underinvesting. Three years later the company sells its stake at a loss. The government's high share turned out to be a high share of very little.",
+      "choices": []
+    }
+  },
+  "debrief": "An FID is a 25-year promise made with today's information. Professionals use a consistent, conservative planning price as the base and show sensitivities, so projects survive the cycle rather than ride a spike. In fiscal negotiations, look for structures that align interests: progressive terms let governments capture upside while keeping projects investable. Put known costs in the base case; contingency is for unknowns, not known overruns. And write recommendations that state the downside honestly. A board that approves with eyes open will back you when conditions change. One that was sold a story will look for who told it.",
+  "real": "Fiscal terms decide whether discoveries get developed. Nigeria's 2019 amendment to its deep offshore PSC law raised royalties, and the Petroleum Industry Act 2021 reshaped fiscal terms after nearly two decades of debate. Many deepwater FIDs stalled during those years of uncertainty. Shell took FID on the Bonga North deepwater project in December 2024. Progressive mechanisms such as the R-factor are widely used in PSCs worldwide."
+}

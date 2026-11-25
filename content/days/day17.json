@@ -1,0 +1,206 @@
+{
+  "day": 17,
+  "week": 3,
+  "title": "Offshore and deepwater: factories at sea",
+  "theme": "Offshore & Deepwater",
+  "minutes": 45,
+  "mindset": "Offshore, every tonne, every square metre and every day of downtime costs a fortune - so designs are driven by water depth, distance and logistics as much as by geology.",
+  "cards": [
+    {
+      "title": "Why go offshore at all?",
+      "body": "About 30% of the world's oil comes from offshore fields, and some of the biggest recent discoveries - Brazil's pre-salt, Guyana, deepwater Nigeria and Angola - lie under 1,000-3,000 metres of water. Offshore is harder: everything must be built to survive storms and salt water, people and supplies come by helicopter and boat, and a single deepwater well can cost US$100-200 million. In return, offshore fields are often large and highly productive per well. Engineers group them by depth: shallow water (up to about 300-500 m), and **deepwater** and **ultra-deepwater** beyond that."
+    },
+    {
+      "title": "Standing on the seabed: fixed platforms",
+      "body": "In shallower water, platforms stand on the seabed. A **fixed platform** is usually a steel lattice 'jacket' pinned with piles - like a giant table with very long legs - carrying the wells and processing plant on top. Shell's Bullwinkle in the Gulf of Mexico (1988) stands in about 410 m of water. Some North Sea platforms are concrete **gravity-based structures** that sit on the seabed under their own weight; Norway's Troll A, about 472 m tall, is among the tallest structures ever moved by people. Many Niger Delta shallow-water fields use smaller fixed jackets."
+    },
+    {
+      "title": "Floating: TLPs, spars and semis",
+      "body": "Beyond roughly 400-500 m, fixed legs become too heavy and costly, so facilities float. A **tension leg platform (TLP)** is held down by taut steel tendons to seabed anchors, like a balloon tied on short strings - it barely moves vertically, so wellheads can sit on deck. A **spar** is a huge vertical cylinder, mostly underwater, stable like a fishing float; Shell's Perdido spar works in about 2,450 m of water. **Semi-submersible** production platforms float on pontoons and columns, with wells on the seabed. Choice depends on depth, weather, field size and whether 'dry trees' on deck are wanted."
+    },
+    {
+      "title": "FPSOs: a refinery-sized ship that never sails",
+      "body": "An **FPSO** (floating production, storage and offloading vessel) is a ship-shaped hull that receives fluids from subsea wells, separates and treats them, stores crude in its tanks and offloads it to shuttle tankers. Think of a floating factory with its own warehouse. FPSOs dominate deepwater West Africa and Brazil because they need no export pipeline. Shell's Bonga FPSO, about 120 km off Nigeria in roughly 1,000 m of water, started in 2005 with about 225,000 b/d capacity and 2 million barrels of storage. TotalEnergies' Egina FPSO (2018) was partly fabricated and integrated in Lagos."
+    },
+    {
+      "title": "Subsea systems: oilfields on the seabed",
+      "body": "In deep water, wells are often completed on the seabed with **subsea trees**, linked by **manifolds** (seabed junction boxes) and **flowlines** to the host. Flexible or steel **risers** carry fluids up to the floating facility, while **umbilicals** - bundles of electrical, hydraulic and chemical lines - deliver power, control signals and inhibitors down. It is like running a factory's plumbing and wiring on the floor of a dark, freezing, high-pressure room where only robots (ROVs - remotely operated vehicles) can go. A **subsea tieback** links new wells to an existing host, often far cheaper than a new platform."
+    },
+    {
+      "title": "Brazil pre-salt and Guyana",
+      "body": "In 2006 Petrobras and partners discovered Tupi (now Lula) in Brazil's Santos Basin: oil in carbonate rock under about 2,000 m of water and up to 2 km of salt, some 5-7 km below sea level. The **pre-salt** became the core of Brazil's industry - more than three-quarters of national output by the mid-2020s - developed with a fleet of standardised FPSOs. Guyana went from no oil to world-class producer: ExxonMobil's Liza discovery (2015) reached first oil in December 2019 on the Liza Destiny FPSO, and output passed roughly 600,000 b/d in 2024. Speed came from repeating a standard FPSO design."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Choosing a development concept",
+      "analogy": "Like choosing between building a new house, adding an extension to a neighbour's house or renting a flat - it depends on how long you will stay, how much space you need and what is nearby.",
+      "how": [
+        "Map the inputs: reservoir size and fluids, water depth, distance to existing infrastructure and to shore, metocean (wind, waves, currents) and local content rules.",
+        "List options: subsea tieback to an existing host, a new fixed platform, TLP/spar with dry trees, or an FPSO with subsea wells.",
+        "Estimate capex, opex, schedule and recovery for each, including export: pipeline or tanker offloading.",
+        "Pick the concept at the 'select' stage gate (Day 6); later changes are very expensive."
+      ],
+      "thinking": "Pros ask first: 'Is there a host nearby with spare capacity (ullage)?' A tieback using someone else's platform can cut costs by half or more. Then: 'Do we need dry trees for frequent well work?' and 'How will we export the oil and gas?' They value standardisation - Guyana and Brazil's repeat FPSO designs cut years from schedules.",
+      "risks": "Underestimating water handling or gas capacity, choosing a concept too small for later discoveries (or too big for a field that disappoints), schedule slips in shipyards, local-content and regulatory surprises, and long tiebacks with flow assurance problems.",
+      "best": "Keep concepts open until appraisal data supports a choice, design for expansion (spare risers and slots), use standard designs where possible, and plan flow assurance and decommissioning from the start."
+    },
+    {
+      "name": "Living on an FPSO",
+      "analogy": "Like running a small town, a chemical plant and an oil terminal on one ship, with supplies delivered by sea and air.",
+      "how": [
+        "Turret-moored FPSOs rotate around a fixed turret to face the weather (weathervaning); spread-moored ones - common in calm West African waters - are fixed in one heading.",
+        "Production comes up risers, is processed on topsides, and stabilised crude goes into cargo tanks.",
+        "Every few days a shuttle tanker connects (often via a buoy or tandem hose) and lifts a cargo of up to about 1 million barrels.",
+        "A crew of roughly 100-200 people work rotations such as two or four weeks on, two or four weeks off."
+      ],
+      "thinking": "Operations managers watch 'uptime' (production efficiency) and the storage level against the tanker schedule. Storage usually covers about a week or so of production: if tankers are delayed by weather or a strike, the FPSO must cut output when tanks fill. They also think hard about hull integrity - FPSOs stay on station 20-30 years without dry-docking.",
+      "risks": "Offloading spills (hose failures), hull corrosion and fatigue, fires and gas releases in a compact space, helicopter transport risk, and storage filling up when tankers are late.",
+      "best": "Strict offloading procedures with continuous monitoring and emergency shutdown, regular hull inspections, process safety barriers (Day 25), redundancy in critical equipment and close coordination of the tanker schedule with marketing."
+    }
+  ],
+  "story": {
+    "title": "The sinking of Petrobras P-36 (2001)",
+    "body": "P-36 was a semi-submersible production platform on the Roncador field in Brazil's Campos Basin, in about 1,360 m of water - at the time described as the world's largest floating production unit. On 15 March 2001 an emergency drain tank inside one of its support columns ruptured, releasing hydrocarbons that then exploded; eleven workers in the emergency team were killed. The column flooded, the platform listed, and despite salvage efforts it sank on 20 March 2001. Investigations pointed to operating and design failures around the drain system. Lesson: on floating facilities, process safety and marine stability are linked - a process incident can sink the whole unit."
+  },
+  "hunt": "Project memo: 'Our discovery is 35 km from partner-operated FPSO X: oil capacity 200,000 b/d, currently producing 195,000 b/d; its water plant is at 100%. A subsea tieback will add 30,000 b/d of oil from first oil, with 20% water cut rising over time. No host modifications budgeted.' What is the problem?\n\nAnswer: The host has almost no **ullage** (spare capacity) - about 5,000 b/d for oil and none for water. Adding 30,000 b/d means cutting the host's own production or paying for debottlenecking and extra water treatment. The tieback's rate and economics are overstated, and a 35 km subsea line also needs flow assurance work. A host capacity study and a tariff/priority agreement must come first.",
+  "lab": {
+    "title": "Sizing life on a deepwater FPSO",
+    "goal": "Work out the pressure and cold that subsea equipment faces, how often an FPSO must offload, and what a deepwater project costs per barrel.",
+    "steps": [
+      "Calculate water pressure at the seabed.",
+      "Work out how many days of storage an FPSO has.",
+      "Estimate daily revenue at full rate.",
+      "Estimate development cost per barrel."
+    ],
+    "numbers": [
+      {
+        "label": "Seabed pressure at 1,500 m",
+        "calc": "1,500 m x about 0.1 bar per metre = about 150 bar (about 2,200 psi)",
+        "explain": "Seawater adds about 1 bar every 10 m. At 150 bar and about 4 degrees C, subsea kit must be pressure-rated and protected against hydrates (Day 15)."
+      },
+      {
+        "label": "Days of storage",
+        "calc": "2,000,000 bbl storage / 200,000 b/d = 10 days; with 950,000 bbl cargoes, a tanker is needed about every 5 days",
+        "explain": "A late tanker quickly becomes a production problem - see the tech edge simulation."
+      },
+      {
+        "label": "Revenue at plateau",
+        "calc": "200,000 b/d x US$70/bbl = US$14 million per day",
+        "explain": "One day of downtime defers about US$14 million of gross revenue, which is why uptime is the number FPSO managers watch."
+      },
+      {
+        "label": "Development cost per barrel",
+        "calc": "(FPSO US$2.5 bn + 20 wells x US$120 m + subsea US$1.5 bn) / 400 million bbl = US$6.4 bn / 400 m = US$16/bbl",
+        "explain": "Deepwater is capital-heavy: about US$16 of development cost per barrel before operating costs, taxes and the time value of money."
+      }
+    ],
+    "answer": "Seabed pressure is about 150 bar; storage covers about 10 days, so tankers are needed roughly every 5 days; plateau revenue is about US$14 million a day; and development cost is about US$16 per barrel. These numbers explain why deepwater operators chase uptime, standardise designs and look for tiebacks."
+  },
+  "tech": {
+    "title": "Tech edge: simulate FPSO storage and tankers",
+    "why": "Offshore operators run digital twins of FPSOs and subsea systems, schedule tankers with optimisation tools, and monitor thousands of sensors via SCADA and historians. Marine logistics, integrated operations centres (common in Norway and Brazil) and FPSO contractors like SBM Offshore and MODEC hire engineers and analysts who can code simulations and dashboards.",
+    "lang": "python",
+    "code": "# FPSO storage and offloading: will the hull fill up before the tanker comes?\nstorage_cap = 2_000_000      # bbl of crude the hull can hold\nproduction = 200_000         # bbl/d into storage\ncargo = 950_000              # bbl per shuttle tanker / Suezmax lift\ntanker_days = [4, 9, 13, 18, 26]   # days a tanker is scheduled to load\ndelays = {18: 6}             # day-18 tanker is 6 days late (bad weather)\n\nstock, alarm = 400_000, 0.9 * storage_cap\narrivals = {d + delays.get(d, 0) for d in tanker_days}\nfor day in range(1, 31):\n    stock += production\n    if day in arrivals:\n        stock -= cargo\n        print(f\"day {day:2d}: offload {cargo:,} bbl -> {stock:,} bbl in tanks\")\n    if stock > storage_cap:\n        print(f\"day {day:2d}: TANKS FULL ({stock:,} bbl). Must cut production!\")\n        stock = storage_cap\n    elif stock > alarm:\n        print(f\"day {day:2d}: warning, storage at {stock / storage_cap:.0%}\")\nprint(f\"Days of buffer at full rate: {storage_cap / production:.0f}\")",
+    "explain": "The script simulates 30 days on an FPSO: production fills the tanks each day, scheduled tankers lift 950,000 bbl, and one tanker is delayed by weather. It warns at 90% full and shows the tanks overflowing - which in reality means cutting production. Extend it with random weather delays (the random module) run 1,000 times to estimate the chance of a forced cut, or add a second product such as condensate."
+  },
+  "terms": [
+    {
+      "term": "FPSO",
+      "def": "Floating production, storage and offloading vessel: a ship-shaped facility that processes oil from subsea wells, stores it and offloads it to tankers.",
+      "use": "\"With no pipeline to shore, an FPSO is the obvious concept for this deepwater block.\""
+    },
+    {
+      "term": "Fixed platform",
+      "def": "An offshore production platform standing on the seabed, usually on a steel jacket or concrete base; practical in shallower water.",
+      "use": "\"In 80 metres of water a fixed platform with dry trees is cheaper than any floater.\""
+    },
+    {
+      "term": "Tension leg platform",
+      "def": "A floating platform held down by taut vertical tendons anchored to the seabed, so it barely moves up and down. Often called a TLP.",
+      "use": "\"A tension leg platform lets us keep dry trees on deck, so well interventions are much cheaper.\""
+    },
+    {
+      "term": "Subsea tieback",
+      "def": "Connecting new seabed wells by flowlines to an existing platform or FPSO instead of building a new facility.",
+      "use": "\"A 20 km subsea tieback to the host halves the capex - if they have ullage.\""
+    },
+    {
+      "term": "Riser",
+      "def": "The pipe that carries fluids between the seabed and a floating or fixed facility at the surface.",
+      "use": "\"Riser fatigue from wave motion is the life-limiting item for this FPSO.\""
+    },
+    {
+      "term": "Umbilical",
+      "def": "A bundle of hydraulic, electrical, fibre-optic and chemical lines that controls subsea equipment and supplies it with power and inhibitors.",
+      "use": "\"We lost communication to three subsea trees - looks like an umbilical fault.\""
+    },
+    {
+      "term": "Pre-salt",
+      "def": "Oil-bearing rock lying beneath thick salt layers, especially Brazil's giant deepwater carbonate fields such as Tupi/Lula and Búzios.",
+      "use": "\"Pre-salt wells are expensive, but their flow rates make the economics work.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A new deepwater field off Angola is 150 km from any pipeline or existing facility. Which concept is most likely?",
+      "options": [
+        "A fixed steel jacket platform",
+        "An onshore terminal with a long subsea tieback only",
+        "An FPSO with subsea wells, exporting by shuttle tanker",
+        "A land rig on an artificial island"
+      ],
+      "answer": 2,
+      "why": "Deep water rules out fixed jackets and no host or pipeline exists nearby; FPSOs with subsea wells are the standard West African deepwater solution."
+    },
+    {
+      "q": "Why is 'ullage' on a nearby host facility so important for a small discovery?",
+      "options": [
+        "It decides whether a cheap subsea tieback is possible without costly host upgrades",
+        "It sets the oil price",
+        "It measures seabed water depth",
+        "It is the regulator's licence fee"
+      ],
+      "answer": 0,
+      "why": "Spare processing capacity on a host lets a small field use a tieback; without it, the field may be uneconomic or must wait."
+    },
+    {
+      "q": "An FPSO's storage covers 10 days of production and the next two tankers are delayed by a storm. What is the likely consequence?",
+      "options": [
+        "Nothing - FPSOs can store indefinitely",
+        "The FPSO may have to cut production when tanks approach full",
+        "Oil is pumped back into the reservoir",
+        "The FPSO sails to port to unload"
+      ],
+      "answer": 1,
+      "why": "Storage is finite; when tankers are late, the operator must reduce output to avoid overfilling."
+    },
+    {
+      "q": "Which statement best explains why Guyana reached high output so quickly after its 2015 discovery?",
+      "options": [
+        "Its oil is onshore and shallow",
+        "It used only fixed platforms",
+        "It skipped appraisal entirely",
+        "Large, high-quality reservoirs developed with a series of repeated FPSO designs"
+      ],
+      "answer": 3,
+      "why": "Excellent reservoirs plus a 'design one, build many' FPSO approach shortened schedules dramatically."
+    },
+    {
+      "q": "The P-36 sinking (2001) mainly teaches that:",
+      "options": [
+        "Floating facilities never sink",
+        "On a floating unit, a process safety failure can also destroy marine stability",
+        "Semi-submersibles should not be used in Brazil",
+        "Drain tanks are not needed offshore"
+      ],
+      "answer": 1,
+      "why": "An explosion in a column led to flooding and loss of the platform: process and marine integrity are linked."
+    }
+  ],
+  "talk": {
+    "scenario": "A Nigerian deepwater operator interviews you and asks: 'Why do you think FPSOs dominate deepwater West Africa?'",
+    "model": "Most deepwater West African fields, like Bonga, Agbami and Egina, sit 100 km or more offshore in 1,000-1,700 metres of water, where fixed platforms are impossible and export pipelines to shore would be long and expensive. An FPSO combines processing, storage and offloading, so crude goes straight to shuttle tankers and on to buyers. The relatively calm weather allows spread-moored hulls, and subsea wells and tiebacks can be added over time. The trade-offs are high capex, offloading spill risk and limited storage, so uptime, integrity and tanker scheduling are critical."
+  },
+  "reflect": "If you were choosing between a subsea tieback and a new FPSO for a medium-sized discovery, what three questions would you ask first, and why?"
+}

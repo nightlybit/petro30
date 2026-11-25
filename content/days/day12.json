@@ -1,0 +1,206 @@
+{
+  "day": 12,
+  "week": 2,
+  "title": "Well control: keeping the genie in the bottle",
+  "theme": "Drilling Safety & Well Control",
+  "minutes": 50,
+  "mindset": "A well is a pressure vessel connected to an enormous underground tank - safety comes from always having two tested barriers, and from treating every unexplained sign as a kick until proven otherwise.",
+  "cards": [
+    {
+      "title": "The fight under every rig",
+      "body": "Deep rocks hold oil, gas and water at thousands of psi. When you drill into them, the only things stopping those fluids rushing up the hole are the weight of the drilling mud and the equipment at surface. **Well control** is the discipline of keeping it that way. Analogy: opening a shaken champagne bottle with your thumb over the top - the thumb (mud weight) must push back at least as hard as the fizz. Lose that balance and the result can be fatal."
+    },
+    {
+      "title": "Kick: the first warning",
+      "body": "A **kick** is an unplanned flow of formation fluid (gas, oil or water) into the well, because formation pressure has exceeded the mud's pressure. Causes include unexpectedly high pressure, mud weight too low, losing mud into fractures, or 'swabbing' (pulling pipe too fast, sucking fluid in like a syringe plunger). A kick is not yet a disaster - crews handle them routinely. But gas expands massively as it rises, so a small kick ignored at the bottom becomes a violent surge at surface."
+    },
+    {
+      "title": "Reading the signs",
+      "body": "Kick warning signs: mud pits gaining volume, more mud flowing out than is being pumped in, the well flowing with the pumps off, a sudden jump in drilling speed (a 'drilling break'), and pump pressure falling. Drillers watch these on screens every second. The golden rule: **if in doubt, shut it in**. A flow check takes minutes; a missed kick can cost lives. Think of a smoke alarm: you investigate every alarm, even if most are burnt toast."
+    },
+    {
+      "title": "Blowout: control lost",
+      "body": "A **blowout** is an uncontrolled release of well fluids, at surface or underground. Gas can ignite, rigs can burn and sink, and oil can spill for months. Real examples: Deepwater Horizon (Gulf of Mexico, 2010), Montara (offshore Australia, 2009, leaked for 74 days), and the KS Endeavour jackup fire at Chevron's Funiwa field offshore Nigeria (2012), where two workers died. Blowouts are rare, but they are the industry's highest-consequence events, which is why well control certification (IWCF or IADC WellSharp) is mandatory for rig crews."
+    },
+    {
+      "title": "The BOP: the emergency valve stack",
+      "body": "The **blowout preventer (BOP)** is a stack of heavy valves on top of the well. **Annular preventers** squeeze a rubber element around any pipe. **Pipe rams** close around drill pipe. **Blind shear rams** cut through the pipe and seal the well completely - the last resort. A subsea BOP for deepwater can weigh 300-400 tonnes and stand over 15 m tall, controlled from the rig through redundant systems. Analogy: a set of increasingly drastic taps, ending with a guillotine."
+    },
+    {
+      "title": "Barriers: always two",
+      "body": "Pros think in **well barriers**: anything that stops flow, such as a mud column, cement, casing, a closed BOP or a mechanical plug. Industry standards (for example Norway's NORSOK D-010) require two independent, tested barriers between the reservoir and the environment at all times. Analogy: a bank vault with two locks owned by different people. Crucially, a barrier only counts if it has been verified - by a pressure test or a negative test - not because a report says the job went well."
+    },
+    {
+      "title": "The mud weight window",
+      "body": "Mud must be heavy enough to hold back formation (pore) pressure, but light enough not to crack the rock - the fracture pressure. The gap between them is the **mud weight window**. Too light: a kick. Too heavy: fractured rock, mud lost into the formation, the mud level drops, and pressure on deeper zones falls - which can also cause a kick. In deepwater, the window can be very narrow, sometimes under 0.5 ppg, because the seawater column replaces stronger rock, so many casing strings are needed."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Shutting in and killing a kick",
+      "analogy": "Like a burst pipe at home: first close the main valve, then read the pressure gauge, then fix the problem in a controlled way - never the other way round.",
+      "how": [
+        "Detect: a pit gain or flow increase triggers a flow check; if the well flows, shut it in immediately using the BOP.",
+        "Record shut-in drillpipe pressure (SIDPP) and shut-in casing pressure (SICP), plus the pit gain volume.",
+        "Calculate kill mud weight: KMW (ppg) = current mud weight + SIDPP / (0.052 x TVD in ft).",
+        "Circulate the kick out through the choke manifold while holding bottom-hole pressure constant (Driller's Method or Wait-and-Weight Method).",
+        "Confirm the well is dead (no flow, stable pressures) before reopening the BOP and resuming work."
+      ],
+      "thinking": "A pro's first instinct is 'shut in first, ask questions later'. Small pit gains are their friend: the smaller the influx when shut in, the lower the pressures and the easier the kill. They also distrust any explanation that makes a warning sign go away conveniently.",
+      "risks": "Late detection (large influx), routing gas to the wrong equipment (overloading the mud-gas separator), fracturing the weak shoe while circulating, crew confusion about who has authority to shut in, and BOP equipment that was not maintained or tested.",
+      "best": "Regular kick drills, clear stop-work authority for every person on the rig, automated kick-detection alarms, accurate pit monitoring during all operations (including when tripping), BOP testing on schedule, and certified well control training."
+    },
+    {
+      "name": "Negative pressure test",
+      "analogy": "Like checking a bottle cap by sucking on it: if liquid keeps coming through when you reduce the pressure on top, the seal is leaking.",
+      "how": [
+        "After cementing, the pressure inside the well is deliberately reduced below formation pressure (for example by replacing heavy mud with lighter seawater above the cement).",
+        "The well is then shut in and monitored for pressure build-up or flow back.",
+        "No flow and no pressure increase over the test period means the cement and casing barrier holds.",
+        "Any flow or pressure rise means the barrier is leaking: the test has failed and the well must be secured and repaired."
+      ],
+      "thinking": "Pros treat the test as pass/fail with criteria agreed before it starts. If results are ambiguous or contradictory (for example pressure on one line but not another), the answer is 'failed until proven otherwise', never a creative theory that makes the problem disappear.",
+      "risks": "Misinterpreting results under schedule pressure, unclear procedures written at the last minute, no agreed success criteria, and confirmation bias. At Macondo, an anomalous test was explained away, and the crew proceeded.",
+      "best": "Written, approved procedures with clear acceptance criteria; an independent check by onshore engineers; escalation of any anomaly; and regulators now require negative tests to be documented (US BSEE rules after 2010)."
+    }
+  ],
+  "story": {
+    "title": "Deepwater Horizon / Macondo blowout, Gulf of Mexico (2010)",
+    "body": "On 20 April 2010, BP's Macondo well, in about 1,500 m of water, blew out while Transocean's Deepwater Horizon rig was finishing it. The cement at the bottom failed; a negative pressure test showed warning signs but was judged successful; signs of the kick went unnoticed for around 40 minutes; gas reached the rig and exploded; and the BOP's blind shear rams failed to seal. Eleven workers died. Oil flowed for 87 days; the US government estimated about 4.9 million barrels released (a court later used 3.19 million for penalties). BP's costs exceeded US$60 billion, and the regulator MMS was split up, creating BSEE. Lesson: barriers must be verified, anomalies escalated, and no schedule saving is worth it."
+  },
+  "hunt": "A night report from a deepwater rig: 'Cement job on production liner completed, no losses noted. Negative test: drill pipe pressure built up to 1,400 psi, but kill line showed 0 psi and no flow. Toolpusher concluded drill pipe pressure was due to a fluid density effect. Test accepted. Displacing riser to seawater; pit monitoring paused as mud is being offloaded to supply boat.' What is the problem?\nAnswer: This mirrors Macondo. Drill pipe pressure building during a negative test is a failure sign; the contradictory zero on the kill line demanded investigation, not a convenient theory. The cement barrier is therefore unverified. Displacing to seawater then removes the mud barrier, and pausing pit monitoring blinds the crew to a kick. Stop, secure the well, retest and escalate onshore.",
+  "lab": {
+    "title": "Calculate the pressures behind a kill",
+    "goal": "Use the hydrostatic formula to check the mud weight window and compute a kill mud weight after a kick.",
+    "steps": [
+      "Mud weight is 12.0 ppg; true vertical depth (TVD) is 10,000 ft. Calculate mud hydrostatic pressure.",
+      "A kick is shut in. Shut-in drillpipe pressure (SIDPP) reads 500 psi. Find formation pressure.",
+      "Calculate the kill mud weight.",
+      "Check it against a fracture gradient equivalent to 14.0 ppg at the last casing shoe."
+    ],
+    "numbers": [
+      {
+        "label": "Mud hydrostatic pressure",
+        "calc": "0.052 x 12.0 x 10,000 = 6,240 psi",
+        "explain": "This is the pressure the mud column exerts at the bottom of the well."
+      },
+      {
+        "label": "Formation pressure",
+        "calc": "6,240 + 500 = 6,740 psi",
+        "explain": "When the well is shut in, the drill pipe gauge shows how much the formation 'out-pushes' the mud. Formation pressure = mud pressure + SIDPP."
+      },
+      {
+        "label": "Kill mud weight",
+        "calc": "12.0 + 500 / (0.052 x 10,000) = 12.0 + 0.96 = about 13.0 ppg",
+        "explain": "Mud of about 13.0 ppg balances 6,740 psi at 10,000 ft. Rigs often round up slightly for a safety margin."
+      }
+    ],
+    "answer": "Hydrostatic is 6,240 psi, formation pressure is 6,740 psi, kill mud weight is about 13.0 ppg. That sits inside the window (below the 14.0 ppg fracture limit) with about 1 ppg to spare, so the kill can proceed - carefully, holding bottom-hole pressure constant to avoid fracturing the shoe."
+  },
+  "tech": {
+    "title": "Tech edge: a simple kick-detection alarm",
+    "why": "Rigs stream sensor data (pit volumes, flow in/out, pressures) in real time, often using the WITSML standard. Service companies and operators build automated kick detection, alarm management and real-time operations centres - and after Macondo, regulators pushed for better real-time monitoring. Developers in this area need to understand alarm fatigue and safety-critical software. Never treat a script like this as a safety system; certified systems and crews do that.",
+    "lang": "python",
+    "explain": "The script steps through minute-by-minute readings, compares pit gain and return-flow excess with thresholds, and stops at the first suspected kick. Then it computes the kill mud weight from shut-in drillpipe pressure. Extend it with rolling averages to filter noise, trend detection, or by adding pump-off flow checks; real systems use far more signals and validation.",
+    "code": "# Kick detection from rig sensors (one reading per minute) + kill mud weight\npit_bbl  = [800, 800, 801, 800, 803, 806, 810, 815, 821]   # active pit volume, bbl\nflow_in  = [900] * 9                                      # pump rate in, gal/min\nflow_out = [900, 902, 899, 905, 930, 950, 970, 990, 1010] # return flow, gal/min\nALARM_GAIN, ALARM_FLOW = 5, 20                            # bbl gained, gal/min excess\nbase = pit_bbl[0]\nfor minute, (pit, qi, qo) in enumerate(zip(pit_bbl, flow_in, flow_out)):\n    gain, excess = pit - base, qo - qi\n    if gain >= ALARM_GAIN or excess >= ALARM_FLOW:\n        print(f\"Minute {minute}: KICK? pit gain {gain} bbl, flow-out excess {excess} gpm -> STOP and flow check, shut in\")\n        break\n    print(f\"Minute {minute}: ok (gain {gain} bbl, excess {excess} gpm)\")\n# After shut-in: read shut-in drillpipe pressure (SIDPP) and compute kill mud weight\nomw, sidpp, tvd = 12.0, 500, 10000                         # ppg, psi, ft\nkmw = omw + sidpp / (0.052 * tvd)\nprint(f\"Kill mud weight = {omw} + {sidpp}/(0.052 x {tvd}) = {kmw:.1f} ppg\")"
+  },
+  "terms": [
+    {
+      "term": "Kick",
+      "def": "An unplanned flow of gas, oil or water into the well because formation pressure exceeds the pressure of the drilling mud.",
+      "use": "We took a 10-barrel kick at 3,200 m; the well is shut in and we are weighting up the mud."
+    },
+    {
+      "term": "Blowout",
+      "def": "An uncontrolled release of fluids from a well, after well control barriers fail.",
+      "use": "Every barrier we verify is one less hole in the line of defence against a blowout."
+    },
+    {
+      "term": "Blowout preventer (BOP)",
+      "def": "A stack of heavy valves on top of the well that can seal around the pipe or cut it to shut the well in during an emergency.",
+      "use": "The BOP function test is due tomorrow; we will not drill into the reservoir until it passes."
+    },
+    {
+      "term": "Well barrier",
+      "def": "Any element (mud column, cement, casing, BOP, plug) that prevents formation fluids flowing uncontrolled; two independent tested barriers are required.",
+      "use": "Once we displace the mud, we lose a barrier, so the cement must be verified first."
+    },
+    {
+      "term": "Mud weight window",
+      "def": "The range of mud density between the formation (pore) pressure and the fracture pressure of the weakest rock.",
+      "use": "The mud weight window is only 0.4 ppg here, so we are setting an extra liner."
+    },
+    {
+      "term": "Kill mud weight",
+      "def": "The mud density needed to balance formation pressure after a kick, so the well stops flowing.",
+      "use": "SIDPP is 500 psi, so kill mud weight is 13.0 ppg; mixing now."
+    },
+    {
+      "term": "Negative pressure test",
+      "def": "A test that lowers pressure inside a well to check whether cement and casing stop formation fluids from leaking in.",
+      "use": "The negative pressure test showed build-up, so it failed - we are not displacing the riser."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "During drilling, the mud pits gain 8 barrels and return flow exceeds pump rate. What should the driller do first?",
+      "options": [
+        "Keep drilling and watch for another hour",
+        "Increase pump rate to clean the hole",
+        "Stop, flow check and shut in the well if it flows",
+        "Call the office to ask for advice before acting"
+      ],
+      "answer": 2,
+      "why": "Pit gain plus excess return flow are primary kick signs. Shut in first: the smaller the influx, the safer the kill."
+    },
+    {
+      "q": "Mud weight is raised far above what's needed 'to be extra safe'. What can go wrong?",
+      "options": [
+        "It can fracture weak rock, lose mud and drop the mud level, which can trigger a kick",
+        "Nothing - heavier mud is always safer",
+        "It makes the bit spin faster",
+        "It increases formation pressure"
+      ],
+      "answer": 0,
+      "why": "Exceeding the fracture limit causes lost circulation. Losing mud lowers hydrostatic pressure, which can let a kick in. Stay inside the mud weight window."
+    },
+    {
+      "q": "A negative pressure test shows 1,400 psi building on the drill pipe but zero on a second line. What is the correct conclusion?",
+      "options": [
+        "Test passed - one line shows zero",
+        "Average the readings and pass",
+        "Treat it as failed or inconclusive, investigate and do not remove barriers",
+        "Repeat until a pass is obtained, then continue"
+      ],
+      "answer": 2,
+      "why": "This was the Macondo situation. Contradictory results must be treated as a failure until explained with evidence."
+    },
+    {
+      "q": "SIDPP is 520 psi at 10,000 ft TVD with 11.0 ppg mud. What is the approximate kill mud weight?",
+      "options": [
+        "11.5 ppg",
+        "12.0 ppg",
+        "13.0 ppg",
+        "16.2 ppg"
+      ],
+      "answer": 1,
+      "why": "KMW = 11.0 + 520 / (0.052 x 10,000) = 11.0 + 1.0 = 12.0 ppg."
+    },
+    {
+      "q": "Which statement best describes the two-barrier principle?",
+      "options": [
+        "Each rig must have two BOPs",
+        "Barriers are only needed in deepwater",
+        "Two people must sign every report",
+        "Two independent, verified barriers must always stand between the reservoir and the surface"
+      ],
+      "answer": 3,
+      "why": "If one barrier fails, the second must still hold. Both must be independent and tested, not assumed."
+    }
+  ],
+  "talk": {
+    "scenario": "In an interview for an operator, the panel asks: 'What do you take from Deepwater Horizon?'",
+    "model": "For me the core lesson is that barriers must be verified, not assumed. At Macondo the cement failed, an anomalous negative pressure test was explained away, kick signs were missed while the crew was displacing to seawater, and the BOP did not seal. Each was a hole in the defences, and they lined up. Practically, that means clear acceptance criteria for tests, escalating any anomaly, continuous pit monitoring, and a culture where anyone can stop the job without fear - even when the rig is costing a million dollars a day."
+  },
+  "reflect": "Macondo happened at the end of a well that was over budget and behind schedule. Think of a time when deadline pressure made you accept an 'explanation' for a warning sign. What would a two-barrier mindset look like in your own work?"
+}

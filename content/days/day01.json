@@ -1,0 +1,211 @@
+{
+  "day": 1,
+  "week": 1,
+  "title": "Why oil & gas runs the world",
+  "theme": "Industry overview",
+  "minutes": 45,
+  "mindset": "Oil and gas is not one business but a chain - find it, move it, transform it, sell it - and every job, company and headline sits somewhere on that chain.",
+  "cards": [
+    {
+      "title": "Welcome: from zero to industry-ready",
+      "body": "In 30 days you will go from \"what is a barrel?\" to holding your own with geologists, engineers, traders and managers. You already have a superpower: you think in systems, data and logic. Oil and gas is a giant system - rocks, pipes, ships, refineries and money - run by people who love numbers. Each day gives you short cards, real stories, a desk lab, new vocabulary and a quiz. Do one day at a time. By Day 30 you will evaluate a whole field end to end and answer interview questions like a pro."
+    },
+    {
+      "title": "What is a hydrocarbon?",
+      "body": "A **hydrocarbon** is a molecule made only of hydrogen (H) and carbon (C). Think of carbon atoms as LEGO bricks snapped into chains, with hydrogen filling the gaps. Short chains are gases: methane (CH4, one carbon) is natural gas in your cooker; propane (three carbons) fills camping and LPG bottles. Medium chains are liquids such as petrol and diesel. Very long chains are thick and sticky, like asphalt on roads. **Crude oil** is a natural soup of thousands of these chains, which is why it must be refined before use."
+    },
+    {
+      "title": "Why the world still runs on it",
+      "body": "In 2023, oil supplied about 32% of the world's primary energy and natural gas about 23% (Energy Institute Statistical Review, 2024). The world used about 102 million barrels of oil every day. Why so hard to replace? Liquid fuels pack huge energy into a small, cheap, easy-to-move tank: one litre of diesel carries a truck kilometres. Gas heats homes and runs power stations. And hydrocarbons are raw materials too: plastics, fertiliser, medicines, clothing fibres, tyres and the asphalt under your car all start as oil or gas."
+    },
+    {
+      "title": "The map: upstream, midstream, downstream",
+      "body": "Think farm-to-table food. **Upstream** is the farm: find and produce oil and gas. **Midstream** is the trucks and warehouses: pipelines, tankers, storage and gas processing. **Downstream** is the kitchen and the shop: refineries make fuels and chemicals, marketers sell them.\n\n`FIND & PRODUCE -> MOVE & STORE -> REFINE & SELL`\n\n**Nigeria:** Niger Delta fields and offshore Bonga -> Trans-Niger Pipeline, export terminals, NLNG gas carriers -> Dangote refinery, filling stations.\n**Saudi Arabia:** Ghawar wells -> pipelines, export terminals, supertankers -> refineries in Asia.\n**USA:** Permian wells -> pipelines -> Gulf Coast refineries."
+    },
+    {
+      "title": "Jobs upstream: the treasure hunters",
+      "body": "Upstream is called **E&P** (exploration and production). **Geologists** and **geophysicists** read rocks and seismic \"ultrasound\" images to decide where to drill. **Petrophysicists** interpret measurements taken inside wells. **Reservoir engineers** estimate how much can be recovered and how fast. **Drilling engineers** design wells that can cost from a few million dollars onshore to US$100 million or more in deep water. **Production engineers** keep wells flowing, and **completion engineers** prepare the well to produce. Around them: HSE advisers, data scientists, planners and commercial analysts."
+    },
+    {
+      "title": "Jobs midstream, downstream and everywhere",
+      "body": "**Midstream:** pipeline and integrity engineers (keeping pipes from leaking), control room operators watching flows on screens, LNG plant engineers, schedulers, ship charterers and terminal managers.\n**Downstream:** refinery process engineers, operators and lab chemists, planners who choose which crude to buy, traders, fuel marketers and retail managers.\n**Everywhere:** HSE (health, safety, environment), finance and economics, contracts and legal, supply chain, HR, and fast-growing digital roles: data analysts, automation and OT cybersecurity engineers, software developers. Your tech background fits across the whole map."
+    },
+    {
+      "title": "How professionals think",
+      "body": "Three habits separate pros from beginners. **1. Think in money and time:** projects cost billions and run for 20-40 years, so pros ask \"what does it cost, when does it pay back, what is the risk?\" **2. Think in uncertainty:** nobody sees underground directly, so every number is a range, not a fact. **3. Safety first, always:** these are flammable, high-pressure, sometimes toxic fluids. One failure can kill people and end a company. Keep these three lenses on every card you read this month."
+    }
+  ],
+  "dives": [
+    {
+      "name": "The oil & gas value chain",
+      "analogy": "It works like a relay race: the baton (a molecule of oil or gas) is passed from the explorer to the producer, to the pipeline, to the refinery, to the filling station. Drop the baton at any point and nobody gets paid.",
+      "how": [
+        "Upstream: companies win a licence, explore with seismic, drill wells, and produce crude oil and natural gas to the surface.",
+        "Field facilities separate oil, gas and water so each can be sold or disposed of.",
+        "Midstream: pipelines, tankers and storage move the products to market; gas may be processed or turned into LNG (liquefied natural gas) for shipping.",
+        "Downstream: refineries split and upgrade crude into petrol, diesel, jet fuel, LPG and petrochemical feedstocks.",
+        "Marketing and retail: products reach airlines, factories, power plants and drivers at the pump."
+      ],
+      "thinking": "A pro asks two questions first: \"Where is the bottleneck?\" and \"Who captures the margin?\" Upstream earns big when prices are high but suffers when they fall; midstream often earns steadier fees per barrel moved, like a toll road; refiners earn the gap between crude cost and product prices. Integrated companies own several links to smooth the swings.",
+      "risks": "Any broken link stops the whole chain. A field with no pipeline is \"stranded\". Pipeline theft and vandalism in the Niger Delta have forced shut-ins of upstream production. A refinery outage can cause fuel queues even when crude is plentiful.",
+      "best": "Plan the whole chain before investing in one link: a discovery needs an export route and a buyer before money is committed. Good operators contract capacity (pipelines, ships, refinery slots) early and keep backup routes."
+    },
+    {
+      "name": "The energy mix",
+      "analogy": "Think of a family's monthly budget split between rent, food and transport. The energy mix is the world's (or a country's) budget of energy, split by source.",
+      "how": [
+        "Analysts add up all primary energy used in a year, usually in exajoules (EJ), from oil, gas, coal, nuclear, hydro, wind, solar and others.",
+        "Each source's share is its part of the total: in 2023 roughly oil 32%, coal 27%, gas 23%, hydro 6%, nuclear 4%, wind/solar/other renewables 8% (Energy Institute, 2024).",
+        "Oil dominates transport; gas and coal dominate power and industrial heat; renewables grow fastest, mostly in electricity.",
+        "Each country's mix differs: Norway's electricity is mostly hydro, Nigeria's is mostly gas-fired, France's mostly nuclear."
+      ],
+      "thinking": "A pro separates share from volume. Renewables can grow quickly in share while total oil and gas use still rises, because world energy demand keeps growing. They also ask \"which sector?\": electricity is easier to decarbonise than aviation, shipping or petrochemicals.",
+      "risks": "Lazy reading of energy statistics leads to bad predictions, such as treating electricity data as if it were all energy, or mixing up shares and absolute amounts. Underinvestment based on a wrong forecast can cause price spikes and shortages.",
+      "best": "Use reputable public sources (Energy Institute Statistical Review, IEA, EIA, OPEC reports), always note the year and units, and compare scenarios rather than trusting a single forecast."
+    }
+  ],
+  "story": {
+    "title": "The Drake well, Titusville, Pennsylvania (1859)",
+    "body": "In August 1859, Edwin Drake, working for a small investor group, struck oil at about 69 feet (21 m) near Titusville, Pennsylvania. Others had found oil in seeps and salt wells, but Drake drilled specifically for it. His key trick was driving an iron pipe down through loose gravel so the hole would not collapse, an early form of casing still used today. The oil was refined into kerosene for lamps, replacing costly whale oil. A drilling rush followed and prices soon crashed. Lessons that still hold: technology unlocks resources, demand drives value, and booms bring busts."
+  },
+  "hunt": "A new analyst presents to your manager: \"Oil demand will collapse within five years, because solar and wind are now the cheapest way to make electricity, and electricity is what oil is mainly used for. We should stop investing in upstream immediately.\" Everyone nods. What is the problem?\n\nAnswer: The claim mixes up sectors. Oil is mainly used for transport (cars, trucks, ships, planes) and petrochemicals, not for electricity: oil makes only a few percent of world power. Cheap solar mostly competes with coal and gas in power plants. Oil demand depends far more on vehicles (including electric car uptake), aviation, shipping and plastics. The conclusion may still be debated, but the reasoning is wrong.",
+  "lab": {
+    "title": "Sizing the world's thirst for oil",
+    "goal": "Turn one big headline number into numbers you can feel, the way pros sanity-check figures.",
+    "steps": [
+      "Start from the headline: in 2023 the world used about 102 million barrels of oil per day (IEA).",
+      "Convert to litres (1 barrel = 159 litres) and divide by about 8 billion people.",
+      "Compare Nigeria's crude output (roughly 1.4 million barrels per day in 2024) with world demand.",
+      "Multiply world demand by an oil price to see how much money flows through the chain."
+    ],
+    "numbers": [
+      {
+        "label": "World oil use in litres per day",
+        "calc": "102,000,000 bbl/d x 159 L/bbl = 16,218,000,000 L/d",
+        "explain": "About 16 billion litres every single day: roughly 6,500 Olympic swimming pools of oil."
+      },
+      {
+        "label": "Oil per person per day",
+        "calc": "16.2 billion L / 8.0 billion people = about 2 L",
+        "explain": "On average, every human on Earth uses about two litres of oil a day, mostly hidden in transport, goods and plastics. Use is very uneven: much higher in the USA, much lower in sub-Saharan Africa."
+      },
+      {
+        "label": "Nigeria's share of world supply",
+        "calc": "1.4 million bbl/d / 102 million bbl/d = about 1.4%",
+        "explain": "Small in world terms, but huge for Nigeria's economy: oil has long provided most of its export earnings."
+      },
+      {
+        "label": "Money flowing through crude oil alone",
+        "calc": "102,000,000 bbl/d x US$80/bbl = about US$8.2 billion per day; x 365 = about US$3 trillion per year",
+        "explain": "At an assumed US$80 per barrel, crude sales alone are worth about US$3 trillion a year, before refining and retail add more value."
+      }
+    ],
+    "answer": "About 16 billion litres a day, about 2 litres per person per day, Nigeria about 1.4% of world supply, and roughly US$3 trillion a year of crude at US$80/bbl. The pro habit: when you hear a big number, convert it into something you can picture and check it is plausible."
+  },
+  "tech": {
+    "title": "Tech edge: chart the energy mix in 10 lines",
+    "why": "Energy companies, banks, consultancies and regulators all hire people who turn public energy data into clear insight. Petroleum data analysts and market analysts build exactly this kind of view from the Energy Institute Statistical Review, IEA, EIA, OPEC's Monthly Oil Market Report and NUPRC production reports. Being the person who can pull, clean and chart these numbers quickly, in Python, Power BI or Spotfire, gets you noticed from week one.",
+    "lang": "python",
+    "code": "# World primary energy by source, 2023 (approx. exajoules, Energy Institute Statistical Review 2024)\nmix = {\"Oil\": 196, \"Coal\": 165, \"Natural gas\": 144, \"Hydro\": 40,\n       \"Nuclear\": 25, \"Wind, solar & other renewables\": 50}\ntotal = sum(mix.values())\nfor source, ej in sorted(mix.items(), key=lambda kv: -kv[1]):\n    share = 100 * ej / total\n    print(f\"{source:<31}{share:5.1f}% \" + \"#\" * round(share))\nfossil = mix[\"Oil\"] + mix[\"Coal\"] + mix[\"Natural gas\"]\nprint(f\"\\nFossil fuels: about {100 * fossil / total:.0f}% of world primary energy\")\n\nchain = {\"Upstream\": \"find & produce\", \"Midstream\": \"move & store\",\n         \"Downstream\": \"refine & sell\"}\nprint(\" -> \".join(f\"{k} ({v})\" for k, v in chain.items()))",
+    "explain": "The dictionary holds approximate 2023 primary energy by source in exajoules. The loop sorts sources from biggest to smallest, computes each share of the total and draws a text bar chart. Then it adds up fossil fuels (about 81%) and prints the value chain. Extend it: add a second dictionary for an earlier year (for example 2013) and print the change in share for each source, or swap in one country's mix such as Nigeria or Norway."
+  },
+  "terms": [
+    {
+      "term": "Hydrocarbon",
+      "def": "A molecule made only of hydrogen and carbon atoms. Oil and natural gas are mixtures of hydrocarbons.",
+      "use": "\"The reservoir holds hydrocarbons, but we still need to know whether it is mostly oil or gas.\""
+    },
+    {
+      "term": "Crude oil",
+      "def": "Unrefined liquid petroleum as it comes out of the ground: a natural mixture of thousands of hydrocarbons.",
+      "use": "\"Our refinery is set up for light crude oil, so a heavy cargo would hurt our margins.\""
+    },
+    {
+      "term": "Upstream",
+      "def": "The part of the industry that finds and produces oil and gas: exploration, drilling and production.",
+      "use": "\"Upstream profits jumped with the oil price, but the refining side had a weaker quarter.\""
+    },
+    {
+      "term": "Midstream",
+      "def": "The part of the industry that moves, stores and processes oil and gas: pipelines, tankers, terminals, storage and gas plants.",
+      "use": "\"Midstream earns a fee per barrel moved, so it cares more about volume than price.\""
+    },
+    {
+      "term": "Downstream",
+      "def": "The part of the industry that refines crude oil and gas into products and sells them to customers.",
+      "use": "\"Downstream margins depend on the gap between crude cost and product prices.\""
+    },
+    {
+      "term": "E&P",
+      "def": "Exploration and production: another name for upstream, and for companies that only do upstream work.",
+      "use": "\"She moved from a refining role into an E&P company as a reservoir engineer.\""
+    },
+    {
+      "term": "Energy mix",
+      "def": "How total energy use (of the world or a country) is split between sources such as oil, gas, coal, nuclear, hydro and renewables.",
+      "use": "\"Gas dominates Nigeria's power energy mix, so pipeline outages quickly become blackouts.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A company owns pipelines and storage tanks and is paid a fee for every barrel it moves, whatever the oil price. Which segment is it in?",
+      "options": [
+        "Upstream",
+        "Downstream",
+        "Midstream",
+        "Oilfield exploration"
+      ],
+      "answer": 2,
+      "why": "Moving and storing oil and gas is midstream. Fee-based income makes it behave like a toll road: volume matters more than price."
+    },
+    {
+      "q": "Why does upstream usually carry the biggest risk and the biggest potential reward?",
+      "options": [
+        "It spends huge sums before knowing for sure what is underground, then earns directly from the oil price",
+        "It is the most heavily taxed segment",
+        "It has the fewest employees",
+        "It only sells to governments"
+      ],
+      "answer": 0,
+      "why": "Upstream invests in seismic and wells under geological uncertainty, then its revenue rises and falls with the oil and gas price. High uncertainty, high potential payoff."
+    },
+    {
+      "q": "A friend says: \"Oil is mainly for making electricity, so cheap solar will replace it quickly.\" What is the best professional response?",
+      "options": [
+        "Agree, because solar is cheaper than oil",
+        "Say oil cannot be replaced at all",
+        "Say solar has no effect on fossil fuels",
+        "Point out that oil is mainly used for transport and petrochemicals; solar mostly competes with coal and gas in power"
+      ],
+      "answer": 3,
+      "why": "Oil makes only a few percent of world electricity. Its demand depends on vehicles, aviation, shipping and plastics. Separating sectors is how pros reason about the energy transition."
+    },
+    {
+      "q": "Which of these molecules is a hydrocarbon?",
+      "options": [
+        "Water (H2O)",
+        "Methane (CH4)",
+        "Carbon dioxide (CO2)",
+        "Hydrogen sulphide (H2S)"
+      ],
+      "answer": 1,
+      "why": "A hydrocarbon contains only hydrogen and carbon. Methane is the main component of natural gas. The others contain oxygen or sulphur."
+    },
+    {
+      "q": "A new offshore oil discovery is large but 300 km from any pipeline or port with no buyer lined up. How would a pro describe the main issue?",
+      "options": [
+        "The oil is too light",
+        "Upstream does not need midstream",
+        "It risks being stranded: without a route to market the value chain is broken",
+        "It should be drilled faster to prove it"
+      ],
+      "answer": 2,
+      "why": "Oil and gas only have value when they reach a customer. A discovery without an export route or buyer may never be developed. Planning the whole chain comes first."
+    }
+  ],
+  "talk": {
+    "scenario": "In a graduate interview at an energy company, the interviewer asks: \"You come from tech. Explain the oil and gas value chain in a minute, and tell me where you would fit.\"",
+    "model": "The value chain has three links. Upstream, or E&P, finds and produces crude oil and gas; midstream moves and stores them through pipelines, tankers and terminals; downstream refines them into fuels and chemicals and sells them. Upstream carries the geological and price risk, midstream earns steadier fees, and downstream lives on refining margins. Every link now runs on data, from seismic interpretation to pipeline monitoring and refinery optimisation, so I see myself as a data analyst who understands the operations behind the numbers, starting in production or integrity where data drives daily decisions."
+  },
+  "reflect": "Draw the value chain from memory: upstream, midstream, downstream. Under each, write two jobs and one real example (a field, a pipeline, a refinery). Which segment excites you most, and which of your current tech skills would be useful there on day one?"
+}

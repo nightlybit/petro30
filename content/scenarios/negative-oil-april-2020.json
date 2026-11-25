@@ -1,0 +1,134 @@
+{
+  "id": "negative-oil-april-2020",
+  "title": "Minus $37: the trading desk, April 2020",
+  "area": "Oil markets & trading",
+  "after": 23,
+  "days": [
+    23,
+    4
+  ],
+  "minutes": 7,
+  "role": "You are a junior analyst on the commodities desk of a mid-size investment firm in April 2020.",
+  "setting": "COVID-19 lockdowns have crushed oil demand: planes grounded, roads empty, global consumption down by perhaps a fifth. Crude keeps flowing into storage, especially at Cushing, Oklahoma, the delivery point for WTI futures. Your desk manages a fund that tracks oil prices by holding front-month WTI futures and 'rolling' them into the next month before expiry. It currently holds 2,000 May contracts, 2 million barrels. The fund has no storage tanks, pipeline space or ability to take physical delivery. The May contract stops trading on Tuesday 21 April.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "Tuesday 14 April: the roll",
+      "text": "The fund's rules say roll the May contracts on Friday 17 and Monday 20 April, near expiry, as usual. You look at the data before the morning meeting. Your manager asks whether anything looks unusual. The roll is a routine task usually handled by the execution desk; nobody has questioned it in years.",
+      "data": "May WTI: about US$20 | June WTI: about US$25\nCushing storage: filling fast, approaching its working limit\nOpen interest in May: still very large\nOur position: long 2,000 May contracts; no physical storage access",
+      "choices": [
+        {
+          "label": "Suggest taking delivery: oil is cheap, and you could sell it later when prices recover.",
+          "next": "n2",
+          "points": 1,
+          "feedback": "Taking delivery of WTI means receiving barrels at Cushing. You have no tanks and no pipeline space, and storage is nearly full. A financial investor can't take delivery in practice. Paper traders must always know how they exit before expiry."
+        },
+        {
+          "label": "Stick to the rules and roll on 17-20 April as usual; the process has worked for years.",
+          "next": "n2",
+          "points": 3,
+          "feedback": "Rules exist for normal markets. When the market structure changes this fast, a good analyst flags it and asks for an exception. 'It's always worked' isn't analysis."
+        },
+        {
+          "label": "Recommend rolling out of May now, ahead of schedule, and spreading into later months.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Strong read. A wide gap between May and June (contango) plus storage running out means the expiring contract could collapse: anyone still holding it at expiry must take crude they can't store. Leaving early costs a little; staying late could cost everything."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Thursday 16 April: 'Can prices go below zero?'",
+      "text": "The CME, the exchange that runs WTI futures, has told members it is ready to handle negative prices. The firm's risk dashboard shows prices with a floor at zero, and the margin model has never seen a negative number. The head of risk is busy with stock market chaos.",
+      "choices": [
+        {
+          "label": "Mention it at next week's risk meeting.",
+          "next": "n3",
+          "points": 4,
+          "feedback": "Right idea, wrong timing. Next week, the May contract will have expired. In a fast market, a risk that matters before expiry must be raised before expiry."
+        },
+        {
+          "label": "Write a short note to the head of risk: negative prices are possible, check that systems and models accept them, and set limits for any remaining May exposure.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Exactly. When an exchange tests for negative prices, it's not theory. Systems that can't show or calculate negative numbers will report wrong risk at the worst moment. A clear, short note puts the issue where decisions are made."
+        },
+        {
+          "label": "Ignore it. Oil can't really go below zero; someone always wants free oil.",
+          "next": "n3",
+          "points": 2,
+          "feedback": "Free oil is only valuable if you can store or move it. When storage is full, sellers may have to pay someone to take barrels away. That is exactly what a negative price means."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Monday 20 April, 11am",
+      "text": "The fund's position is rolled. May WTI is at about US$11 and falling, with thin trading. A senior trader leans over: 'Eleven dollars! Lowest in decades. Let's buy 500 May contracts for the firm's own book. Shorts will have to cover tomorrow. It'll bounce at expiry.'",
+      "choices": [
+        {
+          "label": "Agree and buy 500 contracts.",
+          "next": "end-negative",
+          "points": 0,
+          "feedback": "This is the trade that blew up many accounts. The contract fell from about US$11 to below zero within hours, as everyone without storage tried to get out at once and no one wanted to buy."
+        },
+        {
+          "label": "Buy a small position of 50 contracts: limited risk, nice upside.",
+          "next": "n4",
+          "points": 3,
+          "feedback": "Smaller is better than 500, but the logic is still wrong: you're buying a contract you can't hold to expiry. Without storage, you're the forced seller tomorrow."
+        },
+        {
+          "label": "Decline: with no storage you'd have to sell before expiry into a market with almost no buyers. Price isn't the point; the exit is.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Correct thinking. In an expiring contract, cheap can get much cheaper because holders without storage are forced to sell. Professionals ask 'who must sell, and who can buy?' before asking 'is it cheap?'."
+        }
+      ]
+    },
+    "n4": {
+      "title": "After the crash: the storage trade",
+      "text": "May WTI settled at minus US$37.63 on 20 April. Your fund is safe. Now a client asks about a 'contango storage' trade: buy cheap near-month crude, store it, and sell it forward at a higher price for later delivery. You run illustrative numbers.",
+      "data": "Illustrative only\nBuy June crude: about US$20/bbl\nSell December crude forward: about US$32/bbl\nGross spread: about US$12/bbl over 6 months\nFloating storage (tanker) cost: about US$1.50/bbl per month = US$9\nFinancing and insurance: about US$1/bbl\nNet margin: about US$2/bbl, if storage is secured at that price",
+      "choices": [
+        {
+          "label": "Only proceed if storage is contracted at a fixed cost and the forward sale is locked in, with credit and operations checks done first.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "This is how professionals do it: lock in every leg so the profit doesn't depend on guessing prices. The margin is thin and only exists if storage costs are fixed. Many tanker rates soared in April 2020 precisely because everyone ran the same trade."
+        },
+        {
+          "label": "Avoid it entirely: oil markets are too dangerous right now.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Caution is understandable after a historic crash, but a fully hedged storage trade with fixed costs is a classic, low-risk way to earn from contango. Understanding when risk is actually locked away is part of the job."
+        },
+        {
+          "label": "Lock in the forward sale now and find storage afterwards; it's a great spread.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "The spread is only profitable if storage is cheap, and everyone is looking for storage at the same moment. If tanker rates jump, your locked-in sale can turn into a loss. Secure the scarce leg first."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Safe, and a little smarter",
+      "text": "Your fund avoided the collapse by rolling early, while some similar products, including retail products in Asia, left investors with heavy losses. Your note led the firm to fix its systems for negative prices. The client's storage trade is done with fixed tanker costs and a locked forward sale, and earns a modest, predictable margin as prices recover over the following months. Your manager forwards your 14 April email to the whole desk with one line: 'This is what we pay analysts for.'",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Survived, lessons pending",
+      "text": "The fund survived the crash, but the follow-up was weaker. Either the storage trade was done before storage was secured and tanker rates jumped, wiping out most of the margin, or the client went to a competitor who structured it properly. Not a disaster, but a reminder that every leg of a trade matters and that the market rewards people who understand physical logistics as well as prices.",
+      "choices": []
+    },
+    "end-negative": {
+      "end": "bad",
+      "title": "Paying to sell oil",
+      "text": "By the afternoon, May WTI collapses through zero and settles at minus US$37.63. The firm's 500 contracts, bought at about US$11, must be closed at negative prices: a loss of roughly US$48 per barrel on 500,000 barrels, about US$24 million in a few hours. The risk system can't even display the price correctly. The trader is suspended, the risk committee asks who approved the trade, and regulators later study days like this one closely.",
+      "choices": []
+    }
+  },
+  "debrief": "Futures are promises to deliver or take physical oil at a specific place and time. The paper price is tied to real tanks and pipelines, and when storage runs out, the expiring contract can collapse. Professionals watch the market structure (contango, spreads, storage levels, open interest), not just the headline price. They always know their exit before expiry, and they ask who is forced to sell and who can buy. They take exchange notices seriously and make sure systems can handle extreme values. Contango trades work only when every leg, especially scarce storage, is locked in.",
+  "real": "On 20 April 2020 the May WTI futures contract settled at minus US$37.63 per barrel, the first negative settlement in its history, as COVID-19 crushed demand and storage at Cushing, Oklahoma, ran short ahead of expiry. The CME had told members days earlier it was prepared for negative prices. US regulator CFTC published a staff report on the event in November 2020."
+}

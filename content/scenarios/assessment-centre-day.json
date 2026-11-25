@@ -1,0 +1,180 @@
+{
+  "id": "assessment-centre-day",
+  "title": "Assessment centre day",
+  "area": "Career",
+  "after": 29,
+  "days": [
+    29,
+    33
+  ],
+  "minutes": 7,
+  "role": "You are a graduate candidate at an energy company's assessment centre, competing for one of eight places on its graduate programme.",
+  "setting": "8:30am, the company's head office. You passed the online aptitude tests and a video interview. Today, 24 candidates rotate through a group exercise, a presentation, an e-tray exercise and lunch with current graduates. Assessors with clipboards watch quietly and score behaviours: teamwork, analysis, communication, judgement, safety awareness. Nobody tells you what they're writing. You're nervous, well prepared, and determined to stand out, but standing out the right way is the whole game.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The group exercise",
+      "text": "Six candidates, 40 minutes, one case: recommend whether a company should develop a small offshore field with a tieback to an existing platform or with a leased FPSO. Within two minutes, Kemi has taken the marker and is talking fast. Two candidates haven't spoken. The assessors are writing.",
+      "choices": [
+        {
+          "label": "Speak up strongly and often, so the assessors see you more than Kemi.",
+          "next": "n2",
+          "points": 2,
+          "feedback": "Assessors don't count words; they score contribution and collaboration. Competing for airtime usually lowers both candidates' scores, and it leaves the quiet members, and good ideas, out."
+        },
+        {
+          "label": "Stay quiet, take careful notes, and make one brilliant point near the end.",
+          "next": "n2",
+          "points": 3,
+          "feedback": "Quality matters, but assessors can only score what they see. One late point gives them almost nothing on teamwork or communication. Contribute steadily throughout."
+        },
+        {
+          "label": "Suggest a quick structure: agree the goal and decision criteria, appoint a timekeeper, then invite the quieter members to share their reading of the data.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "This is exactly what assessors look for: you shape the process, include others and keep the team on task, without fighting anyone for the marker. Leadership in a group exercise means making the group better, not being the loudest."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The number that's wrong",
+      "text": "Twenty minutes in, Kemi writes the tieback's annual revenue on the flipchart: 10,000 bbl/d x 365 x US$70 = US$2.55 billion. The group is about to build its recommendation on it. You do the maths quickly in your head and get a very different answer.",
+      "choices": [
+        {
+          "label": "Let it go; correcting Kemi might look confrontational in front of the assessors.",
+          "next": "n3",
+          "points": 2,
+          "feedback": "A ten-fold error leads the group to a wrong recommendation, and assessors notice who spotted it and stayed silent. In industry, staying quiet about a wrong number can cost millions. Raise it, kindly."
+        },
+        {
+          "label": "Say 'That's wrong' and take over the flipchart to redo the analysis yourself.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "You're right about the number, which counts. But taking over the flipchart signals you prefer control to collaboration. The same correction, phrased as a joint check, scores far higher."
+        },
+        {
+          "label": "Say: 'Quick check before we build on that: I get about US$255 million a year. Can we verify it together?'",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Correct: 10,000 x 365 x 70 is about US$255.5 million. You spotted a ten-fold error and raised it as a shared check, not an attack. Accurate numbers delivered respectfully is what industry teams value most."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The presentation curveball",
+      "text": "Your group recommends the tieback and you present the economics. Halfway through, an assessor interrupts: 'What happens to your recommendation if the oil price falls to US$50?' Your group never ran that case. You can feel the other five looking at you. You have about thirty seconds before the silence becomes awkward.",
+      "choices": [
+        {
+          "label": "Say: 'We didn't consider that scenario,' and move on.",
+          "next": "n4",
+          "points": 4,
+          "feedback": "Honest, which is good, but it stops there. Assessors want to see you think. Take thirty seconds to reason through the direction of the impact."
+        },
+        {
+          "label": "Confidently give a precise NPV at US$50 that sounds plausible.",
+          "next": "n4",
+          "points": 1,
+          "feedback": "Inventing a number is the worst answer, because experienced assessors can often tell, and in the real job a made-up number can drive a real decision. 'I don't know, but here's how I'd reason about it' is a strong answer."
+        },
+        {
+          "label": "Acknowledge you didn't run it, then reason aloud: lower prices hurt both options, but the tieback's lower capex makes it more robust, so the recommendation likely holds, subject to checking breakeven.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Excellent. Honest about the gap, then structured thinking from first principles. Assessors aren't testing whether you know the answer; they're testing how you think under pressure. Lower-capex options generally survive low prices better."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The e-tray",
+      "text": "After lunch: the e-tray exercise. Thirty minutes, an inbox of 12 emails, playing a junior production engineer. Among them: a request from the CEO's office for a slide by end of day; a supplier chasing an overdue invoice; a field operator's email saying he 'smelled gas near well 4 this morning, probably nothing'; and a colleague asking for help with a spreadsheet.",
+      "choices": [
+        {
+          "label": "Deal with the gas report first: escalate it immediately to the area supervisor and HSE. Then the CEO's deadline, then delegate or schedule the rest.",
+          "next": "n5",
+          "points": 10,
+          "feedback": "Exactly. Safety-critical items always come first, especially ones labelled 'probably nothing'. Then time-critical business, then routine work. Assessors put a safety item in the e-tray on purpose to see if you spot it."
+        },
+        {
+          "label": "Start with the CEO's request: senior people's deadlines come first.",
+          "next": "n5b",
+          "points": 3,
+          "feedback": "Seniority isn't the priority rule; risk is. A possible gas leak waiting behind a slide is a failure that assessors and the industry take very seriously."
+        },
+        {
+          "label": "Work through the emails in the order they arrived, to be fair and systematic.",
+          "next": "n5b",
+          "points": 2,
+          "feedback": "Systematic, but not prioritised. The test is whether you recognise what matters most. Processing a gas report as email number nine shows a lack of judgement."
+        }
+      ]
+    },
+    "n5": {
+      "title": "Lunch isn't a break",
+      "text": "At lunch you sit with Tolu, a second-year graduate on the programme. She asks casually how the day is going. You're tired, and still annoyed about Kemi's flipchart takeover. Two other candidates at the table are listening while pretending not to. The afternoon interview starts in forty minutes.",
+      "choices": [
+        {
+          "label": "Vent a little about Kemi; Tolu isn't an assessor.",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Assume everyone you meet on assessment day is part of the assessment. Complaining about another candidate signals poor teamwork, exactly what the group exercise was testing."
+        },
+        {
+          "label": "Keep it positive and professional, and ask Tolu about her rotations, what surprised her, and what makes graduates succeed here.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Smart. Graduates and staff at lunch often give informal feedback to the assessors. Genuine curiosity about the job shows motivation and builds a useful connection, whatever happens today."
+        },
+        {
+          "label": "Ask Tolu for tips on passing and what the starting salary is.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Not terrible, but it makes the conversation about getting through the gate rather than about the work. Save salary for the offer stage; use lunch to learn about the job."
+        }
+      ]
+    },
+    "n5b": {
+      "title": "Lunch isn't a break",
+      "text": "At lunch you sit with Tolu, a second-year graduate on the programme. She asks casually how the day is going. You're tired, unsure how the e-tray went, and still annoyed about Kemi's flipchart takeover. Two other candidates at the table are listening while pretending not to.",
+      "choices": [
+        {
+          "label": "Ask Tolu for tips on passing and what the starting salary is.",
+          "next": "end-bad",
+          "points": 5,
+          "feedback": "Not terrible, but it makes the conversation about getting through the gate rather than about the work. Save salary for the offer stage; use lunch to learn about the job."
+        },
+        {
+          "label": "Keep it positive and professional, and ask Tolu about her rotations, what surprised her, and what makes graduates succeed here.",
+          "next": "end-ok",
+          "points": 10,
+          "feedback": "Smart. Graduates at lunch often give informal feedback to the assessors. Genuine curiosity about the job shows motivation and may help balance a weaker e-tray, but it can't fully make up for missing a safety-critical item."
+        },
+        {
+          "label": "Vent a little about Kemi; Tolu isn't an assessor.",
+          "next": "end-bad",
+          "points": 2,
+          "feedback": "Assume everyone you meet on assessment day is part of the assessment. Complaining about another candidate signals poor teamwork, exactly what the group exercise was testing."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "The offer email",
+      "text": "Ten days later the email arrives: you're offered a place on the graduate programme. The feedback mentions that you 'improved the group's process without dominating', 'caught a critical calculation error and raised it constructively', 'reasoned well under pressure' and 'immediately prioritised the safety-critical item'. Tolu messages you on LinkedIn: 'Told you the lunch chat mattered. See you in September.' You start in September.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "The reserve list",
+      "text": "You're placed on the reserve list. The feedback is mixed: strong analysis and good reasoning, but concerns about teamwork, priorities or professionalism in informal moments. Three months later a place opens and you're offered it, but you learn that an assessment centre is scored on every moment, including the ones that don't feel like tests. You also make a list of what to do differently, and you use it.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "Not this time",
+      "text": "A polite rejection arrives. The feedback says your technical knowledge was good, but you struggled to work with others, made an unsupported claim under pressure and missed a safety-critical item. It stings. The good news: every one of those is a behaviour, not a talent, and behaviours can be practised before the next assessment centre. You ask for detailed feedback, and get it.",
+      "choices": []
+    }
+  },
+  "debrief": "Assessment centres test behaviours, not just knowledge. Assessors score how you make a group better: structuring the task, including quiet members, checking numbers and raising problems respectfully. Under pressure, they want honest reasoning, not invented precision. In prioritisation exercises, safety-critical items always come first, often hidden behind words like 'probably nothing'. And there are no off-duty moments: lunch, corridors and small talk all count. The best preparation is to practise these behaviours deliberately: do mental maths checks, rehearse 'I don't know, but here's how I'd think about it', and treat every person you meet as a future colleague.",
+  "real": "Major energy companies including Shell, bp, TotalEnergies and Nigerian operators run assessment centres for graduate hiring, typically combining group exercises, case studies, presentations, in-tray or e-tray tasks and interviews scored against published competencies. Shell's version is known as the Shell Assessment Day. Safety awareness is assessed explicitly across the industry."
+}

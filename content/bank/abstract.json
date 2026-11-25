@@ -1,0 +1,1059 @@
+{
+  "category": "abstract",
+  "title": "Abstract reasoning",
+  "group": "Aptitude",
+  "about": "Measures how quickly you spot rules in unfamiliar patterns — sequences, grids and sets of shapes — with no words or numbers to lean on. Used by SHL (inductive), Kenexa, Cubiks, Saville and many engineering and graduate employers as a measure of 'fluid' intelligence.",
+  "tips": [
+    "Check one feature at a time: number, shape, colour (black/white), position, direction/rotation.",
+    "If two things change at once, track each separately — e.g. one arrow turns clockwise while another turns anticlockwise.",
+    "For rotations, count eighth-turns (45°) between arrows: ↑ to → is two eighth-turns = 90° clockwise.",
+    "In 3×3 grids test rows AND columns: each row has one of each, row 3 = row 1 + row 2, or symbols that appear twice cancel out.",
+    "For Set A / Set B, find a rule that EVERY figure in A obeys and EVERY figure in B breaks before looking at the options.",
+    "Eliminate options that break any rule you've found — often only one survives even if you haven't spotted every rule."
+  ],
+  "seconds": 50,
+  "questions": [
+    {
+      "id": "abs-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ↑   |   →   |   ↓   |   ←   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "↑",
+        "→",
+        "↓",
+        "↖"
+      ],
+      "answer": 0,
+      "why": "The arrow turns 90° clockwise each step: ↑ → ↓ ← and back to ↑."
+    },
+    {
+      "id": "abs-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ↑   |   ↗   |   →   |   ↘   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "↙",
+        "↓",
+        "→",
+        "↑"
+      ],
+      "answer": 1,
+      "why": "The arrow turns 45° clockwise each step, so after ↘ comes ↓."
+    },
+    {
+      "id": "abs-003",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  →   |   ↖   |   ↓   |   ↗   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "→",
+        "↘",
+        "←",
+        "↑"
+      ],
+      "answer": 2,
+      "why": "Each step the arrow turns 135° anticlockwise (three eighth-turns): → ↖ ↓ ↗ then ←."
+    },
+    {
+      "id": "abs-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ↑ ↓   |   → ↘   |   ↓ →   |   ← ↗   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "↑ ↗",
+        "↖ ↑",
+        "→ ↑",
+        "↑ ↑"
+      ],
+      "answer": 3,
+      "why": "Track each arrow separately: the left arrow turns 90° clockwise each step (↑ → ↓ ← ↑); the right arrow turns 45° anticlockwise (↓ ↘ → ↗ ↑)."
+    },
+    {
+      "id": "abs-005",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ↑   |   ↗   |   ↘   |   ←   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "→",
+        "↑",
+        "↓",
+        "↙"
+      ],
+      "answer": 0,
+      "why": "The turn grows each step: 45°, 90°, 135°, then 180° clockwise. ← turned 180° gives →."
+    },
+    {
+      "id": "abs-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ↑   |   ↓   |   ↗   |   ↙   |   →   |   ←   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "↗",
+        "↘",
+        "↓",
+        "←"
+      ],
+      "answer": 1,
+      "why": "The figures come in pairs: an arrow followed by its opposite. Each pair starts 45° clockwise from the last pair (↑, ↗, →, so next ↘)."
+    },
+    {
+      "id": "abs-007",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ●   |   ●●   |   ●●●   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "●●●",
+        "●●●●●",
+        "●●●●",
+        "○○○○"
+      ],
+      "answer": 2,
+      "why": "One more black circle is added each step."
+    },
+    {
+      "id": "abs-008",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ■□□□□   |   ■■□□□   |   ■■■□□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "■■■■■",
+        "□■■■■",
+        "■■□■■",
+        "■■■■□"
+      ],
+      "answer": 3,
+      "why": "Each step one more square from the left is shaded; the row always has five squares."
+    },
+    {
+      "id": "abs-009",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ▲●●●●●●●   |   ▲▲●●●●●   |   ▲▲▲●●●   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "▲▲▲▲●",
+        "▲▲▲▲●●",
+        "▲▲▲●",
+        "▲▲▲▲▲●"
+      ],
+      "answer": 0,
+      "why": "Each step adds one triangle and removes two circles (1▲7●, 2▲5●, 3▲3●, so 4▲1●)."
+    },
+    {
+      "id": "abs-010",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ★   |   ★★   |   ★★★★   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "★★★★★",
+        "★★★★★★★★",
+        "★★★★★★",
+        "★★★★★★★"
+      ],
+      "answer": 1,
+      "why": "The number of stars doubles each step: 1, 2, 4, 8."
+    },
+    {
+      "id": "abs-011",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ◆   |   ◆   |   ◆◆   |   ◆◆◆   |   ◆◆◆◆◆   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "◆◆◆◆◆◆◆",
+        "◆◆◆◆◆◆",
+        "◆◆◆◆◆◆◆◆",
+        "◆◆◆◆◆◆◆◆◆◆"
+      ],
+      "answer": 2,
+      "why": "The counts are 1, 1, 2, 3, 5 — each is the sum of the two before (Fibonacci), so next is 3 + 5 = 8."
+    },
+    {
+      "id": "abs-012",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ▲   |   ●●   |   ■■■   |   ▲▲▲▲   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "■■■■■",
+        "▲▲▲▲▲",
+        "●●●●",
+        "●●●●●"
+      ],
+      "answer": 3,
+      "why": "Two rules: the count goes up by one each step, and the shape cycles ▲ → ● → ■ → ▲ → ●. So the fifth figure is five circles."
+    },
+    {
+      "id": "abs-013",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ◆   |   ◆◆○   |   ◆◆◆○○   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "◆◆◆◆○○○",
+        "◆◆◆◆○○○○",
+        "◆◆◆○○○",
+        "◆◆◆◆◆○○○"
+      ],
+      "answer": 0,
+      "why": "Each step adds one ◆ and one ○, and there is always one fewer ○ than ◆."
+    },
+    {
+      "id": "abs-014",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ↑   |   ↑→   |   ↑→↓   |   ↑→↓←   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "↑→↓←→",
+        "↑→↓←↑",
+        "↑→↓←↓",
+        "→↓←↑↑"
+      ],
+      "answer": 1,
+      "why": "Each step adds one arrow on the right, and each new arrow is the previous one turned 90° clockwise. After ← comes ↑."
+    },
+    {
+      "id": "abs-015",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ★□□□□   |   □★□□□   |   □□★□□   |   □□□★□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□□★□",
+        "★□□□□",
+        "□□□□★",
+        "□□□★★"
+      ],
+      "answer": 2,
+      "why": "The star moves one cell to the right each step."
+    },
+    {
+      "id": "abs-016",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ●□□□□▲   |   □●□□▲□   |   □□●▲□□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□●▲□□",
+        "□□□●▲□",
+        "□▲□□●□",
+        "□□▲●□□"
+      ],
+      "answer": 3,
+      "why": "The circle moves one cell right each step and the triangle moves one cell left, so they pass each other."
+    },
+    {
+      "id": "abs-017",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ■□□□□   |   □□■□□   |   □□□□■   |   □■□□□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□□■□",
+        "■□□□□",
+        "□□□□■",
+        "□■□□□"
+      ],
+      "answer": 0,
+      "why": "The square jumps two cells right each step, wrapping round to the left end when it runs off the right."
+    },
+    {
+      "id": "abs-018",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ●□□□□□◆   |   □●□◆□□□   |   ◆□●□□□□   |   □□□●◆□□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□□●◆□□",
+        "□◆□□●□□",
+        "□□□□●◆□",
+        "□□◆□●□□"
+      ],
+      "answer": 1,
+      "why": "The circle moves one cell right each step; the diamond moves three cells left, wrapping round from the left end to the right."
+    },
+    {
+      "id": "abs-019",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ★○□□□□   |   □★□□○□   |   □○★□□□   |   □□□★○□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□□□★○",
+        "□□○□★□",
+        "□○□□★□",
+        "□□□○★□"
+      ],
+      "answer": 2,
+      "why": "The star moves one cell right each step; the circle jumps three cells right each step, wrapping round (so it alternates between the 2nd and 5th cells)."
+    },
+    {
+      "id": "abs-020",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Sequence:  ●□□□□   |   □○□□□   |   □□●□□   |   □□□○□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□□□□○",
+        "□□□●□",
+        "●□□□□",
+        "□□□□●"
+      ],
+      "answer": 3,
+      "why": "The circle moves one cell right each step and alternates black, white, black, white — so the fifth figure has a black circle in the last cell."
+    },
+    {
+      "id": "abs-021",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ★○○○   |   ○★○○   |   ○○★○   |   ○○○★   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "★○○○",
+        "○○○★",
+        "○○★○",
+        "★★○○"
+      ],
+      "answer": 0,
+      "why": "The star moves one place right each step and, after reaching the end, starts again on the left."
+    },
+    {
+      "id": "abs-022",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ▲■▲■   |   ■▲■▲   |   ▲■▲■   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "▲■▲■",
+        "■▲■▲",
+        "■■▲▲",
+        "▲▲■■"
+      ],
+      "answer": 1,
+      "why": "The two patterns simply alternate."
+    },
+    {
+      "id": "abs-023",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  ●■▲   |   ■▲●   |   ▲●■   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "▲■●",
+        "■●▲",
+        "●■▲",
+        "●▲■"
+      ],
+      "answer": 2,
+      "why": "In every position the shape cycles ● → ■ → ▲ → ● (equivalently, the row shifts one place left each step). After three steps it returns to the start."
+    },
+    {
+      "id": "abs-024",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Grid (read across rows):\n  ●       ■       ▲  \n  ■       ▲       ●  \n  ▲       ●       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "●",
+        "▲",
+        "◆",
+        "■"
+      ],
+      "answer": 3,
+      "why": "Every row and column contains one circle, one square and one triangle. The last row and last column are both missing a square."
+    },
+    {
+      "id": "abs-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n  ↑       →       ↓  \n  →       ↓       ←  \n  ↓       ←       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "↑",
+        "↓",
+        "←",
+        "→"
+      ],
+      "answer": 0,
+      "why": "Moving right, the arrow turns 90° clockwise; moving down, it also turns 90° clockwise. Row 3 starts ↓, ← so the next is ↑."
+    },
+    {
+      "id": "abs-026",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Grid (read across rows):\n  ●      ●●      ●●● \n  ■      ■■      ■■■ \n  ▲      ▲▲       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "▲▲",
+        "▲▲▲",
+        "■■■",
+        "▲▲▲▲"
+      ],
+      "answer": 1,
+      "why": "Each row keeps one shape and the count goes 1, 2, 3 from left to right."
+    },
+    {
+      "id": "abs-027",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Grid (read across rows):\n ▲●      ●■      ▲■  \n ■★      ■◆      ◆★  \n ▲●◆     ▲★       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "▲●◆★",
+        "▲",
+        "●◆★",
+        "●◆"
+      ],
+      "answer": 2,
+      "why": "The third column keeps only the symbols that appear in exactly one of the first two cells — symbols that appear in both cancel out. Row 3: ▲●◆ and ▲★ share ▲, leaving ● ◆ ★."
+    },
+    {
+      "id": "abs-028",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n  ▲       ●      ▲●  \n  ■       ◆      ■◆  \n  ●       ★       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "●",
+        "★",
+        "▲★",
+        "●★"
+      ],
+      "answer": 3,
+      "why": "The third cell in each row combines the symbols from the first two cells."
+    },
+    {
+      "id": "abs-029",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n ●●       ●      ●●● \n  ■      ■■■    ■■■■ \n ▲▲      ▲▲       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "▲▲▲▲",
+        "▲▲",
+        "▲▲▲",
+        "▲▲▲▲▲"
+      ],
+      "answer": 0,
+      "why": "In each row the third cell's count equals the first plus the second: 2 + 1 = 3, 1 + 3 = 4, so 2 + 2 = 4 triangles."
+    },
+    {
+      "id": "abs-030",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Grid (read across rows):\n  ●      ■■      ▲▲▲ \n ■■■      ▲      ●●  \n ▲▲      ●●●      ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "■■",
+        "■",
+        "■■■",
+        "▲"
+      ],
+      "answer": 1,
+      "why": "Two rules work together: each row and column has one circle, one square and one triangle, AND each row and column has one figure with 1, 2 and 3 shapes. The missing cell needs a square, and a count of 1."
+    },
+    {
+      "id": "abs-031",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n  ↑       ↗       →  \n  →       ↘       ↓  \n  ↓       ↙       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "↙",
+        "↓",
+        "←",
+        "↖"
+      ],
+      "answer": 2,
+      "why": "Across each row the arrow turns 45° clockwise per cell. Row 3: ↓, ↙, so the next is ←."
+    },
+    {
+      "id": "abs-032",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Grid (read across rows):\n ★□□     □★□     □□★ \n □★□     □□★     ★□□ \n □□★     ★□□      ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "□□★",
+        "★□□",
+        "★★□",
+        "□★□"
+      ],
+      "answer": 3,
+      "why": "Across each row the star moves one place right, wrapping round. In row 3 it goes from the left position to the middle."
+    },
+    {
+      "id": "abs-033",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n  ●      ●●      ●●● \n ■■       ?     ■■■■ \n ▲▲▲    ▲▲▲▲    ▲▲▲▲▲",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "■■■",
+        "■■",
+        "■■■■",
+        "●●●"
+      ],
+      "answer": 0,
+      "why": "The count increases by one moving right and by one moving down; each row has its own shape. The centre needs three squares."
+    },
+    {
+      "id": "abs-034",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Grid (read across rows):\n  ↑       →       ↓  \n  ↗       ↘       ↙  \n  →       ↓       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "↓",
+        "←",
+        "↙",
+        "↑"
+      ],
+      "answer": 1,
+      "why": "Moving right the arrow turns 90° clockwise; moving down it turns 45° clockwise. Row 3 starts → and goes → ↓ ?, so the missing arrow is ←."
+    },
+    {
+      "id": "abs-035",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Grid (read across rows):\n ▲●■      ●      ▲■  \n ◆★●      ★      ●◆  \n▲■◆★     ■◆       ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "■◆",
+        "▲■◆★",
+        "▲★",
+        "▲"
+      ],
+      "answer": 2,
+      "why": "The third cell is the first cell with the second cell's symbols removed: ▲■◆★ minus ■◆ leaves ▲★."
+    },
+    {
+      "id": "abs-036",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n ○●●     ●○●     ●●○ \n ●○●     ●●○     ○●● \n ●●○     ○●●      ?  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "●●○",
+        "○●●",
+        "○○●",
+        "●○●"
+      ],
+      "answer": 3,
+      "why": "The white circle moves one place right in each cell, wrapping round. Every row and column contains the white circle in each position once."
+    },
+    {
+      "id": "abs-037",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Grid (read across rows):\n  ▲       △       ▲  \n  ■       ?       ■  \n  ●       ○       ●  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "□",
+        "■",
+        "△",
+        "○"
+      ],
+      "answer": 0,
+      "why": "Each row alternates black, white, black versions of one shape. The middle row needs a white square."
+    },
+    {
+      "id": "abs-038",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Set A:  ●■★   ★▲   ◆★●   ★■■\nSet B:  ●■▲   ▲◆   ■■●   ◆●\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "●▲■",
+        "■★◆",
+        "◆◆",
+        "▲●"
+      ],
+      "answer": 1,
+      "why": "Every Set A figure contains a star; no Set B figure does."
+    },
+    {
+      "id": "abs-039",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●   ▲■◆   ★★●▲■   ◆●▲\nSet B:  ●■   ▲◆★●   ■■   ★▲◆●■■\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "●●▲▲",
+        "★◆",
+        "■◆★",
+        "▲■◆●"
+      ],
+      "answer": 2,
+      "why": "Set A figures have an odd number of shapes (1, 3, 5, 3); Set B figures have an even number."
+    },
+    {
+      "id": "abs-040",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●●○   ■▲□   ◆◆◇▲   ▲\nSet B:  ○○●   □△■   ◇◇◆   ○\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "○□△",
+        "◇○●",
+        "△△▲",
+        "■◆○"
+      ],
+      "answer": 3,
+      "why": "In Set A black shapes outnumber white ones; in Set B white shapes outnumber black ones."
+    },
+    {
+      "id": "abs-041",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ↑↑↑   →→   ↙↙↙↙   ←\nSet B:  ↑↓   →↑→   ↖↗   ↓↓←\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "↘↘↘",
+        "↑→↑",
+        "↗↘",
+        "←←↓"
+      ],
+      "answer": 0,
+      "why": "In Set A every arrow in a figure points the same way; in Set B the arrows point in different directions."
+    },
+    {
+      "id": "abs-042",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Set A:  ▲●   ●■▲   ▲▲■●●   ◆●▲◆\nSet B:  ▲▲●   ●■   ▲◆◆   ●●▲■\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "▲▲●■",
+        "■▲●■",
+        "●◆",
+        "▲■◆"
+      ],
+      "answer": 1,
+      "why": "Set A figures always have the same number of triangles as circles; in Set B the counts differ. (The number of other shapes is irrelevant.)"
+    },
+    {
+      "id": "abs-043",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●■●   ▲◆◆▲   ★   ■▲★▲■\nSet B:  ●■■   ▲◆▲◆   ★●   ■▲★■▲\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "●▲■●",
+        "◆◆▲",
+        "◆●★●◆",
+        "★■★●"
+      ],
+      "answer": 2,
+      "why": "Set A figures are symmetrical — they read the same from either end. Set B figures are not."
+    },
+    {
+      "id": "abs-044",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●■●   ▲◆◆▲   ★   ■▲★▲■\nSet B:  ●■■   ▲◆▲◆   ★●   ■▲★■▲\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set B?",
+      "options": [
+        "●▲●",
+        "◆★★◆",
+        "▲",
+        "▲■●"
+      ],
+      "answer": 3,
+      "why": "Set A figures are symmetrical (read the same from either end); Set B figures are not. Only ▲■● is not symmetrical."
+    },
+    {
+      "id": "abs-045",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●○▲   ■●●   ○◆○★   ●▲○■\nSet B:  ●▲■   ○○○   ■◆   ●○●▲\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "▲○■●",
+        "○■▲",
+        "●○●",
+        "◆★"
+      ],
+      "answer": 0,
+      "why": "Every Set A figure contains exactly two circles (black or white). Set B figures have some other number of circles."
+    },
+    {
+      "id": "abs-046",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Set A:  ●★   ■●★▲   ●★◆●★   ▲▲●★\nSet B:  ★■●   ●▲★   ★◆◆●   ■★▲●\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "★●■",
+        "▲●★■",
+        "◆★▲●",
+        "●■★"
+      ],
+      "answer": 1,
+      "why": "In Set A every star sits immediately to the right of a black circle. In Set B the stars are never next to a circle."
+    },
+    {
+      "id": "abs-047",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Set A:  ●■▲   ◆◆   ▲●   ■◆●▲\nSet B:  ○□△   ◇◇   △○   □◇○△\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "○□",
+        "◇△○",
+        "■▲◆",
+        "□○△"
+      ],
+      "answer": 2,
+      "why": "All shapes in Set A are black; all shapes in Set B are white."
+    },
+    {
+      "id": "abs-048",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ■●   ■▲●   ◆■●●   ■●▲\nSet B:  ●■   ●▲■   ◆●■■   ●■▲\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "▲●■",
+        "●◆■",
+        "◆●■",
+        "▲■◆●"
+      ],
+      "answer": 3,
+      "why": "In Set A the square is always to the left of the circle; in Set B the circle comes first."
+    },
+    {
+      "id": "abs-049",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Set A:  ▲▲●   ■●■●   ◆◆◆★   ●▲●\nSet B:  ▲●■   ◆★●   ■▲◆●   ★●▲\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "★★■★",
+        "●▲■",
+        "◆●★",
+        "■▲◆▲"
+      ],
+      "answer": 0,
+      "why": "Each Set A figure uses exactly two different kinds of shape; each Set B figure uses three or more."
+    },
+    {
+      "id": "abs-050",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●○   ■□○   ▲◇   ◆●□\nSet B:  ○●   □●■   △▲   ◇■◆\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "○■",
+        "▲■○",
+        "△▲●",
+        "□◆"
+      ],
+      "answer": 1,
+      "why": "Every Set A figure starts with a black shape and ends with a white one; Set B figures start white and end black."
+    },
+    {
+      "id": "abs-051",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Set A:  ●■●   ▲◆▲◆   ■●▲   ★▲★●\nSet B:  ●●■   ▲◆◆   ■■   ★▲●●\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set A?",
+      "options": [
+        "▲▲●",
+        "●■■★",
+        "◆●◆■",
+        "◆★★"
+      ],
+      "answer": 2,
+      "why": "In Set A no shape ever sits next to an identical shape. In every Set B figure two identical shapes touch."
+    },
+    {
+      "id": "abs-052",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Set A:  ●■★   ★▲   ◆★●   ★■■\nSet B:  ●■▲   ▲◆   ■■●   ◆●\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set B?",
+      "options": [
+        "●★",
+        "▲★▲",
+        "★◆",
+        "■◆●"
+      ],
+      "answer": 3,
+      "why": "Set A figures all contain a star; Set B figures never do. So the figure with no star belongs to Set B."
+    },
+    {
+      "id": "abs-053",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "●●●",
+        "■■■",
+        "▲▲▲",
+        "★★★",
+        "◆◆"
+      ],
+      "answer": 4,
+      "why": "All the others contain three identical shapes; ◆◆ has only two."
+    },
+    {
+      "id": "abs-054",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "↑↓",
+        "→←",
+        "↗↙",
+        "↖↘",
+        "↑→"
+      ],
+      "answer": 4,
+      "why": "In the others the two arrows point in exactly opposite directions. In ↑→ they are at right angles."
+    },
+    {
+      "id": "abs-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "●○●",
+        "■□■",
+        "▲△▲",
+        "★☆★",
+        "◆◇◇"
+      ],
+      "answer": 4,
+      "why": "The others are symmetrical: a white shape between two matching black shapes. ◆◇◇ is not symmetrical."
+    },
+    {
+      "id": "abs-056",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "▲■●",
+        "■●▲",
+        "●▲■",
+        "▲●■"
+      ],
+      "answer": 3,
+      "why": "▲■●, ■●▲ and ●▲■ are the same cycle with a different starting point (each shape is always followed by the same next shape). ▲●■ runs the cycle in reverse."
+    },
+    {
+      "id": "abs-057",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "●●■",
+        "▲▲◆",
+        "★★●",
+        "◆◆▲",
+        "■■■"
+      ],
+      "answer": 4,
+      "why": "Each of the others has two identical shapes followed by a different one. ■■■ has three identical shapes."
+    },
+    {
+      "id": "abs-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "↑→",
+        "→↓",
+        "↓←",
+        "←↑",
+        "↗↓"
+      ],
+      "answer": 4,
+      "why": "In the others, the second arrow is the first turned 90° clockwise. In ↗↓ the turn is 135°."
+    },
+    {
+      "id": "abs-059",
+      "type": "mcq",
+      "level": 1,
+      "q": "▲● is to ●▲ as ■★ is to ?",
+      "options": [
+        "■★",
+        "★★",
+        "★■",
+        "■■"
+      ],
+      "answer": 2,
+      "why": "The two shapes swap places."
+    },
+    {
+      "id": "abs-060",
+      "type": "mcq",
+      "level": 2,
+      "q": "●■ is to ○□ as ▲◆ is to ?",
+      "options": [
+        "△◇",
+        "◇△",
+        "▲◇",
+        "△◆"
+      ],
+      "answer": 0,
+      "why": "Each black shape becomes the white version of the same shape, keeping its position."
+    },
+    {
+      "id": "abs-061",
+      "type": "mcq",
+      "level": 1,
+      "q": "↑ is to ↓ as → is to ?",
+      "options": [
+        "↓",
+        "←",
+        "↑",
+        "↘"
+      ],
+      "answer": 1,
+      "why": "The arrow turns 180° (points the opposite way)."
+    },
+    {
+      "id": "abs-062",
+      "type": "mcq",
+      "level": 2,
+      "q": "↑→ is to →↓ as ↖↗ is to ?",
+      "options": [
+        "↙↖",
+        "↗↘",
+        "↘↗",
+        "↗↖"
+      ],
+      "answer": 1,
+      "why": "Every arrow turns 90° clockwise and stays in its position."
+    },
+    {
+      "id": "abs-063",
+      "type": "mcq",
+      "level": 2,
+      "q": "●■▲ is to ▲■● as ◆★○ is to ?",
+      "options": [
+        "◆★○",
+        "★○◆",
+        "○★◆",
+        "○◆★"
+      ],
+      "answer": 2,
+      "why": "The order of the shapes is reversed."
+    },
+    {
+      "id": "abs-064",
+      "type": "mcq",
+      "level": 3,
+      "q": "●■■▲ is to ▲●■■ as ◆★★○ is to ?",
+      "options": [
+        "○★★◆",
+        "★★○◆",
+        "◆○★★",
+        "○◆★★"
+      ],
+      "answer": 3,
+      "why": "The last shape moves to the front and the rest shift one place right. (It is not a reversal — reversing ●■■▲ would give ▲■■●.)"
+    },
+    {
+      "id": "abs-065",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Grid (read across rows):\n  ★       ◆       ●  \n  ●       ?       ◆  \n  ◆       ●       ★  ",
+      "q": "Which option completes the grid (replaces the ?)",
+      "options": [
+        "★",
+        "◆",
+        "●",
+        "■"
+      ],
+      "answer": 0,
+      "why": "Each row and each column contains one star, one diamond and one circle. The middle row and middle column are both missing a star."
+    },
+    {
+      "id": "abs-066",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Sequence:  ○●●●   |   ●○●●   |   ●●○●   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "○●●●",
+        "●●●○",
+        "●●○●",
+        "●○○●"
+      ],
+      "answer": 1,
+      "why": "The white circle moves one place to the right each step."
+    },
+    {
+      "id": "abs-067",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Sequence:  □□□■▲□□□   |   □□■□□▲□□   |   □■□□□□▲□   |   ?",
+      "q": "Which figure comes next in the sequence?",
+      "options": [
+        "□■□□□□▲□",
+        "▲□□□□□□■",
+        "■□□□□□□▲",
+        "■□□□□□▲□"
+      ],
+      "answer": 2,
+      "why": "The square moves one cell left and the triangle one cell right each step — they move apart until they reach the ends."
+    },
+    {
+      "id": "abs-068",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which figure is the odd one out?",
+      "options": [
+        "■□■□",
+        "●○●○",
+        "▲△▲△",
+        "★☆★☆",
+        "◆◇◆◆"
+      ],
+      "answer": 4,
+      "why": "The others alternate black, white, black, white. ◆◇◆◆ ends with two black diamonds."
+    },
+    {
+      "id": "abs-069",
+      "type": "mcq",
+      "level": 3,
+      "q": "▲▲● is to ●●▲ as ■◆◆ is to ?",
+      "options": [
+        "◆■■",
+        "◆◆■",
+        "■■◆",
+        "◇□□"
+      ],
+      "answer": 0,
+      "why": "The two kinds of shape swap identities: every ▲ becomes ● and every ● becomes ▲, keeping their positions. So ■◆◆ becomes ◆■■. (Reversing the order would give ◆◆■ — check against the example: reversing ▲▲● gives ●▲▲, not ●●▲.)"
+    },
+    {
+      "id": "abs-070",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Set A:  ●●○   ■▲□   ◆◆◇▲   ▲\nSet B:  ○○●   □△■   ◇◇◆   ○\nEvery figure in Set A follows one rule; every figure in Set B follows a different rule.",
+      "q": "Which of these figures belongs to Set B?",
+      "options": [
+        "●■○",
+        "◆◆◇",
+        "▲▲△",
+        "○□▲"
+      ],
+      "answer": 3,
+      "why": "In Set A black shapes outnumber white ones; in Set B white shapes outnumber black ones. Only ○□▲ has more white than black."
+    }
+  ]
+}

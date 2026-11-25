@@ -1,0 +1,608 @@
+{
+  "category": "spatial",
+  "title": "Spatial reasoning",
+  "group": "Aptitude",
+  "about": "Measures how well you can picture and manipulate shapes in your head — folding nets into cubes, rotating and reflecting patterns, unfolding punched paper and counting cubes. Common in engineering, technical and trainee tests (SHL, Saville, Kenexa) and some graduate schemes.",
+  "tips": [
+    "For cube nets: faces in a straight line with one face between them are opposite; opposite faces never share an edge.",
+    "Pick one face as the base and 'fold' the others up around it one at a time.",
+    "For rotations, track one distinctive corner or square, then check a second one.",
+    "Mirror (reflection) and rotation are different: a 180° rotation is a left–right flip AND a top–bottom flip together.",
+    "For punched paper, unfold one step at a time, mirroring every hole across each fold line in reverse order.",
+    "Each fold doubles the layers: one punch through n folds makes 2ⁿ holes."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "spa-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   . A .\n   B C D\n   . E .\n   . F .",
+      "q": "When the net is folded into a cube, which face is opposite face A?",
+      "options": [
+        "E",
+        "B",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "why": "In the column A–C–E–F, A and E are separated by exactly one face (C), so they end up opposite. So A is opposite E. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-002",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   . A .\n   B C D\n   . E .\n   . F .",
+      "q": "When the net is folded into a cube, which face is opposite face B?",
+      "options": [
+        "A",
+        "D",
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "why": "B, C and D form a straight row of three — the two end faces of such a row are always opposite. So B is opposite D. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-003",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   . . A .\n   B C D E\n   . F . .",
+      "q": "When the net is folded into a cube, which face is opposite face A?",
+      "options": [
+        "B",
+        "C",
+        "F",
+        "D"
+      ],
+      "answer": 2,
+      "why": "The row B–C–D–E wraps round to form four walls (B opposite D, C opposite E). A and F are the lid and the base, so they are opposite each other. So A is opposite F. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-004",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   A B . .\n   . C D .\n   . . E F",
+      "q": "When the net is folded into a cube, which face is opposite face B?",
+      "options": [
+        "A",
+        "C",
+        "D",
+        "E"
+      ],
+      "answer": 3,
+      "why": "Use C as the base: B (above C) folds up as the back wall, D folds up as the right wall, and E, hinged to D's lower edge, swings round to become the front wall — directly opposite B. So B is opposite E. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-005",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   A B C . .\n   . . D E F",
+      "q": "When the net is folded into a cube, which face is opposite face B?",
+      "options": [
+        "E",
+        "A",
+        "C",
+        "D"
+      ],
+      "answer": 0,
+      "why": "Use D as the base: C folds up as the back wall, E as the right wall and F (hinged to E) folds over as the lid. B, hinged to C's left edge, becomes the left wall — opposite E. (A becomes the front wall, opposite C.) So B is opposite E. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-006",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   A . . .\n   B C D E\n   . . . F",
+      "q": "When the net is folded into a cube, which face is opposite face A?",
+      "options": [
+        "B",
+        "F",
+        "C",
+        "D"
+      ],
+      "answer": 1,
+      "why": "B–C–D–E is a straight row of four that wraps round as four walls (B opposite D, C opposite E). A and F fold over the two open ends, so they are opposite each other. So A is opposite F. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-007",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   A B .\n   . C .\n   . D E\n   . . F",
+      "q": "When the net is folded into a cube, which face is opposite face C?",
+      "options": [
+        "A",
+        "B",
+        "F",
+        "D"
+      ],
+      "answer": 2,
+      "why": "Use D as the base: C folds up as the back wall and B, hinged to C's top edge, folds over as the lid. E folds up as the right wall, and F, hinged to E's lower edge, swings round to become the front wall — opposite C. So C is opposite F. (Opposite faces never share an edge in the net.)"
+    },
+    {
+      "id": "spa-008",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A cube net is shown below ('.' is empty space). Each letter is a face; faces that share an edge in the net are joined.\n   . A .\n   B C D\n   . E .\n   . F .",
+      "q": "When the net is folded into a cube, which three faces meet at a single corner?",
+      "options": [
+        "A, C and E",
+        "B, D and F",
+        "C, E and F",
+        "B, C and D",
+        "A, B and C"
+      ],
+      "answer": 4,
+      "why": "Three faces can meet at a corner only if no two of them are opposite. The opposite pairs are A–E, B–D and C–F. Every other option contains one of those pairs; A, B and C are mutually adjacent."
+    },
+    {
+      "id": "spa-009",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A cube has a different letter on each face. Three views of the same cube each show three faces that meet at a corner:\nView 1: P, Q, R\nView 2: P, T, U\nView 3: S, Q, U",
+      "q": "Which face is opposite P?",
+      "options": [
+        "Q",
+        "R",
+        "T",
+        "S",
+        "U"
+      ],
+      "answer": 3,
+      "why": "Faces seen together in one view share an edge, so they can't be opposite. P appears alongside Q, R, T, U — four different faces — so the only face it never appears with, S, must be opposite it."
+    },
+    {
+      "id": "spa-010",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A cube has a different letter on each face. Three views of the same cube each show three faces that meet at a corner:\nView 1: P, Q, R\nView 2: P, T, U\nView 3: S, Q, U",
+      "q": "Which face is opposite U?",
+      "options": [
+        "P",
+        "Q",
+        "S",
+        "T",
+        "R"
+      ],
+      "answer": 4,
+      "why": "Faces seen together in one view share an edge, so they can't be opposite. U appears alongside P, Q, S, T — four different faces — so the only face it never appears with, R, must be opposite it."
+    },
+    {
+      "id": "spa-011",
+      "type": "mcq",
+      "level": 1,
+      "q": "The lower-case letter 'b' is reflected in a vertical mirror placed beside it. What does the reflection look like?",
+      "options": [
+        "p",
+        "q",
+        "d",
+        "b"
+      ],
+      "answer": 2,
+      "why": "A vertical mirror swaps left and right: the bowl of the b moves to the left side of the stem, giving d."
+    },
+    {
+      "id": "spa-012",
+      "type": "mcq",
+      "level": 2,
+      "q": "The lower-case letter 'p' is rotated 180° (turned half a turn in its own plane, not flipped over). What does it look like?",
+      "options": [
+        "b",
+        "q",
+        "p",
+        "d"
+      ],
+      "answer": 3,
+      "why": "A 180° rotation moves the stem from bottom-left to top-right and the bowl from right to left — that is a d. (Flipping p top-to-bottom would give b instead.)"
+    },
+    {
+      "id": "spa-013",
+      "type": "mcq",
+      "level": 3,
+      "q": "The word 'pod' (lower case) is written on a card and the card is rotated 180°. What does it now read?",
+      "options": [
+        "pod",
+        "dob",
+        "bod",
+        "doq"
+      ],
+      "answer": 0,
+      "why": "Rotating 180° reverses the order of the letters AND turns each one upside down: p→d, o→o, d→p. Reading the new order: the last letter d becomes the first letter p, giving p·o·d — it still reads 'pod'."
+    },
+    {
+      "id": "spa-014",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which capital letter looks exactly the same after being rotated 180°?",
+      "options": [
+        "E",
+        "F",
+        "L",
+        "K",
+        "N"
+      ],
+      "answer": 4,
+      "why": "N has 180° rotational symmetry: turning it half a turn puts each stroke back in the same place. E, F, L and K all end up facing a different way."
+    },
+    {
+      "id": "spa-015",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which word looks exactly the same when seen in a mirror held upright beside it?",
+      "options": [
+        "NOON",
+        "TOOT",
+        "DEED",
+        "SEES"
+      ],
+      "answer": 1,
+      "why": "A mirror reverses the letter order and flips each letter left-to-right. The word must be a palindrome AND use only letters symmetric about a vertical line (A, H, I, M, O, T, U, V, W, X, Y). NOON fails because N is not mirror-symmetric; D, E and S are not either."
+    },
+    {
+      "id": "spa-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "An analogue clock seen in a mirror appears to show 3:40. What is the actual time?",
+      "options": [
+        "9:20",
+        "8:40",
+        "4:20",
+        "8:20"
+      ],
+      "answer": 3,
+      "why": "For a mirror image of a clock, actual time = 11:60 − apparent time. 11:60 − 3:40 = 8:20."
+    },
+    {
+      "id": "spa-017",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■■□\n   ■□□\n   ■□□\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is rotated 90° clockwise?",
+      "options": [
+        "■■■ / □□■ / □□□",
+        "□□□ / ■□□ / ■■■",
+        "□□■ / □□■ / □■■",
+        "□■■ / □□■ / □□■"
+      ],
+      "answer": 0,
+      "why": "Rotating 90° clockwise turns the left column into the top row: the full column of ■ becomes the top row ■■■, and the extra ■ at the top-middle moves to the right-hand end of the middle row."
+    },
+    {
+      "id": "spa-018",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   □■■\n   □□■\n   □■□\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is rotated 90° anticlockwise?",
+      "options": [
+        "□□□ / ■□■ / □■■",
+        "■■□ / ■□■ / □□□",
+        "□■□ / ■□□ / ■■□",
+        "■■□ / ■□□ / □■□"
+      ],
+      "answer": 1,
+      "why": "Rotating 90° anticlockwise turns the right column into the top row (read top to bottom) and the left column into the bottom row. Check one corner: the top-right ■ moves to the top-left."
+    },
+    {
+      "id": "spa-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■□□\n   ■■□\n   □□□\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is rotated 180°?",
+      "options": [
+        "□■■ / □■□ / □□□",
+        "□□■ / □■■ / □□□",
+        "□□□ / □■■ / □□■",
+        "□□□ / ■■□ / ■□□"
+      ],
+      "answer": 2,
+      "why": "A 180° rotation sends every square to the diagonally opposite position: the top row becomes the bottom row read backwards, and so on."
+    },
+    {
+      "id": "spa-020",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■■□\n   ■□□\n   ■■■\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is reflected in a vertical mirror (flipped left to right)?",
+      "options": [
+        "■■■ / ■□■ / ■□□",
+        "□□■ / ■□■ / ■■■",
+        "■■■ / ■□□ / ■■□",
+        "□■■ / □□■ / ■■■"
+      ],
+      "answer": 3,
+      "why": "A left–right mirror keeps each row in place but reverses it: ■■□ → □■■, ■□□ → □□■, ■■■ stays ■■■."
+    },
+    {
+      "id": "spa-021",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■□■\n   ■■□\n   □□□\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is reflected top to bottom (flipped over a horizontal line)?",
+      "options": [
+        "□□□ / ■■□ / ■□■",
+        "□■■ / □■□ / □□■",
+        "□□□ / □■■ / ■□■",
+        "■□■ / □■■ / □□□"
+      ],
+      "answer": 0,
+      "why": "A top-to-bottom reflection keeps each row unchanged but reverses the order of the rows."
+    },
+    {
+      "id": "spa-022",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■■■\n   ■□□\n   □□□\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is rotated 90° clockwise and then reflected left to right?",
+      "options": [
+        "□■■ / □□■ / □□■",
+        "■■□ / ■□□ / ■□□",
+        "□□■ / □□■ / □■■",
+        "□□□ / □□■ / ■■■"
+      ],
+      "answer": 1,
+      "why": "Do it in two steps. Rotating 90° clockwise gives □■■ / □□■ / □□■. Then reverse each row: ■■□ / ■□□ / ■□□. (Doing the steps in the other order gives a different answer.)"
+    },
+    {
+      "id": "spa-023",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A pattern is drawn on a grid (■ = shaded, □ = blank), shown row by row from top to bottom:\n   ■□□□\n   ■■□□\n   □■□□\n   □■■■\nOptions list the rows from top to bottom, separated by '/'.",
+      "q": "Which option shows the pattern after it is rotated 90° clockwise?",
+      "options": [
+        "□□□■ / □□□■ / □■■■ / ■■□□",
+        "■■■□ / □□■□ / □□■■ / □□□■",
+        "□□□■ / □□■■ / □□■□ / ■■■□",
+        "■■□□ / □■■■ / □□□■ / □□□■",
+        "□□■■ / ■■■□ / ■□□□ / ■□□□"
+      ],
+      "answer": 4,
+      "why": "Rotating 90° clockwise: the left column (read from bottom to top) becomes the top row, the second column becomes the second row, and so on. The left column ■■□□ read upwards is □□■■."
+    },
+    {
+      "id": "spa-024",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the left half is folded over onto the right half.\nStep 2: a single hole is punched through all layers in the top-left square of the folded paper.",
+      "q": "When the paper is unfolded, which squares have holes?",
+      "options": [
+        "A1, D1",
+        "C1, D1",
+        "B1, C1",
+        "B1, B4"
+      ],
+      "answer": 2,
+      "why": "After folding left over right, the folded paper covers columns C–D, and column B lies directly on top of column C (the fold line is between B and C). A hole in C1 also goes through B1."
+    },
+    {
+      "id": "spa-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the left half is folded over onto the right half.\nStep 2: the top half is folded down onto the bottom half.\nStep 3: a single hole is punched through all layers in the top-left square of the folded paper.",
+      "q": "When the paper is unfolded, which squares have holes?",
+      "options": [
+        "B2, C2, B3, C3",
+        "A1, D1, A4, D4",
+        "C3, D3, C4, D4",
+        "B1, C1, B4, C4"
+      ],
+      "answer": 0,
+      "why": "After both folds the paper covers C3–D4. Its top-left square, C3, is next to both fold lines, so the mirror images are B3 (across the vertical fold), C2 (across the horizontal fold) and B2 (across both) — a block of four in the centre."
+    },
+    {
+      "id": "spa-026",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the top half is folded down onto the bottom half.\nStep 2: the left half is folded over onto the right half.\nStep 3: a single hole is punched through all layers in the bottom-right square of the folded paper.",
+      "q": "When the paper is unfolded, which squares have holes?",
+      "options": [
+        "B2, C2, B3, C3",
+        "A1, D1, A4, D4",
+        "D3, D4, C4, C3",
+        "A4, D4"
+      ],
+      "answer": 1,
+      "why": "The folded paper covers C3–D4 and its bottom-right square is D4, the corner furthest from both folds. Reflecting across the vertical fold gives A4; across the horizontal fold gives D1; across both gives A1 — the four corners."
+    },
+    {
+      "id": "spa-027",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the left half is folded over onto the right half.\nStep 2: the top half is folded down onto the bottom half.\nStep 3: the right half is folded over onto the left half.\nStep 4: a single hole is punched through all layers in the top-left square of the folded paper.",
+      "q": "How many holes are in the paper when it is fully unfolded?",
+      "options": [
+        "3",
+        "6",
+        "8",
+        "4"
+      ],
+      "answer": 2,
+      "why": "Each fold doubles the number of layers: 2 × 2 × 2 = 8 layers, so one punch makes 8 holes."
+    },
+    {
+      "id": "spa-028",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the left half is folded over onto the right half.\nStep 2: the right half is folded over onto the left half.\nStep 3: the top half is folded down onto the bottom half.\nStep 4: a single hole is punched through all layers in the top-left square of the folded paper.",
+      "q": "When the paper is unfolded, how many holes are there and where?",
+      "options": [
+        "8 holes, filling rows 1 and 4",
+        "6 holes, in rows 2 and 3",
+        "4 holes, all in row 3",
+        "8 holes, filling rows 2 and 3"
+      ],
+      "answer": 3,
+      "why": "The first two folds stack all four columns into one column (4 layers), so any hole goes through every column. The third fold puts row 2 on top of row 3, so the punch in the top square (row 3) also goes through row 2. 4 columns × 2 rows = 8 holes in rows 2 and 3."
+    },
+    {
+      "id": "spa-029",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A square sheet of paper is marked as a 4×4 grid: columns A–D from left to right and rows 1–4 from top to bottom (A1 is the top-left square). The paper stays flat on the table and is never turned over.\nStep 1: the bottom half is folded up onto the top half.\nStep 2: the right half is folded over onto the left half.\nStep 3: a single hole is punched through all layers in the bottom-left square of the folded paper.",
+      "q": "When the paper is unfolded, which squares have holes?",
+      "options": [
+        "A2, D2, A3, D3",
+        "A1, D1, A4, D4",
+        "B2, C2, B3, C3",
+        "A2, B2, A3, B3"
+      ],
+      "answer": 0,
+      "why": "After both folds the paper covers A1–B2. Its bottom-left square, A2, is next to the horizontal fold (so it is mirrored to A3) but furthest from the vertical fold (so it is mirrored to D2, and D3)."
+    },
+    {
+      "id": "spa-030",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Cubes of equal size are stacked on a 3×3 square grid. The numbers show how many cubes are stacked in each position (looking down from above; the first line is the back row):\n   3  2  1\n   2  1  1\n   1  1  0",
+      "q": "How many cubes are there in total?",
+      "options": [
+        "9",
+        "12",
+        "11",
+        "14"
+      ],
+      "answer": 1,
+      "why": "Add every column: 3+2+1 + 2+1+1 + 1+1+0 = 12."
+    },
+    {
+      "id": "spa-031",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Cubes of equal size are stacked on a 3×3 square grid. The numbers show how many cubes are stacked in each position (looking down from above; the first line is the back row):\n   3  2  1\n   2  1  1\n   1  1  0",
+      "q": "How many more cubes are needed to turn the stack into a solid 3×3×3 cube?",
+      "options": [
+        "12",
+        "14",
+        "15",
+        "18"
+      ],
+      "answer": 2,
+      "why": "A solid 3×3×3 block has 27 cubes. 27 − 12 = 15."
+    },
+    {
+      "id": "spa-032",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Cubes are stacked on a 3×3 grid. The numbers give the height of each stack, seen from above; the first line is the back row and the last line is the front row:\n   1  3  2\n   2  1  1\n   3  1  0",
+      "q": "Looking at the stack from the front, how tall does it appear in each column, from left to right?",
+      "options": [
+        "3, 1, 0",
+        "1, 3, 2",
+        "6, 5, 3",
+        "3, 3, 2"
+      ],
+      "answer": 3,
+      "why": "From the front you see the tallest stack in each column, wherever it is: left column max(1, 2, 3) = 3, middle max(3, 1, 1) = 3, right max(2, 1, 0) = 2."
+    },
+    {
+      "id": "spa-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 3×3×3 cube is painted on all six faces and then cut into 27 small cubes. How many small cubes have paint on exactly two faces?",
+      "options": [
+        "12",
+        "8",
+        "6",
+        "24"
+      ],
+      "answer": 0,
+      "why": "Two-painted-face cubes sit on the edges but not the corners. A cube has 12 edges, each with 3 − 2 = 1 such cube: 12 × 1 = 12."
+    },
+    {
+      "id": "spa-034",
+      "type": "mcq",
+      "level": 3,
+      "q": "A 4×4×4 cube is painted on all faces and cut into 64 small cubes. How many small cubes have paint on exactly one face?",
+      "options": [
+        "16",
+        "24",
+        "36",
+        "8"
+      ],
+      "answer": 1,
+      "why": "One-face cubes are in the middle of each face, not on any edge: each face has (4 − 2)² = 4 of them, and 6 faces × 4 = 24."
+    },
+    {
+      "id": "spa-035",
+      "type": "mcq",
+      "level": 3,
+      "q": "A solid block measuring 3 × 4 × 5 cubes is painted on all faces and cut into 60 unit cubes. How many cubes have no paint at all?",
+      "options": [
+        "12",
+        "24",
+        "6",
+        "8"
+      ],
+      "answer": 2,
+      "why": "Unpainted cubes form the inner block left after removing one layer from every face: (3−2) × (4−2) × (5−2) = 1 × 2 × 3 = 6."
+    },
+    {
+      "id": "spa-036",
+      "type": "mcq",
+      "level": 2,
+      "q": "A 5×5×5 cube is painted on all faces and cut into 125 small cubes. How many small cubes have no paint?",
+      "options": [
+        "64",
+        "25",
+        "36",
+        "27"
+      ],
+      "answer": 3,
+      "why": "Peel off one layer on every side: the unpainted core is (5 − 2)³ = 3³ = 27 cubes."
+    },
+    {
+      "id": "spa-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "A map is placed on a table so that north points to the right-hand edge of the page. A road runs straight from the top of the page to the bottom. In which direction does it run?",
+      "options": [
+        "From west to east",
+        "From north to south",
+        "From east to west",
+        "From south to north"
+      ],
+      "answer": 0,
+      "why": "If north is to the right, turning clockwise gives east at the bottom, south to the left and west at the top. So top-to-bottom on the page is west-to-east."
+    },
+    {
+      "id": "spa-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "The bearing of a lighthouse from a boat is 060°. What is the bearing of the boat from the lighthouse?",
+      "options": [
+        "120°",
+        "240°",
+        "300°",
+        "060°"
+      ],
+      "answer": 1,
+      "why": "A back bearing differs by 180°: 060° + 180° = 240°."
+    },
+    {
+      "id": "spa-039",
+      "type": "mcq",
+      "level": 3,
+      "q": "On a map, north points towards the top-left corner of the page. The library is drawn directly to the right of the park. In which compass direction is the library from the park?",
+      "options": [
+        "North-east",
+        "South-west",
+        "South-east",
+        "East"
+      ],
+      "answer": 2,
+      "why": "Top-left of the page is north, so turning 45° clockwise at a time: top = north-east, top-right = east, right = south-east. The library is south-east of the park."
+    },
+    {
+      "id": "spa-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "At sunset, a man notices his shadow falls straight ahead of him. Which direction is he facing?",
+      "options": [
+        "West",
+        "North",
+        "South",
+        "East"
+      ],
+      "answer": 3,
+      "why": "The sun sets in the west, so shadows point east. If his shadow is in front of him, he is facing east (with the sun behind him)."
+    }
+  ]
+}

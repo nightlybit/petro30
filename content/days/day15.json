@@ -1,0 +1,206 @@
+{
+  "day": 15,
+  "week": 3,
+  "title": "Production engineering: keeping the oil flowing",
+  "theme": "Production Engineering",
+  "minutes": 45,
+  "mindset": "A well is a tug-of-war between the reservoir pushing and the pipe resisting - the production engineer's job is to win that tug-of-war cheaply, every day, for decades.",
+  "cards": [
+    {
+      "title": "The production engineer's job",
+      "body": "Reservoir engineers estimate what the rock can give; **production engineers** get it out, day after day. They own the well from the reservoir face to the separator: choosing lift methods, testing wells, fighting wax, scale and sand, and finding the 'low-hanging barrels' - a choke to open, a pump to resize, a well to stimulate. Think of a doctor responsible for hundreds of patients: regular check-ups (well tests), diagnosis when something changes, and treatment that costs less than the barrels it saves. It is one of the most common first jobs for engineering graduates."
+    },
+    {
+      "title": "Push versus resistance",
+      "body": "Oil flows because reservoir pressure pushes it toward the well. Lower the pressure at the bottom of the well (the **flowing bottomhole pressure**) and more oil comes in - like sucking harder on a straw. But to reach surface, the fluid must also climb a 2-4 km column of its own weight plus friction. Engineers draw two curves: what the reservoir can deliver at each bottomhole pressure (the inflow curve) and what the tubing needs to lift that rate (the outflow curve). Where they cross is the well's natural rate. This is **nodal analysis**."
+    },
+    {
+      "title": "Artificial lift: when the well needs help",
+      "body": "As reservoirs deplete and water cut rises, the fluid column gets heavier and pressure weaker, and wells stop flowing on their own. **Artificial lift** adds energy. Most of the world's oil wells - by many estimates over 90% - use some form of it. The main types: **rod pumps** (the nodding 'pumpjacks' of Texas and Oman), **electrical submersible pumps (ESPs)** - a long electric pump hung deep in the well - and **gas lift**, which injects gas into the tubing to lighten the column. Choosing the right one depends on rate, depth, gas, sand and power."
+    },
+    {
+      "title": "Gas lift: bubbles in the straw",
+      "body": "Blow bubbles into a drink through a second straw and the liquid in the first rises more easily. **Gas lift** does the same: high-pressure gas is pumped down the annulus and enters the tubing through valves at set depths. The gassy mixture is lighter, so the reservoir can push it to surface. It has almost no moving parts downhole, handles sand and deviated wells well, and suits offshore platforms and fields with spare gas - it is common in the Niger Delta, the North Sea and the Gulf of Mexico. Its weakness: it cannot pull bottomhole pressure as low as a pump can."
+    },
+    {
+      "title": "Well testing: the check-up",
+      "body": "You cannot manage what you do not measure. In a routine **production test**, a well's flow is diverted to a test separator for a few hours to measure its oil, gas and water rates separately; on a big field each well might be tested monthly. Engineers also run **pressure build-up tests**: shut the well in and record how the bottomhole pressure recovers. The shape of that curve reveals the reservoir pressure, the rock's permeability and **skin** - extra resistance near the wellbore from damage. Like a blood test, it tells you whether a well is sick and why."
+    },
+    {
+      "title": "Flow assurance: keeping the pipes clear",
+      "body": "**Flow assurance** means making sure fluids keep flowing from reservoir to facility, especially through long, cold subsea lines. The enemies: **wax** (paraffin that solidifies as oil cools, like fat in a cold frying pan), **hydrates** (ice-like crystals of water and gas that form at high pressure and low temperature), **asphaltenes** (sticky heavy molecules), **scale** (mineral deposits, like limescale in a kettle) and corrosion. Deepwater seabed water is about 4 degrees C, so a stopped pipeline can plug within hours. A plug can take weeks or months and millions of dollars to clear."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Electrical submersible pump (ESP)",
+      "analogy": "Like a stack of tiny kitchen blenders bolted end to end at the bottom of a well, spinning to push fluid upward.",
+      "how": [
+        "A motor (often 100-1,000+ horsepower), a seal section and a multi-stage centrifugal pump are run on the tubing to near the reservoir.",
+        "Power goes down an armoured cable strapped to the tubing; a variable speed drive at surface controls the speed.",
+        "Each pump stage adds a little pressure; hundreds of stages lift the fluid thousands of feet.",
+        "Downhole sensors report intake pressure, motor temperature and vibration to SCADA."
+      ],
+      "thinking": "ESPs move big volumes - roughly 1,000 to 30,000+ barrels of liquid a day - so they fit high-rate, high-water-cut wells. A pro asks: what is the expected run life, and what does a failure cost? Onshore you swap a failed ESP with a cheap rig in days; offshore or subsea, a replacement can cost millions and take months, so reliability is king.",
+      "risks": "Gas entering the pump (gas lock), sand wearing the stages, overheating when flow drops, cable and electrical failures, scale. Typical run lives are a few years at best; frequent stop-starts shorten them. Each failure means deferred production plus a workover.",
+      "best": "Size the pump to the real inflow (not the hoped-for one), use variable speed drives, monitor intake pressure and motor temperature in real time, use gas separators and sand-tolerant designs where needed, and track run-life statistics by pump vendor and field."
+    },
+    {
+      "name": "Hydrate management",
+      "analogy": "Like a slush drink freezing solid in a straw on a cold day - except the 'ice' here forms above 0 degrees C because gas under high pressure locks into the water's crystal structure.",
+      "how": [
+        "Engineers map the hydrate curve: for a given gas and pressure, the temperature below which hydrates form (often around 15-25 degrees C at deepwater pressures).",
+        "In normal flow, warm reservoir fluid keeps the line above that curve, helped by pipe insulation.",
+        "During shutdowns, the line cools toward seabed temperature (about 4 degrees C), so operators inject inhibitors such as methanol or MEG (monoethylene glycol), or depressurise the line.",
+        "Restarts follow a written procedure: inhibit first, then ramp up."
+      ],
+      "thinking": "Flow assurance engineers ask 'How long can we sit still before we are in the hydrate zone?' - the 'cooldown time' given by insulation, often a few hours to a day. They plan every shutdown and restart around that clock. They know water is the fuel of hydrates: a dry gas line is safe, a wet one is not.",
+      "risks": "Plugged flowlines and risers, lost production for weeks, and danger: a hydrate plug can shoot down a pipe like a projectile when pressure is unbalanced during removal. MEG pump outages, unplanned shutdowns and rising water cut all increase risk.",
+      "best": "Design insulation and inhibitor systems from day one, keep inhibitor stock and pumps maintained, use clear shutdown/restart procedures, depressurise from both sides of a plug, and monitor pressure and temperature continuously along subsea lines."
+    }
+  ],
+  "story": {
+    "title": "Hydrates block the Deepwater Horizon containment dome (2010)",
+    "body": "In May 2010, weeks after the Macondo blowout (Day 12), BP lowered a steel containment dome of roughly 100 tonnes over the main leak at about 1,500 metres depth, hoping to funnel oil to a ship on the surface. Almost immediately, gas from the leak met cold seawater at high pressure and formed hydrate crystals that clogged the dome's opening and made it buoyant. The attempt was abandoned within days. Later containment designs injected methanol and warm fluids to stop hydrates. Lesson: in deep water, flow assurance is not a side issue - pressure and cold can defeat a plan that looks simple on paper."
+  },
+  "hunt": "Handover note, deepwater gas-condensate tieback, 1,200 m water depth: 'Platform tripped 30 hours ago; subsea flowline shut in and sitting at pressure since. MEG injection pump is out for maintenance until next week. Night shift: restart wells at full rate as soon as power returns.' What is the problem?\n\nAnswer: After 30 hours the line has cooled towards seabed temperature (about 4 degrees C) while still pressurised and holding water and gas - squarely in the **hydrate** zone. Restarting at full rate without inhibitor risks a hydrate plug that could take weeks to clear. Flow assurance should check the hydrate curve and cooldown time, consider depressurising, get MEG or methanol available, and follow the written restart procedure, ramping up gradually.",
+  "lab": {
+    "title": "Should we install an ESP?",
+    "goal": "Use a well test and simple formulas to estimate how much extra oil artificial lift could deliver and the power it needs.",
+    "steps": [
+      "Calculate the well's productivity index from a test.",
+      "Read how much extra rate a lower bottomhole pressure gives (from the Vogel curve in the tech edge).",
+      "Estimate the hydraulic power the pump must deliver.",
+      "Compare extra revenue with the cost of the job."
+    ],
+    "numbers": [
+      {
+        "label": "Productivity index (PI)",
+        "calc": "1,200 bbl/d / (3,000 psi - 2,200 psi) = 1.5 bbl/d per psi",
+        "explain": "Each psi of 'drawdown' (reservoir pressure minus flowing bottomhole pressure) gives about 1.5 bbl/d. PI is the well's 'responsiveness'; a falling PI over time can mean damage (skin) building up."
+      },
+      {
+        "label": "Extra rate with an ESP",
+        "calc": "Vogel: about 1,450 bbl/d at 2,000 psi vs about 2,395 bbl/d at 1,000 psi = about 945 bbl/d extra",
+        "explain": "Gas comes out of solution below the bubble point, so each extra psi of drawdown gives a little less - which is why we use Vogel's curve, not straight-line PI."
+      },
+      {
+        "label": "Pump hydraulic power",
+        "calc": "Hydraulic hp = q x dP x 0.000017 = 2,400 bbl/d x 2,000 psi x 0.000017 = about 82 hp",
+        "explain": "The pump must add about 2,000 psi. With pump and motor efficiency around 50-60%, you would choose roughly a 150-170 hp motor."
+      },
+      {
+        "label": "Value",
+        "calc": "945 bbl/d x US$70 = about US$66,000 per day; an onshore ESP job of about US$500,000 pays back in about 8 days",
+        "explain": "Before royalties and costs - but even with those, artificial lift is often the fastest payback in the business."
+      }
+    ],
+    "answer": "PI is 1.5 bbl/d/psi; an ESP lowering bottomhole pressure to about 1,000 psi adds roughly 945 bbl/d for about 82 hydraulic hp (a ~150+ hp motor), worth about US$66,000 a day gross. Check before you buy: is there enough reservoir pressure support to sustain it (Day 16), will extra drawdown bring sand or water, and can the facilities handle the extra liquid?"
+  },
+  "tech": {
+    "title": "Tech edge: inflow curves in Python",
+    "why": "Production engineers live in tools like PROSPER, PIPESIM and OLGA (flow assurance), plus SCADA and historian data. Companies increasingly want engineers and analysts who can automate well-test analysis, flag underperforming wells and pump failures, and build 'production surveillance' dashboards in Python, Spotfire or Power BI. Equinor's open Volve dataset includes real production data to practise on.",
+    "lang": "python",
+    "code": "# Vogel inflow performance (IPR) for a solution-gas-drive oil well\np_res = 3000.0         # average reservoir pressure, psi\ntest_q, test_pwf = 1200.0, 2200.0   # well test: 1,200 bbl/d at 2,200 psi flowing BHP\n\ndef vogel_ratio(pwf):  # q / q_max from Vogel (1968)\n    x = pwf / p_res\n    return 1 - 0.2 * x - 0.8 * x ** 2\n\nq_max = test_q / vogel_ratio(test_pwf)    # \"AOF\": rate if pwf were zero\nprint(f\"Estimated maximum rate (AOF): {q_max:,.0f} bbl/d\\n\")\nprint(\" pwf (psi)   rate (bbl/d)   comment\")\nfor pwf in range(3000, -1, -500):\n    q = q_max * vogel_ratio(pwf)\n    note = \"\"\n    if pwf == 2000: note = \"natural flow can just about reach here\"\n    if pwf == 500:  note = \"only reachable with artificial lift (ESP / gas lift)\"\n    print(f\"{pwf:9d} {q:13,.0f}   {note}\")\ngain = q_max * (vogel_ratio(500) - vogel_ratio(2000))\nprint(f\"\\nLowering pwf from 2,000 to 500 psi adds ~{gain:,.0f} bbl/d\")",
+    "explain": "The script uses Vogel's 1968 inflow equation, q/qmax = 1 - 0.2(pwf/pr) - 0.8(pwf/pr)^2, calibrated with one well test to estimate the maximum rate (AOF), then prints the rate at each bottomhole pressure. It shows how much extra oil artificial lift can unlock by pulling pwf lower. Extend it by adding a simple outflow (tubing) curve and finding where the two curves cross - basic nodal analysis - or by reading many well tests from a CSV and flagging wells whose PI is dropping."
+  },
+  "terms": [
+    {
+      "term": "Nodal analysis",
+      "def": "Matching what the reservoir can deliver (inflow) against what the well and pipes need to lift it (outflow) to predict and optimise a well's rate.",
+      "use": "\"Nodal analysis says bigger tubing gives us 300 b/d more - but only once the ESP is in.\""
+    },
+    {
+      "term": "Artificial lift",
+      "def": "Any method that adds energy to help fluids reach surface when reservoir pressure alone is not enough, such as pumps or gas lift.",
+      "use": "\"Water cut is 70% and the wells are dying, so we're moving the whole field to artificial lift.\""
+    },
+    {
+      "term": "Electrical submersible pump",
+      "def": "An electric multi-stage centrifugal pump run deep in the well to lift large volumes of fluid. Usually called an ESP.",
+      "use": "\"The ESP on well 7 tripped on high motor temperature - check intake pressure before restarting.\""
+    },
+    {
+      "term": "Sucker rod pump",
+      "def": "A plunger pump at the bottom of the well driven by steel rods moved up and down by a 'pumpjack' at surface. The most common lift method by number of wells.",
+      "use": "\"For a 40 b/d stripper well, a sucker rod pump is the cheapest option by far.\""
+    },
+    {
+      "term": "Gas lift",
+      "def": "Injecting gas into the production tubing to lighten the fluid column so the reservoir can push it to surface.",
+      "use": "\"We're short of compression, so gas lift rates are cut and the platform is down 4,000 b/d.\""
+    },
+    {
+      "term": "Flow assurance",
+      "def": "The discipline of keeping fluids flowing through wells and pipelines by preventing wax, hydrates, scale, asphaltenes and other blockages.",
+      "use": "\"Flow assurance needs the restart plan before anyone opens the subsea wells.\""
+    },
+    {
+      "term": "Gas hydrate",
+      "def": "An ice-like solid of water and gas molecules that forms at high pressure and low temperature and can plug pipelines.",
+      "use": "\"Cooldown time is eight hours; after that we're in the gas hydrate zone, so start MEG injection.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A deepwater well's water cut has risen and it no longer flows naturally. The field has spare high-pressure gas and some sand production. Which lift method is the most natural first candidate?",
+      "options": [
+        "Sucker rod pump",
+        "Gas lift",
+        "Nothing - shut the well in",
+        "Increase the choke size"
+      ],
+      "answer": 1,
+      "why": "Gas lift handles sand and deviated offshore wells well and uses available gas; rod pumps are impractical in deep, deviated offshore wells."
+    },
+    {
+      "q": "A well's productivity index has fallen 40% in a year while reservoir pressure is stable. What does a production engineer suspect first?",
+      "options": [
+        "The oil price fell",
+        "The reservoir has run out of oil",
+        "Near-wellbore damage (rising skin) such as scale, fines or wax",
+        "The separator is too big"
+      ],
+      "answer": 2,
+      "why": "Stable reservoir pressure with falling PI points to added resistance near the well; a build-up test and possibly a stimulation or scale treatment would follow."
+    },
+    {
+      "q": "Why are offshore ESP failures far more costly than onshore ones?",
+      "options": [
+        "Replacement needs an expensive rig or vessel and may take months, deferring large volumes",
+        "Offshore ESPs use more electricity",
+        "Offshore oil is more valuable",
+        "Regulators fine every ESP failure"
+      ],
+      "answer": 0,
+      "why": "The intervention cost and deferred production dominate; that is why offshore teams prize run life and real-time monitoring."
+    },
+    {
+      "q": "Hydrates are most likely to form in which situation?",
+      "options": [
+        "A hot, low-pressure onshore oil line",
+        "A dry gas line in the desert",
+        "A refinery storage tank",
+        "A shut-in wet-gas subsea flowline cooling to seabed temperature at high pressure"
+      ],
+      "answer": 3,
+      "why": "Hydrates need water, gas, high pressure and low temperature - a cooled, pressurised subsea line during a shutdown is the classic case."
+    },
+    {
+      "q": "A well flows naturally at 1,450 bbl/d. An ESP could raise it to 2,400 bbl/d. What should you check before recommending it?",
+      "options": [
+        "Only the ESP's purchase price",
+        "Whether reservoir pressure support, sand/water behaviour and facility capacity can sustain the higher rate",
+        "The colour of the crude",
+        "Whether the well is in the same country as the vendor"
+      ],
+      "answer": 1,
+      "why": "Extra drawdown can bring sand, water or faster pressure decline, and the separator may not handle the extra liquid. Pros check the whole system."
+    }
+  ],
+  "talk": {
+    "scenario": "A production manager asks a new engineer: 'Field output is down 8% this quarter. Where would you start looking?'",
+    "model": "I'd first split the loss into categories: wells down for repairs or ESP failures, wells choked back, facility constraints like gas lift compression, and true reservoir decline. Then I'd compare recent well tests with the previous quarter to see which wells lost the most, and check productivity index and water cut trends to separate near-wellbore problems like scale or skin from reservoir depletion. Flow assurance issues - wax or hydrates - would show up as rising pressure drops in specific lines. I'd rank the fixes by barrels recovered per dollar and start with the quick wins."
+  },
+  "reflect": "Draw (on paper) the inflow and outflow curves for a well and mark where they cross. In your own words, what does artificial lift do to that picture?"
+}

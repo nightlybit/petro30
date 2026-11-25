@@ -1,0 +1,211 @@
+{
+  "day": 5,
+  "week": 1,
+  "title": "Who's who: the players and the money",
+  "theme": "Industry structure",
+  "minutes": 45,
+  "mindset": "Every oil and gas decision is a negotiation between the state that owns the resource, the companies that risk the capital, the contractors that do the work and the regulators that set the rules - follow the money and you understand the behaviour.",
+  "cards": [
+    {
+      "title": "The cast list",
+      "body": "Think of the industry as a football league. **Governments** usually own the oil underground, like the owner of the stadium (the USA, where private landowners can own onshore minerals, is a big exception). **Oil companies** are the clubs: they rent the right to play, risk the money and keep part of the winnings. **Service companies** are the specialist staff and equipment makers they hire. **Regulators** are the referees. **OPEC+** is a group of club owners who agree how much to play. Each has different goals, and that explains most headlines."
+    },
+    {
+      "title": "IOCs and the supermajors",
+      "body": "**International oil companies (IOCs)** are privately owned, stock-market-listed companies operating worldwide. The biggest five are called **supermajors**: ExxonMobil, Chevron, Shell, BP and TotalEnergies. Each produced roughly 2-4.5 million boe/d in 2024 and is usually **integrated**: upstream, trading, refining and retail under one roof. Their boss is the shareholder, so they chase returns, keep balance sheets strong and pay dividends. They bring capital, technology and project experience to hard places like deepwater Nigeria, Brazil and Guyana."
+    },
+    {
+      "title": "NOCs: the state's own companies",
+      "body": "**National oil companies (NOCs)** are owned or controlled by governments, and by common estimates they control most of the world's oil and gas reserves. Examples: Saudi Aramco, QatarEnergy, ADNOC (UAE), NNPC Ltd (Nigeria), Sonangol (Angola), Petrobras (Brazil) and Equinor (Norway, about two-thirds state-owned). Some are partly listed on stock exchanges. Their goals mix profit with national ones: government revenue, jobs, energy security, local industry. Under Nigeria's Petroleum Industry Act 2021, NNPC became NNPC Limited, a commercial company expected to run for profit."
+    },
+    {
+      "title": "Independents and local champions",
+      "body": "**Independents** are oil companies that focus on one part of the chain, usually upstream E&P, with no refining or retail. In the USA they drove the shale boom (EOG, Diamondback, Occidental; Pioneer was bought by ExxonMobil in 2024). In the UK North Sea, Harbour Energy is a large one. Nigeria has a fast-growing group of indigenous independents such as Seplat Energy, Oando and Aradel. In 2024-2025, IOCs including Shell, ExxonMobil and Eni sold Nigerian onshore and shallow-water businesses to local companies, a major shift in who runs the Niger Delta."
+    },
+    {
+      "title": "Service companies: who does the work",
+      "body": "Oil companies own the licence and make the decisions, but much of the hands-on work is contracted. **Oilfield services companies** sell expertise and equipment: SLB (formerly Schlumberger), Halliburton, Baker Hughes and Weatherford handle drilling services, measurements in wells and fracturing. Drilling contractors such as Transocean and Valaris own rigs. Engineering and construction firms such as Saipem, TechnipFMC and McDermott build platforms and subsea systems. Like a homeowner hiring builders: the owner decides, the builders execute. Many graduate jobs, and most field jobs, are at service companies."
+    },
+    {
+      "title": "OPEC and OPEC+",
+      "body": "**OPEC** (Organization of the Petroleum Exporting Countries) was founded in Baghdad in 1960 by Iran, Iraq, Kuwait, Saudi Arabia and Venezuela; Nigeria joined in 1971, and its headquarters is in Vienna. Since late 2016, OPEC has coordinated with other producers including Russia, Kazakhstan and Oman as **OPEC+**, together supplying roughly 40% or more of the world's crude. Members agree production targets to influence prices, like a group of bakeries agreeing how many loaves to bake. Quotas apply to countries, not companies; compliance varies. Angola left OPEC in January 2024."
+    },
+    {
+      "title": "The referees: regulators",
+      "body": "Regulators issue licences, approve plans, collect data and enforce safety and environmental rules. **Nigeria:** the PIA 2021 created the **NUPRC** (upstream) and the **NMDPRA** (midstream and downstream); the NCDMB enforces local content. **USA:** BOEM leases offshore areas; **BSEE**, created after Deepwater Horizon, enforces offshore safety; the Texas Railroad Commission regulates Texas oil and gas despite its name. **UK:** the NSTA licenses and the HSE enforces offshore safety. **Norway:** Sodir manages resources; Havtil oversees safety. Pros learn their regulator's rules early: breaking them can stop a project."
+    }
+  ],
+  "dives": [
+    {
+      "name": "NOCs versus IOCs: different bosses, different goals",
+      "analogy": "An IOC is like a private restaurant chain answering to investors; an NOC is like a state-owned canteen that must also feed the town, employ local people and support the mayor's budget.",
+      "how": [
+        "The state owns the resource and decides how to develop it: by itself through its NOC, through licences to IOCs and independents, or by partnerships between them.",
+        "IOCs bring capital, technology and global project skills, and earn a share of production or profit in return.",
+        "NOCs often hold stakes in joint ventures, partner with IOCs on complex projects, and increasingly operate fields themselves.",
+        "Partly listed NOCs (Aramco, Petrobras, Equinor) answer to both the state and minority shareholders."
+      ],
+      "thinking": "A pro asks: \"Who is the real decision-maker, and what do they want?\" When an NOC delays a project, it may be for budget, politics or local content reasons rather than geology. When an IOC exits a country, it may be about portfolio returns and risk, not because the oil ran out.",
+      "risks": "NOCs can suffer from political interference, underfunding (when governments take cash needed for investment) or slow decisions. IOCs face host-country risk: contract changes, security problems, unpaid bills to partners. Misreading motives leads to failed deals.",
+      "best": "Successful partnerships align incentives in clear contracts, build local capability, keep transparent accounts (Nigeria publishes industry audits through NEITI), and agree how decisions and costs are shared before investing."
+    },
+    {
+      "name": "How money flows through the industry",
+      "analogy": "Like water poured into the top of a fountain: the customer's payment flows down through retailer, refiner and producer, and at each level some is caught by governments, contractors and shareholders.",
+      "how": [
+        "Customers pay for fuel, plastics and power; retailers and refiners keep a margin and buy crude and gas.",
+        "Producers sell crude and gas, usually at prices linked to benchmarks such as Brent.",
+        "From that revenue, producers pay operating costs and contractors (service companies, rig owners, builders) and recover their investment.",
+        "Governments collect royalties, taxes and other shares of profit; what is left goes to the company and its shareholders or is reinvested."
+      ],
+      "thinking": "Pros look at margins per barrel and who bears the risk. Service companies earn day rates and contract fees, so they win when activity is high, not necessarily when prices are high. Governments typically take a large share of upstream profits; the exact share depends on the fiscal terms, which you will study on Day 24.",
+      "risks": "When prices fall, upstream cuts spending, service companies lose work first, and government budgets suffer. Countries that depend on oil for most export earnings, like Nigeria, feel price crashes as currency and budget crises.",
+      "best": "Producers keep costs low to survive downturns; governments save in good years (Norway's sovereign wealth fund is the famous model) and diversify their economies; companies hedge some price risk."
+    }
+  ],
+  "story": {
+    "title": "Saudi Aramco's stock market listing (2019)",
+    "body": "In December 2019, Saudi Aramco listed about 1.5% of its shares on the Saudi stock exchange (Tadawul). It raised about US$25.6 billion, later about US$29.4 billion including extra shares sold, the largest IPO ever at the time. At listing, the company was valued around US$1.7 trillion. Investors gained a slice of the world's most profitable company, but the state kept firm control, and production levels still follow Saudi policy and OPEC+ decisions. The listing also forced unusual disclosure about fields and reserves. Lesson: an NOC can sell shares, yet its first boss is still the state."
+  },
+  "hunt": "A startup founder shows you her plan: \"Our app digitises well-site safety reports. Our first customer will be the NUPRC, because the regulator operates the wells and pays for drilling in Nigeria. Once they buy, OPEC will make the app compulsory for all member countries.\" What is the problem?\n\nAnswer: She has mixed up the players. The NUPRC is a regulator (a referee): it licenses, monitors and enforces, but does not operate wells or pay for drilling. Operators (NNPC Ltd, IOCs and independents such as Seplat) and their service contractors run and pay for well sites, so they are the customers. OPEC coordinates production targets between countries; it does not mandate software.",
+  "lab": {
+    "title": "Follow the money on one barrel",
+    "goal": "Split the value of one barrel between costs, government and company using a simplified illustrative fiscal system.",
+    "steps": [
+      "Assume an oil price of US$75 per barrel.",
+      "Take a royalty of 15% of the price off the top for the government.",
+      "Subtract operating cost (US$12/bbl) and recovery of investment (US$15/bbl) to get profit before tax.",
+      "Apply a 30% profit tax.",
+      "Compare what the government and the company each keep. (These numbers are illustrative; real fiscal terms vary widely by country and contract.)"
+    ],
+    "numbers": [
+      {
+        "label": "Royalty",
+        "calc": "15% x US$75 = US$11.25 per barrel",
+        "explain": "A royalty is paid on every barrel, whether the field makes a profit or not."
+      },
+      {
+        "label": "Profit before tax",
+        "calc": "75 - 11.25 - 12 - 15 = US$36.75 per barrel",
+        "explain": "What is left after the royalty, the cost of running the field and paying back wells and facilities."
+      },
+      {
+        "label": "Tax and company share",
+        "calc": "Tax = 30% x 36.75 = US$11.03; company keeps 36.75 - 11.03 = US$25.73",
+        "explain": "The company's share pays dividends and funds new projects."
+      },
+      {
+        "label": "Government take",
+        "calc": "(11.25 + 11.03) / (11.25 + 11.03 + 25.73) = 22.28 / 48.01 = about 46%",
+        "explain": "Of the profit available after costs, the government gets about 46% in this simple example. Many real regimes take considerably more."
+      }
+    ],
+    "answer": "Royalty US$11.25, tax US$11.03, company US$25.73 per barrel; government take about 46% of the profit share in this simplified case. The pro insight: the price headline is not the company's profit; costs and the state take a large slice first."
+  },
+  "tech": {
+    "title": "Tech edge: a barrel money waterfall",
+    "why": "Commercial analysts, economists and planners at oil companies, banks and consultancies spend their days modelling who gets what from each barrel. Most still use spreadsheets; analysts who can script models in Python, test many price scenarios and build dashboards in Power BI stand out. Public data from company annual reports, the OPEC Annual Statistical Bulletin, the EIA and Nigeria's NEITI industry reports lets you build a portfolio project comparing players.",
+    "lang": "python",
+    "code": "# Follow the money on ONE barrel (illustrative numbers, not a real company)\nprice = 75.0                      # US$ the crude sells for\ncosts = {\"lifting (opex)\": 12.0,  # running the field: staff, power, chemicals\n         \"capex recovery\": 15.0}  # paying back wells and platforms\nroyalty_rate, tax_rate = 0.15, 0.30\n\nroyalty = price * royalty_rate\nprofit_before_tax = price - royalty - sum(costs.values())\ntax = max(profit_before_tax, 0) * tax_rate\ncompany = profit_before_tax - tax\n\nflows = {\"Government royalty\": royalty, **costs, \"Government tax\": tax,\n         \"Company (and its shareholders)\": company}\nfor who, usd in flows.items():\n    print(f\"{who:<32} ${usd:6.2f}  {'=' * round(usd)}\")\ngov = royalty + tax\nprint(f\"\\nGovernment take: {100*gov/(gov+company):.0f}% of the profit split\")",
+    "explain": "The script splits a US$75 barrel into royalty, operating cost, capex recovery, tax and company profit, drawing each as a bar, then computes the government's share of the profit split. Extend it: loop over oil prices from US$40 to US$100 to see how the company's share swings far more than the government's royalty, or compare two simplified fiscal systems side by side."
+  },
+  "terms": [
+    {
+      "term": "International oil company (IOC)",
+      "def": "A privately owned, stock-market-listed oil company operating in many countries, such as ExxonMobil, Shell or TotalEnergies.",
+      "use": "\"The IOC brings the deepwater experience; the NOC brings access and local knowledge.\""
+    },
+    {
+      "term": "National oil company (NOC)",
+      "def": "An oil company owned or controlled by a government, such as Saudi Aramco, NNPC Ltd or QatarEnergy.",
+      "use": "\"The NOC's budget is set by the finance ministry, so their timeline may slip.\""
+    },
+    {
+      "term": "Supermajor",
+      "def": "One of the five largest listed, integrated oil companies: ExxonMobil, Chevron, Shell, BP and TotalEnergies.",
+      "use": "\"The supermajors are focusing on fewer, bigger, lower-cost projects.\""
+    },
+    {
+      "term": "Independent",
+      "def": "An oil company, usually focused on exploration and production, that does not own refining or retail businesses.",
+      "use": "\"Local independents now operate most of the onshore Niger Delta assets the majors sold.\""
+    },
+    {
+      "term": "Oilfield services company",
+      "def": "A contractor that provides equipment, technology and skilled crews to oil companies, such as SLB, Halliburton or Baker Hughes.",
+      "use": "\"When rig counts fall, the oilfield services companies feel it first.\""
+    },
+    {
+      "term": "OPEC+",
+      "def": "The group of OPEC members plus other producers such as Russia that, since 2016, coordinate national crude production targets.",
+      "use": "\"If OPEC+ extends the cuts, our price assumption for next year looks too low.\""
+    },
+    {
+      "term": "Local content",
+      "def": "Rules and policies requiring oil and gas projects to use a country's own workers, companies, goods and services. In Nigeria, enforced by the NCDMB.",
+      "use": "\"Our bid scores higher on local content because the FPSO modules will be fabricated in Nigeria.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A country's oil company agrees to a project with lower returns because it will create 5,000 local jobs and boost domestic gas supply. Which type of company is most likely making that choice?",
+      "options": [
+        "A supermajor answering to global shareholders",
+        "A national oil company with national development goals",
+        "An oilfield services company",
+        "A crude trading house"
+      ],
+      "answer": 1,
+      "why": "NOCs balance profit with national goals such as jobs, energy security and revenue. A listed IOC would usually require returns that satisfy shareholders."
+    },
+    {
+      "q": "An operator hires a drilling contractor's rig for a 60-day well. Who pays the rig's day rate?",
+      "options": [
+        "The operator that holds the licence, as part of its investment",
+        "The regulator",
+        "OPEC",
+        "The refinery that will buy the oil"
+      ],
+      "answer": 0,
+      "why": "Operators (on behalf of their licence partners) contract and pay service companies. Contractors earn fees for activity; they do not own the oil."
+    },
+    {
+      "q": "What is the main role of Nigeria's NUPRC?",
+      "options": [
+        "Selling crude cargoes for the government",
+        "Running filling stations",
+        "Operating the Dangote refinery",
+        "Regulating the upstream sector: licensing, monitoring production and enforcing rules"
+      ],
+      "answer": 3,
+      "why": "The PIA 2021 created the NUPRC as the upstream regulator. Downstream and midstream regulation went to the NMDPRA."
+    },
+    {
+      "q": "Oil prices fall by 40% and stay low for a year. Which group typically feels the impact first in lost work?",
+      "options": [
+        "Governments, because royalties stop immediately",
+        "Refiners, because their crude becomes cheaper",
+        "Oilfield services companies, because operators cut drilling and projects",
+        "Retail customers"
+      ],
+      "answer": 2,
+      "why": "Operators cut discretionary spending fast: fewer rigs, delayed projects. Service companies, paid per job or per day, lose work first. Cheaper crude can actually help refiners' input costs."
+    },
+    {
+      "q": "Why might an IOC sell its onshore Niger Delta business to a local independent while keeping deepwater assets?",
+      "options": [
+        "Because onshore fields contain no oil",
+        "To focus capital on assets where its technology and scale matter most, and reduce exposure to onshore security, theft and community risks",
+        "Because OPEC required it",
+        "Because local companies are banned from deepwater"
+      ],
+      "answer": 1,
+      "why": "IOCs rebalance portfolios toward assets that fit their strengths and risk appetite. Local independents may manage onshore operations and community relations differently and value the assets more."
+    }
+  ],
+  "talk": {
+    "scenario": "At an interview for a commercial graduate role in Lagos, you are asked: \"Walk me through who's who in Nigeria's oil and gas industry.\"",
+    "model": "The resource belongs to the Nigerian state, and NNPC Limited holds the state's commercial interests under the Petroleum Industry Act 2021. IOCs such as Shell, ExxonMobil, Chevron and TotalEnergies now focus mainly on deepwater, while indigenous independents like Seplat, Oando and Aradel have taken over much of the onshore and shallow-water business. Service companies such as SLB, Halliburton and many local contractors do much of the work, with local content enforced by the NCDMB. The NUPRC regulates upstream and the NMDPRA regulates midstream and downstream, and as an OPEC member Nigeria also has a national production quota."
+  },
+  "reflect": "Pick one company from each group (IOC, NOC, independent, service company, regulator). For each, write one sentence on what it wants most. Which would you most like to work for first, and what kind of role would let you use your tech skills there?"
+}

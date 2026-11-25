@@ -1,0 +1,206 @@
+{
+  "id": "appraise-or-rush",
+  "title": "Appraise or rush? The Gate 2 meeting",
+  "area": "Field life cycle",
+  "after": 6,
+  "days": [
+    6,
+    9
+  ],
+  "minutes": 7,
+  "role": "You are a newly hired planning engineer in the asset team of a mid-size oil company operating offshore West Africa.",
+  "setting": "Monday, 8:15am, Lagos. Your company's exploration well Udo-1 has just found oil in 60 m of water: 38 m of net oil pay in clean sandstone. The CEO announced the discovery last week and the share price jumped 14%. Today is the Gate 2 review, where leadership decides whether to move straight to a fast-track development decision (FID) or spend time and money appraising first. Your manager, Funmi, has asked you to frame the options. The company has promised investors first oil within three years, and everyone in the room knows it.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "One well, big hopes",
+      "text": "The subsurface team puts up the numbers. The COO taps the screen: 'P50 is 95 million barrels. Minimum economic size for an FPSO is 80. We're above it. Skip appraisal, order the vessel, save five months.' A few heads nod. Funmi turns to you: 'What do you recommend?'",
+      "data": "Udo-1 results (one well, one penetration)\nNet oil pay: 38 m | Oil-water contact: NOT seen (well ended in oil)\nRecoverable volume (MMbbl): P90 30 | P50 95 | P10 230\nMinimum economic field size, standalone FPSO: ~80 MMbbl\nAppraisal well: US$45 million, about 5 months to results",
+      "choices": [
+        {
+          "label": "Recommend an appraisal well first: the oil-water contact is unknown and the P90 case is far below the economic minimum.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Exactly right. With one well and no contact, nobody knows how deep the oil goes, so the range is enormous. Spending US$45m to protect a US$2bn decision is cheap insurance. That is value-of-information thinking, and it is what stage gates exist for."
+        },
+        {
+          "label": "Recommend FID on the P50 case, but with a leased FPSO to limit capital at risk.",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "Creative, and leasing does reduce upfront capital. But you would still size wells, facilities and contracts on a number with a 1-in-10 chance of being under 30 MMbbl. You've managed the cost risk, not the volume risk."
+        },
+        {
+          "label": "Back the COO: P50 clears the hurdle and investors were promised first oil in three years.",
+          "next": "end-overbuilt",
+          "points": 0,
+          "feedback": "This is the classic 'skip the gate' trap. P50 means a 50% chance the field is smaller. With a single well, no contact and a P90 below the minimum, you'd be betting the company on a coin flip to protect a press release."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "The charter clock",
+      "text": "Leadership likes the leased-FPSO idea. The vessel contractor can redeploy a 60,000 bbl/d FPSO in 26 months, but needs a signed 10-year charter within 8 weeks at about US$300,000 per day. Meanwhile the geologists say a quick sidetrack from Udo-1 could test the down-dip area for US$18m and give an answer in 6 weeks.",
+      "choices": [
+        {
+          "label": "Sign now and run the sidetrack in parallel: losing the vessel slot would delay first oil by a year.",
+          "next": "end-overbuilt",
+          "points": 1,
+          "feedback": "Running them in parallel sounds efficient, but the information arrives after you've committed, so it can no longer change the decision. Information only has value if it comes before the irreversible step."
+        },
+        {
+          "label": "Hold the charter signature until the sidetrack result is in; ask the contractor for a short extension.",
+          "next": "n3",
+          "points": 8,
+          "feedback": "Good recovery. Six weeks of information before a billion-dollar, ten-year commitment is a bargain, and contractors routinely grant short extensions to a serious client. You are now appraising, just later and cheaper."
+        }
+      ]
+    },
+    "n2": {
+      "title": "Where do you drill it?",
+      "text": "Leadership approves one appraisal well. Now the geoscientists argue about where to put it. One wants the crest, the highest point of the structure, 'to prove the thick oil again'. Another wants the down-dip flank, 3 km away, to find the oil-water contact. A third wants to test a separate fault block to the east that might add volume.",
+      "choices": [
+        {
+          "label": "On the crest: it will almost certainly find thick oil, and good news will steady the share price.",
+          "next": "n2b",
+          "points": 2,
+          "feedback": "A crestal well will probably find oil again and make a nice headline, but it tells you very little you don't already know. You'd spend US$45m to confirm what Udo-1 already showed."
+        },
+        {
+          "label": "Down-dip on the flank: find the oil-water contact and test whether the sand continues.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Yes. Appraisal wells are placed to shrink the biggest uncertainty, not to find the most oil. The contact depth and the sand's continuity control most of the volume range, so this well buys the most information per dollar."
+        },
+        {
+          "label": "The eastern fault block: test extra upside so the development can be bigger.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "Upside has value, but it's a different question. The decision in front of you depends on how big the main block is, and this well doesn't answer that. Sequence your appraisal: biggest uncertainty first."
+        }
+      ]
+    },
+    "n2b": {
+      "title": "Good news that isn't news",
+      "text": "Udo-2 on the crest finds 41 m of oil pay. The press release goes out and the share price recovers. But the oil-water contact still isn't seen, and the subsurface team says the volume range has barely moved. The COO says: 'Two wells, two successes. Now we go to FID.'",
+      "choices": [
+        {
+          "label": "Ask for a down-dip sidetrack from Udo-2 (US$15m, 5 weeks) before FID to finally find the contact.",
+          "next": "n3",
+          "points": 7,
+          "feedback": "Good save. You've recognised the crest well didn't answer the key question, and a sidetrack is a cheap way to get the answer. Admitting the first plan was weak is a sign of maturity, not failure."
+        },
+        {
+          "label": "Agree: two successful wells are enough evidence to proceed.",
+          "next": "end-overbuilt",
+          "points": 1,
+          "feedback": "Two wells in the same place are not twice the information. Confidence went up, but uncertainty didn't come down. That gap between feeling sure and being sure sinks many projects."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The bad-news well",
+      "text": "The down-dip well finds the oil-water contact 25 m shallower than the optimists assumed, and the sand thins to the east. The team updates the range: P90 45 | P50 70 | P10 110 MMbbl. P50 is now below the 80 MMbbl standalone threshold. The COO is irritated: 'We spent tens of millions to get bad news.' A senior geologist quietly suggests re-running the maps with a higher porosity to 'get P50 back over 80'.",
+      "choices": [
+        {
+          "label": "Recommend relinquishing the licence: the field has dropped below the economic threshold.",
+          "next": "end-walkaway",
+          "points": 4,
+          "feedback": "Walking away is sometimes right, but the 80 MMbbl threshold applied to one concept, a standalone FPSO. You haven't yet tested cheaper ways to develop it, so you may be throwing away real value."
+        },
+        {
+          "label": "Support re-running the maps with the higher porosity case: the data supports a range, so pick the optimistic end.",
+          "next": "end-massaged",
+          "points": 0,
+          "feedback": "This is how reserves scandals start. Choosing inputs to reach a target answer is not interpretation; it's working backwards from the conclusion. If the porosity change isn't driven by new data, it must not happen."
+        },
+        {
+          "label": "Say the well did its job by stopping an oversized FPSO, and propose screening cheaper concepts such as a tieback to the partner's platform 22 km away.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "This is the professional reframe. Appraisal that prevents a bad investment is a success. A 70 MMbbl field can still be very valuable if you match the development to its size instead of forcing it into the original plan."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Concept select",
+      "text": "The team screens three development concepts. The partner that owns the nearby platform has spare processing capacity from 2028 and wants a tariff of US$6 per barrel to handle your oil. The economists have run every concept at the company's planning price of US$65/bbl. Leadership asks for your recommendation.",
+      "data": "Concept | Capex | First oil | NPV10 (P50) | NPV10 (P90)\nStandalone leased FPSO | US$2.1bn | 2029 | +US$140m | -US$520m\nFull subsea tieback (8 wells) | US$0.9bn | 2028 | +US$310m | +US$40m\nPhased tieback (3 wells, expand if wells perform) | US$0.6bn | 2028 | +US$260m | +US$90m",
+      "choices": [
+        {
+          "label": "The FPSO: it's the only concept that can capture the P10 if it turns out to be true.",
+          "next": "end-overbuilt",
+          "points": 2,
+          "feedback": "Designing for the P10 means a 90% chance you've overbuilt. Look at the P90 column: US$520m negative. Facilities should fit the likely field, with a plan to expand, not the dream field."
+        },
+        {
+          "label": "The phased tieback: nearly as good at P50, best in the low case, and it keeps the option to expand once real production data comes in.",
+          "next": "n5",
+          "points": 10,
+          "feedback": "This is how seasoned planners think: robustness and options. Phase 1 teaches you how the reservoir behaves, and you invest more only when the data justifies it. Giving up a little P50 value to survive the P90 case is usually smart."
+        },
+        {
+          "label": "The full tieback: highest P50 NPV wins.",
+          "next": "n5",
+          "points": 7,
+          "feedback": "Defensible, and many companies would choose it. But the phased plan is almost as good in the middle case and much safer in the low case. Don't rank projects on a single number when the uncertainty is this wide."
+        }
+      ]
+    },
+    "n5": {
+      "title": "The Gate 3 slide",
+      "text": "Funmi asks you to draft the single decision slide for the board's Gate 3 meeting next week. An hour later a note arrives from the CEO's office: 'Keep it simple and positive. The market reacted badly to the last well, and the board is tired of uncertainty.'",
+      "choices": [
+        {
+          "label": "Lead with the P10 upside to rebuild enthusiasm after the disappointing well.",
+          "next": "end-massaged",
+          "points": 1,
+          "feedback": "Selling the upside to fix a mood is how expectations and reality drift apart. The board needs to understand the most likely outcome, not the best one."
+        },
+        {
+          "label": "Show only the P50 volume and NPV, as requested: one number is simpler for the board.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "You followed the instruction, but a single number hides the risk. If the low case arrives and the board never saw it, you lose credibility, and the board loses the chance to plan for it."
+        },
+        {
+          "label": "Show the full P90/P50/P10 range, the concept comparison and the top remaining risks with mitigations, headlined by the robust phased plan.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Simple doesn't mean hiding the range. Boards make better decisions, and trust you more, when they see the downside and how it's managed. A clear headline plus honest uncertainty is the professional standard."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Small field, smart money",
+      "text": "The board approves the phased tieback. First oil arrives in 2028, earlier than the FPSO plan would have managed. The first three wells perform close to P50, so the company sanctions phase 2 a year later with real data in hand. Total spend is less than half the original FPSO plan, and the project earns its cost of capital even in the low case. At the next investor day the CFO points to Udo as an example of capital discipline. Funmi forwards you the board minutes with one line: 'Good call on the appraisal.'",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Right project, thin story",
+      "text": "The board approves the phased tieback, but only ever saw the P50. When phase 1 wells come in at the lower end, the board is surprised and asks why nobody warned them. The project is still profitable thanks to the robust concept, but phase 2 is delayed while a review team re-checks everything. You learn that the range is part of the answer, not a detail.",
+      "choices": []
+    },
+    "end-walkaway": {
+      "end": "ok",
+      "title": "Value left on the table",
+      "text": "The company relinquishes the licence. Two years later a smaller independent picks up the block, ties the field back to the same partner platform and produces about 60 million barrels profitably. Your company avoided a loss, but missed a solid project because it only tested one development concept. Lesson: an 'uneconomic' field is often only uneconomic for one particular plan.",
+      "choices": []
+    },
+    "end-overbuilt": {
+      "end": "bad",
+      "title": "The FPSO that was too big",
+      "text": "The company commits to a large FPSO before the field is properly understood. Development drilling later finds the oil-water contact much shallower than hoped: the field holds about 45 million recoverable barrels. The vessel runs at under half its capacity, the day-rate continues for ten years, and the company writes down over US$500 million. The share price falls far below where it was before the discovery. A post-project review lists the root cause in one line: 'Development sanctioned on a single well.'",
+      "choices": []
+    },
+    "end-massaged": {
+      "end": "bad",
+      "title": "When the numbers were steered",
+      "text": "The optimistic case becomes the official story. Months later a partner's independent review, and then production data, show the volumes were inflated by inputs that no new data supported. The project is cut back, the company restates its resources, and the regulator and partners lose trust in the team. Several people's careers stall, including the people who simply went along with it. In this industry, credibility is the one asset you can't book back.",
+      "choices": []
+    }
+  },
+  "debrief": "A discovery well proves oil exists; it doesn't prove how much. Senior planners ask one question at every stage gate: 'What is the biggest uncertainty, and what is the cheapest way to reduce it before the next irreversible commitment?' Appraisal wells are placed for information, not headlines, and bad news delivered early is a success because it is cheap. Once volumes are known, fit the development to the field: phased developments and tiebacks keep options open and survive the low case. Finally, present ranges honestly. Leaders can manage risk they can see. They can't manage what was hidden from them to keep a meeting positive.",
+  "real": "Stage-gate processes (sometimes called front-end loading) are standard across major operators because of the cost of rushing. Edward Merrow's book Industrial Megaprojects (2011), based on Independent Project Analysis data, reported that about 65% of industrial megaprojects failed to meet their business objectives, often due to weak front-end definition. Phased developments and subsea tiebacks to existing hosts are the industry's standard answer for small and uncertain discoveries."
+}

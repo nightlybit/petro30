@@ -1,0 +1,141 @@
+{
+  "id": "lng-supply-crunch",
+  "title": "LNG crunch: who gets the cargoes?",
+  "area": "Natural gas & LNG",
+  "after": 20,
+  "days": [
+    20,
+    23
+  ],
+  "minutes": 7,
+  "role": "You are a commercial analyst in the shipping and marketing team of a West African LNG export plant.",
+  "setting": "Late November. Winter is coming in Europe and North Asia, storage is tight, and spot LNG prices are high. Overnight, floods and a damaged gas supply pipeline upstream have cut the feed gas reaching your plant by about 30%. Engineers expect repairs to take around six weeks. Your annual delivery programme (ADP) has 12 cargoes scheduled in that period: 9 to long-term buyers under sale and purchase agreements (SPAs), and 3 sold short-term on the spot market. Every cargo is worth US$40-60 million.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "First move",
+      "text": "8am crisis meeting. Your boss, the marketing manager, asks: 'What do we do first?' Legal is on the line. One person wants to wait a week in case supply recovers faster. Another wants to declare force majeure (FM) on every contract right now, 'to be safe'.",
+      "data": "Feed gas: 2,900 -> about 2,000 MMscf/d for an estimated 6 weeks\nCargoes possible in 6 weeks: about 8 of 12\nSPAs: FM clauses require prompt written notice with details of the event\nSpot cargoes: sold on short-term deals, some with FM provisions",
+      "choices": [
+        {
+          "label": "Give buyers prompt written notice with facts, check with legal that the event fits each SPA's FM definition, and rebuild the delivery programme on realistic gas supply.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Right. FM clauses usually require prompt notice, so waiting can cost you the protection. Checking each contract's definition matters because FM only covers what the contract says it covers. Buyers also need time to find replacement gas."
+        },
+        {
+          "label": "Declare FM on all 12 cargoes immediately to protect the company legally.",
+          "next": "n2",
+          "points": 5,
+          "feedback": "Fast, but too broad. FM normally excuses only the volumes actually affected by the event. You can still make about 8 cargoes, so a blanket declaration overclaims, invites disputes and damages trust."
+        },
+        {
+          "label": "Wait a week to see if repairs go faster, so you don't alarm buyers unnecessarily.",
+          "next": "n2",
+          "points": 2,
+          "feedback": "Silence feels kind but is dangerous: late notice can invalidate your FM claim and leaves buyers no time to plan. In LNG, a reputation for early, honest communication is worth more than one week of calm."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The allocation",
+      "text": "You can make about 8 cargoes. A senior trader pulls you aside: 'The spot cargoes are priced at US$18 per MMBtu. The term cargoes are oil-indexed at about US$11. Claim FM on four term cargoes and keep all three spot ones. FM covers us; it's a gas shortage either way.'",
+      "data": "Term SPA cargoes: 9 (oil-indexed, about US$11/MMBtu)\nSpot/short-term cargoes: 3 (about US$18/MMBtu)\nCargo size: about 3.5 million MMBtu\nPrice gap per cargo: about US$24 million",
+      "choices": [
+        {
+          "label": "Allocate available cargoes according to the SPAs' FM and allocation clauses, meeting committed term obligations fairly and cutting uncommitted or spot volumes first.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is the professional and legal line. FM doesn't let you choose which customers to fail based on price. Using an FM event to redirect cargoes to higher-priced buyers is the kind of behaviour that ends in arbitration and destroys long-term relationships."
+        },
+        {
+          "label": "Cut every buyer's volume by the same percentage, spot and term alike.",
+          "next": "n3",
+          "points": 6,
+          "feedback": "Pro-rata sharing feels fair and is close to what many contracts require. But it may ignore differences in priority between firm term commitments and spot deals. Check each contract's allocation rules rather than applying one formula."
+        },
+        {
+          "label": "Follow the trader: keep the spot cargoes and claim FM on four term cargoes.",
+          "next": "end-arbitration",
+          "points": 0,
+          "feedback": "Tempting: about US$100 million more revenue on paper. But FM excuses failure caused by the event; it doesn't excuse choosing to sell elsewhere. Buyers can see where your ships went. This is how billion-dollar arbitration cases start."
+        }
+      ]
+    },
+    "n3": {
+      "title": "The buyer who needs it anyway",
+      "text": "A European utility whose term cargo is cut calls your boss. They have a delivered (DES) contract and a cold winter coming: 'We need that cargo. What can you do?' Your company also has a trading arm that can buy LNG cargoes on the global market.",
+      "data": "Their contract price: about US$11/MMBtu\nReplacement spot cargo, delivered Europe: about US$17.50/MMBtu\nCargo size: about 3.5 million MMBtu\nCost of covering it at your own expense: about US$23 million",
+      "choices": [
+        {
+          "label": "Buy a replacement cargo at your own expense, about US$23 million, to keep the customer happy.",
+          "next": "n4",
+          "points": 4,
+          "feedback": "Generous, but you'd be paying for an obligation that FM legitimately suspends, without board approval and without being asked. It also sets an expensive precedent with every other buyer. There are cheaper ways to show good faith."
+        },
+        {
+          "label": "Share the FM evidence openly, offer to source a replacement through your trading arm at transparent cost, and propose a make-up cargo when supply recovers.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "This keeps the legal position clear while acting like a long-term partner. The buyer gets options and transparency, and you protect a relationship that may run for 20 years. In LNG, contracts set the rules but relationships decide renewals."
+        },
+        {
+          "label": "Tell them firmly that FM applies and it's not your problem.",
+          "next": "n4",
+          "points": 3,
+          "feedback": "Legally you may be right, but 'not our problem' to a 20-year customer in a cold winter is remembered at contract renewal time. You can hold your legal position and still help find solutions."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The off-spec offer",
+      "text": "The upstream supplier calls: they can send an extra 300 MMscf/d from another field, but that gas has about twice your design CO2 content. Operations is keen: 'More gas, more cargoes.' Your process engineer reminds you that CO2 must be removed to about 50 ppm before liquefaction or it freezes in the main cryogenic heat exchanger.",
+      "choices": [
+        {
+          "label": "Take all of it; a supply crisis is the time to push the plant.",
+          "next": "end-freeze",
+          "points": 1,
+          "feedback": "Pushing past the acid gas removal capacity sends CO2 into the cold section, where it freezes solid and blocks the heat exchanger. A crisis is exactly the wrong time to lose a whole train for weeks."
+        },
+        {
+          "label": "Accept only what the acid gas removal unit can actually treat after the process engineers check its capacity, even if it means a lower train rate.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Exactly. Every LNG train has a design envelope. Extra gas is only useful if the plant can clean it. Respecting the engineers' limits gets you extra cargoes without risking the train itself."
+        },
+        {
+          "label": "Refuse it entirely; off-spec gas is never worth the risk.",
+          "next": "end-ok",
+          "points": 5,
+          "feedback": "Safe, but you didn't ask the engineers what the plant can actually handle. Many plants have some spare treating capacity. A blanket 'no' may leave a cargo or two on the table during a shortage."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Through the winter with trust intact",
+      "text": "With careful allocation and some extra treatable gas, the plant delivers 9 of the 12 cargoes. Every buyer receives clear notices and evidence. The European utility takes a replacement cargo through your trading arm and a make-up cargo in spring. No buyer challenges the FM claim. When two SPAs come up for renewal a year later, both buyers extend, citing 'reliability in a crisis', even though you missed cargoes. Your boss asks you to write the company's FM playbook.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Correct, but cautious",
+      "text": "Your contract handling is sound and no buyer disputes the FM. But by refusing all off-spec gas without checking the plant's capacity, you deliver 8 cargoes when 9 were possible. That is roughly US$40 million of revenue left on the table during the best prices of the year. The post-event review recommends that commercial and process teams plan together, so 'safe' decisions are also informed ones.",
+      "choices": []
+    },
+    "end-arbitration": {
+      "end": "bad",
+      "title": "The ships were tracked",
+      "text": "The term buyers check satellite ship-tracking data and notice that your plant kept loading cargoes for spot buyers while claiming FM on theirs. Two buyers launch arbitration, claiming hundreds of millions in damages for the price gap. Internal emails about 'FM covering us' are disclosed. The company settles at a large loss, one buyer refuses to renew its contract, and the episode becomes a cautionary tale at industry conferences.",
+      "choices": []
+    },
+    "end-freeze": {
+      "end": "bad",
+      "title": "Frozen train",
+      "text": "The acid gas removal unit can't keep up. CO2 slips into the cold section and freezes, blocking passages in the main cryogenic heat exchanger. The train trips and must be warmed up, cleaned and restarted, a process taking weeks. Instead of gaining cargoes, the plant loses three more. Buyers now face a second, self-inflicted shortfall that FM may not cover.",
+      "choices": []
+    }
+  },
+  "debrief": "LNG is a chain of contracts as much as a chain of equipment. When supply is cut, professionals act in a clear order: tell buyers early with facts, check that the event really fits each contract's force majeure definition, and allocate what you can make according to the contracts, not according to who pays most today. FM excuses what the event prevents; it never licenses selling elsewhere at a higher price. Treat long-term buyers as partners and offer solutions alongside legal positions. And when operations offers 'more gas', respect the plant's design envelope: in LNG, impurities like CO2 can freeze and stop a train.",
+  "real": "Nigeria LNG declared force majeure in October 2022 after severe flooding disrupted gas supply to its Bonny plant, following earlier supply problems linked to pipeline theft and damage. Freeport LNG in Texas was shut for months after a fire in June 2022. In March 2026 QatarEnergy declared force majeure after attacks on its LNG infrastructure. Long-term SPAs and FM clauses decided who received gas in each case."
+}

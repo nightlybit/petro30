@@ -1,0 +1,135 @@
+{
+  "id": "reserves-under-pressure",
+  "title": "The year-end reserves email",
+  "area": "Exploration & reserves",
+  "after": 9,
+  "days": [
+    7,
+    8,
+    9
+  ],
+  "minutes": 7,
+  "role": "You are a reservoir engineer in the corporate reserves team of a listed international oil company that reports under US SEC rules.",
+  "setting": "Second week of December. Year-end reserves numbers lock in ten days. Analysts track one figure closely: the reserve replacement ratio (RRR), the barrels you added this year divided by the barrels you produced. Below 100% means the company is shrinking. This year, without help, RRR will be about 78%. Everyone's bonus has a reserves component. At 7:40pm, an email from the Vice President of Exploration lands in your inbox, copied to your boss.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "'Book Marula'",
+      "text": "The email reads: 'We need Marula on the books this year. 150 MMboe proved gets us over 100% RRR. The oil is there: two wells, great pay. Please make it happen.' You open the Marula file. It is a deepwater discovery and the rocks look good, but you notice what is missing.",
+      "data": "Marula (deepwater discovery)\nWells: 2 (discovery + 1 appraisal)\nRecoverable: P90 110 | P50 180 | P10 260 MMboe\nDevelopment concept: not selected (FPSO vs tieback still open)\nFID: none | Partner budget approval: none\nGas export route: not agreed with government\nCompany status: 'pre-FEED'",
+      "choices": [
+        {
+          "label": "Offer to book the P90 of 110 MMboe: that is the 'reasonable certainty' number, so it's defensible.",
+          "next": "n2",
+          "points": 4,
+          "feedback": "You've got the volume concept right: proved is about a high-confidence (P90-like) number. But you missed the commercial test. Without a committed development, even the P90 volume is not a reserve yet. Reserves are volumes in a project, not just in rocks."
+        },
+        {
+          "label": "Reply that Marula can't be booked as proved yet: there is no adopted, funded development plan. Report it as contingent resources and list what is needed to book it.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Correct. Under SEC rules, proved reserves need reasonable certainty about the volume AND a committed project: economic at SEC prices, with a development plan adopted and wells scheduled within five years. Geology alone isn't enough. Under PRMS, Marula is a contingent resource."
+        },
+        {
+          "label": "Suggest a compromise: book 50 MMboe as proved now and the rest later.",
+          "next": "n2",
+          "points": 2,
+          "feedback": "Splitting the difference feels reasonable, but the problem isn't the size of the number. The project isn't committed, so the correct proved figure today is zero. Compromising on a rule is still breaking it, just more quietly."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The phone call",
+      "text": "Ten minutes later the VP calls you directly. 'Shell's 2004 problem was booking barrels that weren't there. Marula's oil IS there. Legal says an adopted development plan is a judgement call. The board will approve a development plan in principle next week. That's adoption. Don't be the person who costs this company its RRR.'",
+      "choices": [
+        {
+          "label": "Say nothing to the VP and email the external auditors anonymously tonight.",
+          "next": "n3",
+          "points": 5,
+          "feedback": "Your instinct to protect integrity is right, and whistleblowing channels exist for good reason. But going external first skips the internal controls that exist to handle this, and it burns trust. Escalate internally first, in writing; go further only if that fails."
+        },
+        {
+          "label": "Accept the board's plan in principle as 'adoption' and book Marula. It's technically the board's decision.",
+          "next": "end-restated",
+          "points": 1,
+          "feedback": "Note the VP's claim is half true: Shell's 2004 restatement included large undeveloped projects where the hydrocarbons did exist but the projects weren't committed. That is exactly Marula's situation. An approval with no money, partners or export route is not commitment."
+        },
+        {
+          "label": "Stay calm, explain the criteria in writing, and propose taking the question to the independent Reserves Committee with your analysis documented.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is the professional move. You don't fight the VP alone or give in; you use the governance system designed for exactly this pressure. Writing it down protects the company and you. A plan 'in principle' without funding, partner approval or a gas route is not a firm commitment."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Finding honest barrels",
+      "text": "The Reserves Committee rules that Marula stays a contingent resource. Then the VP asks you to find every legitimate addition across the portfolio. You review three candidates in Tondo, a producing field. One assumes the production licence, which expires in 2029, will be extended. The government has said only that it will 'review applications in 2028'.",
+      "data": "Candidate additions (proved, MMboe)\nA) Tondo infill wells: sanctioned, budgeted, rig contracted: +18\nB) Tondo performance revision: 3 years of data show strong aquifer support: +12\nC) Tondo life extension to 2039, assuming licence renewal: +25",
+      "choices": [
+        {
+          "label": "Book A and B; leave C out until the licence extension is granted or reasonably certain.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Spot on. A is a committed project. B is a technical revision backed by real production data, which is exactly how proved reserves should grow. C depends on a government decision that hasn't been made; volumes beyond licence expiry need reasonable certainty of renewal."
+        },
+        {
+          "label": "Book A, B and C: licences in this country are almost always renewed.",
+          "next": "n4",
+          "points": 4,
+          "feedback": "Sometimes a strong renewal track record can support booking beyond expiry, but 'almost always' plus a government that has only promised a review is a thin basis. If the renewal stalls, you'll have to debook publicly. Be conservative with proved."
+        },
+        {
+          "label": "Book only A: performance revisions are too subjective to count.",
+          "next": "n4",
+          "points": 6,
+          "feedback": "Cautious, but too cautious. Upward revisions based on solid production history are a normal, legitimate part of reserves reporting. Being conservative doesn't mean ignoring real evidence."
+        }
+      ]
+    },
+    "n4": {
+      "title": "The annual report draft",
+      "text": "RRR will be about 85%: honest, but below 100%. Two days later you see the draft annual report. The CEO's letter says 'our resource base grew strongly' and an investor slide shows a bar labelled 'Reserves additions incl. Marula: 104%'. Investor Relations says it's 'just a presentation slide, not the official reserves table.'",
+      "choices": [
+        {
+          "label": "Flag it to your boss and the Reserves Committee: the slide mixes contingent resources into a reserves metric and could mislead investors.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Right. Public statements must match the official reserves disclosures. Mixing categories on a slide is exactly the kind of thing regulators examine. Labelled correctly, as 'resources added, including contingent', the good news about Marula can still be told."
+        },
+        {
+          "label": "Suggest IR keep the 104% figure but add a small footnote saying 'includes Marula'.",
+          "next": "end-ok",
+          "points": 3,
+          "feedback": "A footnote doesn't fix a headline that uses the wrong category. Calling contingent resources 'reserves additions' is the problem; the fix is correct labelling, not small print."
+        },
+        {
+          "label": "Let it go: the official SEC table is correct, and slides aren't your responsibility.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "The formal filing is right, which is the most important part. But investors read slides and letters too, and misleading presentation creates real legal and trust risk. If you see it, raising it is part of the job."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "A boring number you can defend",
+      "text": "The company reports 85% RRR with clear categories, and separately reports a large addition to contingent resources from Marula. The share price dips 2% for a day. Eighteen months later Marula reaches FID with partners and a gas agreement in place, and is booked as proved with full audit support. The VP, after a tense month, tells your boss: 'Glad someone held the line.' Your name becomes known in the company for the right reason: your numbers can be trusted.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Clean table, messy story",
+      "text": "The official reserves filing is correct, but the investor slide claiming 104% causes trouble. An analyst notices the mismatch and asks about it on the results call. The CFO has to explain that the slide included contingent resources. No rules were technically broken in the filing, but the company looks careless, and the internal review asks why nobody in the reserves team raised it before publication.",
+      "choices": []
+    },
+    "end-restated": {
+      "end": "bad",
+      "title": "The restatement",
+      "text": "Marula is booked as 150 MMboe proved. The following year the partners can't agree on a concept, the gas export deal stalls, and FID slips beyond five years. The auditors force a debooking. The company announces a reserves restatement, its shares fall sharply, the regulator opens an inquiry, and shareholders file lawsuits. Internal emails, including yours, are read by lawyers. The VP leaves the company. Your reserves sign-off sits in the evidence file.",
+      "choices": []
+    }
+  },
+  "debrief": "Reserves are not just a geology number; they are a statement to the financial world that a volume is discovered, recoverable, commercial and committed. Under SEC rules and PRMS, a great discovery without a committed, funded development is a contingent resource, not a reserve. Pressure to hit RRR targets is normal in every listed company, and the system has defences: written criteria, an independent reserves committee, external auditors. A professional uses those defences calmly and in writing, books every barrel that legitimately qualifies, and refuses the ones that don't. Over a career, your credibility is worth more than any one year's metric.",
+  "real": "In January 2004 Shell recategorised about 3.9 billion barrels of oil equivalent, roughly a fifth of its proved reserves, later rising to about 4.5 billion. Many of the barrels were in projects not yet committed, such as the Gorgon gas project in Australia. Chairman Sir Philip Watts and E&P head Walter van de Vijver left in March 2004, and Shell paid US$120 million to the SEC and £17 million to the UK FSA."
+}

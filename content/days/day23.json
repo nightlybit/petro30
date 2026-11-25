@@ -1,0 +1,210 @@
+{
+  "day": 23,
+  "week": 4,
+  "title": "Oil markets & trading: how a barrel gets its price",
+  "theme": "Markets",
+  "minutes": 50,
+  "mindset": "There is no single 'oil price' - there are benchmarks, differentials and a forward curve, and the shape of that curve tells you more about the market than today's headline number.",
+  "cards": [
+    {
+      "title": "Physical vs paper barrels",
+      "body": "The oil market has two layers. **Physical** trading moves real cargoes: a refiner buys 1 million barrels of Bonny Light for loading next month. **Paper** trading uses financial contracts - **futures**, swaps and options - that track oil prices, and most never end in a delivery. Paper volumes are many times physical volumes. Think of physical as buying a house and paper as betting on (or insuring against) house prices. Both matter: paper markets discover prices and let companies hedge; physical markets keep refineries supplied."
+    },
+    {
+      "title": "The benchmarks: Brent, WTI, Dubai",
+      "body": "Thousands of crudes are priced off a few **benchmarks**. **Brent** (North Sea) prices most of the world's crude, including West African grades. Its physical version, **Dated Brent**, is assessed daily by Platts from a basket of North Sea grades - and, since June 2023, US WTI Midland cargoes delivered to Europe. **WTI** prices US crude, with futures delivered at Cushing, Oklahoma. **Dubai/Oman** prices Middle East crude sold to Asia. Price reporting agencies like **Platts** and **Argus** publish the daily assessments contracts depend on."
+    },
+    {
+      "title": "Differentials and official selling prices",
+      "body": "A specific crude sells at a **differential** to its benchmark: e.g. 'Dated Brent plus US$1.50'. Light, sweet grades that yield lots of diesel and petrol (like Bonny Light) often trade at a premium; heavy, sour grades at a discount. National oil companies publish monthly **official selling prices (OSPs)**: NNPC for Nigerian grades, Saudi Aramco for Arab Light to each region. Traders watch Aramco's OSPs closely as a signal of how the Saudis see the market. Like a used car's price: the benchmark is the model's average, the differential reflects this car's condition."
+    },
+    {
+      "title": "Futures: promises with a price tag",
+      "body": "A **futures contract** is a standardised promise to buy or sell oil at a set price on a future date, traded on an exchange (NYMEX for WTI, ICE for Brent). One contract is 1,000 barrels. Producers **hedge** by selling futures to lock in prices; airlines and refiners buy them to cap costs. Speculators take the other side for profit. Mexico has famously run a large annual oil hedge through options to protect its budget. Like a fixed-price phone plan: you give up upside to remove nasty surprises."
+    },
+    {
+      "title": "Contango and backwardation",
+      "body": "Plot futures prices by month and you get the **forward curve**. In **backwardation**, near-month prices are above later months: the market is tight and wants oil *now*. In **contango**, later months are higher: oil is plentiful, and the market pays you to store it. In deep contango (like spring 2020), traders buy cheap oil, store it in tanks or even on tankers, and sell futures at higher prices - 'floating storage'. Traders read the curve the way doctors read a pulse."
+    },
+    {
+      "title": "What moves prices",
+      "body": "Prices balance **supply** (OPEC+ quotas, US shale, outages) and **demand** (economic growth, China, seasons), with **inventories** as the scoreboard: rising stocks push prices down. **OPEC+** (OPEC plus Russia and others, formed in 2016) adjusts output to steer prices. Geopolitics adds risk premiums: the 1973 embargo quadrupled prices; Brent hit about US$147 in July 2008, fell below US$30 in early 2016, and spiked to about US$128 at a March 2022 close after Russia invaded Ukraine. In 2024 it averaged roughly US$80."
+    },
+    {
+      "title": "Who trades oil",
+      "body": "Players include **oil majors' trading arms** (Shell, BP, TotalEnergies), **independent traders** (Vitol, Trafigura, Glencore, Gunvor, Mercuria), **NOC trading arms** (Saudi Aramco Trading, NNPC Trading), refiners, banks and hedge funds. Traders profit from **arbitrage**: buying where oil is cheap and selling where it is dear, after shipping costs, and from time spreads and quality differences. Their job is as much logistics and risk management as price-guessing. Strict position limits and risk controls keep one bad bet from sinking the firm."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Hedging a producer's revenue",
+      "analogy": "Like a farmer agreeing today to sell next year's harvest at a fixed price, so a price crash won't bankrupt the farm.",
+      "how": [
+        "A producer expects 1 million barrels next year and fears prices will fall.",
+        "It sells 1,000 futures contracts (1,000 bbl each) at, say, US$75 for delivery next year (or buys put options as price insurance).",
+        "If prices fall to US$55, the physical sale earns less, but the futures gain US$20/bbl, offsetting the loss.",
+        "If prices rise to US$95, the futures lose, but physical sales gain - the net price stays near US$75."
+      ],
+      "thinking": "Pros hedge to protect **cash flow** for debt and capex, not to make bets. They ask: what price do we need to survive (breakeven), and how much of our production should be locked in? US shale companies often hedge a large share of next year's output; majors usually don't, because their balance sheets absorb swings.",
+      "risks": "Over-hedging (selling more than you produce), margin calls draining cash when prices rise, and basis risk - your crude's price moving differently from the benchmark you hedged.",
+      "best": "Hedge a set percentage of forecast production under a board-approved policy, match the benchmark to your crude, and keep cash for margin calls."
+    },
+    {
+      "name": "Reading the forward curve",
+      "analogy": "Like a weather forecast for prices: the shape tells you whether the market expects a shortage now or a glut later.",
+      "how": [
+        "Collect settlement prices for each futures month (e.g. the next 12-24 months).",
+        "Compare the front month with later months: front higher = backwardation, later higher = contango.",
+        "Measure the spread (e.g. month 1 minus month 6) and compare with storage costs.",
+        "Cross-check with inventory data (EIA weekly stocks, OECD stocks)."
+      ],
+      "thinking": "Pros say 'the spreads don't lie': headline prices can be pushed by sentiment, but time spreads reflect physical tightness. If contango exceeds storage costs, expect inventories to build; if backwardation is steep, expect stocks to be drawn.",
+      "risks": "Misreading a curve during expiry week (prices can behave strangely as contracts expire), ignoring storage limits, and assuming the curve predicts future spot prices - it doesn't reliably.",
+      "best": "Track the curve daily, pair it with inventory and refinery data, and understand contract expiry and delivery rules."
+    }
+  ],
+  "story": {
+    "title": "Negative WTI, 20 April 2020",
+    "body": "COVID-19 lockdowns crushed oil demand by roughly 20 million bbl/d in April 2020. Oil piled up and storage at Cushing, Oklahoma - the delivery point for WTI futures - was filling fast. On 20 April, the day before the May WTI contract expired, holders who could not take physical delivery had to dump contracts at any price. It settled at **minus US$37.63** per barrel: sellers paid buyers to take oil. Brent, which is cash-settled, stayed positive. Lessons: understand contract delivery mechanics, storage is finite, and 'paper' oil becomes very physical at expiry."
+  },
+  "hunt": "A junior analyst's note: 'Front-month Brent: US$80. Six-month future: US$86. Tank storage costs US$0.50/bbl/month, financing about US$0.40/bbl over six months. The market is in backwardation, so we should sell our oil now rather than store it.' What is the problem?\n\nAnswer: The curve is in contango, not backwardation - later prices are higher. The spread is US$6, while the full cost of carry is about 6 x 0.50 + 0.40 = US$3.40. So storing and selling forward (locking in with futures) earns roughly US$2.60/bbl. The analyst mislabelled the curve and drew the wrong conclusion. Before deciding, also check that tank space is actually available.",
+  "lab": {
+    "title": "Price a cargo and test a storage play",
+    "goal": "Price a West African cargo off Dated Brent and check if a contango storage trade pays.",
+    "steps": [
+      "Price a 950,000 bbl Bonny Light cargo at Dated Brent plus a differential.",
+      "Calculate the cost of carry for six months of storage.",
+      "Compare it with the contango spread.",
+      "Count the futures contracts needed to hedge a 2 million barrel VLCC."
+    ],
+    "numbers": [
+      {
+        "label": "Cargo value (illustrative prices)",
+        "calc": "Dated Brent US$78 + US$1.50 differential = US$79.50; 950,000 x 79.50 = about US$75.5 million",
+        "explain": "A typical Nigerian cargo is about 950,000-1,000,000 barrels; its value moves about US$1 million for every US$1/bbl change."
+      },
+      {
+        "label": "Cost of carry",
+        "calc": "Storage 0.50 x 6 = US$3.00; financing 60 x 6% x 6/12 = US$1.80; total US$4.80/bbl",
+        "explain": "Holding oil costs storage plus the interest on the money tied up."
+      },
+      {
+        "label": "Contango profit",
+        "calc": "Six-month future US$66 - spot US$60 - carry US$4.80 = US$1.20/bbl; x 2 million bbl = US$2.4 million",
+        "explain": "The trade only works when the spread exceeds the full carry cost."
+      },
+      {
+        "label": "Hedge size",
+        "calc": "2,000,000 / 1,000 = 2,000 futures contracts",
+        "explain": "Each futures contract covers 1,000 barrels."
+      }
+    ],
+    "answer": "The cargo is worth about US$75.5 million; the storage play earns about US$1.20/bbl (US$2.4 million on a VLCC) because the US$6 contango beats the US$4.80 carry; hedging it needs 2,000 contracts."
+  },
+  "tech": {
+    "title": "Tech edge: a cash-and-carry calculator",
+    "why": "Trading houses hire developers and 'quants' to build pricing tools, risk systems (P&L, value-at-risk), forward-curve databases and cargo-tracking models using ship (AIS) data. Python is standard on trading desks. Free data to practise on: EIA weekly petroleum status reports and spot prices, CFTC Commitments of Traders positions, and OPEC's Monthly Oil Market Report (MOMR). Combining code with market literacy makes you rare and valuable.",
+    "lang": "python",
+    "code": "# Is a contango storage play profitable? Cash-and-carry check\nspot = 60.00            # US$/bbl buy physical crude now\nfuture_6m = 66.00       # US$/bbl sell 6-month futures today (locks the price)\nstorage_month = 0.50    # US$/bbl/month tank (or ship) cost\ninterest = 0.06         # annual financing cost\nmonths = 6\nbarrels = 2_000_000     # roughly one VLCC\n\ncarry = storage_month * months + spot * interest * months / 12\nprofit_bbl = future_6m - spot - carry\nprint(f\"Structure: {'contango' if future_6m > spot else 'backwardation'}, \"\n      f\"spread ${future_6m - spot:.2f}\")\nprint(f\"Cost of carry ${carry:.2f}/bbl -> profit ${profit_bbl:.2f}/bbl\")\nprint(f\"On {barrels:,} bbl: ${profit_bbl * barrels / 1e6:.1f} million\")\nprint(f\"Futures contracts to hedge: {barrels // 1000:,} (1,000 bbl each)\")",
+    "explain": "The code checks the curve shape, computes the cost of carry (storage plus financing) and the profit per barrel and per VLCC, and the number of futures contracts needed to lock it in. Extend it by looping over a list of monthly futures prices to find the most profitable storage horizon, or plot a forward curve with matplotlib."
+  },
+  "terms": [
+    {
+      "term": "Dated Brent",
+      "def": "The daily assessed price of physical North Sea crude cargoes loading soon; the main benchmark for most of the world's crude, including Nigerian grades.",
+      "use": "Bonny Light is trading at Dated Brent plus US$1.20 this month."
+    },
+    {
+      "term": "Futures contract",
+      "def": "A standardised exchange-traded agreement to buy or sell a fixed quantity (1,000 bbl for oil) at a set price on a future date.",
+      "use": "We sold December futures to lock in US$75 for that production."
+    },
+    {
+      "term": "Contango",
+      "def": "A forward curve shape where future prices are higher than near-term prices, signalling ample supply and rewarding storage.",
+      "use": "With this much contango, traders are chartering tankers just to store crude."
+    },
+    {
+      "term": "Backwardation",
+      "def": "A forward curve shape where near-term prices are higher than future prices, signalling a tight market that wants oil now.",
+      "use": "Steep backwardation tells me inventories are low - nobody wants to store."
+    },
+    {
+      "term": "Official selling price (OSP)",
+      "def": "The monthly price, usually a differential to a benchmark, that a national oil company sets for its crude grades.",
+      "use": "Aramco cut its Asian OSP, so they must be worried about demand."
+    },
+    {
+      "term": "Hedging",
+      "def": "Using futures, swaps or options to reduce exposure to price swings, giving up some upside for certainty.",
+      "use": "We've hedged 60% of next year's output, so our capex plan is safe even at US$55."
+    },
+    {
+      "term": "Arbitrage",
+      "def": "Profiting from price differences between locations, times or qualities, after transport and other costs.",
+      "use": "The WTI-Brent spread is wide enough to open the arbitrage to ship US crude to Europe."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why did May 2020 WTI futures go negative while Brent stayed positive?",
+      "options": [
+        "Brent oil is higher quality",
+        "WTI futures require physical delivery at Cushing, where storage was almost full; Brent futures are cash-settled",
+        "OPEC+ only cut WTI production",
+        "The US government banned oil storage"
+      ],
+      "answer": 1,
+      "why": "Holders of expiring WTI contracts had to take physical barrels at a full hub, so they paid others to take them. Brent futures settle in cash."
+    },
+    {
+      "q": "The forward curve flips from backwardation into steep contango. What does this most likely indicate?",
+      "options": [
+        "Supply is tight",
+        "Demand is booming",
+        "Inventories are building and oil is plentiful",
+        "Storage is becoming cheaper"
+      ],
+      "answer": 2,
+      "why": "Contango signals oversupply: the market rewards holders for storing oil until later."
+    },
+    {
+      "q": "A US shale company hedges 70% of next year's output at US$70. Prices rise to US$90. What happened?",
+      "options": [
+        "It lost on the hedged volumes relative to market, but secured predictable cash flow",
+        "It made extra profit on all volumes",
+        "Its hedge was cancelled automatically",
+        "It must stop producing"
+      ],
+      "answer": 0,
+      "why": "Hedging gives up upside on hedged volumes in exchange for protection; it's insurance, not a bet."
+    },
+    {
+      "q": "Why does a Nigerian crude grade trade at a differential to Dated Brent rather than at its own independent price?",
+      "options": [
+        "Nigeria is required by OPEC to use Brent",
+        "Brent is the only crude in the world",
+        "Nigerian crude is always cheaper than Brent",
+        "Benchmarks provide a liquid, transparent reference; each grade's quality and location set its premium or discount"
+      ],
+      "answer": 3,
+      "why": "Pricing off a deep, liquid benchmark plus a quality/location differential is simpler and more transparent than pricing each grade from scratch."
+    },
+    {
+      "q": "Saudi Aramco raises its OSP to Asia sharply. What might traders infer?",
+      "options": [
+        "Aramco expects demand weakness",
+        "Aramco sees strong Asian demand or tight supply",
+        "Aramco is leaving OPEC",
+        "Asian refineries are closing"
+      ],
+      "answer": 1,
+      "why": "OSP increases usually signal confidence in demand and market tightness."
+    }
+  ],
+  "talk": {
+    "scenario": "In an interview for a commercial analyst role, you're asked: 'What does the oil forward curve tell you right now, and why should a producer care?'",
+    "model": "I'd look first at the time spreads rather than the headline price. If the curve is in backwardation, the market is tight and inventories are being drawn; in contango, supply is ample and storage pays. For a producer, the curve shows the prices it can lock in through hedging - in contango, forward sales may be above spot, which supports hedging next year's output. I'd cross-check with EIA and OECD inventory data and OPEC+ decisions before drawing conclusions."
+  },
+  "reflect": "Explain to a friend in three sentences why oil was briefly worth less than zero in April 2020. What does it teach you about the difference between paper and physical barrels?"
+}

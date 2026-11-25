@@ -1,0 +1,210 @@
+{
+  "day": 24,
+  "week": 4,
+  "title": "Project economics & contracts: does this field make money?",
+  "theme": "Economics & Contracts",
+  "minutes": 50,
+  "mindset": "Oil in the ground is not value - value is discounted cash flow after the government's share, shared among partners under contracts, so economics and fiscal terms decide which barrels ever get produced.",
+  "cards": [
+    {
+      "title": "Capex, opex and cash flow",
+      "body": "Every project is a stream of cash. **Capex** (capital expenditure) is the up-front spend: wells, platforms, pipelines - often US$1-10+ billion for an offshore field. **Opex** (operating expenditure) is the running cost per year or per barrel: staff, maintenance, chemicals, power. **Revenue** is production times price. Then the government takes royalties and taxes. What's left each year is **net cash flow**. A typical field has years of negative cash flow (building) followed by years of positive cash flow (producing) - like buying a house to rent out."
+    },
+    {
+      "title": "Time value of money and NPV",
+      "body": "A dollar today is worth more than a dollar in ten years: you could invest it, and the future is risky. So companies **discount** future cash: at 10% a year, US$100 received in year 5 is worth about US$62 today. Add up all discounted cash flows and you get **NPV (net present value)**. Positive NPV means the project beats the company's required return. Oil companies commonly quote **NPV10** (discounted at 10%), a convention also used in US SEC reserves reporting. NPV is the single most-used number in investment decisions."
+    },
+    {
+      "title": "IRR, payback and breakeven",
+      "body": "Three more yardsticks. **IRR (internal rate of return)** is the discount rate that makes NPV zero - the project's 'interest rate'; companies often want 12-20%+ for upstream. **Payback** is how many years until cumulative cash turns positive - critical in risky countries. The **breakeven price** is the oil price at which NPV is zero. In 2024, the Dallas Fed Energy Survey put the average breakeven for a new US shale well at about US$64/bbl; many Middle East onshore fields break even far lower. Pros compare breakevens across a portfolio."
+    },
+    {
+      "title": "Fiscal regimes: how the state gets its share",
+      "body": "The state usually owns the oil; companies need its terms. A **concession (tax/royalty)** regime gives the company title to the oil in exchange for royalties and taxes - used in the US, UK and Norway (where the marginal tax rate is 78%). A **production sharing contract (PSC)** keeps the oil state-owned: the company pays costs, recovers them from **cost oil**, then splits **profit oil** with the state. **Service contracts** (e.g. Iraq) pay a fee per barrel. **Government take** - the state's share of profits - is often 60-85%."
+    },
+    {
+      "title": "Joint ventures and JOAs",
+      "body": "Big fields are rarely owned by one company - partners share risk, like friends splitting a big restaurant bill. A **joint operating agreement (JOA)** sets the rules: one partner is the **operator** that runs the project; the others are **non-operators** who fund their share through monthly **cash calls**, vote on budgets and can audit costs. Example: the Shell-operated SPDC joint venture in Nigeria was NNPC 55%, Shell 30%, TotalEnergies 10%, Eni 5%. Companies **farm in** (buy into) or **farm out** (sell part of) licences to manage risk and capital."
+    },
+    {
+      "title": "Nigeria's Petroleum Industry Act (PIA) 2021",
+      "body": "Signed in August 2021 after nearly 20 years of debate, the **PIA** rewrote Nigeria's oil rules. It turned NNPC into **NNPC Limited**, a commercial company; split regulation between NUPRC (upstream) and NMDPRA (mid/downstream); replaced old licences with new prospecting and mining leases; and introduced a **hydrocarbon tax** plus company income tax for new acreage, with lower rates designed to attract investment. It also requires operators to fund **host community trusts** (3% of annual operating expenditure) and creates a frontier exploration fund."
+    },
+    {
+      "title": "Reading a deal like a pro",
+      "body": "When pros look at a project, they ask in order: How big and how certain are the volumes (P90/P50)? What is the **breakeven** and how does it compare with our price deck (planning price, often US$60-70 for long-term planning in the mid-2020s)? What is the **government take** and is it stable? Who are the partners and who operates? What could go wrong - delays, cost overruns, security, community issues? Tip: almost every disaster in project economics comes from capex overruns and first-oil delays, not from the oil price."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Building an NPV model",
+      "analogy": "Like planning a rental property: list every cost and every rent cheque by year, then ask what all of it is worth in today's money.",
+      "how": [
+        "Forecast yearly production (from reservoir engineers' profiles).",
+        "Multiply by a **price deck** to get revenue; subtract opex, royalties and taxes per the fiscal terms.",
+        "Subtract capex in the years it is spent to get net cash flow each year.",
+        "Discount each year by (1 + rate)^year and add them up for NPV; find IRR and breakeven by trial."
+      ],
+      "thinking": "Pros run **sensitivities**: what if price is US$20 lower, capex 30% higher, first oil a year late, reserves 20% smaller? A 'tornado chart' shows which input moves NPV most. A project that only works in the base case is a bad project.",
+      "risks": "Optimism bias (best-case profiles, low capex estimates), ignoring decommissioning costs, double-counting, and using the wrong fiscal terms. Many megaprojects overrun budgets by 30-50%+.",
+      "best": "Use independent cost benchmarks, risked volumes, conservative price decks, and peer reviews; track forecasts against actuals to calibrate future estimates."
+    },
+    {
+      "name": "How a PSC splits the barrel",
+      "analogy": "Like a business partnership where the investor first gets their costs back from sales, then splits the profit with the landowner.",
+      "how": [
+        "Royalty (if any) comes off the top - e.g. 2% in Guyana's Stabroek PSC (2016).",
+        "The contractor recovers costs from **cost oil**, capped at a percentage of production (75% in Stabroek).",
+        "The rest is **profit oil**, split between state and contractor (50/50 in Stabroek; often sliding with production or returns).",
+        "The contractor pays income tax on its share - or, in some PSCs like Stabroek, the state pays it on the contractor's behalf."
+      ],
+      "thinking": "Pros look at the **cost recovery ceiling** (how fast they get investment back) and whether the profit split is **progressive** (state share rises when prices or returns rise). Generous early terms attract frontier exploration; mature basins can demand more.",
+      "risks": "Disputes over which costs are recoverable, audit claims, governments renegotiating after big discoveries (Guyana's terms became politically contested), and stability clauses being ignored.",
+      "best": "Clear cost-recovery rules, transparent auditing, stability provisions, and publishing contracts (as Guyana did) to build public trust."
+    }
+  ],
+  "story": {
+    "title": "P&ID vs Nigeria: the US$11 billion award overturned, 2023",
+    "body": "In 2010 Nigeria signed a 20-year gas processing deal with a small firm, Process & Industrial Developments (P&ID). The project never got built; P&ID went to arbitration and in 2017 won about US$6.6 billion in damages, which with interest grew past US$11 billion - a large share of Nigeria's foreign reserves. Nigeria challenged it in London. In October 2023 the English High Court set the award aside, finding it was obtained by fraud, including bribes to Nigerian officials and misuse of Nigeria's leaked legal documents. Lessons: contract governance, due diligence and anti-corruption controls are not paperwork - they can be worth billions."
+  },
+  "hunt": "An investment memo: 'Field X: NPV10 at US$80/bbl = US$1.2 billion. IRR 28%. Capex US$3.5 billion, first oil in 3 years. We assumed no cost overruns, a flat US$80 price for 20 years, and the 2P reserves case. Fiscal terms: we used the old regime because the new terms are still being negotiated. Recommend FID.' What is the problem?\n\nAnswer: The memo shows only an optimistic base case. Flat US$80 for 20 years is well above typical long-term planning decks; zero overrun ignores history (megaprojects often overrun 30%+); there are no sensitivities to delays or lower reserves; and the fiscal terms used are not the ones that will apply. Before FID they need a conservative price deck, risked capex and schedule, breakeven and sensitivity analysis, and the actual fiscal terms.",
+  "lab": {
+    "title": "Discount cash flows and compare fiscal regimes",
+    "goal": "Calculate a present value, a simple NPV and how a PSC splits a barrel.",
+    "steps": [
+      "Discount a future cash flow to today.",
+      "Compute a small NPV.",
+      "Split a US$70 barrel using Guyana-style PSC terms.",
+      "Compare with the IRR and breakeven from the tech-edge code."
+    ],
+    "numbers": [
+      {
+        "label": "Present value of US$100 million in year 5 at 10%",
+        "calc": "100 / 1.10^5 = 100 / 1.61 = about US$62 million",
+        "explain": "Five years of waiting cuts the value by over a third."
+      },
+      {
+        "label": "Simple NPV",
+        "calc": "Year 0: -500; years 1-3: +250 each. NPV = -500 + 250/1.1 + 250/1.21 + 250/1.331 = -500 + 227 + 207 + 188 = +US$122 million",
+        "explain": "Positive NPV: the project beats a 10% hurdle rate."
+      },
+      {
+        "label": "PSC split of a US$70 barrel (Stabroek-style)",
+        "calc": "Royalty 2% = US$1.40; cost oil up to 75% = US$52.50 (if costs are that high); profit oil = 70 - 1.40 - 52.50 = US$16.10, split 50/50 = US$8.05 each",
+        "explain": "Early on, most revenue goes to cost recovery; once costs are recovered, profit oil (and the state's share) grows sharply."
+      },
+      {
+        "label": "Tech-edge model results",
+        "calc": "Capex US$900 million; at US$70: NPV10 about US$504 million, IRR about 24%, breakeven about US$49/bbl",
+        "explain": "A US$21/bbl cushion between price and breakeven is healthy; pros like a breakeven well below the planning price."
+      }
+    ],
+    "answer": "US$100 million in year 5 is worth about US$62 million today; the small project's NPV10 is about +US$122 million; under Stabroek-style terms early production is mostly cost oil with profit oil split 50/50; the model project has an NPV10 of about US$504 million, IRR about 24% and a breakeven of about US$49/bbl."
+  },
+  "tech": {
+    "title": "Tech edge: NPV, IRR and breakeven in Python",
+    "why": "Every oil company runs economic models - often in Excel or tools like PetroVR or Aucerna/Quorum - and they are slow, error-prone and hard to audit. Programmers who can build transparent Python cash-flow models, run thousands of sensitivity or Monte Carlo cases, and feed Power BI or Spotfire dashboards are valued in planning, commercial and M&A teams. Public inputs: company annual reports, EIA price forecasts and government fiscal terms such as Guyana's published Stabroek PSC.",
+    "lang": "python",
+    "code": "# NPV, IRR and breakeven price for a simple oil project (illustrative numbers)\ndef cashflows(price, capex=900, opex_bbl=12, royalty=0.10, tax=0.50):\n    prod = [0, 0, 12, 15, 13, 11, 9, 7.5, 6, 5, 4, 3.3]   # million bbl per year\n    flows = []\n    for t, q in enumerate(prod):\n        rev = q * price\n        pre_tax = rev * (1 - royalty) - q * opex_bbl\n        flows.append(pre_tax * (1 - tax) - (capex / 2 if t < 2 else 0))  # US$ million\n    return flows\n\ndef npv(rate, flows):\n    return sum(cf / (1 + rate) ** t for t, cf in enumerate(flows))\n\ndef solve(f, lo, hi):               # bisection: find x where f(x) = 0\n    for _ in range(100):\n        mid = (lo + hi) / 2\n        lo, hi = (mid, hi) if f(lo) * f(mid) > 0 else (lo, mid)\n    return mid\n\nflows = cashflows(price=70)\nprint(f\"NPV10 at $70/bbl: ${npv(0.10, flows):,.0f} million\")\nprint(f\"IRR: {solve(lambda r: npv(r, flows), 0.0, 1.0):.1%}\")\nprint(f\"Breakeven (NPV10 = 0): ${solve(lambda p: npv(0.10, cashflows(p)), 10, 150):.1f}/bbl\")",
+    "explain": "The code builds annual cash flows (revenue minus royalty, opex and tax, minus capex in the first two years), discounts them for NPV, and uses bisection to solve for IRR (NPV = 0 over rates) and breakeven price (NPV10 = 0 over prices). Extend it by adding a capex overrun or a one-year delay, or by running a loop over prices to draw a sensitivity table."
+  },
+  "terms": [
+    {
+      "term": "Net present value (NPV)",
+      "def": "The sum of all future cash flows of a project, each discounted back to today's money; positive means it beats the required return.",
+      "use": "At NPV10 the project is worth US$500 million, but it turns negative below US$50."
+    },
+    {
+      "term": "Internal rate of return (IRR)",
+      "def": "The discount rate at which a project's NPV equals zero - its effective annual return.",
+      "use": "The IRR is only 9%, below our 12% hurdle, so it won't get funded."
+    },
+    {
+      "term": "Breakeven price",
+      "def": "The oil price at which a project's NPV (at the company's discount rate) is exactly zero.",
+      "use": "With a US$45 breakeven, this field survives even a price crash."
+    },
+    {
+      "term": "Production sharing contract (PSC)",
+      "def": "A contract where the state keeps ownership of the oil; the company recovers costs from production and splits the remaining profit oil with the state.",
+      "use": "Under the PSC, we get our costs back first, so early cash flow is good."
+    },
+    {
+      "term": "Cost oil",
+      "def": "The share of production in a PSC that the contractor uses to recover its costs, usually capped at a percentage of output.",
+      "use": "With a 75% cost oil ceiling, we'll recover our capex within about four years."
+    },
+    {
+      "term": "Joint operating agreement (JOA)",
+      "def": "The contract among partners in a licence that sets who operates, how costs are shared and how decisions are made.",
+      "use": "Under the JOA, any well over US$50 million needs partner approval."
+    },
+    {
+      "term": "Government take",
+      "def": "The share of a project's profits that goes to the state through royalties, taxes, profit oil and state participation.",
+      "use": "Government take here is about 80%, so the reserves need to be big to justify entry."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Two projects have the same total undiscounted profit. Project A earns most of it in years 1-5, project B in years 15-20. Which has higher NPV?",
+      "options": [
+        "Project B, because the cash is larger later",
+        "They are equal",
+        "Project A, because earlier cash flows are discounted less",
+        "It depends only on the oil price"
+      ],
+      "answer": 2,
+      "why": "Discounting reduces distant cash flows more, so earlier money is worth more today."
+    },
+    {
+      "q": "Under a PSC, why does the state's share often rise later in a field's life?",
+      "options": [
+        "Once costs are recovered, less production goes to cost oil and more becomes profit oil",
+        "Oil gets more expensive as fields age",
+        "Royalties are only charged after 10 years",
+        "The contractor leaves the field"
+      ],
+      "answer": 0,
+      "why": "Cost oil shrinks as costs are recovered, so profit oil - shared with the state - grows."
+    },
+    {
+      "q": "A project shows NPV +US$300 million at US$80 but -US$200 million at US$60. Its planning price is US$65. What should a pro say?",
+      "options": [
+        "Approve - it's positive at US$80",
+        "Reject immediately",
+        "Ignore price; focus on reserves",
+        "The breakeven is close to the planning price, so the project is marginal; look for ways to cut cost or improve terms"
+      ],
+      "answer": 3,
+      "why": "Interpolating, breakeven is around US$68, above the planning price, so it's too fragile as it stands."
+    },
+    {
+      "q": "What is the main role of the operator under a JOA?",
+      "options": [
+        "To own all the oil",
+        "To run day-to-day operations and manage the budget on behalf of all partners",
+        "To set the oil price",
+        "To regulate the other companies"
+      ],
+      "answer": 1,
+      "why": "The operator executes the work; non-operators fund their share, approve budgets and audit."
+    },
+    {
+      "q": "What lesson does the P&ID case most directly teach companies and governments?",
+      "options": [
+        "Arbitration should never be used",
+        "Gas projects are always unprofitable",
+        "Weak contract governance and corruption can create multi-billion-dollar liabilities",
+        "Small companies cannot sign contracts"
+      ],
+      "answer": 2,
+      "why": "The award was set aside in 2023 for fraud, showing why due diligence, transparency and anti-corruption controls matter."
+    }
+  ],
+  "talk": {
+    "scenario": "An investor asks you: 'Why would a company walk away from a field with 300 million barrels of oil?'",
+    "model": "Barrels alone don't create value - discounted cash flow after the government take does. If the breakeven price is above our planning price, the NPV is negative even with 300 million barrels, for example because of high capex, slow first oil, a harsh fiscal regime or security costs. Under a PSC, cost recovery limits and the profit split also matter. So the company would only proceed if it can cut costs, phase the development or renegotiate terms - which is exactly what Nigeria's PIA 2021 tried to make easier."
+  },
+  "reflect": "If you were a government, how would you balance getting a high share of oil profits with attracting investors to drill? What would you change for a frontier basin versus a proven one?"
+}

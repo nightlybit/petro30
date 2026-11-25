@@ -1,0 +1,206 @@
+{
+  "day": 16,
+  "week": 3,
+  "title": "Squeezing more out: waterflood and EOR",
+  "theme": "Improved & Enhanced Recovery",
+  "minutes": 45,
+  "mindset": "Most of the oil ever discovered is still underground after production ends - improved recovery is about winning back part of that 'left-behind' oil from fields you already own.",
+  "cards": [
+    {
+      "title": "The left-behind oil",
+      "body": "On primary recovery alone - letting natural reservoir pressure push oil out - fields often recover only about 5-25% of the oil in place. Worldwide, average recovery is commonly estimated at only around 30-35%. So for every three barrels found, two stay in the rock. Raising recovery even a few percentage points on a giant field is worth billions, and it needs no new exploration: the field, wells and pipelines already exist. That is why companies put so much effort into improved oil recovery (IOR) on their best assets."
+    },
+    {
+      "title": "Primary, secondary, tertiary",
+      "body": "Engineers describe recovery in three stages. **Primary**: natural energy - gas expanding, water pushing from an aquifer, rock compacting (Day 10). **Secondary**: injecting water or gas to replace the pressure the field loses, typically lifting total recovery to around 30-50%. **Tertiary**, or **enhanced oil recovery (EOR)**: changing the oil or rock-fluid behaviour itself with heat, special gases or chemicals, often adding another 5-15% of the oil in place. Today good operators start water injection early, often from day one, rather than waiting for primary to finish."
+    },
+    {
+      "title": "Waterflooding: the workhorse",
+      "body": "A **waterflood** injects water (treated seawater offshore, produced or aquifer water onshore) through injector wells to push oil toward producers and hold up pressure. Picture squeezing toothpaste from the bottom of the tube. It is by far the most common IOR method, because water is cheap and engineers understand it well. Saudi Aramco has supported Ghawar with large-scale peripheral water injection for decades; North Sea fields and Nigerian deepwater fields such as Bonga were designed with water injection from the start. The catch: eventually producers make more water than oil."
+    },
+    {
+      "title": "Sweep: not every drop gets pushed",
+      "body": "Injected water takes the easiest route. High-permeability layers, fractures and channels act like motorways while tighter rock is bypassed - like mopping a floor where the water runs only into the low spots. **Sweep efficiency** measures how much of the reservoir the flood really touches. It is hurt by layering and by a high **mobility ratio**: when water flows much more easily than the oil (as with heavy, viscous oil), it fingers through instead of pushing a steady front. Fixing sweep - better well patterns, conformance treatments, polymer - is where much IOR work goes."
+    },
+    {
+      "title": "Gas injection and CO2 EOR",
+      "body": "Gas can also push oil. Re-injecting produced gas maintains pressure and stores gas for later sale - common in Norway and the Middle East. Some gases, notably CO2 at high pressure, mix fully with oil (**miscible flooding**), swelling it, thinning it and washing it out of tiny pores like a solvent cleaning grease. The US Permian Basin pioneered this: the SACROC unit in Texas began large-scale CO2 injection in 1972. CO2 EOR also stores much of the injected CO2 underground, which links it to carbon capture debates (Day 27)."
+    },
+    {
+      "title": "Thermal and chemical EOR",
+      "body": "Heavy oil can be as thick as cold syrup. **Thermal EOR** heats it with steam so it flows - honey in a microwave. Examples: Kern River in California, Duri in Indonesia, Oman's Amal fields (where PDO uses solar-generated steam), and Canada's oil sands using steam-assisted gravity drainage (SAGD). **Chemical EOR** adds polymers to thicken injected water so it sweeps better, or surfactants (soap-like chemicals) to release trapped droplets. China's Daqing field has run polymer flooding commercially since the mid-1990s. EOR costs more per barrel, so oil price and field size decide whether it pays."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Running a waterflood",
+      "analogy": "Like keeping a bath at a steady level while draining it: you pour in exactly as much as runs out, and you watch where the water goes.",
+      "how": [
+        "Reservoir engineers choose a pattern (peripheral injectors around the field edge, or repeating patterns like five-spots onshore).",
+        "Water is filtered, de-oxygenated and treated so it does not plug the rock, corrode pipes or cause souring by bacteria.",
+        "Injection is balanced against production using the voidage replacement ratio (reservoir barrels in / reservoir barrels out).",
+        "Engineers track pressure, injector performance and water breakthrough at each producer, and adjust rates well by well."
+      ],
+      "thinking": "Pros watch the voidage replacement ratio (VRR) like a bank balance: below 1, the field is overdrawn and pressure falls; far above 1, you waste water and may fracture rock or push oil out of the field. They ask 'Where is my water going?' using tracers, logs and interference tests, because water that cycles straight from injector to producer adds cost but no oil.",
+      "risks": "Early water breakthrough through high-permeability streaks, injectors plugging with solids, reservoir souring (H2S from sulphate-reducing bacteria in seawater), pressure falling below the bubble point if injection lags, and huge produced-water volumes for surface facilities (Day 18).",
+      "best": "Start injection early, keep VRR near 1, invest in water quality, model and monitor sweep, use smart completions or conformance treatments to shut off thief zones, and plan water handling capacity for decades of rising water cut."
+    },
+    {
+      "name": "Screening an EOR project",
+      "analogy": "Like choosing a cleaning product: you match the detergent to the stain, the fabric and your budget - there is no universal best one.",
+      "how": [
+        "Screen by oil and rock properties: light oil and enough pressure suit miscible gas; heavy oil suits steam; moderately viscous oil in good sandstone suits polymer.",
+        "Check supply: a cheap CO2 source, fuel for steam, or chemicals and good-quality water.",
+        "Run lab tests (core floods) and reservoir simulations to estimate the extra recovery.",
+        "Do a pilot on a few wells before committing to field-wide rollout."
+      ],
+      "thinking": "An EOR engineer's first questions: 'What is the remaining oil saturation and where is it?' and 'What does each incremental barrel cost?' CO2 EOR economics, for example, depend on how many thousand cubic feet of CO2 must be bought per extra barrel - often quoted at roughly 5-10 Mcf - and on any carbon credits.",
+      "risks": "Gas or chemicals channelling through high-permeability zones, chemicals adsorbing onto rock, corrosion from CO2 and water, high upfront cost with a slow response (years), and oil price falls that kill the economics mid-project.",
+      "best": "Pilot first with good monitoring, use water-alternating-gas (WAG) to improve gas sweep, design for corrosion, phase the investment, and run economics at conservative prices."
+    }
+  ],
+  "story": {
+    "title": "Ekofisk: the sinking field that waterflooding saved (1984-87)",
+    "body": "Phillips discovered Ekofisk in the Norwegian North Sea in 1969 - the find that started Norway's oil age. Its chalk reservoir compacted as pressure fell, and in 1984 engineers realised the seabed above it was sinking, eventually by several metres. In 1987 six platforms were jacked up by about 6 metres to stay clear of storm waves, and large-scale water injection began to support pressure. Water also turned out to sweep oil from the chalk better than expected. Recovery, once expected around 17-18%, is now estimated at roughly 50%, and the field is planned to produce into the 2040s. Lesson: pressure maintenance is not only about barrels - it can decide whether a field survives."
+  },
+  "hunt": "Quarterly review, mature onshore waterflood: 'Good news on costs - three years ago we cut water injection 40%. Voidage replacement ratio has averaged 0.6 since. Production is down 25% and some wells show rising GOR, but we think this is natural decline.' What is the problem?\n\nAnswer: With a **voidage replacement ratio** of 0.6, the field removes far more reservoir volume than it replaces, so pressure falls. Rising GOR suggests pressure has dropped below the bubble point: gas is coming out of solution in the rock, cutting oil mobility and wasting reservoir energy. The 'savings' likely cost far more in lost oil. Restore injection towards VRR 1, check pressure data and model the lost recovery.",
+  "lab": {
+    "title": "Balance a waterflood and value it",
+    "goal": "Calculate how much water a field must inject and what improved recovery is worth.",
+    "steps": [
+      "Convert surface production to reservoir barrels using formation volume factors.",
+      "Work out the injection rate for a voidage replacement ratio of 1.",
+      "Estimate the value of the extra recovery from the flood.",
+      "Estimate CO2 needs for an EOR phase."
+    ],
+    "numbers": [
+      {
+        "label": "Reservoir voidage",
+        "calc": "Oil: 50,000 stb/d x 1.3 rb/stb = 65,000 rb/d; water: 30,000 bbl/d x 1.02 = 30,600 rb/d; total = 95,600 rb/d",
+        "explain": "Oil shrinks when it reaches surface (Bo = 1.3 means 1.3 barrels in the reservoir become 1 stock-tank barrel). We assume pressure is above the bubble point, so there is no free gas."
+      },
+      {
+        "label": "Injection for VRR = 1",
+        "calc": "95,600 rb/d / 1.02 = about 93,700 bbl/d of water at surface",
+        "explain": "To replace what leaves, the field must inject about 94,000 bbl/d - nearly twice its oil rate. This is why waterfloods need big pumps and water treatment plants."
+      },
+      {
+        "label": "Value of the waterflood",
+        "calc": "STOIIP 1,000 million bbl x 15% extra recovery = 150 million bbl; x US$20/bbl net margin = about US$3 billion (undiscounted)",
+        "explain": "Even after costs, a 15-point recovery gain on a billion-barrel field is worth billions - more than most new discoveries."
+      },
+      {
+        "label": "CO2 for an EOR phase",
+        "calc": "10,000 extra bbl/d x 6 Mcf CO2 per bbl = 60,000 Mcf/d; x about 0.053 t per Mcf = about 3,200 t/d (about 1.2 million t/yr)",
+        "explain": "A mid-sized CO2 EOR project needs a large, reliable CO2 supply - often from gas processing, fertiliser or ethanol plants via pipeline."
+      }
+    ],
+    "answer": "Voidage is about 95,600 rb/d, so the field needs about 93,700 bbl/d of injection water to hold pressure. A 15% recovery gain on 1 billion barrels is about 150 million barrels, roughly US$3 billion undiscounted at US$20/bbl margin. A 10,000 bbl/d CO2 EOR phase would need on the order of 1 million tonnes of CO2 a year."
+  },
+  "tech": {
+    "title": "Tech edge: why heavy oil floods badly",
+    "why": "Waterflood surveillance and EOR screening are data-heavy: injection and production by well, pressure surveys, tracers and simulation runs (Eclipse, CMG, Petrel-based workflows, or the open-source OPM Flow simulator). Engineers who can script fractional-flow calculations, voidage dashboards and analyses like Hall plots for injector health, or automate simulation runs, are in demand in reservoir and production teams.",
+    "lang": "python",
+    "code": "# Fractional flow of water in a waterflood (Corey relative permeability)\nSwc, Sor = 0.20, 0.25        # connate water and residual oil saturation\nkrw_max, kro_max, nw, no = 0.3, 0.8, 2.0, 2.0   # Corey end points and exponents\n\ndef fw(Sw, mu_o, mu_w=0.5):  # fraction of flowing stream that is water\n    s = (Sw - Swc) / (1 - Swc - Sor)                 # normalised saturation 0..1\n    krw, kro = krw_max * s ** nw, kro_max * (1 - s) ** no\n    if kro == 0: return 1.0\n    return 1 / (1 + (kro / mu_o) * (mu_w / krw)) if krw > 0 else 0.0\n\nprint(\" Sw    fw(light oil 1 cP)  fw(heavy oil 50 cP)\")\nfor i in range(0, 11, 2):\n    Sw = Swc + i / 10 * (1 - Swc - Sor)\n    print(f\"{Sw:.2f}   {fw(Sw, 1):12.2f}   {fw(Sw, 50):16.2f}\")\nmobility_ratio = (krw_max / 0.5) / (kro_max / 50)\nprint(f\"Mobility ratio, heavy oil case: {mobility_ratio:.0f} (>1 = water fingers through)\")\nprint(f\"Mobility ratio, light oil case: {(krw_max/0.5)/(kro_max/1):.2f} (<=1 = stable flood front)\")",
+    "explain": "The script uses Corey relative permeability curves and the fractional flow equation to compute what share of the flowing stream is water at each water saturation, for a light oil (1 cP) and a heavy oil (50 cP). With heavy oil, water dominates the flow almost immediately and the mobility ratio is about 38 - water fingers through. Extend it to the Buckley-Leverett method (find the shock-front saturation from the tangent to the fw curve) to estimate breakthrough time and recovery, or add polymer by raising water viscosity mu_w and watching the curve shift."
+  },
+  "terms": [
+    {
+      "term": "Waterflood",
+      "def": "Injecting water into a reservoir to maintain pressure and push oil toward producing wells. The most common secondary recovery method.",
+      "use": "\"The waterflood has held pressure, but water cut is 80% so our surface capacity is now the bottleneck.\""
+    },
+    {
+      "term": "Voidage replacement ratio",
+      "def": "Reservoir volume injected divided by reservoir volume produced. Around 1 keeps pressure stable; below 1 means pressure is falling.",
+      "use": "\"VRR has been 0.85 for six months - we need the new injector online before we drop below bubble point.\""
+    },
+    {
+      "term": "Sweep efficiency",
+      "def": "The fraction of the reservoir that an injected fluid actually contacts and pushes oil from.",
+      "use": "\"Recovery's poor because sweep efficiency is low - the water's running through the high-perm layer.\""
+    },
+    {
+      "term": "Mobility ratio",
+      "def": "How easily the injected fluid moves compared with the oil. Above 1, the injected fluid tends to finger through the oil instead of pushing it evenly.",
+      "use": "\"With 200 cP oil the mobility ratio is terrible, so plain water won't do - think polymer.\""
+    },
+    {
+      "term": "Enhanced oil recovery",
+      "def": "Tertiary methods (heat, miscible gases such as CO2, or chemicals) that change how oil behaves in the rock to recover oil left after water or gas injection. Usually called EOR.",
+      "use": "\"Enhanced oil recovery could add 8% of STOIIP, but only if we secure a CO2 source.\""
+    },
+    {
+      "term": "Miscible flooding",
+      "def": "Injecting a gas such as CO2 or rich hydrocarbon gas at a pressure where it fully mixes with the oil, freeing oil trapped in pores.",
+      "use": "\"We're above minimum miscibility pressure, so the CO2 flood should behave as a true miscible flooding project.\""
+    },
+    {
+      "term": "Steamflooding",
+      "def": "A thermal EOR method that injects steam to heat heavy oil so it becomes thin enough to flow.",
+      "use": "\"Steamflooding works here, but fuel for the boilers is 40% of our operating cost.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why do many operators start water injection early in a field's life rather than after primary recovery ends?",
+      "options": [
+        "Water is free offshore so there is no cost",
+        "To keep pressure above the bubble point and preserve reservoir energy, which improves ultimate recovery",
+        "Regulators everywhere require it on day one",
+        "Injecting water makes the oil lighter"
+      ],
+      "answer": 1,
+      "why": "Once pressure drops below the bubble point, free gas reduces oil mobility and wastes energy. Early pressure support usually gives higher recovery."
+    },
+    {
+      "q": "A waterflood in a layered reservoir shows water breaking through to producers in months, while large parts of the field stay unswept. What is the core issue?",
+      "options": [
+        "Poor sweep efficiency, with water channelling through high-permeability layers",
+        "Too little oil in place",
+        "The oil price is too low",
+        "The voidage replacement ratio is exactly 1"
+      ],
+      "answer": 0,
+      "why": "Early breakthrough with unswept areas is a classic sweep problem; conformance treatments, re-patterning or polymer may help."
+    },
+    {
+      "q": "Which EOR method is the best first candidate for a shallow heavy-oil field with oil as thick as syrup?",
+      "options": [
+        "Miscible CO2 flooding",
+        "Plain waterflood at higher rate",
+        "Thermal methods such as steamflooding",
+        "Gas lift"
+      ],
+      "answer": 2,
+      "why": "Heat cuts heavy-oil viscosity dramatically. Kern River, Duri and Oman's heavy oil fields all use steam."
+    },
+    {
+      "q": "A manager celebrates cutting injection costs by running a voidage replacement ratio of 0.6 for three years. What is the best response?",
+      "options": [
+        "Agree - lower opex always raises value",
+        "Suggest cutting injection further",
+        "Ignore it - VRR does not affect recovery",
+        "Point out that pressure is likely falling, possibly below the bubble point, which can permanently reduce recovery"
+      ],
+      "answer": 3,
+      "why": "A VRR well below 1 depletes pressure; the cost saving is usually small compared with lost recovery."
+    },
+    {
+      "q": "What most often decides whether a CO2 EOR project is economic?",
+      "options": [
+        "Access to cheap, reliable CO2 and the amount needed per extra barrel, plus the oil price",
+        "The colour of the CO2",
+        "Whether the field is onshore or offshore only",
+        "Whether the operator is an IOC or NOC"
+      ],
+      "answer": 0,
+      "why": "CO2 supply cost and utilisation (Mcf per incremental barrel) dominate CO2 EOR economics; carbon credits can also matter."
+    }
+  ],
+  "talk": {
+    "scenario": "A senior reservoir engineer asks you in an interview: 'Our mature field recovers 28% of STOIIP. How would you think about raising that?'",
+    "model": "First I'd ask where the remaining oil is: is it unswept oil in bypassed zones, or residual oil trapped in swept rock? Unswept oil calls for better waterflood management - infill wells, re-patterning, conformance treatments, keeping the voidage replacement ratio near 1. Residual oil needs enhanced oil recovery such as miscible gas, polymer or steam, depending on the oil's viscosity and the rock. I'd screen options with lab data and simulation, run a pilot, and compare the cost per incremental barrel against conservative oil prices before any field-wide rollout."
+  },
+  "reflect": "Why is raising recovery on an existing field often more valuable than finding a new one? Give two reasons in your own words."
+}

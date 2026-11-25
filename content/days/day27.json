@@ -1,0 +1,226 @@
+{
+  "day": 27,
+  "week": 5,
+  "title": "The energy transition: changing engines mid-flight",
+  "theme": "Energy Transition",
+  "minutes": 45,
+  "mindset": "The transition is not an on/off switch from oil to zero - it is a decades-long rebuild of the energy system while the lights stay on, and oil & gas skills are part of the toolkit.",
+  "cards": [
+    {
+      "title": "What 'energy transition' really means",
+      "body": "The energy transition is the shift from a system built on oil, gas and coal to one with far lower carbon emissions. Three forces drive it: climate policy (the 2015 Paris Agreement aims to keep warming well below 2°C), falling costs of solar, wind and batteries, and energy security, sharpened by the 2022 gas crisis after Russia invaded Ukraine. Yet fossil fuels still supplied roughly 80% of world primary energy in the early 2020s (IEA). Analogy: renovating your house while still living in it. You cannot knock down the kitchen before the new one works."
+    },
+    {
+      "title": "Scope 1, 2 and 3: whose emissions?",
+      "body": "Companies count greenhouse gases in three buckets. **Scope 1**: direct emissions from their own operations (flares, gas turbines, leaks). **Scope 2**: emissions from electricity or heat they buy. **Scope 3**: everything else in the value chain, above all customers burning the fuel sold. For an oil company, Scope 3 is often around 80-90% of the total. Analogy: a bakery's oven smoke is Scope 1, its electricity bill Scope 2, and every customer driving to the shop is Scope 3. Arguments over net zero targets are mostly about Scope 3."
+    },
+    {
+      "title": "Cleaning up your own barrels",
+      "body": "Even if the world keeps using oil for decades, how a barrel is produced matters. The global upstream average is roughly 15-20 kg of CO2 per barrel (IOGP data, early 2020s). Norway's Johan Sverdrup field, powered by electricity from shore since 2019, reports under 1 kg. Quick wins: stop routine flaring, fix methane leaks, electrify platforms, use efficient turbines. Analogy: two farms grow the same tomatoes, but one runs on solar pumps and the other on old diesel engines. Buyers and regulators increasingly prefer the 'low-carbon barrel'."
+    },
+    {
+      "title": "Carbon capture and storage (CCS)",
+      "body": "CCS captures CO2 from gas processing, power plants or factories, compresses it, pipes or ships it, and injects it deep underground into depleted reservoirs or salty rock layers (saline aquifers). It uses exactly the industry's skills: seismic, geology, wells, reservoir modelling. Norway's Sleipner has stored about 1 million tonnes a year since 1996; Shell's Quest in Canada started in 2015; Norway's Northern Lights began injecting in 2025. But global capacity was only around 50 million tonnes a year in 2024 (Global CCS Institute), against roughly 37 billion tonnes of energy-related CO2. Big potential, small so far."
+    },
+    {
+      "title": "Hydrogen's colours",
+      "body": "Hydrogen burns without CO2, but making it can emit plenty. **Grey hydrogen** is made from natural gas by steam methane reforming, emitting about 9-10 kg of CO2 per kg of hydrogen; it already supplies refineries and fertiliser plants. **Blue hydrogen** is the same process with CCS. **Green hydrogen** splits water with renewable electricity, using roughly 50-55 kWh per kg. Analogy: the same bread can come from a wood oven, a gas oven or a solar oven. Many big hydrogen projects were delayed or cancelled in 2023-2025 because costs stayed high and buyers were scarce."
+    },
+    {
+      "title": "How companies are placing their bets",
+      "body": "Strategies differ widely. Denmark's DONG Energy sold its oil and gas business and became Ørsted, an offshore wind leader, in 2017. Statoil renamed itself Equinor in 2018 and Total became TotalEnergies in 2021. BP pledged in 2020 to cut oil and gas output 40% by 2030, softened that in 2023, and in 2025 reset its strategy back towards oil and gas. ExxonMobil focused on CCS and bought pipeline owner Denbury in 2023. NOCs like Saudi Aramco argue the world will need their oil and gas for decades. Nigeria declared a 'Decade of Gas' in 2021."
+    },
+    {
+      "title": "Transition careers: your skills travel",
+      "body": "The transition creates jobs that need oil and gas skills. Subsurface people move into CCS storage and geothermal (US start-up Fervo used horizontal drilling and fracturing for geothermal at Project Red in 2023). Offshore engineers move into offshore wind. Process engineers work on hydrogen and ammonia. New roles grow in emissions measurement, reporting and verification (MRV), carbon accounting and energy data. In interviews, show a balanced view: the world needs secure, affordable energy today and lower emissions tomorrow. Neither 'oil forever' nor 'oil is dead tomorrow' sounds professional."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Carbon capture and storage chain",
+      "analogy": "Like reverse oil production: instead of pulling fluid out of a sponge of rock, you push CO2 back in and seal the lid.",
+      "how": [
+        "Capture: separate CO2 from a gas stream. Easiest where it is already concentrated (natural gas processing, ammonia plants); harder and costlier from power plant or cement flue gas.",
+        "Compression: squeeze the CO2 into a dense, liquid-like state for transport.",
+        "Transport: by pipeline (most common) or by ship, as Northern Lights does in Norway.",
+        "Storage: inject through wells into a depleted oil or gas field or a saline aquifer, typically more than 800 m deep, under a sealing caprock.",
+        "Monitoring: track the CO2 plume with repeated (4D) seismic, pressure gauges and wells, for decades."
+      ],
+      "thinking": "A pro asks the same questions as for an oil field, in reverse: Is the storage rock porous and permeable enough? Is the seal proven? Are old wells that could leak properly plugged? Who pays per tonne: a carbon tax, a subsidy (such as the US 45Q tax credit) or a customer?",
+      "risks": "Capture plants that run below design (Chevron's Gorgon CCS in Australia injected well below its target in its early years), pressure build-up limiting injection, leakage through old wells, and projects with no steady carbon price to pay for them.",
+      "best": "Start with high-concentration CO2 sources, choose well-characterised storage sites, monitor transparently, and lock in long-term revenue before FID."
+    },
+    {
+      "name": "Hydrogen production routes",
+      "analogy": "Like making coffee three ways: instant (cheap, grey), instant with a filter that catches the waste (blue), or freshly ground with solar power (green, best but pricey).",
+      "how": [
+        "Steam methane reforming (SMR): natural gas reacts with steam at high temperature to give hydrogen and CO2. Cheapest route today.",
+        "Blue: add carbon capture to the SMR or autothermal reformer, typically capturing a large share of the CO2, which is then stored.",
+        "Green: an electrolyser uses electricity to split water into hydrogen and oxygen; only clean if the electricity is renewable.",
+        "Hydrogen is light and hard to transport, so it is often converted to ammonia for shipping; Saudi Aramco shipped blue ammonia to Japan as a demonstration in 2020.",
+        "Main buyers: refineries, fertiliser plants, future steel making and possibly heavy transport."
+      ],
+      "thinking": "Pros look at the delivered cost per kg and the buyer first. A plant without a long-term offtake contract is a science project. They also check the full emissions, including methane leaks upstream of blue hydrogen.",
+      "risks": "High electricity costs, low electrolyser utilisation when the sun or wind is weak, expensive transport, uncertain subsidies, and projects announced without customers.",
+      "best": "Start by cleaning up existing hydrogen use (refineries, fertiliser) where buyers already exist, locate near cheap clean power or good CO2 storage, and secure offtake before building."
+    },
+    {
+      "name": "Decarbonising upstream operations",
+      "analogy": "Like insulating your house and swapping to LED bulbs: you still use energy, but you waste far less.",
+      "how": [
+        "Measure first: build an emissions inventory by source (turbines, flares, venting, leaks, diesel).",
+        "Stop routine flaring by using, reinjecting or selling associated gas (the World Bank's Zero Routine Flaring by 2030 initiative).",
+        "Cut methane with leak detection and repair and by replacing gas-driven equipment.",
+        "Electrify: power platforms from shore or from offshore wind instead of on-board gas turbines.",
+        "Improve energy efficiency, then consider CCS or offsets for what remains."
+      ],
+      "thinking": "Pros rank options by cost per tonne of CO2e abated, from negative (fixing leaks that save saleable gas) to expensive (electrifying a remote platform). They pick the cheap tonnes first.",
+      "risks": "Electrification costs can run to billions, grid power may be fossil-based, and old fields may stop producing before the investment pays back.",
+      "best": "Build carbon cost into every project's economics at FID, design new developments low-carbon from day one, and report intensity per barrel transparently."
+    }
+  ],
+  "story": {
+    "title": "Sleipner CCS, Norway, 1996",
+    "body": "In 1991 Norway introduced a tax on offshore CO2 emissions. Statoil's Sleipner gas field had a problem: its gas contained about 9% CO2, too much for buyers, who wanted under 2.5%. Removing the CO2 was necessary anyway; venting it would now be taxed. So from 1996 Statoil injected the separated CO2, about 1 million tonnes a year, into the Utsira sandstone, roughly 1 km below the seabed. Repeated seismic surveys have tracked the plume for decades, and it has stayed in place. Lesson: CCS works when the geology is good, the CO2 is already separated and a carbon price makes it pay. Policy plus subsurface skills built the world's longest-running offshore CCS project."
+  },
+  "hunt": "An oil company's investor slide says: \"Net zero by 2050! We cut our emissions 30% last year.\" Footnotes reveal: the target covers only Scope 1 and 2 from assets the company operates; the 30% fall came mostly from selling its oldest, high-flaring fields to a private company, which kept producing at the same rate. What is the problem?\n\nAnswer: The emissions did not disappear: they moved to a new owner, so the atmosphere saw no change. The target also ignores Scope 3 (customers burning the products, usually the largest share) and non-operated assets. Investors and analysts would call this a weak and possibly misleading claim. A credible plan shows absolute and intensity reductions from operating changes such as flaring cuts, LDAR and electrification.",
+  "lab": {
+    "title": "What carbon costs mean for a barrel",
+    "goal": "Translate carbon prices, CO2 storage and hydrogen into numbers the industry uses: dollars per barrel, reservoir barrels and tonnes.",
+    "steps": [
+      "A deepwater field emits 12 kg CO2e per barrel. Work out the cost per barrel at a carbon price of US$100 per tonne.",
+      "Do the same for an onshore field with heavy flaring at 45 kg per barrel and US$150 per tonne.",
+      "A CCS project stores 1 million tonnes of CO2 a year for 25 years. CO2 underground has a density of about 0.7 tonnes per cubic metre. Convert the total to reservoir barrels (1 m3 = 6.29 bbl).",
+      "A 100 MW electrolyser runs 50% of the hours in a year and needs 52 kWh per kg of hydrogen. Estimate yearly output."
+    ],
+    "numbers": [
+      {
+        "label": "Carbon cost, deepwater field",
+        "calc": "12 kg = 0.012 t;  0.012 t x US$100/t = US$1.20 per barrel",
+        "explain": "Small compared with a US$70 oil price: low-intensity barrels barely notice a carbon price."
+      },
+      {
+        "label": "Carbon cost, flaring field",
+        "calc": "0.045 t x US$150/t = US$6.75 per barrel",
+        "explain": "Several dollars per barrel: enough to make flaring reduction projects clearly worth doing."
+      },
+      {
+        "label": "Pore space needed for 25 years of CCS",
+        "calc": "25,000,000 t / 0.7 t/m3 = 35.7 million m3 x 6.29 = about 225 million reservoir barrels",
+        "explain": "Similar to the pore volume a mid-sized oil field gave up. Depleted fields are natural candidates, if their old wells are sealed properly."
+      },
+      {
+        "label": "Green hydrogen output",
+        "calc": "100 MW x 8,760 h x 0.5 = 438,000 MWh;  438,000,000 kWh / 52 kWh/kg = about 8,400 t H2 per year",
+        "explain": "About 8,400 tonnes a year, a modest amount: one large refinery can use more than that. This is why green hydrogen needs huge amounts of cheap power."
+      }
+    ],
+    "answer": "Carbon cost is US$1.20/bbl for the deepwater field and US$6.75/bbl for the flaring field, so emissions intensity changes competitiveness. 25 Mt of CO2 needs about 36 million m3, or roughly 225 million reservoir barrels of pore space. A 100 MW electrolyser at 50% utilisation makes about 8,400 tonnes of hydrogen a year. Pros always convert transition claims into these practical units."
+  },
+  "tech": {
+    "title": "Tech edge: carbon-adjusted breakevens",
+    "why": "Companies now add a carbon price to every project screening, and banks and investors run 'which barrels survive?' scenarios. Analysts who can combine production, emissions and price data in Python or Power BI work in planning, strategy and new-energy teams. Practise with public data: IEA World Energy Outlook scenarios, the Norwegian Offshore Directorate (Sodir) emissions data, and company sustainability reports.",
+    "lang": "python",
+    "code": "# Which barrels survive a carbon price? Upstream emissions intensity x carbon price\nassets = {   # name: (breakeven US$/bbl before carbon, upstream kg CO2e per barrel)\n    \"Electrified North Sea field\": (35, 1),\n    \"Deepwater FPSO\":              (40, 12),\n    \"Onshore field with flaring\":  (30, 45),\n    \"Oil sands, steam (in-situ)\": (50, 70),\n}\nfor carbon_price in (0, 50, 100, 150):         # US$ per tonne CO2e\n    print(f\"\\nCarbon price ${carbon_price}/t\")\n    ranked = sorted(assets.items(), key=lambda a: a[1][0] + a[1][1]/1000*carbon_price)\n    for name, (be, kg) in ranked:\n        new_be = be + kg/1000*carbon_price     # kg -> tonnes, times price\n        flag = \"  <-- above $60 oil\" if new_be > 60 else \"\"\n        print(f\"  {name:<28} breakeven ${new_be:5.1f}/bbl{flag}\")",
+    "explain": "Each asset has a breakeven price before carbon and an upstream emissions intensity in kg CO2e per barrel. The script adds intensity (converted to tonnes) times the carbon price, re-ranks the assets from cheapest to most expensive, and flags any that would lose money at US$60 oil. Notice that at high carbon prices the electrified field overtakes the cheaper flaring field. Extend it with several oil price scenarios, or with the cost of an abatement project that lowers intensity."
+  },
+  "terms": [
+    {
+      "term": "Carbon capture and storage (CCS)",
+      "def": "Capturing CO2 from industrial sources, transporting it and injecting it deep underground for permanent storage.",
+      "use": "\"That depleted gas field could become our CCS store once production ends, if the old wells are properly plugged.\""
+    },
+    {
+      "term": "Scope 3 emissions",
+      "def": "Indirect emissions in a company's value chain, mainly from customers burning the fuels it sells; usually the largest share for oil companies.",
+      "use": "\"Our operations are cleaner, but investors keep asking what we're doing about Scope 3 emissions.\""
+    },
+    {
+      "term": "Net zero",
+      "def": "A state where the greenhouse gases put into the atmosphere are balanced by those removed, so the net addition is zero.",
+      "use": "\"Before we celebrate a net zero target, let's check which scopes and assets it actually covers.\""
+    },
+    {
+      "term": "Blue hydrogen",
+      "def": "Hydrogen made from natural gas, with most of the CO2 from the process captured and stored.",
+      "use": "\"Blue hydrogen only works here because we have a depleted reservoir next door for the CO2.\""
+    },
+    {
+      "term": "Green hydrogen",
+      "def": "Hydrogen made by splitting water with electricity from renewable sources, so production emits almost no CO2.",
+      "use": "\"Green hydrogen needs power at very low cost; at today's prices the project doesn't clear our hurdle rate.\""
+    },
+    {
+      "term": "Power from shore",
+      "def": "Supplying offshore platforms with electricity through subsea cables from the onshore grid instead of burning gas on the platform.",
+      "use": "\"Power from shore cut the field's emissions to under 1 kg of CO2 per barrel.\""
+    },
+    {
+      "term": "Stranded asset",
+      "def": "An investment that loses its value early, for example a field or plant that can no longer run profitably because of climate policy, carbon prices or falling demand.",
+      "use": "\"With a rising carbon price, that high-emitting project risks becoming a stranded asset before it pays back.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "For a typical integrated oil company, which category usually contains the largest share of its greenhouse gas emissions?",
+      "options": [
+        "Scope 1: its own flares and turbines",
+        "Scope 2: purchased electricity",
+        "Scope 3: customers using its products",
+        "All three are roughly equal"
+      ],
+      "answer": 2,
+      "why": "Burning the fuel the company sells (Scope 3) is often around 80-90% of the total. Operations matter, but they are the smaller slice."
+    },
+    {
+      "q": "Why was Sleipner a natural early CCS project?",
+      "options": [
+        "The CO2 had to be removed from the gas anyway, a CO2 tax made venting costly, and good storage rock was nearby",
+        "Norway banned all gas production without CCS",
+        "Hydrogen was being produced on the platform",
+        "CCS was cheaper than producing gas"
+      ],
+      "answer": 0,
+      "why": "Concentrated CO2 already separated, a carbon price (Norway's 1991 tax) and a suitable aquifer made the economics and geology work."
+    },
+    {
+      "q": "A company plans green hydrogen with no signed buyer, relying on grid power that mostly comes from coal. What is the biggest judgement issue?",
+      "options": [
+        "Electrolysers do not work at scale",
+        "The hydrogen will be grey or worse in emissions terms, and without a buyer the project has no revenue",
+        "Hydrogen cannot be transported at all",
+        "Green hydrogen needs a gas supply"
+      ],
+      "answer": 1,
+      "why": "Green only means green if the electricity is clean, and no offtake contract means no reliable revenue. Both kill bankability."
+    },
+    {
+      "q": "Which decarbonisation step usually comes first because it is cheap or even profitable?",
+      "options": [
+        "Building a new offshore wind farm to power one platform",
+        "Buying offsets for all emissions",
+        "Replacing every vehicle with hydrogen trucks",
+        "Finding and fixing methane leaks and cutting routine flaring"
+      ],
+      "answer": 3,
+      "why": "Leak repair and flare reduction often save gas that can be sold, giving a low or negative cost per tonne abated. Pros pick the cheapest tonnes first."
+    },
+    {
+      "q": "In an interview you are asked if oil and gas has a future. Which answer sounds most professional?",
+      "options": [
+        "Oil will be gone in five years",
+        "Demand will grow forever, so climate policy does not matter",
+        "Climate is not the industry's problem",
+        "Demand will stay significant for years, but the industry must cut its own emissions and its skills are needed for CCS, geothermal and new energy"
+      ],
+      "answer": 3,
+      "why": "A balanced, evidence-based view that recognises both energy security and decarbonisation is what interviewers look for."
+    }
+  ],
+  "talk": {
+    "scenario": "A hiring manager asks: \"Why would a young person join oil and gas during the energy transition? Isn't it a dying industry?\"",
+    "model": "I see it differently. Fossil fuels still supplied about 80% of world energy in the early 2020s, so the world will need oil and gas for years, and it needs those barrels produced with much lower emissions: less flaring, low methane intensity, power from shore. At the same time, the transition itself runs on this industry's skills: CCS needs geologists, reservoir engineers and well specialists, as Sleipner has shown since 1996, and geothermal and offshore wind borrow drilling and offshore know-how. For someone with data skills, emissions measurement, carbon-adjusted economics and digital operations are growing areas. So I see a career that can move with the energy system, not against it."
+  },
+  "reflect": "Write one paragraph you could say in an interview explaining your personal view of the energy transition. Is it balanced? Does it use at least two numbers? Would it sound reasonable to both a climate activist and a petroleum engineer?"
+}

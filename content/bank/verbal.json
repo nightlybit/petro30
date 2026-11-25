@@ -1,0 +1,1557 @@
+{
+  "category": "verbal",
+  "title": "Verbal reasoning",
+  "group": "Aptitude",
+  "about": "Measures how accurately you read, understand and judge written information, plus your command of vocabulary and grammar. Used by SHL, Kenexa, Cubiks, Saville and most graduate and experienced-hire screening tests.",
+  "tips": [
+    "Answer True/False/Cannot say ONLY from the passage - ignore what you know from outside it.",
+    "True = the passage states it or it follows directly; False = the passage contradicts it; Cannot say = not enough information either way.",
+    "Watch qualifiers: 'some', 'most', 'all', 'may', 'often', 'always'. A change of one word often flips the answer.",
+    "'May' or 'suggests' in the passage does not support a definite 'is' or 'was' in the statement.",
+    "Read the statement first, then scan the passage for the sentence that deals with it.",
+    "For analogies, state the relationship in a sentence ('X is the place where Y works') and test each option against it."
+  ],
+  "seconds": 60,
+  "questions": [
+    {
+      "id": "ver-001",
+      "type": "mcq",
+      "level": 1,
+      "passage": "In 2023 a consultancy surveyed 2,400 office employees across eleven companies to examine how hybrid working affected output. Staff who worked from home two or three days a week reported completing more focused tasks, such as writing reports and analysing data, than colleagues who were in the office every day. However, the same group reported spending less time mentoring junior staff, and managers in seven of the eleven companies said that informal learning had suffered. The consultancy cautioned that its findings relied on self-reported data rather than measured output, and that employees who chose hybrid arrangements may already have been more productive before the change. It recommended that firms keep at least two shared office days each week so that teams could collaborate in person, while leaving focused work to be done remotely where possible.",
+      "q": "Hybrid workers reported spending less time mentoring junior colleagues than staff who were in the office every day.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The passage says 'the same group' (the hybrid workers) 'reported spending less time mentoring junior staff' than the full-time office colleagues they were compared with."
+    },
+    {
+      "id": "ver-002",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In 2023 a consultancy surveyed 2,400 office employees across eleven companies to examine how hybrid working affected output. Staff who worked from home two or three days a week reported completing more focused tasks, such as writing reports and analysing data, than colleagues who were in the office every day. However, the same group reported spending less time mentoring junior staff, and managers in seven of the eleven companies said that informal learning had suffered. The consultancy cautioned that its findings relied on self-reported data rather than measured output, and that employees who chose hybrid arrangements may already have been more productive before the change. It recommended that firms keep at least two shared office days each week so that teams could collaborate in person, while leaving focused work to be done remotely where possible.",
+      "q": "The consultancy's findings were based on directly measured output.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The consultancy itself 'cautioned that its findings relied on self-reported data rather than measured output', which directly contradicts the statement."
+    },
+    {
+      "id": "ver-003",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In 2023 a consultancy surveyed 2,400 office employees across eleven companies to examine how hybrid working affected output. Staff who worked from home two or three days a week reported completing more focused tasks, such as writing reports and analysing data, than colleagues who were in the office every day. However, the same group reported spending less time mentoring junior staff, and managers in seven of the eleven companies said that informal learning had suffered. The consultancy cautioned that its findings relied on self-reported data rather than measured output, and that employees who chose hybrid arrangements may already have been more productive before the change. It recommended that firms keep at least two shared office days each week so that teams could collaborate in person, while leaving focused work to be done remotely where possible.",
+      "q": "Managers at a majority of the participating companies said that informal learning had been negatively affected.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Managers in seven of the eleven companies said informal learning 'had suffered'. Seven out of eleven is more than half, so it is a majority."
+    },
+    {
+      "id": "ver-004",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In 2023 a consultancy surveyed 2,400 office employees across eleven companies to examine how hybrid working affected output. Staff who worked from home two or three days a week reported completing more focused tasks, such as writing reports and analysing data, than colleagues who were in the office every day. However, the same group reported spending less time mentoring junior staff, and managers in seven of the eleven companies said that informal learning had suffered. The consultancy cautioned that its findings relied on self-reported data rather than measured output, and that employees who chose hybrid arrangements may already have been more productive before the change. It recommended that firms keep at least two shared office days each week so that teams could collaborate in person, while leaving focused work to be done remotely where possible.",
+      "q": "Employees who chose hybrid working were already more productive than other employees before the change.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage says such employees 'may already have been more productive' - this is raised as a possibility, not stated as a fact. Do not turn 'may' into 'were'."
+    },
+    {
+      "id": "ver-005",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Wild bees and other insects pollinate roughly three-quarters of the crop types grown for human food, although these crops account for a smaller share of total food production by weight, because staple crops such as wheat, rice and maize are pollinated by wind. Over recent decades, surveys in several regions have recorded falling numbers of wild bee species. Researchers have linked the decline to habitat loss, certain pesticides, disease and a changing climate, and most believe that these pressures act together rather than separately. Managed honeybee colonies, which beekeepers can move between farms, are sometimes presented as a solution. Yet honeybees are less effective than some wild species at pollinating particular crops, such as tomatoes, which need to be vibrated to release their pollen. Planting strips of wildflowers along field margins has been shown in some trials to increase wild bee numbers on nearby farms.",
+      "q": "Wheat does not depend on insects for pollination.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The passage names wheat among the staple crops that 'are pollinated by wind'."
+    },
+    {
+      "id": "ver-006",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Wild bees and other insects pollinate roughly three-quarters of the crop types grown for human food, although these crops account for a smaller share of total food production by weight, because staple crops such as wheat, rice and maize are pollinated by wind. Over recent decades, surveys in several regions have recorded falling numbers of wild bee species. Researchers have linked the decline to habitat loss, certain pesticides, disease and a changing climate, and most believe that these pressures act together rather than separately. Managed honeybee colonies, which beekeepers can move between farms, are sometimes presented as a solution. Yet honeybees are less effective than some wild species at pollinating particular crops, such as tomatoes, which need to be vibrated to release their pollen. Planting strips of wildflowers along field margins has been shown in some trials to increase wild bee numbers on nearby farms.",
+      "q": "Insect-pollinated crops make up about three-quarters of total food production by weight.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Three-quarters refers to the share of crop TYPES. The passage says these crops 'account for a smaller share of total food production by weight'."
+    },
+    {
+      "id": "ver-007",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Wild bees and other insects pollinate roughly three-quarters of the crop types grown for human food, although these crops account for a smaller share of total food production by weight, because staple crops such as wheat, rice and maize are pollinated by wind. Over recent decades, surveys in several regions have recorded falling numbers of wild bee species. Researchers have linked the decline to habitat loss, certain pesticides, disease and a changing climate, and most believe that these pressures act together rather than separately. Managed honeybee colonies, which beekeepers can move between farms, are sometimes presented as a solution. Yet honeybees are less effective than some wild species at pollinating particular crops, such as tomatoes, which need to be vibrated to release their pollen. Planting strips of wildflowers along field margins has been shown in some trials to increase wild bee numbers on nearby farms.",
+      "q": "Honeybees are the most effective pollinators of tomatoes.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage states that honeybees 'are less effective than some wild species' at pollinating crops such as tomatoes, so they cannot be the most effective."
+    },
+    {
+      "id": "ver-008",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Wild bees and other insects pollinate roughly three-quarters of the crop types grown for human food, although these crops account for a smaller share of total food production by weight, because staple crops such as wheat, rice and maize are pollinated by wind. Over recent decades, surveys in several regions have recorded falling numbers of wild bee species. Researchers have linked the decline to habitat loss, certain pesticides, disease and a changing climate, and most believe that these pressures act together rather than separately. Managed honeybee colonies, which beekeepers can move between farms, are sometimes presented as a solution. Yet honeybees are less effective than some wild species at pollinating particular crops, such as tomatoes, which need to be vibrated to release their pollen. Planting strips of wildflowers along field margins has been shown in some trials to increase wild bee numbers on nearby farms.",
+      "q": "Wildflower strips along field margins have been shown to increase crop yields on nearby farms.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Trials showed wildflower strips increase wild BEE NUMBERS on nearby farms. The passage says nothing about crop yields, and more bees does not automatically mean a proven rise in yield."
+    },
+    {
+      "id": "ver-009",
+      "type": "mcq",
+      "level": 2,
+      "passage": "When Johannes Gutenberg began printing in Mainz in the mid-fifteenth century, he combined several existing technologies: the screw press already used for making wine and olive oil, oil-based inks, and metal type cast in reusable moulds. The combination allowed a small workshop to produce hundreds of copies of a text in the time a scribe needed to copy one. Within fifty years, printing shops had been established in more than two hundred European towns. Historians generally agree that the spread of print lowered the cost of books and helped to standardise spelling in several languages. They disagree, however, about how quickly literacy rose as a result; records of who could read are patchy, and many people who could read could not write, so counting signatures on documents may understate reading ability.",
+      "q": "Gutenberg invented the screw press.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage describes the screw press as one of several 'existing technologies' that was 'already used for making wine and olive oil' before Gutenberg combined it with other methods."
+    },
+    {
+      "id": "ver-010",
+      "type": "mcq",
+      "level": 2,
+      "passage": "When Johannes Gutenberg began printing in Mainz in the mid-fifteenth century, he combined several existing technologies: the screw press already used for making wine and olive oil, oil-based inks, and metal type cast in reusable moulds. The combination allowed a small workshop to produce hundreds of copies of a text in the time a scribe needed to copy one. Within fifty years, printing shops had been established in more than two hundred European towns. Historians generally agree that the spread of print lowered the cost of books and helped to standardise spelling in several languages. They disagree, however, about how quickly literacy rose as a result; records of who could read are patchy, and many people who could read could not write, so counting signatures on documents may understate reading ability.",
+      "q": "Historians agree that literacy rose rapidly once printing spread.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Historians agree about lower book costs and standardised spelling, but the passage says 'They disagree, however, about how quickly literacy rose'."
+    },
+    {
+      "id": "ver-011",
+      "type": "mcq",
+      "level": 3,
+      "passage": "When Johannes Gutenberg began printing in Mainz in the mid-fifteenth century, he combined several existing technologies: the screw press already used for making wine and olive oil, oil-based inks, and metal type cast in reusable moulds. The combination allowed a small workshop to produce hundreds of copies of a text in the time a scribe needed to copy one. Within fifty years, printing shops had been established in more than two hundred European towns. Historians generally agree that the spread of print lowered the cost of books and helped to standardise spelling in several languages. They disagree, however, about how quickly literacy rose as a result; records of who could read are patchy, and many people who could read could not write, so counting signatures on documents may understate reading ability.",
+      "q": "Counting signatures on documents is likely to overstate the proportion of people who could read.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Because many people who could read could not write, the passage says signatures 'may understate reading ability' - the opposite of overstating it."
+    },
+    {
+      "id": "ver-012",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Demand for lithium-ion batteries has grown rapidly as electric vehicles and home energy storage have become more common. Most batteries now in use will not reach the end of their working lives for another eight to fifteen years, so the volume available for recycling is still small compared with future expectations. Recycling plants recover valuable metals such as cobalt, nickel and lithium, using either high-temperature smelting or chemical processes that dissolve the metals in solution. Smelting is simpler but recovers little of the lithium, whereas chemical processes recover a higher share of all three metals but require careful handling of waste liquids. Some analysts argue that batteries which can no longer power a car should first be reused for less demanding tasks, such as storing solar energy, before being recycled.",
+      "q": "The amount of battery material currently available for recycling is small relative to expected future volumes.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The passage says 'the volume available for recycling is still small compared with future expectations', because most batteries have 8-15 years of life left."
+    },
+    {
+      "id": "ver-013",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Demand for lithium-ion batteries has grown rapidly as electric vehicles and home energy storage have become more common. Most batteries now in use will not reach the end of their working lives for another eight to fifteen years, so the volume available for recycling is still small compared with future expectations. Recycling plants recover valuable metals such as cobalt, nickel and lithium, using either high-temperature smelting or chemical processes that dissolve the metals in solution. Smelting is simpler but recovers little of the lithium, whereas chemical processes recover a higher share of all three metals but require careful handling of waste liquids. Some analysts argue that batteries which can no longer power a car should first be reused for less demanding tasks, such as storing solar energy, before being recycled.",
+      "q": "Smelting recovers lithium more effectively than chemical processes do.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Smelting 'recovers little of the lithium', whereas chemical processes 'recover a higher share of all three metals', which includes lithium."
+    },
+    {
+      "id": "ver-014",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Demand for lithium-ion batteries has grown rapidly as electric vehicles and home energy storage have become more common. Most batteries now in use will not reach the end of their working lives for another eight to fifteen years, so the volume available for recycling is still small compared with future expectations. Recycling plants recover valuable metals such as cobalt, nickel and lithium, using either high-temperature smelting or chemical processes that dissolve the metals in solution. Smelting is simpler but recovers little of the lithium, whereas chemical processes recover a higher share of all three metals but require careful handling of waste liquids. Some analysts argue that batteries which can no longer power a car should first be reused for less demanding tasks, such as storing solar energy, before being recycled.",
+      "q": "Cobalt is the most valuable metal recovered from used batteries.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Cobalt is listed among 'valuable metals', but the passage never ranks the metals by value."
+    },
+    {
+      "id": "ver-015",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Demand for lithium-ion batteries has grown rapidly as electric vehicles and home energy storage have become more common. Most batteries now in use will not reach the end of their working lives for another eight to fifteen years, so the volume available for recycling is still small compared with future expectations. Recycling plants recover valuable metals such as cobalt, nickel and lithium, using either high-temperature smelting or chemical processes that dissolve the metals in solution. Smelting is simpler but recovers little of the lithium, whereas chemical processes recover a higher share of all three metals but require careful handling of waste liquids. Some analysts argue that batteries which can no longer power a car should first be reused for less demanding tasks, such as storing solar energy, before being recycled.",
+      "q": "All analysts agree that used car batteries should be reused before they are recycled.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage says only that 'some analysts argue' for reuse first. It does not tell us whether the other analysts agree or disagree, so 'all agree' can be neither confirmed nor ruled out."
+    },
+    {
+      "id": "ver-016",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Laboratory studies suggest that sleep plays an active part in strengthening memories. In one common design, volunteers learn a list of word pairs in the evening and are tested the next morning; those allowed a full night's sleep typically recall more pairs than those kept awake. Recordings of brain activity show that certain patterns during deep sleep coincide with the replay of recently learned information. Researchers caution, however, that most of these experiments involve young, healthy adults learning simple material over short periods, and it is not yet clear how well the results apply to older people or to complex skills learned over months. Some sleep is lost naturally with age, and whether this contributes to memory decline in later life remains under investigation.",
+      "q": "In the experiments described, volunteers who were kept awake usually recalled fewer word pairs than those who slept.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Those allowed a full night's sleep 'typically recall more pairs than those kept awake', which means the awake group usually recalled fewer."
+    },
+    {
+      "id": "ver-017",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Laboratory studies suggest that sleep plays an active part in strengthening memories. In one common design, volunteers learn a list of word pairs in the evening and are tested the next morning; those allowed a full night's sleep typically recall more pairs than those kept awake. Recordings of brain activity show that certain patterns during deep sleep coincide with the replay of recently learned information. Researchers caution, however, that most of these experiments involve young, healthy adults learning simple material over short periods, and it is not yet clear how well the results apply to older people or to complex skills learned over months. Some sleep is lost naturally with age, and whether this contributes to memory decline in later life remains under investigation.",
+      "q": "Most of the experiments described used participants who were young and healthy.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Researchers note that 'most of these experiments involve young, healthy adults'."
+    },
+    {
+      "id": "ver-018",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Laboratory studies suggest that sleep plays an active part in strengthening memories. In one common design, volunteers learn a list of word pairs in the evening and are tested the next morning; those allowed a full night's sleep typically recall more pairs than those kept awake. Recordings of brain activity show that certain patterns during deep sleep coincide with the replay of recently learned information. Researchers caution, however, that most of these experiments involve young, healthy adults learning simple material over short periods, and it is not yet clear how well the results apply to older people or to complex skills learned over months. Some sleep is lost naturally with age, and whether this contributes to memory decline in later life remains under investigation.",
+      "q": "Sleep has been shown to improve the learning of complex skills over several months.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage states that 'it is not yet clear' how well the results apply to 'complex skills learned over months', which contradicts the claim that this has been shown."
+    },
+    {
+      "id": "ver-019",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Laboratory studies suggest that sleep plays an active part in strengthening memories. In one common design, volunteers learn a list of word pairs in the evening and are tested the next morning; those allowed a full night's sleep typically recall more pairs than those kept awake. Recordings of brain activity show that certain patterns during deep sleep coincide with the replay of recently learned information. Researchers caution, however, that most of these experiments involve young, healthy adults learning simple material over short periods, and it is not yet clear how well the results apply to older people or to complex skills learned over months. Some sleep is lost naturally with age, and whether this contributes to memory decline in later life remains under investigation.",
+      "q": "Deep sleep is the only stage of sleep during which memory replay takes place.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage links replay to patterns during deep sleep but never says replay happens ONLY then, nor that it does not happen in other stages."
+    },
+    {
+      "id": "ver-020",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Harlow Components, a manufacturer of electrical switches, sourced 80 per cent of its plastic housings from a single overseas supplier until a port closure in 2021 halted deliveries for six weeks. During that period the company ran down its stock and had to delay orders for its two largest customers. Afterwards, Harlow's board approved a plan to buy housings from three suppliers in different countries, even though the average purchase price rose by 6 per cent. The company also doubled the stock of housings it keeps on site. The finance director acknowledged that these changes would reduce profit margins in the short term but argued that losing a major customer would cost far more. Neither of the two largest customers cancelled its contracts after the 2021 delays.",
+      "q": "Before 2021, Harlow bought all of its plastic housings from one supplier.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Harlow sourced '80 per cent' of its housings from the single supplier, so the remaining 20 per cent came from elsewhere."
+    },
+    {
+      "id": "ver-021",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Harlow Components, a manufacturer of electrical switches, sourced 80 per cent of its plastic housings from a single overseas supplier until a port closure in 2021 halted deliveries for six weeks. During that period the company ran down its stock and had to delay orders for its two largest customers. Afterwards, Harlow's board approved a plan to buy housings from three suppliers in different countries, even though the average purchase price rose by 6 per cent. The company also doubled the stock of housings it keeps on site. The finance director acknowledged that these changes would reduce profit margins in the short term but argued that losing a major customer would cost far more. Neither of the two largest customers cancelled its contracts after the 2021 delays.",
+      "q": "Harlow's move to three suppliers increased the average price it pays for housings.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The board approved the plan 'even though the average purchase price rose by 6 per cent'."
+    },
+    {
+      "id": "ver-022",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Harlow Components, a manufacturer of electrical switches, sourced 80 per cent of its plastic housings from a single overseas supplier until a port closure in 2021 halted deliveries for six weeks. During that period the company ran down its stock and had to delay orders for its two largest customers. Afterwards, Harlow's board approved a plan to buy housings from three suppliers in different countries, even though the average purchase price rose by 6 per cent. The company also doubled the stock of housings it keeps on site. The finance director acknowledged that these changes would reduce profit margins in the short term but argued that losing a major customer would cost far more. Neither of the two largest customers cancelled its contracts after the 2021 delays.",
+      "q": "Harlow lost one of its two largest customers as a result of the 2021 delays.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The final sentence states that 'Neither of the two largest customers cancelled its contracts after the 2021 delays'."
+    },
+    {
+      "id": "ver-023",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Cities are often several degrees warmer than the surrounding countryside, an effect known as the urban heat island. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release heat at night, while buildings reduce airflow and vehicles and air-conditioning units add waste heat. The difference between urban and rural temperatures is usually greatest after sunset on calm, clear nights. Planting trees cools streets through shade and through the evaporation of water from leaves, and light-coloured 'cool roofs' reflect more sunlight than conventional ones. A study of one city found that the neighbourhoods with the least tree cover were also those with the lowest average household incomes, raising concerns that the health risks of heatwaves fall unevenly.",
+      "q": "The urban heat island effect tends to be strongest in the middle of the day.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage says the urban-rural difference 'is usually greatest after sunset on calm, clear nights', not at midday."
+    },
+    {
+      "id": "ver-024",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Cities are often several degrees warmer than the surrounding countryside, an effect known as the urban heat island. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release heat at night, while buildings reduce airflow and vehicles and air-conditioning units add waste heat. The difference between urban and rural temperatures is usually greatest after sunset on calm, clear nights. Planting trees cools streets through shade and through the evaporation of water from leaves, and light-coloured 'cool roofs' reflect more sunlight than conventional ones. A study of one city found that the neighbourhoods with the least tree cover were also those with the lowest average household incomes, raising concerns that the health risks of heatwaves fall unevenly.",
+      "q": "Air-conditioning units contribute to the warming of cities.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The passage lists 'vehicles and air-conditioning units' as sources that 'add waste heat'."
+    },
+    {
+      "id": "ver-025",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Cities are often several degrees warmer than the surrounding countryside, an effect known as the urban heat island. Dark surfaces such as asphalt and roofing absorb sunlight during the day and release heat at night, while buildings reduce airflow and vehicles and air-conditioning units add waste heat. The difference between urban and rural temperatures is usually greatest after sunset on calm, clear nights. Planting trees cools streets through shade and through the evaporation of water from leaves, and light-coloured 'cool roofs' reflect more sunlight than conventional ones. A study of one city found that the neighbourhoods with the least tree cover were also those with the lowest average household incomes, raising concerns that the health risks of heatwaves fall unevenly.",
+      "q": "In every city, poorer neighbourhoods have less tree cover than wealthier ones.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The finding comes from 'A study of one city'. The passage gives no information about other cities, so we cannot generalise to every city."
+    },
+    {
+      "id": "ver-026",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Bacteria become resistant to antibiotics through genetic changes that allow them to survive treatment. Each time an antibiotic is used, susceptible bacteria are killed while any resistant ones may survive and multiply, so unnecessary use speeds up the spread of resistance. Antibiotics have no effect on viruses, yet surveys in several countries have found that they are still frequently prescribed for viral infections such as colds. Resistance genes can also pass between different species of bacteria, which means that resistance arising in one type of organism can appear in another. Few entirely new classes of antibiotic have reached the market in recent decades, partly because development is expensive and new drugs are likely to be held in reserve for serious cases, limiting their sales.",
+      "q": "Antibiotics are an effective treatment for the common cold.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Colds are given as an example of a viral infection, and the passage states that 'Antibiotics have no effect on viruses'."
+    },
+    {
+      "id": "ver-027",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Bacteria become resistant to antibiotics through genetic changes that allow them to survive treatment. Each time an antibiotic is used, susceptible bacteria are killed while any resistant ones may survive and multiply, so unnecessary use speeds up the spread of resistance. Antibiotics have no effect on viruses, yet surveys in several countries have found that they are still frequently prescribed for viral infections such as colds. Resistance genes can also pass between different species of bacteria, which means that resistance arising in one type of organism can appear in another. Few entirely new classes of antibiotic have reached the market in recent decades, partly because development is expensive and new drugs are likely to be held in reserve for serious cases, limiting their sales.",
+      "q": "Resistance that develops in one species of bacteria can never appear in a different species.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Resistance genes 'can also pass between different species', so resistance 'arising in one type of organism can appear in another'."
+    },
+    {
+      "id": "ver-028",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Bacteria become resistant to antibiotics through genetic changes that allow them to survive treatment. Each time an antibiotic is used, susceptible bacteria are killed while any resistant ones may survive and multiply, so unnecessary use speeds up the spread of resistance. Antibiotics have no effect on viruses, yet surveys in several countries have found that they are still frequently prescribed for viral infections such as colds. Resistance genes can also pass between different species of bacteria, which means that resistance arising in one type of organism can appear in another. Few entirely new classes of antibiotic have reached the market in recent decades, partly because development is expensive and new drugs are likely to be held in reserve for serious cases, limiting their sales.",
+      "q": "One reason few new antibiotics are developed is that their sales may be restricted.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. New drugs 'are likely to be held in reserve for serious cases, limiting their sales', which the passage gives as part of the reason so few new classes reach the market."
+    },
+    {
+      "id": "ver-029",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Bacteria become resistant to antibiotics through genetic changes that allow them to survive treatment. Each time an antibiotic is used, susceptible bacteria are killed while any resistant ones may survive and multiply, so unnecessary use speeds up the spread of resistance. Antibiotics have no effect on viruses, yet surveys in several countries have found that they are still frequently prescribed for viral infections such as colds. Resistance genes can also pass between different species of bacteria, which means that resistance arising in one type of organism can appear in another. Few entirely new classes of antibiotic have reached the market in recent decades, partly because development is expensive and new drugs are likely to be held in reserve for serious cases, limiting their sales.",
+      "q": "Most antibiotic prescriptions worldwide are for viral infections.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Surveys found antibiotics are 'frequently prescribed' for viral infections, but 'frequently' does not tell us whether this is most prescriptions, and the surveys covered 'several countries', not the whole world."
+    },
+    {
+      "id": "ver-030",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Microfinance institutions lend small sums to people who lack access to conventional bank credit, often without requiring collateral. Early programmes reported repayment rates above 95 per cent, partly because loans were made to groups whose members shared responsibility for repayment. These results encouraged rapid expansion and attracted commercial investors. Later randomised studies in several countries gave a more mixed picture: access to microloans helped some borrowers to expand existing businesses, but on average had little measurable effect on household income. Critics also point out that in a few regions borrowers took loans from several lenders at once and fell into serious debt. Supporters respond that microfinance should be judged as one tool among many rather than as a complete answer to poverty.",
+      "q": "Group lending was one factor behind the high repayment rates of early programmes.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. High repayment rates were achieved 'partly because loans were made to groups whose members shared responsibility for repayment'."
+    },
+    {
+      "id": "ver-031",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Microfinance institutions lend small sums to people who lack access to conventional bank credit, often without requiring collateral. Early programmes reported repayment rates above 95 per cent, partly because loans were made to groups whose members shared responsibility for repayment. These results encouraged rapid expansion and attracted commercial investors. Later randomised studies in several countries gave a more mixed picture: access to microloans helped some borrowers to expand existing businesses, but on average had little measurable effect on household income. Critics also point out that in a few regions borrowers took loans from several lenders at once and fell into serious debt. Supporters respond that microfinance should be judged as one tool among many rather than as a complete answer to poverty.",
+      "q": "Randomised studies found that microloans substantially raised the average household income of borrowers.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The studies found microloans 'on average had little measurable effect on household income'."
+    },
+    {
+      "id": "ver-032",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Microfinance institutions lend small sums to people who lack access to conventional bank credit, often without requiring collateral. Early programmes reported repayment rates above 95 per cent, partly because loans were made to groups whose members shared responsibility for repayment. These results encouraged rapid expansion and attracted commercial investors. Later randomised studies in several countries gave a more mixed picture: access to microloans helped some borrowers to expand existing businesses, but on average had little measurable effect on household income. Critics also point out that in a few regions borrowers took loans from several lenders at once and fell into serious debt. Supporters respond that microfinance should be judged as one tool among many rather than as a complete answer to poverty.",
+      "q": "Commercial investors withdrew from microfinance after the randomised studies were published.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage says early results 'attracted commercial investors' but says nothing about what investors did after the later studies."
+    },
+    {
+      "id": "ver-033",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Microfinance institutions lend small sums to people who lack access to conventional bank credit, often without requiring collateral. Early programmes reported repayment rates above 95 per cent, partly because loans were made to groups whose members shared responsibility for repayment. These results encouraged rapid expansion and attracted commercial investors. Later randomised studies in several countries gave a more mixed picture: access to microloans helped some borrowers to expand existing businesses, but on average had little measurable effect on household income. Critics also point out that in a few regions borrowers took loans from several lenders at once and fell into serious debt. Supporters respond that microfinance should be judged as one tool among many rather than as a complete answer to poverty.",
+      "q": "Supporters of microfinance claim that it can end poverty on its own.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Supporters say microfinance 'should be judged as one tool among many rather than as a complete answer to poverty' - the opposite of claiming it can end poverty alone."
+    },
+    {
+      "id": "ver-034",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Northgate Bank plans to move its customer-records system from its own data centre to a cloud provider over the next eighteen months. The project team expects annual running costs to fall by about a fifth once the move is complete, mainly because the bank will no longer need to replace its own servers every five years. During the transition, however, the bank will pay for both systems at once, so total costs in the first year will rise. Regulators require that customer data remain stored within the country, and the chosen provider has agreed to use only domestic data centres. The bank's IT staff will receive training in cloud administration; no redundancies have been announced, although the union has asked for written guarantees.",
+      "q": "Northgate expects its total costs for the system to fall during the first year of the project.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Because the bank will run both systems at once, 'total costs in the first year will rise'. The one-fifth saving applies only 'once the move is complete'."
+    },
+    {
+      "id": "ver-035",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Northgate Bank plans to move its customer-records system from its own data centre to a cloud provider over the next eighteen months. The project team expects annual running costs to fall by about a fifth once the move is complete, mainly because the bank will no longer need to replace its own servers every five years. During the transition, however, the bank will pay for both systems at once, so total costs in the first year will rise. Regulators require that customer data remain stored within the country, and the chosen provider has agreed to use only domestic data centres. The bank's IT staff will receive training in cloud administration; no redundancies have been announced, although the union has asked for written guarantees.",
+      "q": "The cloud provider will store Northgate's customer data only in domestic data centres.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. 'the chosen provider has agreed to use only domestic data centres', in line with the regulators' requirement."
+    },
+    {
+      "id": "ver-036",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Northgate Bank plans to move its customer-records system from its own data centre to a cloud provider over the next eighteen months. The project team expects annual running costs to fall by about a fifth once the move is complete, mainly because the bank will no longer need to replace its own servers every five years. During the transition, however, the bank will pay for both systems at once, so total costs in the first year will rise. Regulators require that customer data remain stored within the country, and the chosen provider has agreed to use only domestic data centres. The bank's IT staff will receive training in cloud administration; no redundancies have been announced, although the union has asked for written guarantees.",
+      "q": "The union has been given written guarantees that there will be no job losses.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage says only that the union 'has asked for written guarantees'. Whether these have been given is not stated."
+    },
+    {
+      "id": "ver-037",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Coral reefs cover less than one per cent of the ocean floor but support around a quarter of known marine fish species. Reef-building corals depend on microscopic algae living in their tissues, which supply much of their food through photosynthesis. When water temperatures stay unusually high for several weeks, corals expel these algae and turn white, a process called bleaching. Bleached corals are not dead and can recover if temperatures return to normal quickly, but prolonged bleaching often leads to widespread death. Reefs also protect coastlines by absorbing wave energy, and local economies in many regions depend on reef fisheries and tourism.",
+      "q": "A coral that has bleached is dead.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage states directly that 'Bleached corals are not dead and can recover if temperatures return to normal quickly'."
+    },
+    {
+      "id": "ver-038",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Coral reefs cover less than one per cent of the ocean floor but support around a quarter of known marine fish species. Reef-building corals depend on microscopic algae living in their tissues, which supply much of their food through photosynthesis. When water temperatures stay unusually high for several weeks, corals expel these algae and turn white, a process called bleaching. Bleached corals are not dead and can recover if temperatures return to normal quickly, but prolonged bleaching often leads to widespread death. Reefs also protect coastlines by absorbing wave energy, and local economies in many regions depend on reef fisheries and tourism.",
+      "q": "Corals obtain all of their food from the algae living in their tissues.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The algae supply 'much of their food', not all of it."
+    },
+    {
+      "id": "ver-039",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Coral reefs cover less than one per cent of the ocean floor but support around a quarter of known marine fish species. Reef-building corals depend on microscopic algae living in their tissues, which supply much of their food through photosynthesis. When water temperatures stay unusually high for several weeks, corals expel these algae and turn white, a process called bleaching. Bleached corals are not dead and can recover if temperatures return to normal quickly, but prolonged bleaching often leads to widespread death. Reefs also protect coastlines by absorbing wave energy, and local economies in many regions depend on reef fisheries and tourism.",
+      "q": "Reef tourism earns more money for local economies than reef fisheries.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Fisheries and tourism are both mentioned as sources of income, but the passage never compares their value."
+    },
+    {
+      "id": "ver-040",
+      "type": "mcq",
+      "level": 1,
+      "passage": "The city council of Brennick installed 300 public charging points for electric vehicles last year, mostly in residential streets where homes lack driveways. Usage data for the first nine months showed that the points were in use for an average of 22 per cent of each day, but rates varied widely: points near apartment blocks averaged over 40 per cent, while those in suburban areas averaged under 10 per cent. The council charges users a fixed price per kilowatt-hour, which it says covers electricity and maintenance but not the original installation cost. It intends to install a further 500 points over the next three years and to prioritise locations similar to those with the highest usage.",
+      "q": "Charging points near apartment blocks were used more than the average for all of the city's points.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Points near apartment blocks averaged 'over 40 per cent', compared with the overall average of '22 per cent of each day'."
+    },
+    {
+      "id": "ver-041",
+      "type": "mcq",
+      "level": 2,
+      "passage": "The city council of Brennick installed 300 public charging points for electric vehicles last year, mostly in residential streets where homes lack driveways. Usage data for the first nine months showed that the points were in use for an average of 22 per cent of each day, but rates varied widely: points near apartment blocks averaged over 40 per cent, while those in suburban areas averaged under 10 per cent. The council charges users a fixed price per kilowatt-hour, which it says covers electricity and maintenance but not the original installation cost. It intends to install a further 500 points over the next three years and to prioritise locations similar to those with the highest usage.",
+      "q": "Brennick's charging price is set to recover the cost of installing the points.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The council says the price 'covers electricity and maintenance but not the original installation cost'."
+    },
+    {
+      "id": "ver-042",
+      "type": "mcq",
+      "level": 3,
+      "passage": "The city council of Brennick installed 300 public charging points for electric vehicles last year, mostly in residential streets where homes lack driveways. Usage data for the first nine months showed that the points were in use for an average of 22 per cent of each day, but rates varied widely: points near apartment blocks averaged over 40 per cent, while those in suburban areas averaged under 10 per cent. The council charges users a fixed price per kilowatt-hour, which it says covers electricity and maintenance but not the original installation cost. It intends to install a further 500 points over the next three years and to prioritise locations similar to those with the highest usage.",
+      "q": "If its plans are carried out, Brennick will have 800 public charging points.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The council installed 300 points and intends to install 'a further 500', giving 300 + 500 = 800."
+    },
+    {
+      "id": "ver-043",
+      "type": "mcq",
+      "level": 2,
+      "passage": "The city council of Brennick installed 300 public charging points for electric vehicles last year, mostly in residential streets where homes lack driveways. Usage data for the first nine months showed that the points were in use for an average of 22 per cent of each day, but rates varied widely: points near apartment blocks averaged over 40 per cent, while those in suburban areas averaged under 10 per cent. The council charges users a fixed price per kilowatt-hour, which it says covers electricity and maintenance but not the original installation cost. It intends to install a further 500 points over the next three years and to prioritise locations similar to those with the highest usage.",
+      "q": "Electric vehicle ownership in Brennick increased last year.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage describes charging points and their usage, but gives no figures for vehicle ownership."
+    },
+    {
+      "id": "ver-044",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Some concrete structures built by the ancient Romans, including harbour walls, have survived for around two thousand years. Roman builders mixed lime with volcanic ash and rock, and recent analysis suggests that small lumps of lime left in the mixture may have allowed cracks to 'heal' when water seeped in and reacted with the lime to form new minerals. Modern Portland cement concrete is generally stronger in compression and sets more quickly, which makes it suitable for tall buildings and fast construction. However, it is usually reinforced with steel bars, which can corrode and cause the surrounding concrete to crack. Researchers are studying whether Roman techniques could improve the durability of modern mixes, although Roman concrete itself would be too weak for many present-day uses.",
+      "q": "Modern Portland cement concrete generally sets more quickly than Roman concrete.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The passage contrasts the two and says modern concrete 'is generally stronger in compression and sets more quickly'."
+    },
+    {
+      "id": "ver-045",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Some concrete structures built by the ancient Romans, including harbour walls, have survived for around two thousand years. Roman builders mixed lime with volcanic ash and rock, and recent analysis suggests that small lumps of lime left in the mixture may have allowed cracks to 'heal' when water seeped in and reacted with the lime to form new minerals. Modern Portland cement concrete is generally stronger in compression and sets more quickly, which makes it suitable for tall buildings and fast construction. However, it is usually reinforced with steel bars, which can corrode and cause the surrounding concrete to crack. Researchers are studying whether Roman techniques could improve the durability of modern mixes, although Roman concrete itself would be too weak for many present-day uses.",
+      "q": "Steel reinforcement can contribute to the cracking of modern concrete.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Steel bars 'can corrode and cause the surrounding concrete to crack'."
+    },
+    {
+      "id": "ver-046",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Some concrete structures built by the ancient Romans, including harbour walls, have survived for around two thousand years. Roman builders mixed lime with volcanic ash and rock, and recent analysis suggests that small lumps of lime left in the mixture may have allowed cracks to 'heal' when water seeped in and reacted with the lime to form new minerals. Modern Portland cement concrete is generally stronger in compression and sets more quickly, which makes it suitable for tall buildings and fast construction. However, it is usually reinforced with steel bars, which can corrode and cause the surrounding concrete to crack. Researchers are studying whether Roman techniques could improve the durability of modern mixes, although Roman concrete itself would be too weak for many present-day uses.",
+      "q": "Roman builders deliberately left lumps of lime in their mixtures so that cracks would heal.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Analysis suggests the lumps 'may have allowed cracks to heal', but the passage does not say whether the Romans added them on purpose or knew of the effect."
+    },
+    {
+      "id": "ver-047",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Airlines rarely sell all the seats on a flight at the same price. Instead, they divide seats into fare classes and release cheaper classes early, closing them as demand becomes clearer. Software forecasts how many passengers are likely to book at each price, based on past bookings, the season and competing flights. Because business travellers often book late and are less sensitive to price, fares for the final seats are frequently the highest. However, if a flight is selling slowly, an airline may reopen lower fare classes close to departure. Consumer groups have complained that this makes prices hard to compare, while airlines argue that flexible pricing allows them to fill more seats and offer low fares to price-conscious travellers.",
+      "q": "The last seats sold on a flight are always the most expensive.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Final seats are 'frequently' the most expensive, and if a flight sells slowly the airline 'may reopen lower fare classes close to departure', so it is not always the case."
+    },
+    {
+      "id": "ver-048",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Airlines rarely sell all the seats on a flight at the same price. Instead, they divide seats into fare classes and release cheaper classes early, closing them as demand becomes clearer. Software forecasts how many passengers are likely to book at each price, based on past bookings, the season and competing flights. Because business travellers often book late and are less sensitive to price, fares for the final seats are frequently the highest. However, if a flight is selling slowly, an airline may reopen lower fare classes close to departure. Consumer groups have complained that this makes prices hard to compare, while airlines argue that flexible pricing allows them to fill more seats and offer low fares to price-conscious travellers.",
+      "q": "Airline pricing software takes competing flights into account.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. The forecasts are based on 'past bookings, the season and competing flights'."
+    },
+    {
+      "id": "ver-049",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Airlines rarely sell all the seats on a flight at the same price. Instead, they divide seats into fare classes and release cheaper classes early, closing them as demand becomes clearer. Software forecasts how many passengers are likely to book at each price, based on past bookings, the season and competing flights. Because business travellers often book late and are less sensitive to price, fares for the final seats are frequently the highest. However, if a flight is selling slowly, an airline may reopen lower fare classes close to departure. Consumer groups have complained that this makes prices hard to compare, while airlines argue that flexible pricing allows them to fill more seats and offer low fares to price-conscious travellers.",
+      "q": "Flexible pricing has increased airlines' average profits.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Airlines argue it helps them 'fill more seats', but the passage says nothing about profits."
+    },
+    {
+      "id": "ver-050",
+      "type": "mcq",
+      "level": 1,
+      "passage": "When a new vaccine for a seasonal respiratory infection became available in the region of Talvara, health officials offered it first to people aged over 75 and to care-home residents, who had accounted for most hospital admissions from the infection in previous winters. Healthcare workers were included in this first group to reduce the risk of spreading infection to patients. Within six weeks, 82 per cent of people over 75 had received a dose. Uptake among healthcare workers was lower, at 64 per cent, and officials have launched an information campaign to address concerns about side effects. Hospital admissions from the infection that winter were 30 per cent lower than the average for the previous five winters, although officials noted that the season was also unusually mild.",
+      "q": "Healthcare workers were offered the vaccine in the first phase.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. 'Healthcare workers were included in this first group' alongside over-75s and care-home residents."
+    },
+    {
+      "id": "ver-051",
+      "type": "mcq",
+      "level": 3,
+      "passage": "When a new vaccine for a seasonal respiratory infection became available in the region of Talvara, health officials offered it first to people aged over 75 and to care-home residents, who had accounted for most hospital admissions from the infection in previous winters. Healthcare workers were included in this first group to reduce the risk of spreading infection to patients. Within six weeks, 82 per cent of people over 75 had received a dose. Uptake among healthcare workers was lower, at 64 per cent, and officials have launched an information campaign to address concerns about side effects. Hospital admissions from the infection that winter were 30 per cent lower than the average for the previous five winters, although officials noted that the season was also unusually mild.",
+      "q": "The fall in hospital admissions that winter was entirely due to the vaccine.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage reports a 30 per cent fall but notes the season 'was also unusually mild'. It does not say how much of the fall each factor caused, so we cannot confirm or rule out that the vaccine was entirely responsible."
+    },
+    {
+      "id": "ver-052",
+      "type": "mcq",
+      "level": 3,
+      "passage": "When a new vaccine for a seasonal respiratory infection became available in the region of Talvara, health officials offered it first to people aged over 75 and to care-home residents, who had accounted for most hospital admissions from the infection in previous winters. Healthcare workers were included in this first group to reduce the risk of spreading infection to patients. Within six weeks, 82 per cent of people over 75 had received a dose. Uptake among healthcare workers was lower, at 64 per cent, and officials have launched an information campaign to address concerns about side effects. Hospital admissions from the infection that winter were 30 per cent lower than the average for the previous five winters, although officials noted that the season was also unusually mild.",
+      "q": "Concerns about side effects were the main reason for lower uptake among healthcare workers.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. A campaign addresses 'concerns about side effects', but the passage never states that these concerns were the main reason for the 64 per cent uptake."
+    },
+    {
+      "id": "ver-053",
+      "type": "mcq",
+      "level": 2,
+      "passage": "When a new vaccine for a seasonal respiratory infection became available in the region of Talvara, health officials offered it first to people aged over 75 and to care-home residents, who had accounted for most hospital admissions from the infection in previous winters. Healthcare workers were included in this first group to reduce the risk of spreading infection to patients. Within six weeks, 82 per cent of people over 75 had received a dose. Uptake among healthcare workers was lower, at 64 per cent, and officials have launched an information campaign to address concerns about side effects. Hospital admissions from the infection that winter were 30 per cent lower than the average for the previous five winters, although officials noted that the season was also unusually mild.",
+      "q": "Care-home residents had accounted for some of the hospital admissions from the infection in earlier winters.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Over-75s and care-home residents together 'had accounted for most hospital admissions from the infection in previous winters'."
+    },
+    {
+      "id": "ver-054",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Desalination plants turn seawater into fresh water, most commonly through reverse osmosis, in which water is forced at high pressure through membranes that hold back salt. The process requires much more energy than treating river water or groundwater, although the energy needed per cubic metre has fallen substantially since the 1970s thanks to better membranes and devices that recover pressure from the waste stream. That waste stream, known as brine, is roughly twice as salty as seawater and is usually returned to the sea, where it can harm marine life if it is not diluted. Desalination is widely used in dry coastal regions, but its cost means it is rarely used for irrigating crops.",
+      "q": "Treating river water generally uses less energy than desalinating seawater.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Desalination 'requires much more energy than treating river water or groundwater'."
+    },
+    {
+      "id": "ver-055",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Desalination plants turn seawater into fresh water, most commonly through reverse osmosis, in which water is forced at high pressure through membranes that hold back salt. The process requires much more energy than treating river water or groundwater, although the energy needed per cubic metre has fallen substantially since the 1970s thanks to better membranes and devices that recover pressure from the waste stream. That waste stream, known as brine, is roughly twice as salty as seawater and is usually returned to the sea, where it can harm marine life if it is not diluted. Desalination is widely used in dry coastal regions, but its cost means it is rarely used for irrigating crops.",
+      "q": "The energy needed to desalinate a cubic metre of water has risen since the 1970s.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. It 'has fallen substantially since the 1970s' thanks to better membranes and pressure-recovery devices."
+    },
+    {
+      "id": "ver-056",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Desalination plants turn seawater into fresh water, most commonly through reverse osmosis, in which water is forced at high pressure through membranes that hold back salt. The process requires much more energy than treating river water or groundwater, although the energy needed per cubic metre has fallen substantially since the 1970s thanks to better membranes and devices that recover pressure from the waste stream. That waste stream, known as brine, is roughly twice as salty as seawater and is usually returned to the sea, where it can harm marine life if it is not diluted. Desalination is widely used in dry coastal regions, but its cost means it is rarely used for irrigating crops.",
+      "q": "Desalinated water is commonly used to irrigate crops.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage states that cost means desalination 'is rarely used for irrigating crops'."
+    },
+    {
+      "id": "ver-057",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Desalination plants turn seawater into fresh water, most commonly through reverse osmosis, in which water is forced at high pressure through membranes that hold back salt. The process requires much more energy than treating river water or groundwater, although the energy needed per cubic metre has fallen substantially since the 1970s thanks to better membranes and devices that recover pressure from the waste stream. That waste stream, known as brine, is roughly twice as salty as seawater and is usually returned to the sea, where it can harm marine life if it is not diluted. Desalination is widely used in dry coastal regions, but its cost means it is rarely used for irrigating crops.",
+      "q": "Most desalination plants are located in the Middle East.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage mentions 'dry coastal regions' but names no region and gives no figures on where plants are located."
+    },
+    {
+      "id": "ver-058",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In a six-month trial, 40 companies in a range of sectors allowed staff to work four days a week for the same pay, on condition that output was maintained. At the end of the trial, 34 companies said they would continue with the arrangement, four were undecided and two returned to a five-day week. Employees reported lower stress and fewer sick days. Company revenue across the group rose slightly over the period, but the organisers noted that the trial coincided with a general economic recovery. Firms that took part had volunteered to do so, and several had already been experimenting with flexible hours. Some firms with customer-facing roles found it harder to cut working time without reducing service, and a number of these staggered days off so that every day remained covered.",
+      "q": "More than four-fifths of the companies in the trial chose to continue with the four-day week.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. 34 of 40 companies continued: 34 / 40 = 85 per cent, which is more than four-fifths (80 per cent)."
+    },
+    {
+      "id": "ver-059",
+      "type": "mcq",
+      "level": 1,
+      "passage": "In a six-month trial, 40 companies in a range of sectors allowed staff to work four days a week for the same pay, on condition that output was maintained. At the end of the trial, 34 companies said they would continue with the arrangement, four were undecided and two returned to a five-day week. Employees reported lower stress and fewer sick days. Company revenue across the group rose slightly over the period, but the organisers noted that the trial coincided with a general economic recovery. Firms that took part had volunteered to do so, and several had already been experimenting with flexible hours. Some firms with customer-facing roles found it harder to cut working time without reducing service, and a number of these staggered days off so that every day remained covered.",
+      "q": "All of the participating companies kept the four-day week after the trial.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Four companies were undecided and 'two returned to a five-day week'."
+    },
+    {
+      "id": "ver-060",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In a six-month trial, 40 companies in a range of sectors allowed staff to work four days a week for the same pay, on condition that output was maintained. At the end of the trial, 34 companies said they would continue with the arrangement, four were undecided and two returned to a five-day week. Employees reported lower stress and fewer sick days. Company revenue across the group rose slightly over the period, but the organisers noted that the trial coincided with a general economic recovery. Firms that took part had volunteered to do so, and several had already been experimenting with flexible hours. Some firms with customer-facing roles found it harder to cut working time without reducing service, and a number of these staggered days off so that every day remained covered.",
+      "q": "The companies in the trial were selected at random.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. 'Firms that took part had volunteered to do so', so they were self-selected, not randomly chosen."
+    },
+    {
+      "id": "ver-061",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In a six-month trial, 40 companies in a range of sectors allowed staff to work four days a week for the same pay, on condition that output was maintained. At the end of the trial, 34 companies said they would continue with the arrangement, four were undecided and two returned to a five-day week. Employees reported lower stress and fewer sick days. Company revenue across the group rose slightly over the period, but the organisers noted that the trial coincided with a general economic recovery. Firms that took part had volunteered to do so, and several had already been experimenting with flexible hours. Some firms with customer-facing roles found it harder to cut working time without reducing service, and a number of these staggered days off so that every day remained covered.",
+      "q": "Employees in customer-facing roles reported higher stress than other employees.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage says some customer-facing firms found it harder to cut working time, but stress is reported only for employees overall, not broken down by role."
+    },
+    {
+      "id": "ver-062",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Phishing emails try to trick recipients into revealing passwords or installing malicious software, often by imitating a trusted organisation. A financial services company ran a simulated phishing exercise in which harmless test emails were sent to all 1,200 of its employees. In the first round, 18 per cent of staff clicked the link in the email. After a short training module, a second round six months later saw the click rate fall to 7 per cent. However, the second email used a different design, so the security team could not be certain how much of the improvement was due to training. The team also found that employees who reported the suspicious email to the IT helpdesk were more likely to have completed the training.",
+      "q": "In the first round, more than 200 employees clicked the link.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. 18 per cent of 1,200 = 0.18 x 1,200 = 216, which is more than 200."
+    },
+    {
+      "id": "ver-063",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Phishing emails try to trick recipients into revealing passwords or installing malicious software, often by imitating a trusted organisation. A financial services company ran a simulated phishing exercise in which harmless test emails were sent to all 1,200 of its employees. In the first round, 18 per cent of staff clicked the link in the email. After a short training module, a second round six months later saw the click rate fall to 7 per cent. However, the second email used a different design, so the security team could not be certain how much of the improvement was due to training. The team also found that employees who reported the suspicious email to the IT helpdesk were more likely to have completed the training.",
+      "q": "The security team concluded that the training was solely responsible for the fall in the click rate.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Because the second email had a different design, the team 'could not be certain how much of the improvement was due to training'."
+    },
+    {
+      "id": "ver-064",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Phishing emails try to trick recipients into revealing passwords or installing malicious software, often by imitating a trusted organisation. A financial services company ran a simulated phishing exercise in which harmless test emails were sent to all 1,200 of its employees. In the first round, 18 per cent of staff clicked the link in the email. After a short training module, a second round six months later saw the click rate fall to 7 per cent. However, the second email used a different design, so the security team could not be certain how much of the improvement was due to training. The team also found that employees who reported the suspicious email to the IT helpdesk were more likely to have completed the training.",
+      "q": "The test emails contained real malicious software.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The exercise used 'harmless test emails'."
+    },
+    {
+      "id": "ver-065",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Phishing emails try to trick recipients into revealing passwords or installing malicious software, often by imitating a trusted organisation. A financial services company ran a simulated phishing exercise in which harmless test emails were sent to all 1,200 of its employees. In the first round, 18 per cent of staff clicked the link in the email. After a short training module, a second round six months later saw the click rate fall to 7 per cent. However, the second email used a different design, so the security team could not be certain how much of the improvement was due to training. The team also found that employees who reported the suspicious email to the IT helpdesk were more likely to have completed the training.",
+      "q": "Employees who completed the training were less likely to click the link in the second round.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. The passage links training to REPORTING the email, not to clicking. It gives no click rates split by whether staff completed the training."
+    },
+    {
+      "id": "ver-066",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Children appear to learn the sound system of a language more easily than adults, and people who begin learning a second language in early childhood are more likely to speak it without a noticeable accent. However, studies of classroom learning have found that older children and teenagers often make faster progress than young children in the early stages, perhaps because they can use reading skills and study strategies. The advantage of an early start seems to depend heavily on the amount of exposure: a child who hears a language for only a few hours a week at school may gain little from starting young compared with a child immersed in the language at home or in the community.",
+      "q": "In classroom settings, teenagers often make faster early progress than young children.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Studies found 'older children and teenagers often make faster progress than young children in the early stages'."
+    },
+    {
+      "id": "ver-067",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Children appear to learn the sound system of a language more easily than adults, and people who begin learning a second language in early childhood are more likely to speak it without a noticeable accent. However, studies of classroom learning have found that older children and teenagers often make faster progress than young children in the early stages, perhaps because they can use reading skills and study strategies. The advantage of an early start seems to depend heavily on the amount of exposure: a child who hears a language for only a few hours a week at school may gain little from starting young compared with a child immersed in the language at home or in the community.",
+      "q": "Starting a second language young always produces better results than starting later.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. The passage says the early-start advantage 'depends heavily on the amount of exposure', and teenagers often progress faster early on, so it is not always better."
+    },
+    {
+      "id": "ver-068",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Children appear to learn the sound system of a language more easily than adults, and people who begin learning a second language in early childhood are more likely to speak it without a noticeable accent. However, studies of classroom learning have found that older children and teenagers often make faster progress than young children in the early stages, perhaps because they can use reading skills and study strategies. The advantage of an early start seems to depend heavily on the amount of exposure: a child who hears a language for only a few hours a week at school may gain little from starting young compared with a child immersed in the language at home or in the community.",
+      "q": "Children who learn a second language early are more likely to become fluent readers in that language.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Early learners are more likely to speak without an accent; the passage says nothing about their reading fluency."
+    },
+    {
+      "id": "ver-069",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Fenwick Grocers, a chain of 120 supermarkets, reported that food waste across its stores fell by 15 per cent last year. The company attributed the fall to three measures: reduced-price sales of products near their use-by date, donations of surplus food to charities, and improved ordering software that matches deliveries more closely to expected sales. The software was introduced in only half of the stores, and waste in those stores fell by twice as much, in percentage terms, as in the other stores. Fenwick plans to extend the software to all stores next year. Environmental campaigners welcomed the figures but noted that the company does not report waste occurring at its suppliers' farms and factories.",
+      "q": "Food waste also fell in the stores that did not have the new ordering software.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 0,
+      "why": "True. Waste in the software stores 'fell by twice as much, in percentage terms, as in the other stores'. For one fall to be twice another, the other stores must also have had a fall (if theirs were zero, twice zero is zero, and the overall 15 per cent fall would be impossible)."
+    },
+    {
+      "id": "ver-070",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Fenwick Grocers, a chain of 120 supermarkets, reported that food waste across its stores fell by 15 per cent last year. The company attributed the fall to three measures: reduced-price sales of products near their use-by date, donations of surplus food to charities, and improved ordering software that matches deliveries more closely to expected sales. The software was introduced in only half of the stores, and waste in those stores fell by twice as much, in percentage terms, as in the other stores. Fenwick plans to extend the software to all stores next year. Environmental campaigners welcomed the figures but noted that the company does not report waste occurring at its suppliers' farms and factories.",
+      "q": "The new ordering software is currently used in all 120 stores.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. It was introduced 'in only half of the stores'; Fenwick only 'plans to extend the software to all stores next year'."
+    },
+    {
+      "id": "ver-071",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Fenwick Grocers, a chain of 120 supermarkets, reported that food waste across its stores fell by 15 per cent last year. The company attributed the fall to three measures: reduced-price sales of products near their use-by date, donations of surplus food to charities, and improved ordering software that matches deliveries more closely to expected sales. The software was introduced in only half of the stores, and waste in those stores fell by twice as much, in percentage terms, as in the other stores. Fenwick plans to extend the software to all stores next year. Environmental campaigners welcomed the figures but noted that the company does not report waste occurring at its suppliers' farms and factories.",
+      "q": "Donating surplus food was the measure that reduced waste the most.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 2,
+      "why": "Cannot say. Three measures are listed, but the passage does not rank their individual effects."
+    },
+    {
+      "id": "ver-072",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Fenwick Grocers, a chain of 120 supermarkets, reported that food waste across its stores fell by 15 per cent last year. The company attributed the fall to three measures: reduced-price sales of products near their use-by date, donations of surplus food to charities, and improved ordering software that matches deliveries more closely to expected sales. The software was introduced in only half of the stores, and waste in those stores fell by twice as much, in percentage terms, as in the other stores. Fenwick plans to extend the software to all stores next year. Environmental campaigners welcomed the figures but noted that the company does not report waste occurring at its suppliers' farms and factories.",
+      "q": "Fenwick's reported waste figures include waste at its suppliers.",
+      "options": [
+        "True",
+        "False",
+        "Cannot say"
+      ],
+      "answer": 1,
+      "why": "False. Campaigners noted that 'the company does not report waste occurring at its suppliers' farms and factories'."
+    },
+    {
+      "id": "ver-073",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word closest in meaning to METICULOUS.",
+      "options": [
+        "thorough",
+        "hasty",
+        "generous",
+        "anxious"
+      ],
+      "answer": 0,
+      "why": "'Meticulous' means showing great attention to detail - 'thorough'. 'Hasty' is close to the opposite."
+    },
+    {
+      "id": "ver-074",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word closest in meaning to AMBIGUOUS.",
+      "options": [
+        "ambitious",
+        "unclear",
+        "hostile",
+        "obvious"
+      ],
+      "answer": 1,
+      "why": "'Ambiguous' means open to more than one interpretation, i.e. unclear. 'Ambitious' only looks similar; 'obvious' is an opposite."
+    },
+    {
+      "id": "ver-075",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word closest in meaning to MITIGATE.",
+      "options": [
+        "worsen",
+        "postpone",
+        "lessen",
+        "measure"
+      ],
+      "answer": 2,
+      "why": "To 'mitigate' a risk or harm is to make it less severe - 'lessen'. 'Worsen' is the opposite, a common trap."
+    },
+    {
+      "id": "ver-076",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word closest in meaning to PRAGMATIC.",
+      "options": [
+        "idealistic",
+        "dramatic",
+        "stubborn",
+        "practical"
+      ],
+      "answer": 3,
+      "why": "A 'pragmatic' approach deals with things sensibly and realistically - 'practical'. 'Idealistic' is close to its opposite."
+    },
+    {
+      "id": "ver-077",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word closest in meaning to CANDID.",
+      "options": [
+        "frank",
+        "sweet",
+        "secretive",
+        "cautious"
+      ],
+      "answer": 0,
+      "why": "'Candid' means open and honest - 'frank'. Do not confuse it with 'candied' (sweet); 'secretive' is the opposite."
+    },
+    {
+      "id": "ver-078",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word closest in meaning to UBIQUITOUS.",
+      "options": [
+        "unique",
+        "widespread",
+        "rare",
+        "noisy"
+      ],
+      "answer": 1,
+      "why": "'Ubiquitous' means found everywhere - 'widespread'. 'Unique' and 'rare' are opposites."
+    },
+    {
+      "id": "ver-079",
+      "type": "mcq",
+      "level": 3,
+      "q": "Choose the word closest in meaning to OBFUSCATE.",
+      "options": [
+        "clarify",
+        "exaggerate",
+        "obscure",
+        "accuse"
+      ],
+      "answer": 2,
+      "why": "To 'obfuscate' is to make something unclear or hard to understand - to 'obscure' it. 'Clarify' is the opposite."
+    },
+    {
+      "id": "ver-080",
+      "type": "mcq",
+      "level": 3,
+      "q": "Choose the word closest in meaning to SANGUINE.",
+      "options": [
+        "angry",
+        "gloomy",
+        "indifferent",
+        "optimistic"
+      ],
+      "answer": 3,
+      "why": "'Sanguine' means cheerfully confident about the future - 'optimistic'. 'Gloomy' is the opposite."
+    },
+    {
+      "id": "ver-081",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word most nearly OPPOSITE in meaning to SCARCE.",
+      "options": [
+        "plentiful",
+        "rare",
+        "costly",
+        "hidden"
+      ],
+      "answer": 0,
+      "why": "'Scarce' means in short supply; its opposite is 'plentiful'. 'Rare' is a synonym, not an antonym."
+    },
+    {
+      "id": "ver-082",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word most nearly OPPOSITE in meaning to DILIGENT.",
+      "options": [
+        "industrious",
+        "negligent",
+        "intelligent",
+        "punctual"
+      ],
+      "answer": 1,
+      "why": "'Diligent' means careful and hard-working; the opposite is 'negligent' (failing to take proper care). 'Industrious' is a synonym."
+    },
+    {
+      "id": "ver-083",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word most nearly OPPOSITE in meaning to EXPAND.",
+      "options": [
+        "extend",
+        "inflate",
+        "contract",
+        "explain"
+      ],
+      "answer": 2,
+      "why": "To 'expand' is to become larger; to 'contract' is to become smaller. 'Extend' and 'inflate' are near-synonyms."
+    },
+    {
+      "id": "ver-084",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word most nearly OPPOSITE in meaning to TRANSPARENT.",
+      "options": [
+        "clear",
+        "honest",
+        "fragile",
+        "opaque"
+      ],
+      "answer": 3,
+      "why": "'Transparent' means letting light through (or, figuratively, open); 'opaque' means not letting light through (or unclear). 'Clear' and 'honest' are synonyms."
+    },
+    {
+      "id": "ver-085",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word most nearly OPPOSITE in meaning to FRUGAL.",
+      "options": [
+        "extravagant",
+        "thrifty",
+        "careful",
+        "poor"
+      ],
+      "answer": 0,
+      "why": "'Frugal' means economical with money; 'extravagant' means spending excessively. 'Thrifty' is a synonym; 'poor' describes having little money, not how it is spent."
+    },
+    {
+      "id": "ver-086",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word most nearly OPPOSITE in meaning to BENEVOLENT.",
+      "options": [
+        "kind",
+        "malicious",
+        "generous",
+        "neutral"
+      ],
+      "answer": 1,
+      "why": "'Benevolent' means well-meaning and kind; 'malicious' means intending harm. 'Neutral' is neither kind nor harmful, so it is not the opposite."
+    },
+    {
+      "id": "ver-087",
+      "type": "mcq",
+      "level": 3,
+      "q": "Choose the word most nearly OPPOSITE in meaning to EPHEMERAL.",
+      "options": [
+        "brief",
+        "fragile",
+        "permanent",
+        "ethereal"
+      ],
+      "answer": 2,
+      "why": "'Ephemeral' means lasting a very short time; its opposite is 'permanent'. 'Brief' is a synonym and 'ethereal' only sounds similar."
+    },
+    {
+      "id": "ver-088",
+      "type": "mcq",
+      "level": 3,
+      "q": "Choose the word most nearly OPPOSITE in meaning to LACONIC.",
+      "options": [
+        "concise",
+        "lazy",
+        "calm",
+        "verbose"
+      ],
+      "answer": 3,
+      "why": "'Laconic' means using very few words; 'verbose' means using more words than needed. 'Concise' is a synonym."
+    },
+    {
+      "id": "ver-089",
+      "type": "mcq",
+      "level": 1,
+      "q": "DOCTOR is to HOSPITAL as TEACHER is to:",
+      "options": [
+        "school",
+        "student",
+        "lesson",
+        "book"
+      ],
+      "answer": 0,
+      "why": "The relationship is 'person : place where they work'. A doctor works in a hospital; a teacher works in a school."
+    },
+    {
+      "id": "ver-090",
+      "type": "mcq",
+      "level": 1,
+      "q": "AUTHOR is to NOVEL as COMPOSER is to:",
+      "options": [
+        "orchestra",
+        "symphony",
+        "piano",
+        "conductor"
+      ],
+      "answer": 1,
+      "why": "The relationship is 'creator : thing created'. An author writes a novel; a composer writes a symphony. An orchestra performs it rather than being created by the composer."
+    },
+    {
+      "id": "ver-091",
+      "type": "mcq",
+      "level": 2,
+      "q": "THERMOMETER is to TEMPERATURE as BAROMETER is to:",
+      "options": [
+        "weather",
+        "altitude",
+        "pressure",
+        "humidity"
+      ],
+      "answer": 2,
+      "why": "The relationship is 'instrument : quantity it measures'. A barometer measures atmospheric pressure. It is used to forecast weather, but weather is not what it measures; humidity is measured by a hygrometer."
+    },
+    {
+      "id": "ver-092",
+      "type": "mcq",
+      "level": 2,
+      "q": "DROUGHT is to WATER as FAMINE is to:",
+      "options": [
+        "hunger",
+        "rain",
+        "crop",
+        "food"
+      ],
+      "answer": 3,
+      "why": "The relationship is 'severe shortage : thing that is lacking'. A drought is a shortage of water; a famine is a shortage of food. Hunger is a consequence, not the thing lacking."
+    },
+    {
+      "id": "ver-093",
+      "type": "mcq",
+      "level": 2,
+      "q": "ACORN is to OAK as CATERPILLAR is to:",
+      "options": [
+        "butterfly",
+        "leaf",
+        "insect",
+        "cocoon"
+      ],
+      "answer": 0,
+      "why": "The relationship is 'early stage : mature form'. An acorn grows into an oak; a caterpillar becomes a butterfly. A cocoon is an intermediate stage, not the mature form."
+    },
+    {
+      "id": "ver-094",
+      "type": "mcq",
+      "level": 2,
+      "q": "ABUNDANT is to SCARCE as VERBOSE is to:",
+      "options": [
+        "wordy",
+        "terse",
+        "loud",
+        "clear"
+      ],
+      "answer": 1,
+      "why": "The relationship is 'word : its opposite'. Abundant is the opposite of scarce; verbose (using many words) is the opposite of terse. 'Wordy' is a synonym - the classic trap."
+    },
+    {
+      "id": "ver-095",
+      "type": "mcq",
+      "level": 3,
+      "q": "PROLOGUE is to NOVEL as OVERTURE is to:",
+      "options": [
+        "finale",
+        "stage",
+        "opera",
+        "aria"
+      ],
+      "answer": 2,
+      "why": "The relationship is 'introductory section : larger work'. A prologue opens a novel; an overture is the orchestral introduction that opens an opera. A finale is the end, and an aria is one song within it."
+    },
+    {
+      "id": "ver-096",
+      "type": "mcq",
+      "level": 3,
+      "q": "CARTOGRAPHER is to MAPS as LEXICOGRAPHER is to:",
+      "options": [
+        "languages",
+        "letters",
+        "libraries",
+        "dictionaries"
+      ],
+      "answer": 3,
+      "why": "The relationship is 'professional : what they compile'. A cartographer makes maps; a lexicographer compiles dictionaries. Lexicographers study language, but the product they make is the dictionary."
+    },
+    {
+      "id": "ver-097",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word that best completes the sentence: Despite the team's ______ preparation, the launch was delayed by an unforeseen supplier failure.",
+      "options": [
+        "thorough",
+        "careless",
+        "late",
+        "absent"
+      ],
+      "answer": 0,
+      "why": "'Despite' signals a contrast: good preparation, yet a delay. Only 'thorough' creates that contrast; 'careless' preparation would explain a delay rather than contrast with it."
+    },
+    {
+      "id": "ver-098",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word that best completes the sentence: The new policy is intended to ______ the risk of data breaches, not to eliminate it entirely.",
+      "options": [
+        "increase",
+        "reduce",
+        "ignore",
+        "remove"
+      ],
+      "answer": 1,
+      "why": "'not to eliminate it entirely' tells us the aim is partial: to 'reduce' the risk. 'Remove' would mean the same as eliminate, which the sentence rules out."
+    },
+    {
+      "id": "ver-099",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the word that best completes the sentence: Her argument was ______; each point followed logically from the previous one.",
+      "options": [
+        "incoherent",
+        "emotional",
+        "coherent",
+        "lengthy"
+      ],
+      "answer": 2,
+      "why": "The second clause explains the first: points following logically from one another make an argument 'coherent'."
+    },
+    {
+      "id": "ver-100",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word that best completes the sentence: The evidence was ______: it could support either conclusion.",
+      "options": [
+        "decisive",
+        "irrelevant",
+        "fabricated",
+        "inconclusive"
+      ],
+      "answer": 3,
+      "why": "Evidence that could support either conclusion does not settle the question - it is 'inconclusive'. 'Decisive' is the opposite; 'irrelevant' evidence would support neither."
+    },
+    {
+      "id": "ver-101",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word that best completes the sentence: Because the manager's instructions were so ______, staff interpreted them in several different ways.",
+      "options": [
+        "vague",
+        "precise",
+        "repeated",
+        "strict"
+      ],
+      "answer": 0,
+      "why": "Instructions that are interpreted in several ways must be unclear - 'vague'. 'Precise' would have the opposite effect."
+    },
+    {
+      "id": "ver-102",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word that best completes the sentence: The board's decision was ______; it could not be appealed or reversed.",
+      "options": [
+        "provisional",
+        "irrevocable",
+        "unanimous",
+        "tentative"
+      ],
+      "answer": 1,
+      "why": "'Could not be ... reversed' defines 'irrevocable'. 'Provisional' and 'tentative' mean the opposite; 'unanimous' describes how the vote went, not whether it can be reversed."
+    },
+    {
+      "id": "ver-103",
+      "type": "mcq",
+      "level": 2,
+      "q": "Choose the word that best completes the sentence: Although the early results were ______, the researchers urged caution until the study had been repeated.",
+      "options": [
+        "disappointing",
+        "fraudulent",
+        "promising",
+        "unavailable"
+      ],
+      "answer": 2,
+      "why": "'Although' signals contrast with urging caution. Caution contrasts with good news, so the results were 'promising'. Disappointing results would not need a warning against over-enthusiasm."
+    },
+    {
+      "id": "ver-104",
+      "type": "mcq",
+      "level": 3,
+      "q": "Choose the pair of words that best completes the sentence: The chief executive's speech was ______ rather than ______: it openly acknowledged the company's problems but offered no plan to fix them.",
+      "options": [
+        "evasive ... honest",
+        "prescriptive ... candid",
+        "optimistic ... realistic",
+        "candid ... prescriptive"
+      ],
+      "answer": 3,
+      "why": "Openly acknowledging problems is 'candid'; offering no plan means it was not 'prescriptive' (setting out what should be done). The reversed pair is the trap."
+    },
+    {
+      "id": "ver-105",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which word is spelled correctly?",
+      "options": [
+        "accommodation",
+        "accomodation",
+        "acommodation",
+        "accommadation"
+      ],
+      "answer": 0,
+      "why": "'Accommodation' has a double 'c' AND a double 'm': ac-com-mo-da-tion."
+    },
+    {
+      "id": "ver-106",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which word is spelled correctly?",
+      "options": [
+        "neccessary",
+        "necessary",
+        "necesary",
+        "neccesary"
+      ],
+      "answer": 1,
+      "why": "'Necessary' has one 'c' and a double 's' (a common memory aid: one Collar, two Sleeves)."
+    },
+    {
+      "id": "ver-107",
+      "type": "mcq",
+      "level": 1,
+      "q": "Choose the correct word: The new regulations will ______ all contractors working on site.",
+      "options": [
+        "effect",
+        "effects",
+        "affect",
+        "affects"
+      ],
+      "answer": 2,
+      "why": "After 'will' we need a base-form verb meaning 'to have an impact on' - 'affect'. 'Effect' is usually a noun (as a verb it means 'to bring about'), and 'will affects' is ungrammatical."
+    },
+    {
+      "id": "ver-108",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which sentence is grammatically correct?",
+      "options": [
+        "Neither the manager nor the employees was informed of the change.",
+        "Neither the manager or the employees were informed of the change.",
+        "Neither of the manager nor the employees were informed of the change.",
+        "Neither the manager nor the employees were informed of the change."
+      ],
+      "answer": 3,
+      "why": "With 'neither ... nor', the verb agrees with the nearer subject ('employees', plural), so 'were' is correct. 'Neither' pairs with 'nor', not 'or', and 'Neither of the manager' is ungrammatical."
+    },
+    {
+      "id": "ver-109",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which sentence uses apostrophes correctly?",
+      "options": [
+        "The company's profits rose, but its share price fell.",
+        "The companys' profits rose, but it's share price fell.",
+        "The company's profits rose, but it's share price fell.",
+        "The companies profits rose, but its' share price fell."
+      ],
+      "answer": 0,
+      "why": "One company owns the profits: 'company's'. The possessive of 'it' is 'its' with no apostrophe; 'it's' means 'it is', and 'its'' does not exist."
+    },
+    {
+      "id": "ver-110",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which sentence is correct in formal written English?",
+      "options": [
+        "Less than ten applicants met all of the criteria.",
+        "Fewer than ten applicants met all of the criteria.",
+        "Fewer than ten applicants met all of the criterias.",
+        "Fewer than ten applicant met all of the criterion."
+      ],
+      "answer": 1,
+      "why": "Use 'fewer' with countable nouns (applicants) in formal English. 'Criteria' is already the plural of 'criterion', so 'criterias' is wrong, and 'ten applicant' needs a plural."
+    }
+  ]
+}

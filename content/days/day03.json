@@ -1,0 +1,211 @@
+{
+  "day": 3,
+  "week": 1,
+  "title": "Rocks & fluids: the sponge and the soup",
+  "theme": "Reservoir rocks and fluids",
+  "minutes": 45,
+  "mindset": "A reservoir is not an underground lake - it is a rock sponge - and the value of a discovery depends as much on how the fluid flows and what it is made of as on how much there is.",
+  "cards": [
+    {
+      "title": "A reservoir is a sponge, not a lake",
+      "body": "Beginners imagine oil in giant underground caves. In reality, oil sits in tiny spaces between sand grains or inside limestone, like water in a kitchen sponge. The fraction of rock that is empty space is **porosity**. A good sandstone reservoir has about 20-30% porosity; many limestones 10-20%; tight rocks under 10%. So a cubic metre of excellent reservoir rock holds only about 200-300 litres of fluid. That is why fields must be huge in area and thickness to be worth billions."
+    },
+    {
+      "title": "Permeability: can it flow?",
+      "body": "Holding oil is not enough; it must flow to the well. **Permeability** measures how easily fluid moves through connected pores, like drinking through a wide straw versus a coffee stirrer. It is measured in millidarcies (mD). Good conventional reservoirs: 10 to over 1,000 mD. Tight rocks: below about 0.1 mD. Shale: thousands of times lower still. Porosity and permeability are different: clay can be very porous yet barely permeable, because its pores are tiny and poorly connected. Pros always ask for both numbers."
+    },
+    {
+      "title": "Saturation: what fills the holes",
+      "body": "Pores are never 100% oil. Rocks formed underwater, so a film of salty water always clings to grains. **Saturation** is the share of the pore space filled by each fluid: water (Sw), oil (So), gas (Sg), always adding up to 100%. If water saturation is 30%, only 70% of the pore space holds hydrocarbons. Think of a sponge you squeezed out: it still feels damp. Petrophysicists estimate saturation from measurements in the well, and a few percentage points can change a field's value by hundreds of millions of dollars."
+    },
+    {
+      "title": "Oil, gas or condensate?",
+      "body": "Underground, high pressure keeps gas dissolved in oil, like CO2 in a sealed fizzy drink. Bring the fluid to the surface and the pressure drops: gas bubbles out. The **gas-oil ratio (GOR)** measures how much gas comes with each barrel, in standard cubic feet per barrel (scf/bbl). Ordinary \"black oil\" might have a few hundred to about 2,000 scf/bbl. Some reservoirs hold mostly gas that drops a light liquid when it cools at the surface: **condensate**, almost like natural petrol. Very high GOR means a gas field."
+    },
+    {
+      "title": "API gravity: light or heavy?",
+      "body": "Crude ranges from thin like diesel to thick like peanut butter. The industry measures this with **API gravity**: API = 141.5 / specific gravity - 131.5. Water scores 10; lighter oils score higher and float. Above about 31 API is **light**, 22-31 is **medium**, below about 22 is **heavy**, under 10 sinks in water (extra-heavy, like Venezuela's Orinoco or Canada's oil sands bitumen). Light crude makes more petrol, diesel and jet fuel with simple refining, so it usually sells for more."
+    },
+    {
+      "title": "Sweet or sour?",
+      "body": "Sulphur is the other big quality test. Crude with under about 0.5% sulphur is **sweet**; above is **sour** (old oilmen literally tasted and smelt it). Sour crude needs extra refinery units to remove sulphur before fuels can meet clean-air rules, so it usually sells at a discount. Sour fluids can also carry **hydrogen sulphide (H2S)**, a toxic gas that smells of rotten eggs at low levels but deadens your sense of smell at higher ones. A few hundred parts per million can kill within minutes, so sour fields need detectors, breathing apparatus and drills."
+    },
+    {
+      "title": "Benchmark crudes and their quality",
+      "body": "Thousands of crude grades are priced against a few reference crudes. Approximate qualities: **Brent** (North Sea): about 38 API, 0.4% sulphur, light sweet. **WTI** (USA): about 40 API, 0.3% sulphur, light sweet. **Dubai/Oman** (Middle East): about 31 API, around 2% sulphur, medium sour. Nigeria's **Bonny Light** (about 35 API, roughly 0.15% sulphur) is prized by refiners for its high yield of diesel and petrol, while heavy sour Canadian or Venezuelan crudes sell at big discounts. Quality explains much of the price gap between grades."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Reservoir quality: porosity, permeability and saturation",
+      "analogy": "Porosity is how big the sponge's holes are in total; permeability is how well the holes are connected so water can be squeezed through; saturation is how much of the sponge is soaked with oil instead of water.",
+      "how": [
+        "Rock samples (cores) are cut from wells and measured in the lab for porosity and permeability.",
+        "Tools lowered into the well measure properties continuously along the hole; petrophysicists convert them into porosity and water saturation for each layer.",
+        "Engineers combine thickness, porosity and saturation to estimate how much oil or gas fills the rock.",
+        "Permeability, together with pressure and fluid thickness, tells them how fast a well can produce."
+      ],
+      "thinking": "A pro asks: \"How much is there, and how fast will it come out?\" Volume comes from porosity and saturation; rate comes from permeability. A rule of thumb they use: permeability can vary 10 to 100 times within the same field, so averages hide the truth. Layers of high-permeability \"thief zones\" can control everything.",
+      "risks": "Overestimating permeability leads to disappointing well rates; underestimating water saturation overstates reserves. Fine sand and clay can block pores when wells start producing. Fractures can make permeability look great in one well but poor elsewhere.",
+      "best": "Calibrate log interpretations with core measurements, test wells to measure real flow, report ranges rather than single values, and update the model as each new well comes in."
+    },
+    {
+      "name": "Crude quality: API gravity and sulphur",
+      "analogy": "Buying crude is like buying fruit for juice: some fruit is ripe and full of juice (light sweet crude), some needs peeling and extra work (heavy sour). The juice-maker pays more for the fruit that gives more juice with less effort.",
+      "how": [
+        "A laboratory runs a crude assay: density (converted to API gravity), sulphur content, metals, acidity and how much boils off in each temperature range.",
+        "Light crudes give more petrol, jet fuel and diesel straight from distillation; heavy crudes give more residue that needs costly conversion units.",
+        "Sulphur must be removed with hydrogen in treating units to meet fuel standards such as low-sulphur diesel rules.",
+        "Each grade is priced at a premium or discount (a differential) to a benchmark such as Brent, Dubai or WTI, depending on quality and location."
+      ],
+      "thinking": "A pro asks: \"What will this crude yield in our refinery, and what does it cost to process?\" Complex refineries built to handle heavy sour crude can earn more by buying cheaper grades; simple refineries need light sweet crude. Quality is never just a chemistry fact: it is money.",
+      "risks": "Mixing grades or contamination can make a cargo off-spec and cost millions in claims. High acidity crudes corrode equipment. H2S in sour crude and gas is a deadly hazard in tanks, ships and wells.",
+      "best": "Keep up-to-date assays, sample and test cargoes, design materials for sour service where needed, and run strict H2S safety programmes with gas detection and training."
+    }
+  ],
+  "story": {
+    "title": "Kaixian sour gas blowout, Chongqing, China (2003)",
+    "body": "On 23 December 2003, control was lost on a gas well being drilled by a team from the state-owned CNPC group in Kai County, near Chongqing. The well was in a sour gas field rich in hydrogen sulphide. Toxic gas spread through nearby villages in the night, and the gas was not ignited until the next day. About 243 people died and tens of thousands were evacuated. Investigations pointed to failures in drilling practice and in emergency response. The industry lesson: knowing your fluid is a safety issue, not just a pricing issue. Sour wells need strict barriers, early ignition plans and community warning systems."
+  },
+  "hunt": "A small company pitching for investors says: \"Our field is a winner. Core samples show 25% porosity, which proves excellent flow. Permeability is 0.05 mD. Water saturation is 75%. We expect 5,000 barrels per day from each ordinary vertical well, just like the conventional fields next door.\" What is the problem?\n\nAnswer: Two red flags. First, porosity does not prove flow: 0.05 mD is very tight rock, so ordinary vertical wells would flow at a tiny fraction of 5,000 bbl/d; it may need horizontal wells and fracturing, at much higher cost. Second, 75% water saturation means only a quarter of the pore space holds oil, and wells may produce a lot of water. The pitch confuses storage with flow.",
+  "lab": {
+    "title": "Grade a crude and size the sponge",
+    "goal": "Calculate API gravity, estimate how much oil fills a rock volume, and classify a fluid from its GOR.",
+    "steps": [
+      "Convert two specific gravities into API gravity and classify them.",
+      "Calculate the rock volume of a simple block-shaped reservoir.",
+      "Multiply by porosity and by (1 - water saturation) to get the space filled with oil.",
+      "Convert cubic metres to barrels (1 m³ = 6.29 bbl).",
+      "Calculate GOR from a well's daily oil and gas rates."
+    ],
+    "numbers": [
+      {
+        "label": "API gravity of a crude with specific gravity 0.85",
+        "calc": "141.5 / 0.85 - 131.5 = 35.0 API",
+        "explain": "35 API is light crude, similar to Nigeria's Bonny Light."
+      },
+      {
+        "label": "API gravity of a crude with specific gravity 0.95",
+        "calc": "141.5 / 0.95 - 131.5 = 17.4 API",
+        "explain": "About 17 API is heavy crude: thick, lower value, needs a complex refinery."
+      },
+      {
+        "label": "Oil-filled pore space in a 1 km x 2 km x 20 m reservoir",
+        "calc": "1,000 m x 2,000 m x 20 m = 40,000,000 m³ rock; x 0.20 porosity = 8,000,000 m³ pores; x (1 - 0.30) = 5,600,000 m³; x 6.29 = about 35 million bbl",
+        "explain": "Of 40 million m³ of rock, only 14% is oil. About 35 million barrels sit in the rock at reservoir conditions; only part of that can ever be recovered."
+      },
+      {
+        "label": "GOR of a well producing 2,000 bbl/d oil and 1.2 million scf/d gas",
+        "calc": "1,200,000 scf / 2,000 bbl = 600 scf/bbl",
+        "explain": "600 scf/bbl is a normal black oil. If GOR later climbs fast, gas may be coming out of solution in the reservoir."
+      }
+    ],
+    "answer": "35 API (light) and about 17 API (heavy); about 35 million barrels of oil-filled pore space; GOR 600 scf/bbl (black oil). Notice how porosity and saturation shrink a huge rock volume to a much smaller oil volume."
+  },
+  "tech": {
+    "title": "Tech edge: a crude quality classifier",
+    "why": "Refinery planners, crude traders and petroleum data analysts constantly compare crude assays. Majors and trading houses (Shell, BP, Vitol, Trafigura) use linear-programming models and analytics tools to pick the most profitable crude for each refinery. A Python script that converts gravity, classifies grades and flags sour crudes is the seed of real tools. You can practise with published crude assays that some producers and the US EIA make public.",
+    "lang": "python",
+    "code": "def api_gravity(sg):\n    \"\"\"sg = specific gravity at 60 F (fresh water = 1.0).\"\"\"\n    return 141.5 / sg - 131.5\n\ndef classify(api, sulfur_pct):\n    if api > 31.1: grade = \"light\"\n    elif api > 22.3: grade = \"medium\"\n    elif api > 10: grade = \"heavy\"\n    else: grade = \"extra-heavy\"\n    return grade + (\" sweet\" if sulfur_pct < 0.5 else \" sour\")\n\ncrudes = {  # (specific gravity, sulfur %) - approximate public assay values\n    \"Brent blend\": (0.835, 0.4), \"WTI\": (0.827, 0.3),\n    \"Bonny Light\": (0.852, 0.15), \"Arab Light\": (0.860, 1.9),\n    \"Western Canadian Select\": (0.929, 3.5), \"Merey (Venezuela)\": (0.959, 2.5)}\n\nfor name, (sg, s) in crudes.items():\n    api = api_gravity(sg)\n    print(f\"{name:<24} {api:5.1f} API  {s:4.2f}% S  -> {classify(api, s)}\")",
+    "explain": "`api_gravity` applies the standard formula to a specific gravity. `classify` labels the crude light, medium, heavy or extra-heavy using common API cut-offs and sweet or sour using a 0.5% sulphur cut-off. The dictionary holds approximate public values for six well-known grades. Extend it: add a price differential per API degree and per % sulphur to estimate each grade's discount to Brent, or load many assays from a CSV with pandas and sort them by value."
+  },
+  "terms": [
+    {
+      "term": "Porosity",
+      "def": "The share of a rock's volume that is empty space (pores) able to hold fluids, usually given as a percentage.",
+      "use": "\"Porosity averages 24%, so storage is not our concern; flow is.\""
+    },
+    {
+      "term": "Permeability",
+      "def": "How easily fluids can flow through a rock's connected pores, measured in millidarcies (mD).",
+      "use": "\"With permeability under 0.1 mD, we will need horizontal wells and fracturing.\""
+    },
+    {
+      "term": "Water saturation",
+      "def": "The share of the pore space filled with water (Sw). The rest holds oil or gas.",
+      "use": "\"If water saturation is really 40% instead of 25%, our volumes drop by a fifth.\""
+    },
+    {
+      "term": "API gravity",
+      "def": "An industry scale for crude density: API = 141.5 / specific gravity - 131.5. Higher means lighter; water is 10.",
+      "use": "\"At 38 API it is a light crude, so it should price close to Brent.\""
+    },
+    {
+      "term": "Sour crude",
+      "def": "Crude oil with high sulphur content, usually above about 0.5%. Opposite: sweet crude.",
+      "use": "\"Our refinery has enough desulphurisation capacity to run sour crude at a discount.\""
+    },
+    {
+      "term": "Gas-oil ratio (GOR)",
+      "def": "The volume of gas produced with each barrel of oil, usually in standard cubic feet per barrel (scf/bbl).",
+      "use": "\"GOR has doubled in six months; reservoir pressure may be falling.\""
+    },
+    {
+      "term": "Condensate",
+      "def": "A very light liquid hydrocarbon that is gas in the reservoir but condenses into liquid when it cools and depressurises at the surface.",
+      "use": "\"The gas field also yields condensate, which sells at an oil-like price.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A core sample shows 28% porosity but only 0.01 mD permeability. What is the best interpretation?",
+      "options": [
+        "Excellent reservoir: high porosity guarantees high rates",
+        "The core must be broken",
+        "The rock can store fluid but will flow very poorly",
+        "It must be a gas reservoir"
+      ],
+      "answer": 2,
+      "why": "Porosity measures storage; permeability measures flow. Pores that are tiny or poorly connected hold fluid but let it move very slowly, like clay."
+    },
+    {
+      "q": "A simple refinery with no units for heavy residue or sulphur removal chooses between two crudes at the same price. Which should it buy?",
+      "options": [
+        "The light sweet crude",
+        "The heavy sour crude",
+        "Either; quality does not affect refinery margins",
+        "Whichever has the higher sulphur"
+      ],
+      "answer": 0,
+      "why": "Light sweet crude yields more high-value fuels with simple distillation and needs little sulphur removal. A simple refinery cannot process heavy sour crude profitably."
+    },
+    {
+      "q": "In a reservoir with 20% porosity and 25% water saturation, what share of the total rock volume is filled with oil?",
+      "options": [
+        "5%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "answer": 1,
+      "why": "Oil fraction = porosity x (1 - Sw) = 0.20 x 0.75 = 0.15, or 15% of the rock volume."
+    },
+    {
+      "q": "An oil well's GOR has risen steadily from 500 to 2,500 scf/bbl over a year. What is the most likely explanation?",
+      "options": [
+        "The oil is becoming heavier",
+        "The meter is measuring water as gas",
+        "Water saturation has fallen to zero",
+        "Reservoir pressure has dropped, so gas is coming out of solution and flowing to the well"
+      ],
+      "answer": 3,
+      "why": "As pressure falls, dissolved gas comes out like bubbles from an opened fizzy drink. Free gas flows easily, so GOR rises. Engineers watch GOR as an early warning."
+    },
+    {
+      "q": "A new field's gas contains significant hydrogen sulphide. Which response shows the right professional priority?",
+      "options": [
+        "Sell the gas quickly before the price falls",
+        "Rely on smell to detect leaks",
+        "Plan H2S detection, breathing apparatus, training, sour-service materials and emergency response before operations",
+        "Treat it as a pricing issue only"
+      ],
+      "answer": 2,
+      "why": "H2S is deadly and quickly deadens the sense of smell. Sour fields need safety systems and corrosion-resistant equipment designed in from the start."
+    }
+  ],
+  "talk": {
+    "scenario": "A commercial manager asks you: \"The appraisal well found 42 API oil, 0.1% sulphur, GOR around 1,500 scf/bbl, porosity 22% and permeability 300 mD. Is that good news?\"",
+    "model": "Yes, on paper that is very good news. At 42 API and 0.1% sulphur it is a light sweet crude, so it should price at or near Brent and suit most refineries. Porosity of 22% gives good storage and 300 mD permeability means wells should flow at strong rates. A GOR of about 1,500 scf/bbl means plenty of associated gas, so we need a plan to use, sell or reinject it rather than flare it. Next I would want to see water saturation, thickness and a well test to confirm the volumes and rates."
+  },
+  "reflect": "In your own words, explain why a rock can have high porosity but low permeability, using an everyday object as an example. Then explain to a non-technical friend why two barrels of oil can sell at different prices."
+}

@@ -1,0 +1,226 @@
+{
+  "day": 28,
+  "week": 5,
+  "title": "The digital oilfield: from sensor to decision",
+  "theme": "Digital Oilfield",
+  "minutes": 45,
+  "mindset": "A modern oilfield is a giant sensor network - the value is not in the data itself but in turning it into a better decision, faster, without ever compromising safety.",
+  "cards": [
+    {
+      "title": "What the 'digital oilfield' means",
+      "body": "Decades ago, operators walked round reading gauges and writing numbers on clipboards. Today a large offshore platform can carry tens of thousands of sensor 'tags': pressures, temperatures, flow rates, vibrations, tank levels, gas detectors. Data flows to control rooms on the facility and to onshore support centres hundreds of kilometres away. Equinor's Oseberg H, which started up in 2018, was designed to run without anyone living on board. Analogy: a smartwatch for a whole field, constantly measuring its pulse. The digital oilfield is about using that pulse to produce more, safer and cheaper."
+    },
+    {
+      "title": "IT vs OT: two different worlds",
+      "body": "**IT** (information technology) is email, finance systems and laptops. **OT** (operational technology) is the hardware and software that directly controls physical equipment: valves, pumps, compressors. OT priorities are safety and availability first: a control system must never freeze, so it may run old software for 15-20 years. IT priorities are usually confidentiality and fast updates. Analogy: a car's brakes and engine control (OT) versus its music and navigation screen (IT). You can reboot the radio while driving; you cannot reboot the brakes. Programmers entering oil and gas must respect this difference."
+    },
+    {
+      "title": "Control systems: PLC, DCS and SCADA",
+      "body": "A **PLC** (programmable logic controller) is a rugged small computer running one machine or skid. A **DCS** (distributed control system) runs a whole plant, such as a refinery or platform, from one control room. **SCADA** (supervisory control and data acquisition) watches and controls assets spread over long distances, such as pipelines and wellpads, over radio, fibre or satellite links. Operators see it all on screens called HMIs (human-machine interfaces). Separate safety systems can shut everything down automatically. Analogy: PLCs are musicians, the DCS is the conductor, SCADA is a tour manager phoning bands in different cities."
+    },
+    {
+      "title": "Historians: the field's memory",
+      "body": "Control systems care about now; a **process historian** remembers everything. It stores time-stamped readings from every tag, often every second, for years, in compressed form. The best-known product is the PI System, now owned by AVEVA (which bought OSIsoft in 2021). Engineers use it to see trends, investigate trips and compare wells. For a programmer, the historian is usually where your data comes from. Expect messy reality: frozen sensors, gaps during outages, wrong units and tags renamed after a modification. Cleaning data is often most of the job."
+    },
+    {
+      "title": "Digital twins",
+      "body": "A **digital twin** is a virtual copy of a real asset, kept up to date with live data. It combines physics models (how fluids flow, how equipment wears) with measurements. Uses: estimating flow where there is no meter, testing 'what if we raise this pressure?' safely before touching the real plant, planning maintenance, and training operators. Analogy: a flight simulator that mirrors the actual plane in the air right now. Beware the hype: a 3D picture of a platform is not a twin unless it is connected to data and models that answer real operating questions."
+    },
+    {
+      "title": "AI from reservoir to pump",
+      "body": "In the subsurface, machine learning helps pick faults on seismic, predict missing well log curves and speed up reservoir simulation. Open data such as Equinor's Volve dataset and the industry OSDU data platform standard help. In production, **predictive maintenance** spots pumps or compressors drifting towards failure; optimisation tools suggest gas-lift or choke settings; computer vision checks flares and PPE. The money is real: a platform producing 100,000 barrels a day at US$70 earns about US$7 million a day, so every hour of avoided downtime is worth around US$290,000."
+    },
+    {
+      "title": "Connecting OT brings cyber risk",
+      "body": "Linking OT to IT and the cloud brings value but opens doors to attackers. In 2021, ransomware on Colonial Pipeline's IT network led the company to shut down the largest fuel pipeline in the eastern USA for several days. In 2017, the Triton malware targeted the safety controllers of a Saudi petrochemical plant. Defences include segmenting networks, one-way data diodes that let data flow out but nothing back in, multi-factor authentication and the IEC 62443 standard. Bonus Day 32 goes deeper. Rule for data people: read from OT, never write to it without engineering approval."
+    }
+  ],
+  "dives": [
+    {
+      "name": "From sensor to screen: the OT data chain",
+      "analogy": "Like the nervous system: nerve endings (sensors) send signals through the spine (control network) to the brain (control room), and the memory (historian) keeps what happened.",
+      "how": [
+        "A field instrument (pressure transmitter, flow meter, vibration probe) converts a physical value into an electrical signal.",
+        "A PLC or DCS controller reads the signal many times a second and acts on it, opening a valve or starting a pump according to its control logic.",
+        "The control system shows values and alarms to operators on HMI screens.",
+        "A process historian collects the values, compresses and stores them, usually on a server in a protected network zone.",
+        "A copy is pushed outward (often through a demilitarised zone or data diode) to business networks and cloud platforms, where engineers and data scientists analyse it."
+      ],
+      "thinking": "A pro asks: \"What is the source of this number, how often is it sampled, what are its units, and was the sensor calibrated?\" They never trust a single tag without checking related ones: if pressure rose, did flow and temperature behave consistently?",
+      "risks": "Drifting or frozen sensors that look normal, time zones and clock errors, compression that hides short spikes, and analysts who build models on bad data. Security risk if the outward data path is made two-way.",
+      "best": "Keep a tag dictionary (name, unit, range, location), run automatic data-quality checks, flag stale values, and keep the data path from OT one-way unless engineering and security approve otherwise."
+    },
+    {
+      "name": "Digital twin and virtual flow metering",
+      "analogy": "Like estimating how much water is running through each tap in your house by looking at the main meter, the pipe sizes and the pressure, without fitting a meter on every tap.",
+      "how": [
+        "Build a model of each well and its flowline: reservoir inflow, tubing, choke, pipeline, using physics and well test data.",
+        "Feed it live pressures and temperatures from downhole and wellhead gauges.",
+        "The model calculates each well's oil, gas and water rate continuously: this is virtual flow metering.",
+        "Compare the sum of the virtual rates with the measured total at the facility, and recalibrate after each well test.",
+        "Use the same twin to test changes, such as opening a choke, before doing it for real."
+      ],
+      "thinking": "Pros judge a twin by one question: \"What decision does it improve, and by how much?\" They check how well its predictions matched the last well tests before trusting it.",
+      "risks": "Models that are not recalibrated drift away from reality, expensive twins nobody uses, and over-confidence in a model during unusual conditions it was never trained or tuned for.",
+      "best": "Start with a clear use case and a small scope, combine physics with data, track prediction error, and give engineers ownership so the twin is maintained like any other piece of equipment."
+    },
+    {
+      "name": "Predictive maintenance",
+      "analogy": "Like your car warning you that brake pads are thinning before they fail, rather than replacing them on a fixed date or waiting for them to squeal.",
+      "how": [
+        "Choose critical equipment where failure is costly: electric submersible pumps, gas compressors, turbines.",
+        "Collect sensor history (vibration, temperature, current, pressure) plus maintenance records of past failures.",
+        "Build rules or models that detect abnormal patterns: rising vibration, temperature drift, unusual current.",
+        "Send alerts to engineers with enough lead time to plan a repair, order parts and avoid an unplanned shutdown.",
+        "Feed back the outcome of each alert (true or false alarm) to improve the model."
+      ],
+      "thinking": "Pros measure success in avoided downtime and false alarm rate, not model accuracy. Failures are rare, so a model that always predicts 'no failure' can be 99% accurate and completely useless.",
+      "risks": "Too many false alarms (engineers stop listening), too few failure examples to learn from, models trained on data that leaks the answer, and alerts with no clear owner.",
+      "best": "Combine engineering knowledge with data, report precision and recall, integrate alerts into the maintenance system, and review every missed failure."
+    }
+  ],
+  "story": {
+    "title": "Colonial Pipeline ransomware, USA, May 2021",
+    "body": "Colonial Pipeline runs about 5,500 miles of pipeline carrying roughly 45% of the fuel used on the US East Coast. On 7 May 2021, the DarkSide criminal group hit its IT network with ransomware, getting in through an old VPN account protected only by a password, with no multi-factor authentication. The pipeline controls were not reported as directly hacked, but Colonial shut the pipeline down as a precaution, partly because it could not be sure of its systems and billing. For about five days, panic buying caused shortages across the southeast. Colonial paid about US$4.4 million in bitcoin; US authorities later recovered about half. Lesson: IT and OT are linked by business processes, and basic cyber hygiene protects physical supply."
+  },
+  "hunt": "A data scientist presents to production managers: \"Our new AI model predicts ESP pump failures with 99% accuracy. It was trained on 3 years of daily data, where failures happened on about 1% of days. Inputs include vibration, motor current, and the 'pump status' tag. Next step: we'll let the cloud model write new pump speed setpoints directly into the field PLCs.\" What is the problem?\n\nAnswer: Three problems. First, with failures on 1% of days, predicting 'never fails' already scores 99%: accuracy is meaningless here, so ask for precision and recall. Second, 'pump status' changes when the pump fails, so it leaks the answer into the model. Third, letting a cloud system write directly into OT bypasses engineering control and opens a cyber path into the plant. Read-only advice with human approval is the safe route.",
+  "lab": {
+    "title": "Is the digital project worth it?",
+    "goal": "Estimate data volumes, downtime value and model quality the way a digital oilfield team builds a business case.",
+    "steps": [
+      "A platform has 30,000 tags, each recorded once per second. Estimate readings per day and raw storage at about 10 bytes per reading.",
+      "Value one hour of downtime for a platform producing 100,000 barrels per day at US$70 per barrel.",
+      "An onshore field has 20 ESP failures a year. Each costs about 10 days of deferred production at 1,500 barrels per day (US$70/bbl) plus US$0.5 million for the pump job. Value catching 60% of them early enough to halve the deferment.",
+      "A model raised 25 alerts last year; 15 were real failures, and there were 20 failures in total. Calculate precision and recall."
+    ],
+    "numbers": [
+      {
+        "label": "Data volume",
+        "calc": "30,000 x 86,400 s = 2.6 billion readings/day x 10 bytes = about 26 GB/day raw",
+        "explain": "Roughly 9-10 TB a year before compression. Historians compress heavily, but this is why data engineering skills matter."
+      },
+      {
+        "label": "Value of one hour of downtime",
+        "calc": "100,000 bbl/d x US$70 / 24 h = about US$292,000 per hour",
+        "explain": "Even short trips are expensive. Avoiding a few hours of downtime a year can pay for a whole analytics team."
+      },
+      {
+        "label": "Value of predictive maintenance on ESPs",
+        "calc": "20 x 60% = 12 failures caught;  12 x (5 days x 1,500 bbl/d x US$70) = US$6.3 million per year",
+        "explain": "Halving deferment on 12 failures saves about US$6.3 million a year in revenue, before counting the cheaper planned repairs."
+      },
+      {
+        "label": "Precision and recall",
+        "calc": "Precision = 15 / 25 = 60%;  Recall = 15 / 20 = 75%",
+        "explain": "60% of alerts were real, and the model caught 75% of failures. These two numbers, not accuracy, tell engineers whether to trust it."
+      }
+    ],
+    "answer": "About 2.6 billion readings (around 26 GB raw) per day; one hour of downtime is worth about US$290,000; early detection on 12 ESP failures saves roughly US$6.3 million a year; the model's precision is 60% and recall 75%. A strong digital business case speaks in barrels, dollars and hours, not in algorithms."
+  },
+  "tech": {
+    "title": "Tech edge: early warning from sensor data",
+    "why": "Production engineers who code, data engineers on OSDU and historian platforms, and digital twin teams are among the most direct routes for programmers into oil and gas. Tools you will meet: AVEVA PI, Cognite Data Fusion (founded by Aker in 2016), Spotfire, Power BI and Python. Public data to practise with: Equinor's Volve dataset and the 3W dataset of real oil-well events published by Petrobras.",
+    "lang": "python",
+    "code": "# Early warning on a pump: rolling z-score on simulated ESP vibration (1 reading per hour)\nimport random, statistics\nrandom.seed(7)\nvib = [2.0 + random.gauss(0, 0.08) for _ in range(200)]       # mm/s, healthy pump\nfor i in range(150, 200):                                     # bearing starts to wear at hour 150\n    vib[i] += 0.03 * (i - 150)\nWINDOW, LIMIT, TRIP = 48, 3.0, 3.0                            # hours, z-score alarm, hard trip mm/s\nfor t in range(WINDOW, len(vib)):\n    ref = vib[t-WINDOW:t]\n    z = (vib[t] - statistics.mean(ref)) / statistics.stdev(ref)\n    if z > LIMIT:\n        print(f\"hour {t}: vibration {vib[t]:.2f} mm/s, z = {z:.1f} -> raise maintenance ticket\")\n        break\nfirst_trip = next((t for t, v in enumerate(vib) if v > TRIP), None)\nprint(f\"A fixed {TRIP} mm/s trip would only fire at hour {first_trip}\")",
+    "explain": "The script simulates hourly vibration from a pump that starts wearing at hour 150. It compares each new reading with the mean and standard deviation of the previous 48 hours (a rolling z-score) and raises a ticket when the reading is unusually high. It catches the drift around hour 152, while a fixed trip limit of 3.0 mm/s would only fire at hour 183, about 31 hours later. Extend it by adding a second signal such as motor temperature, or by measuring false alarms on healthy data."
+  },
+  "terms": [
+    {
+      "term": "Digital twin",
+      "def": "A virtual model of a physical asset that is continuously updated with live data and used to monitor, predict and test decisions.",
+      "use": "\"Before we open that choke, run it through the digital twin to check the separator won't flood.\""
+    },
+    {
+      "term": "Process historian",
+      "def": "A database that stores time-stamped readings from thousands of plant sensors, often every second, for years.",
+      "use": "\"Pull the last six months from the process historian and check whether the compressor trips line up with ambient temperature.\""
+    },
+    {
+      "term": "Operational technology (OT)",
+      "def": "Hardware and software that directly monitor and control physical equipment such as valves, pumps and compressors.",
+      "use": "\"That's an OT network: no patches or software installs without the control system engineer's approval.\""
+    },
+    {
+      "term": "Distributed control system (DCS)",
+      "def": "The computer system that controls a whole plant (refinery, gas plant, platform) from a central control room through many local controllers.",
+      "use": "\"The DCS operator saw the level rising, but the alarm was buried among 300 others.\""
+    },
+    {
+      "term": "Virtual flow metering",
+      "def": "Estimating each well's oil, gas and water rates from models and live pressure and temperature data, instead of a physical meter.",
+      "use": "\"We don't have a multiphase meter on every well, so allocation relies on virtual flow metering checked against monthly tests.\""
+    },
+    {
+      "term": "Predictive maintenance",
+      "def": "Using sensor data and models to forecast equipment failure so repairs can be planned before a breakdown.",
+      "use": "\"Predictive maintenance flagged ESP-7 two weeks out, so we had the pump and crew ready.\""
+    },
+    {
+      "term": "Data diode",
+      "def": "A network device that physically allows data to flow in one direction only, for example out of a control network but never back in.",
+      "use": "\"The historian copy goes to the cloud through a data diode, so nothing from the internet can reach the controllers.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why might a control system on a platform still run 15-year-old software?",
+      "options": [
+        "Engineers prefer old software",
+        "OT prioritises safety and availability; changes need testing and shutdown windows",
+        "Modern software cannot control valves",
+        "It is required by OPEC"
+      ],
+      "answer": 1,
+      "why": "OT systems control physical processes. Updating them risks unexpected behaviour, so changes are carefully tested and scheduled. That is a key IT/OT difference."
+    },
+    {
+      "q": "A predictive maintenance model reports 98% accuracy on a dataset where failures occur 2% of the time. What should you ask next?",
+      "options": [
+        "Nothing: 98% is excellent",
+        "Which cloud provider it uses",
+        "Its precision and recall on actual failures",
+        "How many lines of code it has"
+      ],
+      "answer": 2,
+      "why": "With rare failures, a model that never predicts failure scores 98%. Precision and recall show whether it actually catches failures without too many false alarms."
+    },
+    {
+      "q": "Which statement best describes a real digital twin?",
+      "options": [
+        "A virtual model connected to live data and physics that helps make operating decisions",
+        "A 3D animation of a platform for marketing",
+        "A backup copy of the control system software",
+        "A spreadsheet of equipment names"
+      ],
+      "answer": 0,
+      "why": "A twin earns its name by being continuously updated with real data and used to predict and test decisions."
+    },
+    {
+      "q": "In the Colonial Pipeline incident in 2021, what was the main lesson for the industry?",
+      "options": [
+        "Pipelines should not use computers",
+        "Only OT networks need protection",
+        "Ransom payments are always fully recovered",
+        "Weak IT security (no multi-factor authentication) can halt physical operations"
+      ],
+      "answer": 3,
+      "why": "Attackers entered the IT network with a single password. The company stopped the pipeline as a precaution, showing that IT and OT are linked operationally."
+    },
+    {
+      "q": "A cloud analytics team wants to send optimised setpoints automatically to field controllers. What is the professional response?",
+      "options": [
+        "Approve it: automation is always better",
+        "Start with read-only recommendations that engineers approve, and involve OT security and control engineers before any write-back",
+        "Let the team install it over the weekend",
+        "Ban all analytics on field data"
+      ],
+      "answer": 1,
+      "why": "Writing to OT from outside creates safety and cyber risk. Pros start advisory, prove value, then design any control link with engineering, safety review and security."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer for a production data analyst role asks: \"What would you do in your first months to add value with our field data?\"",
+    "model": "First I would learn the operation: sit with production engineers and control room operators, and understand which decisions they make daily. Then I would map the data, from field sensors through the DCS and SCADA to the process historian, and build a tag dictionary with units and data-quality checks, because bad data kills trust fast. I would pick one costly problem, such as unplanned ESP or compressor downtime, which can be worth around US$290,000 an hour on a 100,000 barrel-a-day asset, and build a read-only early-warning tool, measured by precision, recall and hours saved. And I would respect OT boundaries: read from the historian, never write to control systems without engineering and security approval."
+  },
+  "reflect": "Pick a device you use daily that collects data (phone, fitness tracker, car). What decisions does that data actually improve? Which data does it collect that nobody uses? How does this compare with an oilfield's 30,000 tags?"
+}

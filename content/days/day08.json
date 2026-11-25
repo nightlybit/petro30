@@ -1,0 +1,206 @@
+{
+  "day": 8,
+  "week": 2,
+  "title": "Reading the rocks: well logs & formation evaluation",
+  "theme": "Petrophysics & Formation Evaluation",
+  "minutes": 45,
+  "mindset": "A well is a medical check-up for the reservoir: no single test is the diagnosis, you combine many readings until the story agrees.",
+  "cards": [
+    {
+      "title": "The well finally reaches the rock - now what?",
+      "body": "Drilling a well is expensive; the real prize is the information it brings back. **Formation evaluation** means working out, from measurements in and around the hole, which rock layers hold oil or gas, how much, and whether it will flow. It is like a doctor's check-up: temperature, blood test, X-ray, each telling part of the story. The specialists are **petrophysicists**, working with geologists and reservoir engineers. Their answer decides whether a discovery is announced, or the well is plugged as dry."
+    },
+    {
+      "title": "Mud logging: the first witness",
+      "body": "While drilling, the mud carries rock chips (cuttings) and any gas back to surface. The **mud logger** works in a cabin on the rig, washing and examining cuttings under a microscope, checking for oil 'shows' under ultraviolet light (oil glows), and measuring gas with a gas detector. They also track drilling speed. Think of it like panning for gold in a river: you see what washes downstream. It is real-time but rough: cuttings mix and arrive late, so depths are approximate."
+    },
+    {
+      "title": "Wireline logs: sensors on a string",
+      "body": "After a section is drilled, a crew lowers a tool string on an armoured electrical cable (wireline) to the bottom, then pulls it up slowly while sensors record rock properties every few centimetres. The output is a **well log**: curves plotted against depth, like a patient's heart-rate chart. Pioneered by the Schlumberger brothers in 1927, logging is now also done while drilling (**LWD**), with sensors built into the drill string. A full logging run in deepwater can cost several million dollars, mostly in rig time."
+    },
+    {
+      "title": "Gamma ray: shale or sand?",
+      "body": "The **gamma ray log** measures natural radioactivity. Shales contain clay minerals rich in potassium and thorium, so they read high; clean sandstones and limestones read low. Think of shale as 'noisy' and clean sand as 'quiet'. Petrophysicists use it first to split the well into reservoir rock (low gamma) and non-reservoir (high gamma). Watch out: some sands contain radioactive minerals like feldspar or mica and read 'hot', which can hide good reservoir if you trust one curve blindly."
+    },
+    {
+      "title": "Resistivity: oil or water?",
+      "body": "Salty formation water conducts electricity well; oil and gas do not. So the **resistivity log** reads low in water-filled rock and high where hydrocarbons fill the pores. Analogy: pour salt water on a sponge and current flows; soak it in cooking oil and current struggles. A sand with low gamma ray and high resistivity is the classic 'pay' signature. Pros compare shallow and deep resistivity readings because drilling mud invades near the wellbore and can mask the true reading."
+    },
+    {
+      "title": "Density and neutron: how much space?",
+      "body": "The **density log** measures how heavy the rock is; lighter readings mean more pore space (porosity). The **neutron log** measures hydrogen, mostly found in pore fluids. Plotted together, they usually track each other in oil or water zones. In gas zones, density reads very low but neutron also reads low (gas has little hydrogen), so the curves cross over - the famous 'gas effect' or crossover. Think of two witnesses whose stories diverge in a telling way."
+    },
+    {
+      "title": "Cores, pressures and pay",
+      "body": "Logs are indirect. To check them, teams cut **cores**: cylinders of actual rock, often 9 m per barrel, brought to a lab for porosity, permeability and saturation tests. Wireline tools also measure formation pressure and capture fluid samples, proving what fluid is there. Finally the petrophysicist applies cut-offs (shale volume, porosity, water saturation) to count **net pay**: the thickness of rock that will actually produce. A 100 m sand might hold only 40 m of net pay."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Quick-look log interpretation",
+      "analogy": "Like reading a blood test: you check a few key numbers against known healthy ranges, then look for combinations that point to a diagnosis.",
+      "how": [
+        "Use gamma ray to mark clean reservoir sands versus shales and estimate shale volume.",
+        "Use density (and neutron) to calculate porosity in the clean sands.",
+        "Use deep resistivity with Archie's equation to estimate water saturation: Sw = sqrt(Rw / (porosity^2 x Rt)).",
+        "Look for density-neutron crossover to flag gas, and find fluid contacts where resistivity drops.",
+        "Apply cut-offs to count net pay, then calibrate against cores and pressure data."
+      ],
+      "thinking": "A pro asks 'Do all the curves tell the same story?' before trusting any number. They check log quality first (was the hole washed out? is the tool reading properly?), and they know that water resistivity Rw is the most uncertain input in Archie's equation, so they test the sensitivity.",
+      "risks": "Low-resistivity pay (thin sand-shale layers that hide oil), radioactive sands misread as shale, washed-out holes giving false porosity, and wrong Rw values that swing saturation by 20% or more - turning a commercial discovery into a 'wet' well on paper, or the reverse.",
+      "best": "Integrate logs with mud logs, cores, pressure gradients and fluid samples; keep interpretations auditable in software (Techlog, Interactive Petrophysics, Petrel); and update the model after every new well."
+    },
+    {
+      "name": "Formation pressure testing and fluid sampling",
+      "analogy": "Like pressing a syringe against a sponge and drawing out a small sample: you learn the pressure inside and see exactly what liquid is there.",
+      "how": [
+        "A wireline tool is stopped at a chosen depth and a probe is pushed against the borehole wall.",
+        "It draws a small volume of fluid and records how pressure builds back; the stable value is the formation pressure.",
+        "Repeating at many depths gives a pressure-versus-depth plot; the slope reveals the fluid (gas, oil or water have different densities).",
+        "Where gradients change, the gas-oil or oil-water contact is located; samples are sealed in bottles for lab analysis."
+      ],
+      "thinking": "Pros treat pressure gradients as the most direct fluid proof. If logs say oil but the gradient says water, they dig deeper. They also check whether separate sands share one pressure trend (connected) or have different trends (compartments) - vital for planning development.",
+      "risks": "Tools sticking in the hole, contaminated samples (mud filtrate mixed in), tight rock giving unreliable 'supercharged' readings, and lost rig time.",
+      "best": "Plan test points in advance, monitor contamination in real time with optical fluid analyzers, and always tie pressure data to log interpretation."
+    }
+  ],
+  "story": {
+    "title": "The first electrical log, Pechelbronn, France (1927)",
+    "body": "In September 1927, Henri Doll and a small team working for brothers Conrad and Marcel Schlumberger lowered an electrical sonde into a well at the Pechelbronn oil field in Alsace, France. They measured the rock's resistivity point by point and drew the world's first well log by hand. Until then, drillers relied only on cuttings and guesswork. The method spread worldwide within a few years, and the company became Schlumberger (renamed SLB in 2022), still the largest oilfield service company. Lesson: measuring the formation directly, instead of guessing, transformed how oil is found and valued."
+  },
+  "hunt": "A new well report from the Niger Delta reads: 'Sand A, 2,840-2,870 m: gamma ray low (clean), density porosity 24%, deep resistivity 1.2 ohm.m, same as the shale above. No crossover. Mud logger saw no gas shows or fluorescence. Conclusion: 30 m of oil pay. Recommend announcing a discovery.' What is the problem?\nAnswer: Everything except the porosity points to water, not oil. Low resistivity (similar to the shale and typical of salty water), no gas shows, no fluorescence and no crossover all suggest a water-filled sand. Good porosity alone does not mean pay. Before announcing anything (which could move a share price), the team should calculate water saturation, check pressure gradients and take fluid samples.",
+  "lab": {
+    "title": "Quick-look a sand: porosity, water saturation and pay",
+    "goal": "Use density and resistivity readings to estimate porosity and oil saturation, then decide if a zone is pay.",
+    "steps": [
+      "Read the log values: density 2.32 g/cc, deep resistivity 20 ohm.m, gamma ray low.",
+      "Calculate density porosity using a sandstone matrix of 2.65 g/cc and fluid of 1.0 g/cc.",
+      "Use Archie's equation with formation water resistivity Rw = 0.05 ohm.m to find water saturation.",
+      "Convert to hydrocarbon saturation and compare with a 50% water-saturation cut-off."
+    ],
+    "numbers": [
+      {
+        "label": "Density porosity",
+        "calc": "(2.65 - 2.32) / (2.65 - 1.0) = 0.33 / 1.65 = 0.20",
+        "explain": "The rock is lighter than solid sandstone because 20% of its volume is pore space filled with fluid. 20% porosity is good reservoir quality."
+      },
+      {
+        "label": "Water saturation (Archie)",
+        "calc": "Sw = sqrt(0.05 / (0.20^2 x 20)) = sqrt(0.05 / 0.8) = sqrt(0.0625) = 0.25",
+        "explain": "Only 25% of the pore space holds water, so about 75% holds hydrocarbons. High resistivity (20 ohm.m) is what makes Sw low."
+      },
+      {
+        "label": "Net pay count",
+        "calc": "18 m of sand x 0.75 (fraction above cut-offs) = about 13.5 m net pay",
+        "explain": "Not every metre passes cut-offs; thin shaly layers are excluded. About 13.5 m of this sand is counted as producing rock."
+      }
+    ],
+    "answer": "Porosity is about 20%, water saturation about 25% (hydrocarbon saturation about 75%), so the zone is pay with roughly 13.5 m net. A pro would confirm with pressure gradient and a fluid sample before booking volumes."
+  },
+  "tech": {
+    "title": "Tech edge: build a mini log interpreter",
+    "why": "Petrophysics is data-heavy: thousands of wells with curves stored in LAS files. Python with the open-source lasio and welly libraries reads them easily, and machine learning is used to predict missing curves or classify rock types. Public data to practise on: Equinor's Volve dataset, the Kansas Geological Survey log library and the Dutch NLOG portal. Petrophysical data analyst roles reward exactly this skill.",
+    "lang": "python",
+    "explain": "Each row is a depth with gamma ray, resistivity and density. The code computes shale volume from gamma ray, porosity from density, water saturation with Archie's equation, and flags pay with cut-offs. Note the 2003 m sand: clean and porous but low resistivity, so it is wet. Extend it by reading a real LAS file with lasio and plotting curves with matplotlib.",
+    "code": "# Mini log interpreter: depth(m), gamma ray (API), deep resistivity (ohm.m), bulk density (g/cc)\nlog = \"\"\"2000 95 2.1 2.45\n2001 40 25.0 2.30\n2002 35 30.0 2.28\n2003 38 3.0 2.31\n2004 110 1.8 2.50\"\"\"\nGR_CLEAN, GR_SHALE = 30, 120                # clean sand and pure shale readings\nRHO_MA, RHO_FL, RW = 2.65, 1.0, 0.05        # sandstone matrix, mud filtrate, water resistivity\nfor line in log.splitlines():\n    depth, gr, rt, rhob = map(float, line.split())\n    vsh = (gr - GR_CLEAN) / (GR_SHALE - GR_CLEAN)          # shale volume (linear)\n    phi = (RHO_MA - rhob) / (RHO_MA - RHO_FL)              # density porosity\n    sw = min(1.0, (RW / (phi ** 2 * rt)) ** 0.5)           # Archie, a=1 m=2 n=2\n    pay = vsh < 0.4 and phi > 0.10 and sw < 0.5\n    print(f\"{depth:.0f} m  Vsh {vsh:4.2f}  phi {phi:4.2f}  Sw {sw:4.2f}  {'PAY' if pay else '-'}\")"
+  },
+  "terms": [
+    {
+      "term": "Formation evaluation",
+      "def": "Using measurements from a well (logs, cores, pressures, samples) to decide which rock layers hold hydrocarbons, how much, and whether they will flow.",
+      "use": "Formation evaluation is complete: 22 m of net oil pay, confirmed by samples."
+    },
+    {
+      "term": "Mud log",
+      "def": "A real-time record of rock cuttings, gas readings and oil shows observed in the drilling mud returning to surface.",
+      "use": "The mud log showed a gas peak and good fluorescence at 2,850 m, so we added a pressure test there."
+    },
+    {
+      "term": "Gamma ray log",
+      "def": "A measurement of natural radioactivity down the well, used mainly to tell shale (high) from clean sand or carbonate (low).",
+      "use": "The gamma ray log shows three clean sands separated by shale breaks."
+    },
+    {
+      "term": "Resistivity log",
+      "def": "A measurement of how strongly rock resists electric current; high values in porous rock usually mean oil or gas instead of salty water.",
+      "use": "Resistivity jumps from 1 to 30 ohm.m at the top of the sand - that is our hydrocarbon column."
+    },
+    {
+      "term": "Density-neutron crossover",
+      "def": "When density and neutron porosity curves separate in a distinctive way, typically flagging gas in the pores.",
+      "use": "Clear density-neutron crossover above 3,010 m, so we have a gas cap over the oil."
+    },
+    {
+      "term": "Core",
+      "def": "A cylinder of actual rock cut from the well and brought to surface for lab testing; the 'ground truth' for log interpretation.",
+      "use": "Core porosity came in 2% lower than the logs, so we recalibrated the model."
+    },
+    {
+      "term": "Net pay",
+      "def": "The thickness of reservoir rock that contains hydrocarbons and is good enough to produce them, after applying cut-offs.",
+      "use": "Gross sand is 60 m but net pay is only 25 m because of shale layers."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A sand reads low gamma ray, good porosity, and high resistivity. What does this most likely indicate?",
+      "options": [
+        "A shale",
+        "A water-bearing sand",
+        "A hydrocarbon-bearing sand",
+        "A cemented, non-porous layer"
+      ],
+      "answer": 2,
+      "why": "Low gamma = clean sand, good porosity = storage space, high resistivity = non-conductive fluid (oil or gas) instead of salty water."
+    },
+    {
+      "q": "Why do petrophysicists cut cores if they already have logs?",
+      "options": [
+        "Regulators ban the use of logs alone",
+        "Cores give direct lab measurements to calibrate the indirect log readings",
+        "Cores are cheaper than logs",
+        "Logs cannot be run in oil wells"
+      ],
+      "answer": 1,
+      "why": "Logs infer properties from physics; cores are actual rock. Calibrating logs to cores reduces uncertainty for the whole field."
+    },
+    {
+      "q": "In Archie's equation, which input is often the most uncertain and needs a sensitivity check?",
+      "options": [
+        "Formation water resistivity (Rw)",
+        "Depth of the well",
+        "Rig day rate",
+        "Diameter of the casing"
+      ],
+      "answer": 0,
+      "why": "Rw depends on water salinity and temperature, and it is rarely measured directly in a new area. Small errors move water saturation a lot."
+    },
+    {
+      "q": "Density and neutron curves show strong crossover in the top 15 m of a sand. What is the most likely explanation?",
+      "options": [
+        "The tool is broken",
+        "Very salty water",
+        "Heavy oil",
+        "Gas in the pores"
+      ],
+      "answer": 3,
+      "why": "Gas lowers bulk density (higher density porosity) and has little hydrogen (lower neutron porosity), creating the classic crossover."
+    },
+    {
+      "q": "A manager wants to announce a discovery based only on the mud logger reporting 'oil shows'. What should you advise?",
+      "options": [
+        "Announce now - shows prove commercial oil",
+        "Wait for logs, pressures and fluid samples to confirm hydrocarbons and thickness",
+        "Plug the well immediately",
+        "Only announce if the oil price is high"
+      ],
+      "answer": 1,
+      "why": "Shows are encouraging but not proof of commercial volumes. Public announcements move share prices and must rest on solid evaluation."
+    }
+  ],
+  "talk": {
+    "scenario": "A reservoir engineer asks you in a meeting: 'What do the logs say about the new well?'",
+    "model": "The gamma ray log shows a clean 35 m sand from 2,840 m, and density porosity averages about 22%. Deep resistivity is around 25 ohm.m against 1 ohm.m in the water leg, which gives a water saturation of roughly 25% with our current Rw. After cut-offs we count about 24 m of net pay. The pressure gradient is consistent with oil and we have two clean samples going to the lab, so I am fairly confident, but Rw is the key uncertainty and I would like core data to calibrate."
+  },
+  "reflect": "Logs are indirect evidence that must be cross-checked. Where in your tech work do you rely on one metric or log line, and how could combining several signals have prevented a wrong conclusion?"
+}

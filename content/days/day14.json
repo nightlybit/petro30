@@ -1,0 +1,211 @@
+{
+  "day": 14,
+  "week": 3,
+  "title": "Shale: cracking open the source rock",
+  "theme": "Unconventionals",
+  "minutes": 45,
+  "mindset": "Shale is a manufacturing business, not a treasure hunt: the oil is known to be there, and the winners are those who drill and frack each well cheaper and better than the last.",
+  "cards": [
+    {
+      "title": "What makes a resource 'unconventional'",
+      "body": "In a conventional field, oil has migrated into a porous, permeable rock and been trapped (Day 2). Shale and other 'tight' rocks are different: the oil or gas is still in, or right next to, the fine-grained rock where it formed, and that rock has tiny pores that barely connect - permeability can be a million times lower than a good sandstone. Picture honey soaked into a brick rather than a sponge. A plain vertical well into shale produces a trickle. The trick is to touch far more rock and crack it open."
+    },
+    {
+      "title": "Horizontal drilling: going sideways",
+      "body": "Shale layers are often only 30-100 metres thick but cover thousands of square kilometres. A vertical well passes through just that thin slice. So drillers go down about 2-3 km, then curve the well to run horizontally inside the layer for 3 km or more - this horizontal section is the **lateral**. It is like reading a book by running your finger along the line instead of poking a pin through the page. Laterals of about 3 km (10,000 feet) are now normal in the Permian Basin, and some exceed 5 km."
+    },
+    {
+      "title": "Hydraulic fracturing: cracking the brick",
+      "body": "**Hydraulic fracturing** ('fracking') pumps water, sand and small amounts of chemicals into the well at very high pressure - often 8,000-12,000 psi - until the rock splits. Cracks spread out tens to a few hundred metres. When pumping stops, the cracks try to close, but the sand (called **proppant**) wedges them open, leaving highways for oil to flow to the well. Fracking was first tried in Kansas in 1947 and used commercially in vertical wells from 1949; the shale breakthrough came from combining it with long horizontal laterals and many separate stages."
+    },
+    {
+      "title": "Stages, pads and the factory model",
+      "body": "A lateral is fracked in sections, one at a time - often 40-80 **stages**, from the toe back to the heel, each sealed off with a plug before the next is perforated and pumped. Wells are drilled in groups of 4-20 from one **pad** at surface, moving the rig a few metres between wells. Like a car assembly line, repetition drives costs down: in the Permian a horizontal well cost roughly US$6-10 million in the early 2020s and could be drilled in under two weeks. Shale companies obsess over 'feet per day' and 'cost per lateral foot'."
+    },
+    {
+      "title": "The steep decline - a treadmill",
+      "body": "Shale wells start strong and fall fast: production often drops 60-70% in the first year, then flattens into a long tail. A company must keep drilling just to stand still - a treadmill. That is why shale output responds to price within months: stop drilling and production falls; restart and it climbs. Conventional megaprojects take 5-10 years from decision to first oil. This short cycle made US shale the world's 'swing' supplier and changed how OPEC+ thinks about prices (Day 23)."
+    },
+    {
+      "title": "The US shale revolution in numbers",
+      "body": "US crude output fell to about 5 million barrels per day (b/d) in 2008. Thanks to shale - first gas in the Barnett and Marcellus, then oil in the Bakken, Eagle Ford and Permian - it reached about 12.3 million b/d in 2019 and a record of about 13.2 million b/d in 2024, more than any country in history. The US lifted its crude export ban in December 2015 and became a major LNG exporter. Outside North America, Argentina's Vaca Muerta is the biggest success; geology, water, service capacity and land rules have held others back."
+    },
+    {
+      "title": "The debates",
+      "body": "Shale is controversial. Concerns include water use (a modern Permian well can use roughly 10-20 million US gallons), handling of 'flowback' and produced water, methane leaks and flaring, truck traffic and land use. **Induced earthquakes** are real: in Oklahoma, injecting huge volumes of wastewater into deep disposal wells caused a surge of quakes, including a magnitude 5.8 near Pawnee in 2016. In the UK, tremors at Cuadrilla's Preston New Road site led to a moratorium in 2019. Pros take these seriously: social licence (Day 26) can stop a play faster than geology."
+    }
+  ],
+  "dives": [
+    {
+      "name": "A plug-and-perf frac job",
+      "analogy": "Like painting a long corridor one section at a time, closing a door behind each finished section so the next coat goes only where you want it.",
+      "how": [
+        "The well is drilled and cased (with cemented casing all the way along the lateral).",
+        "A perforating gun opens a cluster of holes at the toe; the frac fleet - often 15-25 pump trucks - pumps water and proppant down at high rate (about 80-100 barrels per minute).",
+        "A wireline tool sets a plug above the treated stage and fires the next set of perforations in one trip.",
+        "Repeat stage after stage back to the heel; then coiled tubing drills out all plugs.",
+        "The well flows back frac water, then oil and gas; flowback water is collected, treated, recycled or disposed of."
+      ],
+      "thinking": "Completion engineers think in intensity per foot: 'how many pounds of proppant and barrels of fluid per lateral foot, how many clusters per stage, how far apart?' They compare results statistically across hundreds of wells. Modern Permian designs often use around 1,500-3,000 lb of proppant per foot. They also ask how close to neighbouring wells they can frac without stealing their oil.",
+      "risks": "Frac 'hits' into nearby producing wells (damaging them), uneven stimulation where a few clusters take most of the fluid, casing failures under high pressure, spills of fluid or chemicals at surface, induced seismicity near faults, and wasting money on over-sized jobs that add little oil.",
+      "best": "Public disclosure of chemicals (FracFocus in the US), recycling produced water, seismic monitoring with 'traffic light' rules (slow or stop pumping if tremors pass a threshold), fibre-optic and pressure diagnostics to see where fluid goes, and shutting in neighbouring wells during nearby fracs."
+    },
+    {
+      "name": "Type curves and well spacing",
+      "analogy": "Like a phone maker's average battery-life curve: no single phone matches it exactly, but it is what the company plans with.",
+      "how": [
+        "Engineers gather monthly production from many similar wells (same area, same layer, similar design).",
+        "Each well's rate is lined up from its own first month and fitted with an Arps hyperbolic decline curve.",
+        "The middle (P50) curve becomes the **type curve**, with P10/P90 curves for the optimistic and pessimistic cases.",
+        "Multiply the type curve by the number of planned wells to forecast a development - after cutting for interference between closely spaced wells."
+      ],
+      "thinking": "Veterans distrust type curves built from the best early wells - 'tier 1 acreage' gets drilled first, and later wells are often weaker. They ask: How many wells is this based on? Are they the same lateral length? What happened to 'child' wells drilled next to older 'parent' wells? Spacing is the key decision: too far apart leaves oil behind; too close and wells compete for the same oil.",
+      "risks": "Over-optimistic type curves were a big reason for investor losses in the 2010s; in 2019 the Wall Street Journal reported that many shale wells were producing less than companies had forecast. Over-tight spacing produced child wells 20-30% weaker than parents in some areas.",
+      "best": "Normalise by lateral length, use full datasets (including bad wells), track actual against forecast every quarter, test spacing with pilot projects before full development, and update type curves honestly."
+    }
+  ],
+  "story": {
+    "title": "Mitchell Energy's slickwater breakthrough, Barnett Shale (1997-98)",
+    "body": "For nearly two decades George Mitchell's company spent money trying to get gas economically out of the Barnett Shale near Fort Worth, Texas, while many peers called it a waste. In 1997-98 engineer Nick Steinsberger's team tried 'slickwater' fracs - mostly water with a friction-reducing additive and less sand - instead of expensive gel. Results were as good or better at a fraction of the cost. Devon Energy bought Mitchell in 2002 and combined slickwater fracs with horizontal wells; the formula spread to the Marcellus, Bakken, Eagle Ford and Permian. Lesson: breakthroughs often come from cheap, persistent experimentation, and cost per unit - not just technology - decides what is a resource."
+  },
+  "hunt": "Investor pitch from a small shale company: 'Our new well came on at 2,000 b/d. We have 50 locations like it. 50 wells x 2,000 b/d x 365 days x 20 years = 730 million barrels - over US$50 billion at US$70 oil.' What is the problem?\n\nAnswer: The maths ignores **decline**. Shale wells often lose 60-70% of rate in year one; a well starting at 2,000 b/d might recover roughly 0.7-1.2 million barrels in total, not 14.6 million. Later wells may be weaker and interfere if tightly spaced. And revenue is not value: subtract well costs (about US$6-10 million each), operating costs, royalties and taxes, and discount for time. The real figure is a small fraction of the claim.",
+  "lab": {
+    "title": "Design-sheet maths for one Permian well",
+    "goal": "Size a frac job and sense-check a shale well's economics with back-of-the-envelope numbers.",
+    "steps": [
+      "Count frac stages from lateral length and stage spacing.",
+      "Estimate proppant and water volumes from per-foot design intensity.",
+      "Estimate first-year oil from a declining rate.",
+      "Compare with the well cost."
+    ],
+    "numbers": [
+      {
+        "label": "Number of stages",
+        "calc": "10,000 ft lateral / 200 ft per stage = 50 stages",
+        "explain": "Each stage is pumped separately, so 50 stages means about 50 cycles of perforate-plug-pump, typically taking several days for a single well."
+      },
+      {
+        "label": "Proppant",
+        "calc": "2,000 lb/ft x 10,000 ft = 20 million lb = about 9,100 tonnes",
+        "explain": "About 9,000 tonnes of sand - several hundred truckloads. Much of it is now mined locally in West Texas to cut trucking cost."
+      },
+      {
+        "label": "Water",
+        "calc": "40 bbl/ft x 10,000 ft = 400,000 bbl x 42 gal = about 16.8 million gallons (about 64,000 m3)",
+        "explain": "Roughly 25 Olympic swimming pools for one well - which is why recycling produced water matters."
+      },
+      {
+        "label": "First-year oil vs cost",
+        "calc": "Average rate about 470 b/d in year 1 (starting near 800, ending near 270) x 365 = about 170,000 bbl; x US$70 = about US$12 million gross",
+        "explain": "Gross revenue in year one roughly equals a US$8 million well cost plus royalties and operating costs - the reason shale companies obsess over cost per foot and the first 12 months."
+      }
+    ],
+    "answer": "50 stages, about 9,100 tonnes of proppant, about 400,000 bbl of water, and roughly 170,000 bbl of oil in year one worth about US$12 million gross. The well can pay back in one to two years at US$70 oil, but only because so much oil comes early - if prices fall or the well underperforms its type curve, the economics turn quickly."
+  },
+  "tech": {
+    "title": "Tech edge: build a shale type curve",
+    "why": "Shale is the most data-driven corner of oil and gas: thousands of wells, public monthly production by well (Texas RRC, North Dakota Industrial Commission, FracFocus for frac designs) and commercial platforms like Enverus and Novi Labs. Reservoir and 'data science' teams in shale companies fit decline curves at scale, test which completion designs work, and forecast drilling programmes. Python skills here translate directly into jobs.",
+    "lang": "python",
+    "code": "# Arps hyperbolic decline: a typical shale-oil \"type curve\" for one well\nqi = 800.0   # initial rate, bbl/d (first full month)\nDi = 0.15     # initial nominal decline, per month (steep, typical of shale)\nb = 0.9       # hyperbolic exponent; shale wells often fit b of about 0.8-1.5\nq_limit = 15  # economic limit, bbl/d: below this the well loses money\n\ndef rate(t):  # t in months\n    return qi / (1 + b * Di * t) ** (1 / b)\n\ncum, month = 0.0, 0\nwhile rate(month) > q_limit and month < 360:\n    cum += rate(month) * 30.4          # barrels produced this month\n    month += 1\n    if month in (12, 24, 60):\n        print(f\"after {month:3d} months: rate {rate(month):6.0f} bbl/d, \"\n              f\"cumulative {cum/1000:6.0f} thousand bbl\")\nfirst_year = sum(rate(m) * 30.4 for m in range(12))\nprint(f\"EUR ~ {cum/1000:.0f} thousand bbl over {month/12:.1f} years\")\nprint(f\"Share of EUR produced in year 1: {first_year/cum:.0%}\")\nprint(f\"Rate drop in first 12 months: {1 - rate(12)/qi:.0%}\")",
+    "explain": "The script uses the Arps hyperbolic equation q = qi / (1 + b*Di*t)^(1/b) to step month by month until the rate falls below the economic limit, summing barrels to estimate EUR (estimated ultimate recovery). It prints rate and cumulative at 1, 2 and 5 years and shows how front-loaded shale production is. Extend it by fitting qi, Di and b to real monthly data with numpy or scipy, adding a terminal exponential decline (most pros switch to exponential at around 5-10% per year), and plotting P10/P50/P90 curves with matplotlib."
+  },
+  "terms": [
+    {
+      "term": "Tight oil",
+      "def": "Oil produced from very low-permeability rock such as shale, which needs horizontal wells and hydraulic fracturing to flow at useful rates. Often loosely called 'shale oil'.",
+      "use": "\"Tight oil now makes up well over half of US crude output, so US supply reacts fast to price.\""
+    },
+    {
+      "term": "Lateral",
+      "def": "The horizontal section of a well drilled along inside the target layer; its length largely sets how much rock the well touches.",
+      "use": "\"Going from two-mile to three-mile laterals cut our cost per foot by about 15%.\""
+    },
+    {
+      "term": "Hydraulic fracturing",
+      "def": "Pumping fluid into a well at high pressure to crack the rock, then propping the cracks open with sand so oil and gas can flow.",
+      "use": "\"Hydraulic fracturing is 60% of the well cost here, so that's where we look for savings first.\""
+    },
+    {
+      "term": "Proppant",
+      "def": "Sand or ceramic grains pumped with frac fluid to hold cracks open after pumping stops.",
+      "use": "\"We switched to local in-basin sand as proppant and saved about half a million dollars per well.\""
+    },
+    {
+      "term": "Plug-and-perf",
+      "def": "The most common way to frac a horizontal well in stages: set a plug, perforate the next section, pump, and repeat from toe to heel.",
+      "use": "\"It's a standard plug-and-perf job, 55 stages, about four days of pumping.\""
+    },
+    {
+      "term": "Type curve",
+      "def": "The expected average production profile of a typical well in an area, built from many real wells and used to plan and value drilling programmes.",
+      "use": "\"The new wells are 15% under the type curve - is it the spacing or the geology?\""
+    },
+    {
+      "term": "Parent-child interference",
+      "def": "The drop in performance when a new ('child') well is drilled near an older ('parent') well that has already drained or depressured the rock.",
+      "use": "\"Our child wells came in weak - classic parent-child interference from tight spacing.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why does US shale production respond to oil prices much faster than a deepwater field?",
+      "options": [
+        "Shale oil is lighter so it flows faster",
+        "Shale wells take months, not years, to drill and bring online, and steep declines mean output falls quickly when drilling stops",
+        "The US government sets shale output each month",
+        "Shale fields have no operating costs"
+      ],
+      "answer": 1,
+      "why": "Short cycle times and steep declines make shale a 'treadmill': drilling activity quickly shows up in production, up or down."
+    },
+    {
+      "q": "What is the main purpose of proppant in a frac job?",
+      "options": [
+        "To lubricate the drill bit",
+        "To seal the well against water",
+        "To hold the created fractures open so oil can flow",
+        "To dissolve the shale rock"
+      ],
+      "answer": 2,
+      "why": "Without proppant the cracks close when pumping stops, and most of the new flow path is lost."
+    },
+    {
+      "q": "A company's newest wells, drilled close to older wells, are 25% below its type curve. What is the most likely explanation to investigate first?",
+      "options": [
+        "Parent-child interference from tight spacing",
+        "The oil price fell",
+        "The type curve is in metric units",
+        "Horizontal drilling does not work in this area"
+      ],
+      "answer": 0,
+      "why": "Child wells near depleted parent wells commonly underperform; spacing is a key shale decision."
+    },
+    {
+      "q": "Which statement about induced earthquakes and shale is most accurate?",
+      "options": [
+        "They are a myth with no documented cases",
+        "They only happen offshore",
+        "They are caused only by the explosive perforating charges",
+        "Large-volume wastewater disposal (and sometimes fracking itself) has triggered documented quakes, e.g. Oklahoma and Preston New Road in the UK"
+      ],
+      "answer": 3,
+      "why": "Oklahoma's quake surge was tied mainly to deep wastewater disposal; UK tremors at Preston New Road were linked to fracking and led to a 2019 moratorium."
+    },
+    {
+      "q": "A pitch values 50 wells using initial rate x 365 days x 20 years. The key error is:",
+      "options": [
+        "It should use 360 days per year",
+        "It ignores the steep decline of shale wells (and costs, taxes and discounting)",
+        "It should use gas prices instead",
+        "Nothing - this is standard practice"
+      ],
+      "answer": 1,
+      "why": "Shale rates often fall 60-70% in year one; valuing at the initial rate overstates volumes by an order of magnitude."
+    }
+  ],
+  "talk": {
+    "scenario": "An investor at a networking event asks: 'Is shale just a bubble, or is it here to stay?'",
+    "model": "Shale is real, but it works differently from conventional oil. Tight oil wells decline steeply, so companies have to keep drilling, which makes it a manufacturing business where cost per lateral foot and type-curve accuracy decide who makes money. After the 2010s, when many companies overspent, the industry shifted to capital discipline and returning cash to shareholders. The best Permian acreage still has years of inventory, but well spacing, parent-child interference and declining 'tier 1' locations are the risks I'd watch."
+  },
+  "reflect": "Explain the 'shale treadmill' to a friend in three sentences. Why does steep decline make shale both flexible and risky?"
+}

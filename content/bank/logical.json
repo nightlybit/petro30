@@ -1,0 +1,1614 @@
+{
+  "category": "logical",
+  "title": "Logical reasoning",
+  "group": "Aptitude",
+  "about": "Tests whether you can draw valid conclusions from rules and spot patterns: deductive puzzles (syllogisms, if-then, seating and scheduling, truth-tellers) and inductive series, codes, family relations and directions. Used in SHL, Kenexa, Cubiks and most graduate screening tests.",
+  "tips": [
+    "Write the clues down as a quick diagram or table before looking at the options.",
+    "For series, write the differences between terms underneath; if they don't settle, try ratios, squares/cubes or two interleaved series.",
+    "In syllogisms, a conclusion must be true in EVERY possible picture — two 'some' statements never prove anything.",
+    "'If P then Q' plus 'not Q' gives 'not P'; plus 'Q' gives nothing certain.",
+    "For seating puzzles, fix the most constrained person first, then test the remaining few cases.",
+    "Don't get stuck: if a puzzle is taking more than twice the average time, guess, flag it and move on."
+  ],
+  "seconds": 75,
+  "questions": [
+    {
+      "id": "log-001",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  3, 7, 11, 15, 19, ?",
+      "options": [
+        "23",
+        "22",
+        "24",
+        "25"
+      ],
+      "answer": 0,
+      "why": "Add 4 each time: 19 + 4 = 23."
+    },
+    {
+      "id": "log-002",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  2, 6, 18, 54, ?",
+      "options": [
+        "108",
+        "162",
+        "160",
+        "216"
+      ],
+      "answer": 1,
+      "why": "Multiply by 3 each time: 54 × 3 = 162."
+    },
+    {
+      "id": "log-003",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  1, 4, 9, 16, 25, ?",
+      "options": [
+        "30",
+        "35",
+        "36",
+        "49"
+      ],
+      "answer": 2,
+      "why": "These are the square numbers 1², 2², 3², 4², 5²; next is 6² = 36."
+    },
+    {
+      "id": "log-004",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  5, 8, 14, 23, 35, ?",
+      "options": [
+        "47",
+        "48",
+        "52",
+        "50"
+      ],
+      "answer": 3,
+      "why": "The differences are 3, 6, 9, 12 (rising by 3), so the next difference is 15: 35 + 15 = 50."
+    },
+    {
+      "id": "log-005",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  2, 3, 5, 8, 13, 21, ?",
+      "options": [
+        "34",
+        "29",
+        "32",
+        "35"
+      ],
+      "answer": 0,
+      "why": "Each term is the sum of the two before it: 13 + 21 = 34."
+    },
+    {
+      "id": "log-006",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  1, 2, 6, 24, 120, ?",
+      "options": [
+        "240",
+        "720",
+        "600",
+        "840"
+      ],
+      "answer": 1,
+      "why": "Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720."
+    },
+    {
+      "id": "log-007",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  4, 9, 7, 12, 10, 15, ?",
+      "options": [
+        "18",
+        "12",
+        "13",
+        "20"
+      ],
+      "answer": 2,
+      "why": "The steps alternate +5 and −2: 15 − 2 = 13."
+    },
+    {
+      "id": "log-008",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  3, 5, 9, 17, 33, ?",
+      "options": [
+        "49",
+        "64",
+        "66",
+        "65"
+      ],
+      "answer": 3,
+      "why": "Each term is double the previous minus 1: 33 × 2 − 1 = 65. (Equivalently the differences double: 2, 4, 8, 16, 32.)"
+    },
+    {
+      "id": "log-009",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  2, 5, 11, 23, 47, ?",
+      "options": [
+        "95",
+        "94",
+        "71",
+        "96"
+      ],
+      "answer": 0,
+      "why": "Each term is double the previous plus 1: 47 × 2 + 1 = 95."
+    },
+    {
+      "id": "log-010",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  1, 8, 27, 64, ?",
+      "options": [
+        "100",
+        "125",
+        "81",
+        "128"
+      ],
+      "answer": 1,
+      "why": "These are cube numbers 1³, 2³, 3³, 4³; next is 5³ = 125."
+    },
+    {
+      "id": "log-011",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  1, 20, 3, 17, 5, 14, 7, ?",
+      "options": [
+        "9",
+        "12",
+        "11",
+        "10"
+      ],
+      "answer": 2,
+      "why": "Two interleaved series: odd positions go 1, 3, 5, 7 (+2); even positions go 20, 17, 14 (−3). The next term is in the second series: 14 − 3 = 11."
+    },
+    {
+      "id": "log-012",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  2, 3, 5, 7, 11, 13, ?",
+      "options": [
+        "15",
+        "19",
+        "16",
+        "17"
+      ],
+      "answer": 3,
+      "why": "These are the prime numbers in order; the next prime after 13 is 17."
+    },
+    {
+      "id": "log-013",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  0, 3, 8, 15, 24, ?",
+      "options": [
+        "35",
+        "33",
+        "36",
+        "32"
+      ],
+      "answer": 0,
+      "why": "Each term is one less than a square: 1²−1, 2²−1, ..., so the next is 6² − 1 = 35."
+    },
+    {
+      "id": "log-014",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  100, 96, 87, 71, 46, ?",
+      "options": [
+        "21",
+        "10",
+        "14",
+        "12"
+      ],
+      "answer": 1,
+      "why": "The amounts subtracted are 4, 9, 16, 25 (2², 3², 4², 5²), so next subtract 6² = 36: 46 − 36 = 10."
+    },
+    {
+      "id": "log-015",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  3, 4, 8, 17, 33, ?",
+      "options": [
+        "50",
+        "49",
+        "58",
+        "57"
+      ],
+      "answer": 2,
+      "why": "The differences are 1, 4, 9, 16 (square numbers), so the next difference is 25: 33 + 25 = 58."
+    },
+    {
+      "id": "log-016",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  6, 11, 21, 36, 56, ?",
+      "options": [
+        "76",
+        "80",
+        "86",
+        "81"
+      ],
+      "answer": 3,
+      "why": "The differences are 5, 10, 15, 20 (rising by 5), so the next difference is 25: 56 + 25 = 81."
+    },
+    {
+      "id": "log-017",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  1, 3, 4, 7, 11, 18, ?",
+      "options": [
+        "29",
+        "25",
+        "28",
+        "30"
+      ],
+      "answer": 0,
+      "why": "Each term is the sum of the two before it: 11 + 18 = 29."
+    },
+    {
+      "id": "log-018",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  2, 6, 12, 20, 30, 42, ?",
+      "options": [
+        "52",
+        "56",
+        "54",
+        "60"
+      ],
+      "answer": 1,
+      "why": "Each term is n × (n + 1): 1×2, 2×3, ..., 6×7; next is 7 × 8 = 56. (Differences 4, 6, 8, 10, 12, 14.)"
+    },
+    {
+      "id": "log-019",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  7, 10, 16, 28, 52, ?",
+      "options": [
+        "76",
+        "88",
+        "100",
+        "104"
+      ],
+      "answer": 2,
+      "why": "The differences double each time: 3, 6, 12, 24, so the next difference is 48: 52 + 48 = 100."
+    },
+    {
+      "id": "log-020",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  1, 2, 4, 7, 28, 33, ?",
+      "options": [
+        "168",
+        "39",
+        "231",
+        "198"
+      ],
+      "answer": 3,
+      "why": "The operations cycle +1, ×2, +3, ×4, +5, ×6: 33 × 6 = 198."
+    },
+    {
+      "id": "log-021",
+      "type": "mcq",
+      "level": 1,
+      "q": "What number comes next in the series?  81, 27, 9, 3, ?",
+      "options": [
+        "1",
+        "0",
+        "1.5",
+        "2"
+      ],
+      "answer": 0,
+      "why": "Divide by 3 each time: 3 ÷ 3 = 1."
+    },
+    {
+      "id": "log-022",
+      "type": "mcq",
+      "level": 2,
+      "q": "What number comes next in the series?  2, 4, 3, 9, 4, 16, 5, ?",
+      "options": [
+        "20",
+        "25",
+        "6",
+        "36"
+      ],
+      "answer": 1,
+      "why": "The series is in pairs: a number followed by its square (2, 4), (3, 9), (4, 16), so 5 is followed by 25."
+    },
+    {
+      "id": "log-023",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  120, 60, 20, 5, ?",
+      "options": [
+        "2.5",
+        "0",
+        "1",
+        "1.25"
+      ],
+      "answer": 2,
+      "why": "Divide by 2, then 3, then 4, then 5: 5 ÷ 5 = 1."
+    },
+    {
+      "id": "log-024",
+      "type": "mcq",
+      "level": 3,
+      "q": "What number comes next in the series?  4, 6, 9, 13.5, ?",
+      "options": [
+        "18",
+        "20",
+        "20.5",
+        "20.25"
+      ],
+      "answer": 3,
+      "why": "Each term is 1.5 times the previous: 13.5 × 1.5 = 20.25."
+    },
+    {
+      "id": "log-025",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which letter or group comes next?  A, C, E, G, I, ?",
+      "options": [
+        "K",
+        "J",
+        "L",
+        "M"
+      ],
+      "answer": 0,
+      "why": "Skip one letter each time (+2 positions): I(9) + 2 = K(11)."
+    },
+    {
+      "id": "log-026",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter or group comes next?  Z, X, U, Q, L, ?",
+      "options": [
+        "G",
+        "F",
+        "E",
+        "H"
+      ],
+      "answer": 1,
+      "why": "Count backwards by 2, 3, 4, 5, then 6: Z(26), X(24), U(21), Q(17), L(12), so 12 − 6 = 6 = F."
+    },
+    {
+      "id": "log-027",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which letter or group comes next?  B, E, H, K, N, ?",
+      "options": [
+        "P",
+        "R",
+        "Q",
+        "O"
+      ],
+      "answer": 2,
+      "why": "Move forward 3 letters each time: N(14) + 3 = Q(17)."
+    },
+    {
+      "id": "log-028",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which letter or group comes next?  AZ, BY, CX, DW, ?",
+      "options": [
+        "EW",
+        "FV",
+        "EU",
+        "EV"
+      ],
+      "answer": 3,
+      "why": "The first letter moves forward through the alphabet (A, B, C, D, E) while the second moves backward (Z, Y, X, W, V)."
+    },
+    {
+      "id": "log-029",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter or group comes next?  A, B, D, G, K, ?",
+      "options": [
+        "P",
+        "O",
+        "Q",
+        "N"
+      ],
+      "answer": 0,
+      "why": "The gaps grow by one each time: +1, +2, +3, +4, so next +5: K(11) + 5 = P(16)."
+    },
+    {
+      "id": "log-030",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter or group comes next?  C, F, E, H, G, J, ?",
+      "options": [
+        "K",
+        "I",
+        "H",
+        "L"
+      ],
+      "answer": 1,
+      "why": "The steps alternate +3 and −1: C→F(+3)→E(−1)→H(+3)→G(−1)→J(+3), so next is J − 1 = I."
+    },
+    {
+      "id": "log-031",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which letter or group comes next?  ACE, BDF, CEG, ?",
+      "options": [
+        "DEF",
+        "CFH",
+        "DFH",
+        "EGI"
+      ],
+      "answer": 2,
+      "why": "Each group is three alternate letters, and each group starts one letter later than the one before: D, F, H."
+    },
+    {
+      "id": "log-032",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which letter or group comes next?  AB, DE, HI, MN, ?",
+      "options": [
+        "RS",
+        "TU",
+        "SU",
+        "ST"
+      ],
+      "answer": 3,
+      "why": "Each group is two consecutive letters. The first letters A(1), D(4), H(8), M(13) rise by 3, 4, 5, so the next rises by 6: 13 + 6 = 19 = S, giving ST."
+    },
+    {
+      "id": "log-033",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter or group comes next?  Z1A, Y2B, X3C, ?",
+      "options": [
+        "W4D",
+        "W4C",
+        "V4D",
+        "W5D"
+      ],
+      "answer": 0,
+      "why": "Three patterns run together: the first letter goes backward (Z, Y, X, W), the number goes up by 1, and the last letter goes forward (A, B, C, D)."
+    },
+    {
+      "id": "log-034",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter or group comes next?  J, F, M, A, M, J, J, ?",
+      "options": [
+        "S",
+        "A",
+        "O",
+        "J"
+      ],
+      "answer": 1,
+      "why": "These are the first letters of the months: January, February, March, April, May, June, July — next is August."
+    },
+    {
+      "id": "log-035",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which letter or group comes next?  O, T, T, F, F, S, S, ?",
+      "options": [
+        "N",
+        "T",
+        "E",
+        "S"
+      ],
+      "answer": 2,
+      "why": "These are the first letters of the counting words One, Two, Three, Four, Five, Six, Seven — next is Eight."
+    },
+    {
+      "id": "log-036",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a code, CAT is written as DBU. How is DOG written in the same code?",
+      "options": [
+        "EPG",
+        "CNF",
+        "FQI",
+        "EPH"
+      ],
+      "answer": 3,
+      "why": "Each letter moves forward one place: C→D, A→B, T→U. So D→E, O→P, G→H gives EPH."
+    },
+    {
+      "id": "log-037",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a code, MANGO is written as KYLEM. How is PEACH written in that code?",
+      "options": [
+        "NCYAF",
+        "NCZAF",
+        "RGCEJ",
+        "NCYBF"
+      ],
+      "answer": 0,
+      "why": "Each letter moves back two places, wrapping round from A to Y/Z (M→K, A→Y, N→L, G→E, O→M). So P→N, E→C, A→Y, C→A, H→F gives NCYAF."
+    },
+    {
+      "id": "log-038",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a code, PLANT is written as TNALP. How is STONE written?",
+      "options": [
+        "ENOST",
+        "ENOTS",
+        "SNOTE",
+        "ETONS"
+      ],
+      "answer": 1,
+      "why": "The code simply writes the word backwards. STONE reversed is ENOTS."
+    },
+    {
+      "id": "log-039",
+      "type": "mcq",
+      "level": 1,
+      "q": "If BED is coded as 2-5-4, how is FACE coded?",
+      "options": [
+        "6-1-3-4",
+        "5-1-3-5",
+        "6-1-3-5",
+        "6-2-3-5"
+      ],
+      "answer": 2,
+      "why": "Each letter is replaced by its position in the alphabet: F=6, A=1, C=3, E=5."
+    },
+    {
+      "id": "log-040",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a code, CAB = 6 and DOG = 26. What is FISH?",
+      "options": [
+        "40",
+        "41",
+        "44",
+        "42"
+      ],
+      "answer": 3,
+      "why": "The code is the sum of alphabet positions: C3 + A1 + B2 = 6 and D4 + O15 + G7 = 26. FISH = 6 + 9 + 19 + 8 = 42."
+    },
+    {
+      "id": "log-041",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a code, GIRL is written as TRIO. How is BOY written?",
+      "options": [
+        "YLB",
+        "YKB",
+        "XLB",
+        "YLC"
+      ],
+      "answer": 0,
+      "why": "Each letter is replaced by its 'mirror' letter from the other end of the alphabet (A↔Z, B↔Y, C↔X ...; position p becomes 27 − p). G7→T20, I9→R18. So B→Y, O→L, Y→B gives YLB."
+    },
+    {
+      "id": "log-042",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a code, CODE is written as DQGI. How is BOOK written?",
+      "options": [
+        "CQQO",
+        "CQRO",
+        "CPRO",
+        "CQRP"
+      ],
+      "answer": 1,
+      "why": "The first letter moves on 1, the second 2, the third 3, the fourth 4 (C+1=D, O+2=Q, D+3=G, E+4=I). BOOK: B+1=C, O+2=Q, O+3=R, K+4=O gives CQRO."
+    },
+    {
+      "id": "log-043",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a secret language, 'lo mi ra' means 'red apple pie', 'mi tu' means 'apple juice', and 'ra ke' means 'pie crust'. Which word means 'red'?",
+      "options": [
+        "mi",
+        "ra",
+        "lo",
+        "tu"
+      ],
+      "answer": 2,
+      "why": "'mi' is common to the first two phrases, so mi = apple. 'ra' is common to the first and third, so ra = pie. The word left in 'lo mi ra' is lo = red. (Word order in the code does not follow English order.)"
+    },
+    {
+      "id": "log-044",
+      "type": "mcq",
+      "level": 3,
+      "q": "In a code language, 'kal bo ti' means 'dogs chase cats', 'ti ram bo' means 'cats chase mice', and 'ti ne' means 'cats sleep'. Which code word means 'chase'?",
+      "options": [
+        "kal",
+        "ti",
+        "ram",
+        "ne",
+        "bo"
+      ],
+      "answer": 4,
+      "why": "The first two phrases share 'bo' and 'ti', and share the words 'chase' and 'cats'. The third phrase shows that 'ti' appears with 'cats' (ti = cats), so the remaining shared code, bo, must mean chase."
+    },
+    {
+      "id": "log-045",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a code, 1357 is written as 2468. How is 4826 written?",
+      "options": [
+        "5927",
+        "3715",
+        "5936",
+        "5937"
+      ],
+      "answer": 3,
+      "why": "Each digit is increased by 1: 4→5, 8→9, 2→3, 6→7 gives 5937."
+    },
+    {
+      "id": "log-046",
+      "type": "mcq",
+      "level": 1,
+      "q": "If ROAD is coded as URDG, how is SWIM coded?",
+      "options": [
+        "VZLO",
+        "VZLP",
+        "UYKO",
+        "VXLP"
+      ],
+      "answer": 1,
+      "why": "Each letter moves forward three places (R→U, O→R, A→D, D→G). So S→V, W→Z, I→L, M→P gives VZLP."
+    },
+    {
+      "id": "log-047",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a code, TABLE is written as TEBLI. How is HOUSE written?",
+      "options": [
+        "HUASE",
+        "HOASI",
+        "HUASI",
+        "HUESI"
+      ],
+      "answer": 2,
+      "why": "Consonants stay the same; each vowel is replaced by the next vowel in the cycle A→E→I→O→U→A. HOUSE: O→U, U→A, E→I gives HUASI."
+    },
+    {
+      "id": "log-048",
+      "type": "mcq",
+      "level": 2,
+      "q": "In a code, MONKEY is written as OMKNYE. How is GARDEN written?",
+      "options": [
+        "AGRDNE",
+        "AGDREN",
+        "GADRNE",
+        "AGDRNE"
+      ],
+      "answer": 3,
+      "why": "The letters are swapped in pairs: MO→OM, NK→KN, EY→YE. GARDEN: GA→AG, RD→DR, EN→NE gives AGDRNE."
+    },
+    {
+      "id": "log-049",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which number is the odd one out?",
+      "options": [
+        "16",
+        "25",
+        "36",
+        "64",
+        "48"
+      ],
+      "answer": 4,
+      "why": "16, 25, 36 and 64 are perfect squares (4², 5², 6², 8²). 48 is not."
+    },
+    {
+      "id": "log-050",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which number is the odd one out?",
+      "options": [
+        "3",
+        "7",
+        "11",
+        "19",
+        "15"
+      ],
+      "answer": 4,
+      "why": "3, 7, 11 and 19 are prime numbers. 15 = 3 × 5 is not prime."
+    },
+    {
+      "id": "log-051",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which is the odd one out?",
+      "options": [
+        "Triangle",
+        "Square",
+        "Pentagon",
+        "Hexagon",
+        "Cube"
+      ],
+      "answer": 4,
+      "why": "All the others are flat (2D) shapes; a cube is a solid (3D) shape."
+    },
+    {
+      "id": "log-052",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter group is the odd one out?",
+      "options": [
+        "ACE",
+        "BDF",
+        "GIK",
+        "MOQ",
+        "RTW"
+      ],
+      "answer": 4,
+      "why": "In every other group the letters go up in steps of 2 (e.g. G, I, K). In RTW the second step is 3 (T→W), so it breaks the rule."
+    },
+    {
+      "id": "log-053",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which pair is the odd one out?",
+      "options": [
+        "3-9",
+        "4-16",
+        "5-25",
+        "7-49",
+        "6-35"
+      ],
+      "answer": 4,
+      "why": "In each pair the second number is the square of the first (7 → 49). 6 squared is 36, not 35."
+    },
+    {
+      "id": "log-054",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which number is the odd one out?",
+      "options": [
+        "121",
+        "232",
+        "343",
+        "565",
+        "456"
+      ],
+      "answer": 4,
+      "why": "121, 232, 343 and 565 read the same forwards and backwards (palindromes). 456 does not."
+    },
+    {
+      "id": "log-055",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which pair is the odd one out?",
+      "options": [
+        "2-8",
+        "3-27",
+        "4-64",
+        "6-216",
+        "5-120"
+      ],
+      "answer": 4,
+      "why": "The second number is the cube of the first (4³ = 64, 6³ = 216). 5³ = 125, not 120."
+    },
+    {
+      "id": "log-056",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which letter group is the odd one out?",
+      "options": [
+        "BCD",
+        "FGH",
+        "JKL",
+        "WXY",
+        "PQS"
+      ],
+      "answer": 4,
+      "why": "The other groups are three consecutive letters. PQS skips R."
+    },
+    {
+      "id": "log-057",
+      "type": "mcq",
+      "level": 1,
+      "q": "Which number is the odd one out?",
+      "options": [
+        "28",
+        "35",
+        "42",
+        "63",
+        "54"
+      ],
+      "answer": 4,
+      "why": "28, 35, 42 and 63 are all multiples of 7. 54 is not (7 × 8 = 56)."
+    },
+    {
+      "id": "log-058",
+      "type": "mcq",
+      "level": 3,
+      "q": "Which number is the odd one out?",
+      "options": [
+        "1236",
+        "2349",
+        "1427",
+        "3519",
+        "2416"
+      ],
+      "answer": 4,
+      "why": "In each number the first three digits add up to the last digit (1+2+3 = 6, 3+5+1 = 9). In 2416, 2+4+1 = 7, not 6."
+    },
+    {
+      "id": "log-059",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which letter group is the odd one out?",
+      "options": [
+        "BDFH",
+        "CEGI",
+        "KMOQ",
+        "PRTV",
+        "SUWZ"
+      ],
+      "answer": 4,
+      "why": "The other groups go up in steps of 2. In SUWZ the last step is W→Z, a step of 3."
+    },
+    {
+      "id": "log-060",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statements:\nAll managers are graduates.\nAll graduates are literate.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "All managers are literate.",
+        "All literate people are managers.",
+        "Some graduates are not managers.",
+        "No literate people are managers."
+      ],
+      "answer": 0,
+      "why": "If every manager is inside 'graduates' and every graduate is inside 'literate', managers sit entirely inside 'literate'. The other options may or may not be true — the statements don't force them."
+    },
+    {
+      "id": "log-061",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statements:\nNo cats are dogs.\nAll puppies are dogs.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "No puppies are cats.",
+        "Some cats are puppies.",
+        "All dogs are puppies.",
+        "Some dogs are cats."
+      ],
+      "answer": 0,
+      "why": "Puppies lie entirely inside 'dogs', and 'dogs' has no overlap with 'cats', so puppies cannot overlap with cats."
+    },
+    {
+      "id": "log-062",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nSome engineers are musicians.\nAll musicians are creative.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "All engineers are creative.",
+        "Some engineers are creative.",
+        "Some creative people are not engineers.",
+        "No musicians are engineers."
+      ],
+      "answer": 1,
+      "why": "The engineers who are musicians must also be creative (all musicians are), so at least some engineers are creative. Nothing tells us about engineers who are not musicians."
+    },
+    {
+      "id": "log-063",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nAll roses are flowers.\nSome flowers fade quickly.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some roses fade quickly.",
+        "All roses fade quickly.",
+        "None of these conclusions follows",
+        "No roses fade quickly."
+      ],
+      "answer": 2,
+      "why": "The flowers that fade quickly might or might not include any roses. 'Some A are B' plus 'all C are A' tells you nothing definite about C and B — a classic trap."
+    },
+    {
+      "id": "log-064",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Statements:\nNo pilots are smokers.\nSome athletes are smokers.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some pilots are not athletes.",
+        "No athletes are pilots.",
+        "Some pilots are athletes.",
+        "Some athletes are not pilots."
+      ],
+      "answer": 3,
+      "why": "The athletes who smoke cannot be pilots (no pilot smokes), so at least those athletes are not pilots. We cannot say anything certain about whether any pilots are athletes."
+    },
+    {
+      "id": "log-065",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statements:\nAll squares are rectangles.\nNo rectangles are circles.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "No squares are circles.",
+        "Some squares are circles.",
+        "All rectangles are squares.",
+        "Some circles are rectangles."
+      ],
+      "answer": 0,
+      "why": "Squares lie entirely inside 'rectangles', which has no overlap with 'circles', so no square is a circle."
+    },
+    {
+      "id": "log-066",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nSome books are novels.\nSome novels are long.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some books are long.",
+        "None of these conclusions follows",
+        "No books are long.",
+        "All novels are books."
+      ],
+      "answer": 1,
+      "why": "Two 'some' statements never give a definite conclusion: the long novels may or may not be among the novels that are books."
+    },
+    {
+      "id": "log-067",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Statements:\nAll doctors are graduates.\nSome graduates are athletes.\nNo athletes are smokers.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some doctors are athletes.",
+        "No doctors are smokers.",
+        "Some graduates are not smokers.",
+        "Some athletes are doctors."
+      ],
+      "answer": 2,
+      "why": "The graduates who are athletes cannot be smokers (no athlete smokes), so some graduates are definitely not smokers. Nothing links doctors to athletes or smokers for certain."
+    },
+    {
+      "id": "log-068",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Statements:\nAll birds lay eggs.\nAll penguins are birds.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "All egg-layers are penguins.",
+        "Some birds are not penguins.",
+        "No penguins lay eggs.",
+        "All penguins lay eggs."
+      ],
+      "answer": 3,
+      "why": "Penguins sit inside 'birds', which sits inside 'egg-layers', so every penguin lays eggs. (Whether some birds are not penguins is true in real life but does not follow from these statements alone.)"
+    },
+    {
+      "id": "log-069",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nSome cars are electric.\nNothing electric is noisy.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some cars are not noisy.",
+        "No cars are noisy.",
+        "Some noisy things are electric.",
+        "All cars are electric."
+      ],
+      "answer": 0,
+      "why": "The cars that are electric cannot be noisy, so at least some cars are not noisy. Non-electric cars could be noisy, so 'no cars are noisy' does not follow."
+    },
+    {
+      "id": "log-070",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Statements:\nAll poets are dreamers.\nNo dreamers are accountants.\nSome accountants are runners.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some poets are runners.",
+        "No runners are dreamers.",
+        "All accountants are runners.",
+        "Some dreamers are runners.",
+        "Some runners are not poets."
+      ],
+      "answer": 4,
+      "why": "Accountants cannot be dreamers, so they cannot be poets. The runners who are accountants are therefore not poets — so some runners are not poets."
+    },
+    {
+      "id": "log-071",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Statements:\nSome teachers are coaches.\nAll coaches are fit.\nNo fit person is lazy.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "No teachers are lazy.",
+        "Some coaches are lazy.",
+        "Some teachers are not lazy.",
+        "All fit people are coaches."
+      ],
+      "answer": 2,
+      "why": "Teachers who are coaches are fit, and fit people are never lazy, so those teachers are not lazy. Other teachers might be lazy, so 'no teachers are lazy' does not follow."
+    },
+    {
+      "id": "log-072",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nAll tables are chairs.\nSome chairs are lamps.\nAll lamps are clocks.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some tables are clocks.",
+        "All chairs are clocks.",
+        "Some tables are lamps.",
+        "No tables are lamps.",
+        "Some chairs are clocks."
+      ],
+      "answer": 4,
+      "why": "The chairs that are lamps are also clocks, so some chairs are clocks. Whether any tables are lamps or clocks is not fixed by the statements."
+    },
+    {
+      "id": "log-073",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Statements:\nAll analysts are trained.\nSome interns are not trained.",
+      "q": "Which conclusion definitely follows from the statements?",
+      "options": [
+        "Some analysts are interns.",
+        "Some interns are not analysts.",
+        "No interns are analysts.",
+        "Some trained people are interns."
+      ],
+      "answer": 1,
+      "why": "Any analyst must be trained, so the interns who are untrained cannot be analysts. Other interns could still be analysts, so 'no interns are analysts' goes too far."
+    },
+    {
+      "id": "log-074",
+      "type": "mcq",
+      "level": 1,
+      "passage": "If it rains, the match is cancelled.\nThe match was not cancelled.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "It rained.",
+        "The match was played indoors.",
+        "Cannot be determined",
+        "It did not rain."
+      ],
+      "answer": 3,
+      "why": "If rain always leads to cancellation, then 'no cancellation' means it cannot have rained (if P then Q; not Q, so not P)."
+    },
+    {
+      "id": "log-075",
+      "type": "mcq",
+      "level": 2,
+      "passage": "If the alarm sounds, everyone leaves the building.\nEveryone left the building.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "The alarm sounded.",
+        "The alarm did not sound.",
+        "Cannot be determined",
+        "Someone stayed in the building."
+      ],
+      "answer": 2,
+      "why": "Everyone could have left for another reason. 'If P then Q' and Q being true does not prove P (affirming the consequent is a fallacy), so whether the alarm sounded cannot be determined."
+    },
+    {
+      "id": "log-076",
+      "type": "mcq",
+      "level": 2,
+      "passage": "If a project is approved, it receives funding.\nIf a project receives funding, hiring begins.\nOn Project K, hiring has not begun.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "Project K was approved but not funded.",
+        "Project K received funding.",
+        "Hiring on Project K will begin soon.",
+        "Project K was not approved."
+      ],
+      "answer": 3,
+      "why": "Approval → funding → hiring. No hiring means no funding, and no funding means no approval (work backwards through the chain)."
+    },
+    {
+      "id": "log-077",
+      "type": "mcq",
+      "level": 2,
+      "passage": "The door opens only if the correct code is entered.\nThe door opened.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "The correct code was entered.",
+        "An incorrect code was entered.",
+        "The door was forced.",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "why": "'A only if B' means 'if A then B'. The door opening (A) therefore guarantees the correct code was entered (B)."
+    },
+    {
+      "id": "log-078",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Either the train is late or the bus is early (or both).\nThe bus is not early.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "The train is on time.",
+        "The train is late.",
+        "The bus is late and the train is early.",
+        "Cannot be determined"
+      ],
+      "answer": 1,
+      "why": "At least one of the two must be true. Since the bus is not early, the train must be late."
+    },
+    {
+      "id": "log-079",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Unless the server is restarted, the update will fail.\nThe update did not fail.",
+      "q": "Which of the following must be true?",
+      "options": [
+        "The server was not restarted.",
+        "The update failed.",
+        "The server was restarted.",
+        "Cannot be determined"
+      ],
+      "answer": 2,
+      "why": "'Unless R, F' means 'if not R, then F'. The update did not fail, so 'not R' must be false — the server was restarted."
+    },
+    {
+      "id": "log-080",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement means exactly the same as: 'If a sample is contaminated, the test fails'?",
+      "options": [
+        "If the test fails, the sample is contaminated.",
+        "If the sample is not contaminated, the test does not fail.",
+        "The sample is contaminated only if the test passes.",
+        "If the test does not fail, the sample is not contaminated."
+      ],
+      "answer": 3,
+      "why": "A conditional is equivalent to its contrapositive: 'if P then Q' = 'if not Q then not P'. The other options reverse or negate the condition, which changes the meaning."
+    },
+    {
+      "id": "log-081",
+      "type": "mcq",
+      "level": 2,
+      "q": "Which statement is the correct negation (opposite) of: 'Every report was submitted on time'?",
+      "options": [
+        "At least one report was not submitted on time.",
+        "No report was submitted on time.",
+        "Some reports were submitted on time.",
+        "Every report was submitted late."
+      ],
+      "answer": 0,
+      "why": "To deny 'all are X' you only need one counter-example: 'at least one is not X'. 'None were on time' is far stronger than the negation requires."
+    },
+    {
+      "id": "log-082",
+      "type": "mcq",
+      "level": 1,
+      "passage": "Ada is taller than Bola. Chidi is shorter than Bola. Dayo is taller than Ada.",
+      "q": "Who is the shortest?",
+      "options": [
+        "Ada",
+        "Chidi",
+        "Bola",
+        "Dayo"
+      ],
+      "answer": 1,
+      "why": "From tallest to shortest: Dayo > Ada > Bola > Chidi. Chidi is the shortest."
+    },
+    {
+      "id": "log-083",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Five runners finished a race with no ties. Femi finished before Grace. Hassan finished immediately after Ife. Jide finished last. Grace finished before Ife.",
+      "q": "Who finished second?",
+      "options": [
+        "Femi",
+        "Ife",
+        "Grace",
+        "Hassan"
+      ],
+      "answer": 2,
+      "why": "Jide is 5th. Femi is before Grace, Grace before Ife, and Hassan comes straight after Ife, so the first four are Femi, Grace, Ife, Hassan. Grace is 2nd."
+    },
+    {
+      "id": "log-084",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Five people P, Q, R, S and T sit in seats 1 to 5 in a row. R sits in seat 3. P sits at one of the ends. T sits immediately to the right of R (in seat 4). Q does not sit next to P. S does not sit at an end.",
+      "q": "Who sits in seat 2?",
+      "options": [
+        "P",
+        "Q",
+        "T",
+        "S"
+      ],
+      "answer": 3,
+      "why": "R is in seat 3 and T in seat 4. S is not at an end, so the only free middle seat, 2, is S's. (P and Q then take seats 1 and 5 in either order — both fit the clues — but seat 2 is S either way.)"
+    },
+    {
+      "id": "log-085",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Six colleagues — Amara, Ben, Chen, Dara, Eko and Funmi — sit equally spaced around a round table, all facing the centre. Ben sits directly opposite Amara. Chen sits immediately to Amara's left. Eko sits immediately to Ben's right. Dara does not sit next to Ben.",
+      "q": "Who sits directly opposite Chen?",
+      "options": [
+        "Dara",
+        "Eko",
+        "Amara",
+        "Ben",
+        "Funmi"
+      ],
+      "answer": 4,
+      "why": "Fix Amara's seat. Ben is opposite her. Chen is next to Amara on her left and Eko next to Ben on his right — these two seats are on the same side of the table. The last two seats are each beside Amara and Ben respectively; Dara cannot be next to Ben, so Dara takes the seat beside Amara and Funmi the seat beside Ben. That seat is directly opposite Chen."
+    },
+    {
+      "id": "log-086",
+      "type": "mcq",
+      "level": 3,
+      "passage": "A five-storey building (floor 1 at the bottom, floor 5 at the top) has one company on each floor: Alpha, Beta, Gamma, Delta and Echo. Gamma is on the floor directly above Alpha. Beta is on a higher floor than Gamma. Delta is not on floor 1 or floor 5. Echo is on a lower floor than Delta, but Echo is not on floor 1.",
+      "q": "Which floor is Gamma on?",
+      "options": [
+        "1",
+        "3",
+        "4",
+        "5",
+        "2"
+      ],
+      "answer": 4,
+      "why": "Nobody but Beta can be on floor 5 (Delta is excluded, Echo is below Delta, Gamma is below Beta, Alpha is below Gamma), so Beta is on 5. Echo is not on 1 and is below Delta (max 4), so Echo is on 2 or 3. Alpha and Gamma need two consecutive free floors: Echo 2 leaves {1, 3 or 4} — never consecutive; Echo 3 with Delta 4 leaves floors 1 and 2. So Alpha is on 1 and Gamma on 2."
+    },
+    {
+      "id": "log-087",
+      "type": "mcq",
+      "level": 1,
+      "q": "In a queue, Tola is 7th from the front and 12th from the back. How many people are in the queue?",
+      "options": [
+        "18",
+        "19",
+        "17",
+        "20"
+      ],
+      "answer": 0,
+      "why": "Positions from front and back overlap at Tola, so total = 7 + 12 − 1 = 18."
+    },
+    {
+      "id": "log-088",
+      "type": "mcq",
+      "level": 2,
+      "passage": "A is older than B but younger than C. D is younger than B. E is older than C.",
+      "q": "Who is the middle (third) in age?",
+      "options": [
+        "B",
+        "A",
+        "C",
+        "E"
+      ],
+      "answer": 1,
+      "why": "Oldest to youngest: E, C, A, B, D. The middle person is A."
+    },
+    {
+      "id": "log-089",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Five departments each give one presentation, Monday to Friday, one per day: Finance, HR, IT, Legal and Marketing. IT presents on Wednesday. HR presents the day before Legal. Marketing does not present on Monday or Friday. Finance presents after IT.",
+      "q": "On which day is the HR presentation?",
+      "options": [
+        "Monday",
+        "Tuesday",
+        "Thursday",
+        "Friday"
+      ],
+      "answer": 0,
+      "why": "IT takes Wednesday, so HR–Legal (consecutive days) must be Mon–Tue or Thu–Fri. If Thu–Fri, Finance (after Wednesday) has no day left. So HR is Monday, Legal Tuesday, Marketing Thursday, Finance Friday."
+    },
+    {
+      "id": "log-090",
+      "type": "mcq",
+      "level": 1,
+      "passage": "A doctor sees four patients at 9:00, 10:00, 11:00 and 12:00. Lara is seen before Musa. Kunle is not the first or the last patient. Nneka is seen at 11:00.",
+      "q": "Who has the 12:00 appointment?",
+      "options": [
+        "Kunle",
+        "Musa",
+        "Lara",
+        "Nneka"
+      ],
+      "answer": 1,
+      "why": "Nneka has 11:00. Kunle cannot be at 9:00 or 12:00, so he has 10:00. Lara and Musa share 9:00 and 12:00, and Lara is earlier, so Musa has 12:00."
+    },
+    {
+      "id": "log-091",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Six tasks P, Q, R, S, T and U are done one at a time. Q is done before R. S is done immediately after P. T is not done first or last. U is done after R.",
+      "q": "Which of the following could be the order in which the tasks are done (first to last)?",
+      "options": [
+        "PSQRUT",
+        "RQPSTU",
+        "QRPTSU",
+        "QPSUTR",
+        "QPSTRU"
+      ],
+      "answer": 4,
+      "why": "Test each option against every rule and eliminate: PSQRUT has T last; RQPSTU has R before Q; QRPTSU separates P and S; QPSUTR does U before R. Only QPSTRU breaks no rule."
+    },
+    {
+      "id": "log-092",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Uche, Vera and Wale each live in a different city (Abuja, Kano, Lagos) and each own a different pet (cat, dog, fish). The person who lives in Lagos owns the dog. Vera does not live in Lagos and does not own the cat. Wale lives in Kano.",
+      "q": "Who owns the fish?",
+      "options": [
+        "Uche",
+        "Wale",
+        "Cannot be determined",
+        "Vera"
+      ],
+      "answer": 3,
+      "why": "Wale lives in Kano and Vera is not in Lagos, so Vera lives in Abuja and Uche in Lagos. The Lagos resident owns the dog, so Uche has the dog. Vera does not own the cat, so Vera owns the fish (and Wale the cat)."
+    },
+    {
+      "id": "log-093",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Four colleagues — Ada, Bayo, Chika and Dele — sit at desks 1 to 4 in a row (desk 1 on the left). Each prefers a different drink: tea, coffee, juice or water. The person at desk 4 drinks coffee. Bayo sits immediately to the right of Ada. Chika drinks juice and does not sit at desk 1. The person at desk 1 drinks tea. Dele does not drink coffee.",
+      "q": "Who drinks water?",
+      "options": [
+        "Bayo",
+        "Chika",
+        "Ada",
+        "Dele"
+      ],
+      "answer": 2,
+      "why": "Desk 4 drinks coffee, which rules out Dele (no coffee) and Chika (juice). Ada can't be at desk 4 because Bayo sits to her right, so Bayo is at desk 4 with coffee and Ada at desk 3. Chika isn't at desk 1, so Chika is at desk 2 and Dele at desk 1, drinking tea. The only drink left, water, is Ada's."
+    },
+    {
+      "id": "log-094",
+      "type": "mcq",
+      "level": 2,
+      "passage": "On an island, knights always tell the truth and knaves always lie. Every islander is one or the other.\nA says: \"B is a knave.\"\nB says: \"A and I are both knights.\"",
+      "q": "What are A and B?",
+      "options": [
+        "Both are knights",
+        "A is a knight, B is a knave",
+        "Both are knaves",
+        "A is a knave, B is a knight"
+      ],
+      "answer": 1,
+      "why": "If B were a knight, his statement would make A a knight too — but then A's claim 'B is a knave' would be false, impossible for a knight. So B is a knave; A's statement is then true, so A is a knight."
+    },
+    {
+      "id": "log-095",
+      "type": "mcq",
+      "level": 3,
+      "passage": "On an island, knights always tell the truth and knaves always lie. Every islander is one or the other.\nA says: \"At least one of us is a knave.\"\nB says nothing.",
+      "q": "What are A and B?",
+      "options": [
+        "Both are knights",
+        "Both are knaves",
+        "A is a knight, B is a knave",
+        "A is a knave, B is a knight"
+      ],
+      "answer": 2,
+      "why": "If A were a knave, 'at least one of us is a knave' would be true — a knave can't say something true. So A is a knight, and his true statement means B must be the knave."
+    },
+    {
+      "id": "log-096",
+      "type": "mcq",
+      "level": 2,
+      "passage": "On an island, knights always tell the truth and knaves always lie. Every islander is one or the other.\nA says: \"We are both knaves.\"",
+      "q": "What are A and B?",
+      "options": [
+        "Both are knights",
+        "Both are knaves",
+        "A is a knight, B is a knave",
+        "A is a knave, B is a knight"
+      ],
+      "answer": 3,
+      "why": "A knight could never say 'we are both knaves', so A is a knave and the statement is false. Since A is a knave, 'both knaves' can only be false if B is a knight."
+    },
+    {
+      "id": "log-097",
+      "type": "mcq",
+      "level": 2,
+      "passage": "Three suspects are questioned.\nX says: \"I am innocent.\"\nY says: \"X did it.\"\nZ says: \"I didn't do it.\"",
+      "q": "Exactly one of the three is guilty, and exactly one of the three statements is true. Who is guilty?",
+      "options": [
+        "Z",
+        "X",
+        "Y",
+        "Cannot be determined"
+      ],
+      "answer": 0,
+      "why": "Test each suspect. If X is guilty, Y and Z both tell the truth (two true). If Y is guilty, X and Z tell the truth (two true). If Z is guilty, only X's statement is true — exactly one. So Z is guilty."
+    },
+    {
+      "id": "log-098",
+      "type": "mcq",
+      "level": 3,
+      "passage": "Four friends are asked who ate the cake.\nA says: \"B ate it.\"\nB says: \"D ate it.\"\nC says: \"I didn't eat it.\"\nD says: \"B is lying.\"",
+      "q": "Exactly one of them ate the cake, and only one of the four is telling the truth. Who ate the cake?",
+      "options": [
+        "A",
+        "C",
+        "B",
+        "D"
+      ],
+      "answer": 1,
+      "why": "D says B is lying, so B and D cannot both be truthful or both be lying — exactly one of them tells the truth. That means A and C must both be lying. C lying means C ate the cake (and then A's claim 'B ate it' is indeed false). Check: with C guilty, only D's statement is true."
+    },
+    {
+      "id": "log-099",
+      "type": "mcq",
+      "level": 1,
+      "q": "Ngozi is the sister of Obi. Obi is the father of Kene. How is Ngozi related to Kene?",
+      "options": [
+        "Mother",
+        "Sister",
+        "Grandmother",
+        "Cousin",
+        "Aunt"
+      ],
+      "answer": 4,
+      "why": "Ngozi is the sister of Kene's father, which makes her Kene's (paternal) aunt."
+    },
+    {
+      "id": "log-100",
+      "type": "mcq",
+      "level": 2,
+      "q": "Pointing to a young man, Ada (a woman) says: \"His mother is the only daughter of my mother.\" How is Ada related to the young man?",
+      "options": [
+        "Sister",
+        "Aunt",
+        "Grandmother",
+        "Mother"
+      ],
+      "answer": 3,
+      "why": "The only daughter of Ada's mother is Ada herself. So the young man's mother is Ada."
+    },
+    {
+      "id": "log-101",
+      "type": "mcq",
+      "level": 2,
+      "q": "A is B's brother. C is A's father. D is C's mother. How is D related to B?",
+      "options": [
+        "Grandmother",
+        "Mother",
+        "Aunt",
+        "Great-grandmother"
+      ],
+      "answer": 0,
+      "why": "A and B are siblings, so C is also B's father. D is C's mother, so D is B's (paternal) grandmother."
+    },
+    {
+      "id": "log-102",
+      "type": "mcq",
+      "level": 2,
+      "q": "Tunde's father is the only son of Kola's father. Kola is a man. How is Kola related to Tunde?",
+      "options": [
+        "Uncle",
+        "Grandfather",
+        "Father",
+        "Brother"
+      ],
+      "answer": 2,
+      "why": "Kola is a son of Kola's father, and that father has only one son — so 'the only son of Kola's father' is Kola himself. Kola is Tunde's father."
+    },
+    {
+      "id": "log-103",
+      "type": "mcq",
+      "level": 2,
+      "passage": "In a code: 'P + Q' means P is the mother of Q; 'P − Q' means P is the brother of Q; 'P × Q' means P is the father of Q.",
+      "q": "What does 'A − B + C' mean?",
+      "options": [
+        "A is C's father",
+        "A is C's brother",
+        "A is C's uncle",
+        "A is C's grandfather"
+      ],
+      "answer": 2,
+      "why": "A − B: A is B's brother. B + C: B is C's mother. So A is the brother of C's mother — C's (maternal) uncle."
+    },
+    {
+      "id": "log-104",
+      "type": "mcq",
+      "level": 3,
+      "passage": "In a code: 'P + Q' means P is the mother of Q; 'P − Q' means P is the brother of Q; 'P × Q' means P is the father of Q.",
+      "q": "Which expression means 'M is the grandmother of N'?",
+      "options": [
+        "M × K + N",
+        "M − K + N",
+        "M + K − N",
+        "M + K × N"
+      ],
+      "answer": 3,
+      "why": "M + K × N: M is K's mother and K is N's father, so M is N's grandmother. M × K + N makes M a grandfather; M − K + N makes M an uncle; M + K − N makes M the mother of both K and N."
+    },
+    {
+      "id": "log-105",
+      "type": "mcq",
+      "level": 1,
+      "q": "Introducing a woman, Emeka says: \"She is the wife of my mother's only son.\" How is the woman related to Emeka?",
+      "options": [
+        "Wife",
+        "Sister",
+        "Sister-in-law",
+        "Mother"
+      ],
+      "answer": 0,
+      "why": "Emeka is male, so his mother's only son is Emeka himself. The woman is Emeka's wife."
+    },
+    {
+      "id": "log-106",
+      "type": "mcq",
+      "level": 3,
+      "q": "X is the son of Y. Y is the sister of Z. Z is the father of W. How is X related to W?",
+      "options": [
+        "Brother",
+        "Cousin",
+        "Nephew",
+        "Uncle"
+      ],
+      "answer": 1,
+      "why": "Y and Z are siblings. X is Y's child and W is Z's child, so X and W are first cousins."
+    },
+    {
+      "id": "log-107",
+      "type": "mcq",
+      "level": 1,
+      "q": "Sade walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. Where is she now relative to her starting point?",
+      "options": [
+        "3 km west",
+        "5 km north",
+        "3 km east",
+        "13 km east"
+      ],
+      "answer": 2,
+      "why": "North 5, then right (east) 3, then right again (south) 5. The north and south legs cancel, leaving her 3 km east of the start."
+    },
+    {
+      "id": "log-108",
+      "type": "mcq",
+      "level": 1,
+      "q": "A drone flies 6 km north and then 8 km east. How far is it in a straight line from where it started?",
+      "options": [
+        "14 km",
+        "12 km",
+        "7 km",
+        "10 km"
+      ],
+      "answer": 3,
+      "why": "The two legs are at right angles, so use Pythagoras: √(6² + 8²) = √100 = 10 km. (6-8-10 is a 3-4-5 triangle doubled.)"
+    },
+    {
+      "id": "log-109",
+      "type": "mcq",
+      "level": 3,
+      "q": "A courier drives 4 km east, 3 km north, 8 km west and then 6 km south. How far, and in which general direction, is he from his starting point?",
+      "options": [
+        "5 km north-east",
+        "7 km south-west",
+        "5 km south-east",
+        "21 km south-west",
+        "5 km south-west"
+      ],
+      "answer": 4,
+      "why": "Net east–west: 4 − 8 = 4 km west. Net north–south: 3 − 6 = 3 km south. Distance = √(4² + 3²) = 5 km, towards the south-west."
+    },
+    {
+      "id": "log-110",
+      "type": "mcq",
+      "level": 2,
+      "q": "Town A is due north of town B. Town C is due east of town B. Town D is due south of town C. In which direction is A from D?",
+      "options": [
+        "North-east",
+        "North-west",
+        "South-west",
+        "South-east"
+      ],
+      "answer": 1,
+      "why": "Put B at the origin: A is above it, C to its right, and D below C. From D you must go left (west) and up (north) to reach A — so A is north-west of D, whatever the actual distances."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "day": 33,
+  "week": 6,
+  "title": "Interview mastery",
+  "theme": "Career",
+  "minutes": 60,
+  "mindset": "An interview is not an exam you pass; it is a site visit where they decide whether they would trust you on their team when things go wrong.",
+  "cards": [
+    {
+      "title": "What they are really testing",
+      "body": "Every oil and gas interview, whatever its format, tests four things: **Can you do the job?** (technical), **Will you do it safely?** (HSE), **Do you understand the business?** (commercial awareness), and **Will we enjoy working with you?** (behaviour and fit). It is like a pilot check-ride: skill alone is not enough; they want judgement under pressure. Prepare one strong story or answer for each pillar and you are already ahead of most candidates."
+    },
+    {
+      "title": "Behavioural questions and STAR",
+      "body": "'Tell me about a time you...' questions assume past behaviour predicts future behaviour. Answer with **STAR**: Situation (one or two sentences of context), Task (your responsibility), Action (what *you* did, the longest part), Result (measurable outcome). Add a short reflection: what you learned. It is like a recipe card: if you skip steps, the dish fails. Aim for about two minutes. Say 'I', not 'we', for your own actions, and always land on a number or concrete result."
+    },
+    {
+      "title": "Technical questions: think aloud",
+      "body": "Technical questions check fundamentals: 'What is porosity?', 'Why do wells decline?', 'Estimate the oil in place.' Interviewers care more about your reasoning than a perfect number. Talk through it like a GPS announcing each turn: state assumptions, show the formula, sanity-check the magnitude ('that's about 20 million barrels, plausible for a small field'). If you do not know, say what you do know and how you would find out. Bluffing is the fastest way to fail in a safety-critical industry."
+    },
+    {
+      "title": "HSE questions: safety first, always",
+      "body": "Oil and gas interviews almost always include safety. Expect: 'What would you do if you saw a colleague working unsafely?' or 'Describe a time you raised a concern.' The winning instinct is stop-work authority: any worker can stop a job they believe is unsafe, without blame. Mention it, name a real lesson (Piper Alpha, Deepwater Horizon, Texas City), and show you would speak up even to a senior person. Like a lifeguard, you never wait for permission to act on danger."
+    },
+    {
+      "title": "Commercial awareness",
+      "body": "Commercial awareness means knowing how the company makes money and what threatens it. Before any interview, know: the oil price range in the last year (Brent), the company's main assets and countries, a recent project or deal, and one big industry trend (energy transition, OPEC+ decisions, regulation such as Nigeria's PIA 2021). Like a footballer studying the opponent before a match. A great move is linking your role to value: 'Better forecasts mean better capital decisions on wells costing millions.'"
+    },
+    {
+      "title": "Assessment centres and group exercises",
+      "body": "Graduate schemes at Shell, bp, TotalEnergies, Equinor, NNPC and service companies often use an assessment centre: aptitude tests, a presentation, interviews and a **group exercise**, where 4-8 candidates solve a case together while assessors watch. They are not judging who 'wins' but how you behave: listening, building on others' ideas, keeping time, bringing in quiet people, summarising. Think of a band, not a solo: the one who makes the group better scores highest. Dominating or staying silent both lose."
+    },
+    {
+      "title": "Practise with purpose, stay calm",
+      "body": "Nerves are normal; preparation turns them into energy. Use the app's **Practice tab**: it has 160 interview questions with scoring rubrics, so rehearse aloud, record yourself and score each answer against the rubric. Before the day: slow breathing (in for four, out for six), arrive early, and have three questions ready to ask them. In the room it is fine to pause and say 'Let me think for a moment.' Interviewers respect a calm, structured answer more than a fast, messy one."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Behavioural and HSE interview",
+      "analogy": "Like a driving examiner watching how you handle a roundabout: they want to see your habits under real conditions, not hear you recite the highway code.",
+      "how": [
+        "Collect 8-10 stories from study, jobs, projects, sports or volunteering covering teamwork, conflict, failure, leadership, a safety or quality concern, and working under pressure.",
+        "Write each in STAR form with a number in the result, then reuse each story for several questions by changing the emphasis.",
+        "For HSE questions, show the chain: noticed the hazard, stopped or paused the work, escalated, followed up, and learned.",
+        "Rehearse aloud until each answer fits in about two minutes."
+      ],
+      "thinking": "Interviewers score against a competency framework: they listen for specific evidence of each behaviour. They probe: 'What exactly did you do?' and 'What would you do differently?' Vague 'we' answers score low because they cannot tell what you did.",
+      "risks": "Hypothetical answers ('I would...') to a 'Tell me about a time...' question, stories with no result, blaming others in conflict stories, and any hint that you would ignore a safety concern to hit a deadline. That last one can end the interview.",
+      "best": "Map your stories to the company's published values (most operators list them on their careers pages), always include a measurable result and a reflection, and pick a failure story where you genuinely learned something."
+    },
+    {
+      "name": "Technical and commercial interview",
+      "analogy": "Like a doctor's case review: they hand you symptoms and want to see a clear, safe diagnosis, not a medical encyclopaedia.",
+      "how": [
+        "Revise the fundamentals from Days 1-30: units, the petroleum system, volumetrics, decline, drilling basics, refining margins, NPV.",
+        "Practise estimation questions out loud: state assumptions, calculate, sanity-check orders of magnitude.",
+        "Prepare a one-page brief on the company: assets, production, strategy, recent news, share price trend if listed, and the oil price context.",
+        "Prepare a 60-second answer to 'Why oil and gas, and why us?' that links your skills (coding, data, cyber) to their challenges."
+      ],
+      "thinking": "A technical interviewer asks: does this person understand why, not just what? Can they move between the rock, the well and the money? They often push you to the edge of your knowledge on purpose to see how you behave there.",
+      "risks": "Reciting definitions without meaning, getting units wrong (bbl vs bbl/d), bluffing, or being unable to connect technical points to cost and value. Generic answers like 'it's a big company' reveal no research.",
+      "best": "Answer in layers: one-line answer first, then detail if they want it. Admit gaps honestly and reason toward an answer. Close with business value: what the technical point means for barrels, dollars or safety."
+    },
+    {
+      "name": "Case study and assessment-centre group exercise",
+      "analogy": "Like a crew in an escape room with a clock on the wall: the assessors watch how the team uses everyone's clues, not who shouts the answer first.",
+      "how": [
+        "Read the brief (for example: choose which of three projects to fund, or respond to a pipeline leak) and note the objective, constraints and time limit.",
+        "Early on, suggest a simple plan: 'Shall we take 5 minutes to read, 20 to discuss options, 5 to agree and summarise?'",
+        "Contribute ideas backed by the data in the pack, build on others ('Adding to Ada's point...'), and invite quiet members in.",
+        "Keep an eye on time and offer to summarise the decision and its risks at the end; for a presentation, use a clear recommendation-first structure."
+      ],
+      "thinking": "Assessors tick boxes for behaviours: influencing, collaboration, analysis, time management, and safety awareness. In oil and gas cases, someone who spots the HSE or community angle that others missed stands out.",
+      "risks": "Talking over people, ignoring the data pack, getting lost in detail and missing the deadline, or going silent. Rejecting others' ideas bluntly scores badly even if you are right.",
+      "best": "Be the person who structures, includes and summarises. Make two or three high-quality contributions with numbers from the pack, raise safety and stakeholder risks, and make sure the group reaches a decision on time."
+    }
+  ],
+  "story": {
+    "title": "Deepwater Horizon, 2010: why interviewers ask about speaking up",
+    "body": "On 20 April 2010 the Macondo well blew out under the Deepwater Horizon rig in the Gulf of Mexico, killing 11 workers and causing the largest marine oil spill in US history. Official investigations found that warning signs, including a misinterpreted pressure test before the blowout, were not acted upon. Since then, operators have pushed stop-work authority and a 'speak up' culture hard. That is why so many interviews ask when you challenged a decision or raised a concern. The lesson for candidates: a confident, respectful 'I stopped and asked' story is gold."
+  },
+  "hunt": "Interview question: 'Tell me about a time you worked under pressure.' Candidate's answer: 'We had a big group project with a tight deadline. We all worked late, but we got it done. I'm good under pressure.' What is the problem?\n\nAnswer: It is not a STAR answer: no specific situation, actions hidden behind 'we', no measurable result or lesson, and a claim instead of evidence. A fix: 'Two weeks before my final-year deadline our dataset was corrupted (S). I owned the data (T). I rebuilt it from backups and wrote a validation script (A). We submitted a day early and scored 72% (R). Now I validate data on arrival.'",
+  "lab": {
+    "title": "Build your interview kit and size an offer",
+    "goal": "Leave with a ready-to-use story bank, company brief, questions to ask, and a clear way to compare job offers.",
+    "steps": [
+      "Write five STAR stories: teamwork, conflict, failure, safety or quality concern, and pressure. Score each with the Tech edge script or the Practice tab rubrics.",
+      "Write a one-page brief on a target company: assets, a recent project, its strategy, and the Brent price range over the past year.",
+      "Prepare three questions to ask them, e.g. 'What does success look like in the first six months?', 'How do data and engineering teams work together here?', 'What is the biggest challenge facing this asset?'",
+      "Research a salary range for the role and location (company graduate pages, published industry salary surveys) before any salary conversation.",
+      "Compare two illustrative offers using total compensation, not base salary alone."
+    ],
+    "numbers": [
+      {
+        "label": "Offer A total compensation (illustrative)",
+        "calc": "Base 60,000 + bonus 10% (6,000) + pension 8% (4,800) = 70,800 per year",
+        "explain": "Base is the fixed salary; bonus depends on performance and company results; pension is the employer's contribution. Currency units are illustrative."
+      },
+      {
+        "label": "Offer B total compensation (illustrative)",
+        "calc": "Base 64,000 + bonus 5% (3,200) + pension 4% (2,560) = 69,760 per year",
+        "explain": "B has the higher base but lower total value. Also weigh training, rotation (e.g. 14/14 offshore), location and career growth."
+      }
+    ],
+    "answer": "Offer A is worth about 1,000 more per year in total despite a lower base. In salary talks, let them name a range first if possible, give a researched range rather than a single number, and negotiate the whole package (start date, training, relocation), politely and in writing."
+  },
+  "tech": {
+    "title": "Tech edge: score your STAR answers",
+    "why": "Interview prep is data you can measure. This tiny script checks a written answer for the habits interviewers reward: full STAR structure, ownership, quantified results and reflection. Use it alongside the 160 rubric-scored questions in the Practice tab. As a bonus, building tools for your own job hunt is a great story when they ask 'How do you use code to solve everyday problems?'",
+    "lang": "python",
+    "code": "import re\n\nanswer = \"\"\"Situation: in my final-year project our sensor dashboard kept crashing.\nTask: I owned the data pipeline and had two weeks before the demo.\nAction: I profiled the code, found we reloaded the whole file every minute,\nand I rewrote it to read only new rows. We also agreed a code-review rule.\nResult: load time fell from 40 s to 2 s and the demo ran with zero crashes.\nNext time I would add monitoring from day one.\"\"\"\n\nwords = re.findall(r\"[A-Za-z']+\", answer.lower())\ni_count, we_count = words.count(\"i\"), words.count(\"we\")\nnumbers = re.findall(r\"\\d+\", answer)\nchecks = {\n    \"Has all four STAR parts\": all(k in answer for k in (\"Situation\", \"Task\", \"Action\", \"Result\")),\n    \"Owns the action ('I' >= 'we')\": i_count >= we_count,\n    \"Quantified result (2+ numbers)\": len(numbers) >= 2,\n    \"Includes a lesson learned\": bool(re.search(r\"next time|learn\", answer, re.I)),\n    \"Speakable in about 2 minutes (< 300 words)\": len(words) < 300,\n}\nfor name, ok in checks.items():\n    print((\"PASS \" if ok else \"FIX  \") + name)\nprint(f\"Score: {sum(checks.values())}/{len(checks)}  ({len(words)} words, I={i_count}, we={we_count})\")",
+    "explain": "The script counts words, compares 'I' and 'we', finds numbers, and checks for STAR labels and a lesson-learned phrase, then prints PASS/FIX per check and a score. Extend it: read all your stories from a text file, flag filler words ('basically', 'like'), estimate speaking time at about 130 words per minute, and track your scores over time."
+  },
+  "terms": [
+    {
+      "term": "STAR method",
+      "def": "A structure for answering behavioural questions: Situation, Task, Action, Result, often with a short reflection added.",
+      "use": "\"Her STAR answers were crisp: clear task, specific actions, and a result with numbers.\""
+    },
+    {
+      "term": "Competency framework",
+      "def": "The list of behaviours and skills a company scores candidates against, such as safety leadership, collaboration or analytical thinking.",
+      "use": "\"Map your stories to their competency framework before the interview.\""
+    },
+    {
+      "term": "Commercial awareness",
+      "def": "Understanding how a company and its industry make money, what drives costs and prices, and what threatens the business.",
+      "use": "\"He showed real commercial awareness by linking forecast accuracy to capital allocation.\""
+    },
+    {
+      "term": "Group exercise",
+      "def": "An assessment-centre task where several candidates solve a case together while assessors score their individual behaviours.",
+      "use": "\"In the group exercise she kept time and pulled the quiet candidates in, which assessors loved.\""
+    },
+    {
+      "term": "Stop-work authority",
+      "def": "The right and duty of any worker to halt a task they believe is unsafe, without fear of blame or punishment.",
+      "use": "\"I'd use my stop-work authority and call the supervisor before anyone touches that valve.\""
+    },
+    {
+      "term": "Total compensation",
+      "def": "The full value of a job offer: base salary plus bonus, pension, allowances and benefits.",
+      "use": "\"Offer A has a lower base but higher total compensation once you add the bonus and pension.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "An interviewer asks, 'Tell me about a time you disagreed with a senior colleague.' Which answer approach scores best?",
+      "options": [
+        "Explain that you always agree with seniors to avoid conflict",
+        "Describe what you would do in theory",
+        "Give a specific STAR story showing how you raised the issue respectfully with evidence, the outcome, and what you learned",
+        "Describe how the senior colleague was wrong and you were right"
+      ],
+      "answer": 2,
+      "why": "Behavioural questions want real evidence. Respectful challenge with data, a clear outcome and reflection shows maturity; blaming or hypotheticals score low."
+    },
+    {
+      "q": "In a technical interview you are asked something you do not know. What is the best response?",
+      "options": [
+        "Say what you do know, reason toward an answer aloud, and say how you would confirm it",
+        "Guess confidently so you look competent",
+        "Say 'I don't know' and wait for the next question",
+        "Change the subject to a topic you know well"
+      ],
+      "answer": 0,
+      "why": "In a safety-critical industry, honest reasoning beats bluffing. Showing your thought process and a way to verify earns credit."
+    },
+    {
+      "q": "In an assessment-centre group exercise, which behaviour is most likely to score highly?",
+      "options": [
+        "Arguing until the group adopts your solution",
+        "Staying quiet to avoid saying something wrong",
+        "Focusing only on the numbers and ignoring others",
+        "Proposing a time plan, building on others' ideas, inviting quieter members in and summarising the decision"
+      ],
+      "answer": 3,
+      "why": "Assessors score collaboration, structure and influence. Dominating and silence both lose marks."
+    },
+    {
+      "q": "You are asked 'What do you know about us?' for an upstream operator. Which answer shows the best commercial awareness?",
+      "options": [
+        "'You are a big, well-known oil company.'",
+        "Main producing assets, a recent project or deal, strategy toward lower-carbon energy, and how the recent oil price affects them",
+        "The company's founding date and logo history",
+        "The CEO's personal hobbies"
+      ],
+      "answer": 1,
+      "why": "Commercial awareness is about how the company creates value and what drives its results, not trivia."
+    },
+    {
+      "q": "The recruiter asks your salary expectation early. What is the strongest approach?",
+      "options": [
+        "Give a researched range for the role and location and say you are flexible on the full package",
+        "Name the highest number you can think of",
+        "Refuse to discuss pay at all",
+        "Accept whatever they say immediately"
+      ],
+      "answer": 0,
+      "why": "A researched range anchors the discussion realistically while leaving room to negotiate total compensation."
+    }
+  ],
+  "talk": {
+    "scenario": "Final interview question from a panel at an oil and gas operator: 'You have no oil and gas experience. Why should we hire you over a petroleum engineering graduate?'",
+    "model": "You are right that I do not have an engineering degree, so I have worked hard to learn the fundamentals, from the petroleum system and volumetrics to decline curves, HSE and project economics. What I add is something many graduates lack: I can turn your production and sensor data into tools engineers actually use, for example a decline-curve forecaster I built on Equinor's Volve data, and I understand OT cybersecurity, which matters more every year after incidents like Colonial Pipeline. I would work alongside petroleum engineers, not instead of them, and I learn fast. In my first six months I would aim to automate one routine analysis your team does by hand, safely and with engineering review."
+  },
+  "reflect": "Which interview type (behavioural, technical, HSE, commercial, group exercise) makes you most nervous, and what specific practice will you do this week in the Practice tab to turn it into your strongest?"
+}

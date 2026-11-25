@@ -1,0 +1,210 @@
+{
+  "day": 19,
+  "week": 4,
+  "title": "Pipelines: the arteries of the industry",
+  "theme": "Midstream",
+  "minutes": 45,
+  "mindset": "A barrel is worth nothing where it is produced - midstream turns stranded molecules into money by moving and storing them safely, and every lost barrel is lost value, lost safety and lost trust.",
+  "cards": [
+    {
+      "title": "What midstream does",
+      "body": "Upstream finds and lifts oil and gas; downstream turns it into products. **Midstream** sits in between: it gathers, moves, stores and hands over hydrocarbons. Think of it as the logistics arm of the industry, like the trucks, warehouses and delivery vans behind an online shop. Midstream businesses usually earn a **fee per barrel** moved or stored, not the oil price, so their income is steadier, like a toll road that gets paid whether drivers are rich or poor. Investors love that stability; operators love that it frees capital for drilling."
+    },
+    {
+      "title": "Pipelines: the cheapest way to move fluid on land",
+      "body": "A pipeline is a long steel straw buried about 1-2 m underground, with **pump stations** (oil) or **compressor stations** (gas) every 50-150 km pushing fluid along, like booster pumps in a tall building. Once built, it is the cheapest and safest way to move large volumes on land: far cheaper per barrel than trucks or rail. Sizes range from 4-inch **flowlines** at a well to 48-inch trunk lines. The **Trans-Alaska Pipeline** (about 1,290 km, opened 1977) has carried over 18 billion barrels; Russia's **Druzhba** line runs about 4,000 km into Europe."
+    },
+    {
+      "title": "Gathering, trunk lines and terminals",
+      "body": "Pipelines form a tree. **Gathering lines** collect production from many wells, like small streets. **Trunk (transmission) lines** are the motorways to a hub, refinery or export **terminal**. At a terminal, crude is stored in tanks, measured and loaded onto tankers. In Nigeria, the **Trans Niger Pipeline (TNP)**, about 180 km, can carry roughly 450,000 bbl/d from fields in the eastern Niger Delta to the **Bonny** terminal. When one trunk line goes down, every field behind it may have to cut production - a single point of failure, just like a bad network switch."
+    },
+    {
+      "title": "Storage and hubs",
+      "body": "Oil does not flow at a perfectly steady rate, and buyers do not lift it continuously, so the industry needs buffers: **tank farms**, floating storage on tankers, and huge underground salt caverns. The **US Strategic Petroleum Reserve** stores crude in salt caverns on the Gulf Coast. **Cushing, Oklahoma** is the famous pipeline hub where WTI futures are physically delivered; when its tanks filled up in April 2020, prices went briefly negative. Storage is like a bank account for barrels: it lets you absorb shocks and choose when to sell."
+    },
+    {
+      "title": "Keeping the pipe healthy: integrity",
+      "body": "Pipeline **integrity management** means proving the pipe can safely hold its pressure for decades. The main enemies are **corrosion** (rust eating the wall from inside or outside), third-party damage (an excavator hitting the line), cracking, and ground movement. Defences: coatings, **cathodic protection** (a small electric current that makes the steel resist rusting), corrosion inhibitors injected into the fluid, and regular inspection by **pigs** - devices pushed through the line by the flow. Each line has a **maximum allowable operating pressure (MAOP)**; exceed it and you risk a rupture."
+    },
+    {
+      "title": "Finding leaks",
+      "body": "Leaks waste product, pollute land and water, and can cause fires. Control rooms watch pipelines 24/7 using **leak detection systems**: comparing metered volume in versus out (mass balance), watching for sudden pressure drops, and newer methods like fibre-optic cables that 'hear' vibrations along the line. Small leaks are hard to see because meters have errors of a fraction of a percent, and a long line can hold thousands of barrels. A golden rule in control rooms: **if in doubt, shut it down** and investigate - restarting a leaking line makes things much worse."
+    },
+    {
+      "title": "Crude theft and illegal bunkering",
+      "body": "In the Niger Delta, criminals tap pipelines and steal crude, then refine it in crude bush 'refineries' or load it onto barges to sell (**illegal bunkering**). Nigeria has lost tens of thousands to hundreds of thousands of barrels per day this way in bad years; in 2022 output fell to around 1 million bbl/d, partly because of theft. In October 2022 an illegal connection of about 4 km was reported on the Forcados export line. Theft also causes spills and deadly fires: the **Jesse** pipeline fire in Delta State in 1998 killed around 1,000 people."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Pigging",
+      "analogy": "Like pushing a sponge through a drinking straw to clean it - and attaching a camera to the sponge so it photographs the inside as it goes.",
+      "how": [
+        "A pig is loaded into a 'launcher' (a wide section with a door) and the line flow pushes it along at a few km/h.",
+        "Cleaning pigs scrape out wax, sand and water; batching pigs separate different products in the same line.",
+        "**Intelligent pigs** (in-line inspection tools) carry magnetic or ultrasonic sensors that map wall thickness, dents and cracks every few millimetres.",
+        "The pig is caught in a 'receiver' downstream and its data is analysed to plan repairs."
+      ],
+      "thinking": "A pro asks: is this line **piggable** (constant diameter, no tight bends, launchers installed)? When was the last inspection run, and how fast is the wall thinning? They compare runs over years to calculate corrosion rate and remaining life, then prioritise digs and repairs.",
+      "risks": "Stuck pigs (blocked line, costly shutdown), pigs pushing a slug of wax or liquid that floods the receiving facility, and lines that were never designed for pigging so corrosion goes unseen for decades.",
+      "best": "Design every new trunk line to be piggable, run inspections on a risk-based schedule (often every 3-10 years), and track defects in a database tied to a repair plan."
+    },
+    {
+      "name": "Leak detection by mass balance",
+      "analogy": "Like checking your bank balance: money in minus money out should equal the change in your balance. If cash keeps disappearing, someone is stealing.",
+      "how": [
+        "Meters at the inlet and outlet record volume every few seconds.",
+        "Software corrects for temperature, pressure and **line pack** (the fluid stored in the pipe itself, which changes as pressure changes).",
+        "Imbalances are summed over rolling time windows (minutes to hours) to separate real leaks from meter noise.",
+        "An alarm triggers when the imbalance exceeds a threshold; the controller then follows a shutdown and investigation procedure."
+      ],
+      "thinking": "A pro knows the trade-off: a tighter threshold catches smaller leaks but triggers false alarms, and too many false alarms teach operators to ignore alarms. They ask: what is the smallest leak we can detect, and how fast?",
+      "risks": "Alarm fatigue, poorly calibrated meters, and restarting pumps after an unexplained alarm. Small, slow leaks can run for weeks below the threshold.",
+      "best": "Combine methods (mass balance, pressure monitoring, fibre-optic sensing, patrols and drones), test the system with simulated leaks, and give controllers clear authority to shut down without asking permission."
+    }
+  ],
+  "story": {
+    "title": "Enbridge Line 6B spill, Marshall, Michigan, 2010",
+    "body": "In July 2010 Enbridge's 30-inch Line 6B ruptured near Marshall, Michigan, spilling roughly 20,000 barrels of heavy crude (diluted bitumen) into the Kalamazoo River. The control room saw alarms but believed they were caused by an empty line section, and restarted the pumps twice, pushing more oil out. The leak was found about 17 hours later, after a local gas utility worker reported it. Cleanup cost over US$1 billion. The US safety board (NTSB) blamed known cracks left unrepaired and poor control-room culture. Lesson: unexplained alarms mean shut down and investigate, never 'push through'."
+  },
+  "hunt": "A shift report from a crude trunk line: 'Inlet meter averaged 50,200 bbl/h, outlet 49,700 bbl/h over 6 hours (normally within 0.2%). Pressure at km 63 dropped 8 bar at 02:10. Leak alarm acknowledged twice - probably meter drift; recalibrate Monday. Throughput kept at target to meet the tanker loading schedule.' What is the problem?\n\nAnswer: A 500 bbl/h imbalance is about 1% - five times the normal variation - and it coincides with a sudden pressure drop at a specific location (km 63). That is a classic leak or theft signature, not meter drift. The crew put the loading schedule ahead of safety. They should have shut down, isolated the section and sent a patrol to km 63.",
+  "lab": {
+    "title": "How much does a pipeline carry and earn?",
+    "goal": "Estimate pipeline throughput, line fill and tariff revenue with back-of-the-envelope maths.",
+    "steps": [
+      "Calculate how many barrels are sitting inside a 100 km, 24-inch pipeline (the 'line fill').",
+      "Convert a daily throughput into annual volume.",
+      "Multiply by a per-barrel tariff to get annual revenue.",
+      "Estimate the daily value lost if a 5% theft rate hits that line."
+    ],
+    "numbers": [
+      {
+        "label": "Line fill of a 100 km, 24-inch pipeline",
+        "calc": "Inner diameter about 0.58 m -> area = 3.14 x 0.29^2 = 0.264 m2; volume = 0.264 x 100,000 m = 26,400 m3; 26,400 x 6.29 = about 166,000 bbl",
+        "explain": "Before the first barrel comes out the far end, you must fill the pipe with about 166,000 barrels - worth over US$10 million at US$70/bbl. That is working capital locked in the pipe."
+      },
+      {
+        "label": "Annual volume at 300,000 bbl/d",
+        "calc": "300,000 x 365 = 109.5 million bbl/yr",
+        "explain": "A mid-size trunk line moves around 110 million barrels a year."
+      },
+      {
+        "label": "Tariff revenue at US$1.50/bbl",
+        "calc": "109.5 million x 1.50 = about US$164 million/yr",
+        "explain": "Tariffs are small per barrel but huge in total - and paid regardless of oil price, which is why midstream is valued like infrastructure."
+      },
+      {
+        "label": "Value lost to 5% theft at US$70/bbl",
+        "calc": "300,000 x 0.05 x 70 = US$1.05 million per day",
+        "explain": "Even 'only' 5% theft costs over US$1 million a day - about US$380 million a year - before counting spill clean-up and shut-ins."
+      }
+    ],
+    "answer": "The line holds about 166,000 bbl, moves about 110 million bbl/yr and earns roughly US$164 million/yr in tariffs; 5% theft would cost about US$1 million per day. Pros always ask about line fill, tariff and losses together."
+  },
+  "tech": {
+    "title": "Tech edge: a mass-balance leak detector",
+    "why": "Pipeline control rooms run on SCADA data streams: flows, pressures and temperatures every few seconds. Programmers build leak-detection analytics, alarm dashboards and anomaly models for midstream companies and for loss-accounting teams that reconcile metered volumes. Skills in time-series analysis, Python and tools like Power BI or OSIsoft PI are directly employable here. Public data such as the US PHMSA incident database lets you practise on real pipeline failures.",
+    "lang": "python",
+    "code": "# Mass-balance leak check: compare metered inflow vs outflow per hour\ninlet  = [5000, 5010, 4995, 5005, 5000, 5002, 4998, 5001]   # bbl/h at pump station\noutlet = [4990, 5001, 4990, 4996, 4880, 4870, 4875, 4868]   # bbl/h at terminal\nTOL = 0.5      # % imbalance allowed (meter error + line pack changes)\nWINDOW = 3     # hours in rolling window (smooths noise)\n\nfor h in range(WINDOW - 1, len(inlet)):\n    vin = sum(inlet[h - WINDOW + 1:h + 1])\n    vout = sum(outlet[h - WINDOW + 1:h + 1])\n    imbalance = 100 * (vin - vout) / vin\n    flag = \"ALARM - investigate\" if imbalance > TOL else \"ok\"\n    print(f\"hour {h}: in={vin} out={vout} imbalance={imbalance:.2f}% {flag}\")",
+    "explain": "The code sums metered inflow and outflow over a rolling 3-hour window and raises an alarm when the imbalance exceeds 0.5%. From hour 4 the outlet drops while the inlet stays steady - a leak or theft signature. Extend it by correcting for line pack with pressure data, testing different thresholds against false-alarm rates, or reading real hourly data from a CSV with the csv module."
+  },
+  "terms": [
+    {
+      "term": "Leak detection system (LDS)",
+      "def": "Software and sensors that watch a pipeline's flows and pressures (mass balance, pressure waves, fibre optics) to spot leaks or theft.",
+      "use": "The LDS can only see leaks above about 1% of flow, so we also run drone patrols."
+    },
+    {
+      "term": "Trunk line",
+      "def": "A large-diameter, long-distance pipeline that carries combined production from many fields to a hub, refinery or export terminal.",
+      "use": "If the trunk line goes down, every field feeding it has to shut in or store crude."
+    },
+    {
+      "term": "Pig (pipeline inspection gauge)",
+      "def": "A device pushed through a pipeline by the flow to clean it, separate batches or inspect the wall with sensors.",
+      "use": "The last intelligent pig run showed 30% wall loss at km 42, so we've scheduled a dig."
+    },
+    {
+      "term": "MAOP",
+      "def": "Maximum allowable operating pressure: the highest pressure a pipeline segment is legally and safely allowed to run at.",
+      "use": "We can't push more throughput - we're already at MAOP on the first segment."
+    },
+    {
+      "term": "Line pack",
+      "def": "The volume of fluid stored inside a pipeline itself, which rises or falls as pressure changes.",
+      "use": "Part of that imbalance is just line pack - pressure came up 5 bar overnight."
+    },
+    {
+      "term": "Illegal bunkering",
+      "def": "Stealing crude or products by tapping pipelines or diverting cargoes and selling them through illicit barges or tankers.",
+      "use": "Illegal bunkering on that line is costing us about 10% of throughput and causing spills."
+    },
+    {
+      "term": "Tank farm",
+      "def": "A group of large storage tanks at a terminal, refinery or hub used to buffer and blend oil and products.",
+      "use": "The tank farm at the terminal is 85% full - if the tanker is late, we'll have to cut production."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why are midstream pipeline companies often valued like infrastructure rather than like oil producers?",
+      "options": [
+        "They own the oil they transport",
+        "They earn fee-based revenue per barrel that is less exposed to oil prices",
+        "They are always owned by governments",
+        "They never need to spend capital"
+      ],
+      "answer": 1,
+      "why": "Tariffs and storage fees are paid per barrel moved or stored, so income depends more on volumes than on the oil price - like a toll road."
+    },
+    {
+      "q": "A control room sees an unexplained flow imbalance and a pressure drop. What is the professional response?",
+      "options": [
+        "Restart the pumps at higher pressure to clear the problem",
+        "Wait for the next scheduled meter calibration",
+        "Shut down, isolate the section and investigate",
+        "Increase throughput to meet the loading schedule"
+      ],
+      "answer": 2,
+      "why": "Unexplained alarms mean shut down and investigate. Marshall, Michigan 2010 showed how restarting a leaking line multiplies the damage."
+    },
+    {
+      "q": "What does an 'intelligent pig' mainly do?",
+      "options": [
+        "Measures the wall thickness and defects of the pipe from inside",
+        "Steals oil from a pipeline",
+        "Pumps oil faster through the line",
+        "Separates oil from water at the terminal"
+      ],
+      "answer": 0,
+      "why": "In-line inspection pigs use magnetic or ultrasonic sensors to map corrosion, dents and cracks so engineers can plan repairs."
+    },
+    {
+      "q": "Nigeria's crude output fell to around 1 million bbl/d in 2022. Which midstream issue was a major cause?",
+      "options": [
+        "Too much storage capacity",
+        "Pipelines running below MAOP by design",
+        "Low oil prices",
+        "Crude theft and pipeline vandalism forcing shutdowns"
+      ],
+      "answer": 3,
+      "why": "Large-scale theft and illegal connections on trunk lines such as the TNP and Forcados export line forced shut-ins and losses."
+    },
+    {
+      "q": "Why can't a mass-balance system instantly detect very small leaks?",
+      "options": [
+        "Pipelines never leak slowly",
+        "Meter errors and line pack changes create noise larger than a small leak",
+        "Regulators forbid sensitive alarms",
+        "Oil cannot be metered accurately at all"
+      ],
+      "answer": 1,
+      "why": "Meters have small errors and the pipe's stored volume changes with pressure, so tiny leaks hide in the noise; that's why operators combine methods."
+    }
+  ],
+  "talk": {
+    "scenario": "An interviewer at a midstream company asks: 'What do you think are the biggest risks to a crude trunk line in the Niger Delta?'",
+    "model": "I'd split it into integrity, third-party and operational risks. Integrity is about corrosion and cracking, managed with coatings, cathodic protection and regular intelligent pig runs against the MAOP. The biggest local risk is third-party interference - crude theft and illegal bunkering - which causes losses, spills and deadly fires, so leak detection, surveillance and community engagement matter as much as steel. Operationally, I'd want a control-room culture where any unexplained imbalance means shut down and investigate, the key lesson from Marshall, Michigan in 2010."
+  },
+  "reflect": "If you ran a pipeline that loses 5% of its oil to theft, which would you invest in first - better leak detection technology, more patrols, or community partnerships - and why?"
+}

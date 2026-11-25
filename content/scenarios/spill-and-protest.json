@@ -1,0 +1,144 @@
+{
+  "id": "spill-and-protest",
+  "title": "Oil in the fishing creek",
+  "area": "Environment & communities",
+  "after": 26,
+  "days": [
+    26,
+    19
+  ],
+  "minutes": 8,
+  "role": "You are the HSE and community relations lead for an onshore oil operator in the Niger Delta, responsible for one flow station and the flowlines feeding it.",
+  "setting": "Saturday, 6:30am, Rivers State. Your flow station collects oil from 14 wells through buried flowlines that cross farmland and creeks. Six fishing and farming communities sit along the lines. Relationships are fragile: memories of past spills, slow clean-ups and broken promises run deep. Your phone rings. A youth leader from one community says there's crude on the creek, and people are angry.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "The first hour",
+      "text": "Your field supervisor confirms: a 6-inch flowline from well 9 is leaking where it crosses a creek bank. Crude is reaching the water and the tide is coming in. Cause unknown. It's the weekend; your manager is unreachable on a flight. The supervisor asks what to do first.",
+      "choices": [
+        {
+          "label": "Wait until your manager lands at noon. Shutting in a well needs management approval.",
+          "next": "n1b",
+          "points": 2,
+          "feedback": "Emergency plans exist so that the person on the ground can act without waiting. Shutting in a leaking line is always within your authority in an emergency. Five hours of leaking on a rising tide is a much bigger spill."
+        },
+        {
+          "label": "Send a team to inspect the line and confirm the cause before shutting anything in.",
+          "next": "n1b",
+          "points": 4,
+          "feedback": "Understanding the cause matters, but not before stopping the flow. You can investigate a shut-in line safely; you can't undo oil spread by the tide while you were confirming."
+        },
+        {
+          "label": "Shut in well 9 and isolate the flowline, activate the oil spill contingency plan with booms on the creek, and start the regulatory notification.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Right order: stop the source, contain the spread, notify. Every hour of flow and every tide cycle spreads oil further into mangroves, where it is much harder to clean. Nigerian rules require prompt reporting to NOSDRA, so the clock is already running."
+        }
+      ]
+    },
+    "n1b": {
+      "title": "The tide turned",
+      "text": "By the time the line is shut in, the incoming tide has pushed crude a kilometre up the creek into mangroves and fish ponds. Videos are circulating on social media. The community youth leader calls again: 'You people waited. Now come and see what you've done.'",
+      "choices": [
+        {
+          "label": "Apologise for the delay, deploy containment and recovery crews immediately, and agree to meet community leaders today.",
+          "next": "n2",
+          "points": 7,
+          "feedback": "Owning the delay honestly and acting fast now is the best recovery available. Communities judge you as much by your response as by the spill itself."
+        },
+        {
+          "label": "Say nothing publicly until the investigation determines the cause.",
+          "next": "end-conflict",
+          "points": 1,
+          "feedback": "Silence after a visible spill reads as indifference. In communities with a long history of spills, the information gap fills with anger, and that anger often ends up at your flow station gate."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The blockade",
+      "text": "Sunday morning. About 200 young people have blockaded the flow station gate, demanding immediate compensation and jobs on the clean-up. Production is stopped. Some carry sticks; the mood is tense but not violent. The local security commander offers to 'clear the gate in an hour'. Head office asks for your recommendation.",
+      "choices": [
+        {
+          "label": "Promise cash compensation to the protest leaders today, so they reopen the gate.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Quick cash to whoever is at the gate rewards blockades, may not reach the people actually affected, and invites the next blockade. Compensation needs a fair, transparent process tied to verified impacts."
+        },
+        {
+          "label": "Accept the security offer: production losses are mounting and the blockade is illegal.",
+          "next": "end-conflict",
+          "points": 0,
+          "feedback": "The blockade may be unlawful, but force rarely ends the problem. It escalates it. Any injury becomes the story and can lead to longer shutdowns, lawsuits abroad and lasting damage to the company's licence to operate."
+        },
+        {
+          "label": "Decline force. Ask the traditional ruler and community development committee to convene a meeting, go yourself with a small team, and commit to a clear process for clean-up, investigation and claims.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "Correct. Using security forces against protesters over a spill risks injuries and deaths, and destroys trust for a generation. The Niger Delta's history shows that. Working through traditional and community structures, with a clear process, de-escalates and gives people a legitimate path."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Sabotage?",
+      "text": "Your engineers find a neat hole in the flowline with marks that could be a hacksaw, but the pipe also shows heavy external corrosion. Head office wants the cause logged as 'sabotage' immediately: under Nigerian practice, spills caused by third-party interference usually don't attract compensation from the operator. The Joint Investigation Visit (JIV) with the regulator and community is set for Tuesday.",
+      "choices": [
+        {
+          "label": "Log it as sabotage now: the hacksaw marks are clear enough.",
+          "next": "end-conflict",
+          "points": 1,
+          "feedback": "The marks may be real, but so is the corrosion. Deciding the cause before the JIV, in the direction that saves the company money, is exactly what communities and NGOs have long accused operators of doing. If wrong, it becomes a legal and reputational problem."
+        },
+        {
+          "label": "Record the cause as 'under investigation', preserve the pipe section as evidence, and let the JIV, with community representatives present, determine the cause.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "This protects everyone. If it was sabotage, the evidence will show it in a process the community witnessed. If it was corrosion, labelling it sabotage early would be dishonest and, given widely reported disputes over spill causes, deeply damaging to trust."
+        }
+      ]
+    },
+    "n4": {
+      "title": "How to clean it",
+      "text": "The JIV concludes: corrosion failure, operator responsible. Now you plan the clean-up. A local contractor proposes burning the oil trapped in the mangrove and digging pits to bury contaminated soil: cheap and fast. A specialist firm proposes mechanical recovery, then remediation with soil and water testing, verified by an independent party. It costs four times more and takes eight months.",
+      "choices": [
+        {
+          "label": "Choose the verified remediation, with community members employed and trained, regular public test results, and a fair compensation process for fishing and farming losses.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Right. Burning and burying hides oil rather than removing it, and creates new pollution. Verified remediation with published results is how you show the clean-up actually worked. Employing locals spreads the benefit and builds trust."
+        },
+        {
+          "label": "Use the cheap contractor: it's fast, local and keeps the community employed.",
+          "next": "end-conflict",
+          "points": 1,
+          "feedback": "Fast and local are good goals, but burning crude in mangroves and burying oily soil are practices that left long-term contamination in parts of the Niger Delta. You'd be paying now to create a bigger problem later."
+        },
+        {
+          "label": "Use the cheap contractor for most areas and the specialist only for the worst-hit fish ponds.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Focusing effort on the worst damage sounds efficient, but burning and burying elsewhere still leaves contamination that will show up in later tests, and in later lawsuits. Partial clean-ups have been a source of long-running disputes."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "Trust, rebuilt slowly",
+      "text": "The flow station reopens after four days. The JIV result was accepted because the community witnessed it. Over eight months, 60 local people work on the clean-up, and independent test results are posted at the community hall each month. Fishermen receive compensation through a transparent claims process. The company replaces the corroded flowline section and brings forward a line inspection programme across the field. A year later, the same youth leader calls you first, not the media, when he sees a sheen near another line.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Half clean",
+      "text": "The main fish ponds recover, but tests two years later find oil still in soil near the burn sites. An NGO publishes the results, and the community files a claim. The company has to re-mobilise for a second clean-up at higher cost, and the community now doubts every report it issues. The spill response was fast and the JIV was fair, but the shortcut in remediation undid much of the trust you'd built.",
+      "choices": []
+    },
+    "end-conflict": {
+      "end": "bad",
+      "title": "A spill becomes a conflict",
+      "text": "The situation escalates. Either force was used at the gate, the cause was declared before the investigation, or the clean-up hid oil rather than removing it. The community's anger hardens. Production is shut for weeks, a lawsuit is filed, international media cover the story, and the creek remains polluted years later. A spill that could have been a well-managed incident becomes a long-running dispute that follows the company for years.",
+      "choices": []
+    }
+  },
+  "debrief": "A spill is an environmental emergency and a trust emergency at the same time. Stop the source, contain the spread and report promptly; emergency plans exist so you don't wait for permission. With communities, de-escalate through legitimate local structures, never through force, and replace cash-at-the-gate with transparent processes. Let the joint investigation determine cause in front of witnesses, especially when the 'convenient' cause saves money. Clean up properly, with independent verification, because burning and burying hides the problem. In the Niger Delta and elsewhere, the social licence to operate is earned through consistent behaviour over years and lost in a single weekend.",
+  "real": "UNEP's 2011 Environmental Assessment of Ogoniland found contamination from decades of spills, with soil pollution in places more than 5 m deep and benzene in one community's drinking water at about 900 times the WHO guideline. It recommended a large clean-up fund; Nigeria set up HYPREP in 2016. In 2015 Shell agreed a £55 million settlement with the Bodo community over 2008 spills."
+}

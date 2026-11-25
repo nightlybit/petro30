@@ -1,0 +1,816 @@
+{
+ "category": "interview-technical",
+ "title": "Technical interview questions",
+ "group": "Interview",
+ "about": "Technical questions interviewers ask newcomers to check you understand the basics: reservoirs, drilling, production, refining, LNG, safety systems, and how data, AI and OT security apply to oil & gas.",
+ "tips": [
+  "Start with a one-sentence definition, then explain how it works, then why it matters.",
+  "Use numbers and examples (typical values, Nigerian fields or incidents) to show real understanding.",
+  "If you don't know, say so and reason from first principles; never bluff.",
+  "Link back to your tech skills where natural: data, automation, security.",
+  "Keep answers to 1-2 minutes; the interviewer will ask follow-ups."
+ ],
+ "seconds": 120,
+ "questions": [
+  {
+   "id": "itq-001",
+   "type": "open",
+   "level": 1,
+   "q": "Explain the difference between porosity and permeability.",
+   "asks": "Whether you understand the two most basic reservoir rock properties and why both matter.",
+   "points": [
+    "Porosity = fraction of rock volume that is pore space (storage)",
+    "Permeability = ability of rock to let fluids flow (connectivity), measured in darcies/millidarcies",
+    "A rock can have high porosity but low permeability (e.g. shale)",
+    "Both are needed for a commercial conventional reservoir",
+    "Simple analogy or typical values"
+   ],
+   "model": "Porosity is how much of a rock is empty space, expressed as a percentage of its volume. It tells you how much oil or gas the rock can store. Good sandstone reservoirs are often 15 to 30 percent porous. Permeability is how easily fluids can flow through those pores, which depends on how well connected they are and the size of the pore throats. It is measured in millidarcies. A sponge has high porosity and high permeability; a shale can have reasonable porosity but tiny, poorly connected pores, so its permeability is extremely low, which is why shale needs hydraulic fracturing. For a conventional reservoir to be commercial you need both: enough porosity to hold hydrocarbons and enough permeability to produce them at a useful rate.",
+   "avoid": "Treating the two terms as the same thing, or forgetting units and examples."
+  },
+  {
+   "id": "itq-002",
+   "type": "open",
+   "level": 1,
+   "q": "What are the upstream, midstream and downstream sectors of the oil and gas industry?",
+   "asks": "Basic industry map and where the role you're applying for fits.",
+   "points": [
+    "Upstream: exploration and production (E&P)",
+    "Midstream: transport, storage, processing (pipelines, tankers, gas plants, LNG)",
+    "Downstream: refining, petrochemicals, marketing and retail",
+    "Examples of companies or Nigerian assets",
+    "Notes on different economics/risks"
+   ],
+   "model": "Upstream is exploration and production: finding hydrocarbons with seismic surveys, drilling wells and producing oil and gas to the surface. It's high-risk and capital-intensive, with returns that swing with the oil price. Midstream moves and stores those hydrocarbons: pipelines, tankers, storage terminals, gas processing plants and LNG plants. Its income is often fee-based and more stable. Downstream turns crude into products and sells them: refineries, petrochemical plants and retail fuel stations, where margins depend on the spread between crude cost and product prices. In Nigeria, for example, upstream includes the Niger Delta and deepwater fields, midstream includes the Trans-Niger Pipeline and Nigeria LNG at Bonny, and downstream includes the Dangote and NNPC refineries and fuel retail. Integrated companies like Shell or TotalEnergies operate across all three.",
+   "avoid": "Mixing up midstream and downstream, or giving no examples."
+  },
+  {
+   "id": "itq-003",
+   "type": "open",
+   "level": 2,
+   "q": "What is a kick, and how is it controlled?",
+   "asks": "Understanding of well control, the most critical safety topic in drilling.",
+   "points": [
+    "Kick = unplanned influx of formation fluid into the wellbore because formation pressure exceeds wellbore pressure",
+    "Causes: insufficient mud weight, swabbing, lost circulation, not keeping the hole full",
+    "Warning signs: pit gain, increased flow returns, flow with pumps off, drilling break",
+    "Response: shut in the well with the BOP, record pressures, circulate out and weight up (e.g. driller's or wait-and-weight method)",
+    "Blowout = uncontrolled kick; primary vs secondary barriers"
+   ],
+   "model": "A kick is an unwanted flow of formation fluid, like gas, oil or water, into the wellbore. It happens when the pressure of the formation exceeds the pressure exerted by the drilling mud column. Causes include mud weight that is too low, swabbing when pulling pipe out too fast, losses that drop the mud level, or failing to keep the hole full. Warning signs include a gain in the mud pits, increased return flow, the well flowing with pumps off, and a sudden increase in drilling rate. The primary barrier is the mud hydrostatic pressure; the secondary barrier is the blowout preventer. If a kick is detected, the crew shuts in the well with the BOP, records shut-in pressures, then circulates the influx out and increases mud weight using a method such as the driller's or wait-and-weight method. An uncontrolled kick becomes a blowout, as at Macondo in 2010.",
+   "avoid": "Confusing a kick with a blowout or not mentioning the BOP."
+  },
+  {
+   "id": "itq-004",
+   "type": "open",
+   "level": 1,
+   "q": "How does a three-phase separator work?",
+   "asks": "Basic production facility knowledge.",
+   "points": [
+    "Separates well fluids into gas, oil and water",
+    "Uses gravity and density differences plus residence time",
+    "Inlet diverter for momentum, weir to separate oil and water, mist extractor for gas",
+    "Level and pressure controls with control valves",
+    "Safety: pressure relief valves, shutdowns"
+   ],
+   "model": "A three-phase separator splits the mixed well stream into gas, oil and water using gravity. The fluid enters and hits an inlet diverter, which knocks out most of the momentum and releases free gas. Inside the large horizontal vessel, the fluid is given time to settle: gas rises to the top, water, the heaviest, sinks to the bottom, and oil forms a layer in between. A weir lets oil spill over into a separate compartment while water stays behind it. Gas passes through a mist extractor to remove droplets before leaving at the top. Level controllers operate dump valves for oil and water, and a pressure controller on the gas outlet holds vessel pressure. Safety devices include pressure relief valves and high and low level shutdowns.",
+   "avoid": "Forgetting retention time or safety devices."
+  },
+  {
+   "id": "itq-005",
+   "type": "open",
+   "level": 2,
+   "q": "What is a decline curve and how is it used?",
+   "asks": "Understanding of production forecasting, a common data/analytics task.",
+   "points": [
+    "Plot of production rate over time as a well or field depletes",
+    "Arps models: exponential, hyperbolic, harmonic (b-factor)",
+    "Used to forecast future production and estimate reserves (EUR)",
+    "Assumes constant operating conditions; limitations",
+    "Link to data/Python skills"
+   ],
+   "model": "A decline curve shows how a well's or field's production rate falls over time as reservoir pressure depletes. Engineers fit a model to historical rate data and extrapolate it to forecast future production and estimate ultimate recovery, which feeds reserves estimates and economics. The classic method is Arps decline analysis, with three forms: exponential, where the rate falls by a constant percentage; hyperbolic, where the decline rate itself slows over time, controlled by a b-factor between 0 and 1; and harmonic, the special case where b equals 1. Its limitations are that it assumes operating conditions stay constant, so workovers, choke changes or new wells distort it. As a programmer, I find it a natural fit: I've fitted Arps curves in Python using scipy, but I'd always check the result with an engineer.",
+   "avoid": "Not mentioning reserves or forecasting, or claiming it predicts everything."
+  },
+  {
+   "id": "itq-006",
+   "type": "open",
+   "level": 2,
+   "q": "Walk me through the LNG value chain.",
+   "asks": "Understanding of gas monetisation and a big Nigerian and global business.",
+   "points": [
+    "Gas production and pre-treatment (remove CO2, H2S, water, mercury, heavier hydrocarbons)",
+    "Liquefaction: cooled to about -162°C, shrinking volume about 600 times",
+    "Storage and loading onto LNG carriers",
+    "Shipping to import terminals",
+    "Regasification and delivery into pipelines; NLNG Bonny example; contracts"
+   ],
+   "model": "LNG lets gas cross oceans where pipelines aren't practical. First, gas is produced and piped to the plant, where it's treated to remove water, carbon dioxide, hydrogen sulphide, mercury and heavier hydrocarbons that would freeze or cause corrosion. Then it's cooled in liquefaction trains to about minus 162 degrees Celsius, where it becomes liquid and occupies roughly 1/600th of its gas volume. It's stored in insulated tanks and loaded onto specialised LNG carriers. At the import terminal, it's stored again, then regasified by warming and sent into the pipeline grid. Nigeria LNG at Bonny Island is a good example, with six trains and Train 7 adding capacity. The business is capital-heavy, so it relies on long-term contracts, though spot trading has grown.",
+   "avoid": "Getting the temperature or volume reduction badly wrong."
+  },
+  {
+   "id": "itq-007",
+   "type": "open",
+   "level": 1,
+   "q": "What does a refinery do? Name the main units.",
+   "asks": "Downstream basics.",
+   "points": [
+    "Separates and converts crude oil into products like LPG, gasoline, jet, diesel, fuel oil",
+    "Atmospheric distillation separates by boiling point",
+    "Vacuum distillation for heavy residue",
+    "Conversion units: catalytic cracking (FCC), hydrocracking, coking",
+    "Treating/upgrading: hydrotreating (remove sulphur), reforming; blending"
+   ],
+   "model": "A refinery turns crude oil into useful products such as LPG, petrol, jet fuel, diesel and fuel oil. The first step is atmospheric distillation: crude is heated and fed into a tall column where it separates by boiling point, with light gases at the top and heavy residue at the bottom. The residue goes to vacuum distillation to recover more heavy oils without cracking them. Then conversion units break heavy molecules into lighter, more valuable ones: the fluid catalytic cracker makes petrol, the hydrocracker makes diesel and jet, and a coker handles the heaviest residue. Hydrotreaters remove sulphur to meet fuel specifications, and catalytic reformers raise petrol octane. Finally, streams are blended into finished products. The Dangote refinery, at 650,000 barrels per day, includes all of these.",
+   "avoid": "Describing a refinery as just 'boiling oil'."
+  },
+  {
+   "id": "itq-008",
+   "type": "open",
+   "level": 3,
+   "q": "How would you use data or AI to reduce unplanned downtime on an oil and gas facility?",
+   "asks": "Whether you can apply your tech skills to a real operational problem sensibly.",
+   "points": [
+    "Start with the business problem and highest-impact equipment (criticality)",
+    "Data sources: historians/SCADA sensor data, maintenance records (CMMS), process data",
+    "Methods: condition monitoring, anomaly detection, predictive maintenance, failure modes",
+    "Deployment: alerts integrated into workflows, engineer involvement",
+    "Measure value; data quality and OT security considerations"
+   ],
+   "model": "I'd start with the problem, not the algorithm: which equipment causes the most lost production? Usually it's rotating equipment like compressors and pumps. I'd combine sensor data from the plant historian, such as vibration, temperatures and pressures, with maintenance history from the CMMS, so we know when real failures happened. First, I'd build simple anomaly detection that flags deviations from normal behaviour, then move to predictive models for specific failure modes where we have enough failure examples. Engineers must be involved to interpret results and avoid false alarms. The output should become actionable alerts or work orders in existing workflows, not just another dashboard. I'd measure success in downtime hours avoided and deferred barrels. Data quality and OT security are important: any connection to control systems must follow the site's security architecture.",
+   "avoid": "Jumping to 'deep learning' without business context, data, or engineers."
+  },
+  {
+   "id": "itq-009",
+   "type": "open",
+   "level": 3,
+   "q": "What are the basics of OT security, and how does it differ from IT security?",
+   "asks": "Whether a tech person understands industrial control system security priorities.",
+   "points": [
+    "OT = operational technology controlling physical processes (PLCs, SCADA, DCS, SIS)",
+    "Priority order: safety and availability first, then integrity, then confidentiality",
+    "Legacy systems, long lifecycles, hard to patch",
+    "Defences: network segmentation (Purdue model), DMZs, strict remote access, monitoring, asset inventory",
+    "Standards: IEC 62443; examples such as Triton or Colonial Pipeline"
+   ],
+   "model": "Operational technology is the hardware and software that monitors and controls physical processes, such as PLCs, DCS, SCADA and safety instrumented systems. In IT, confidentiality is often the top priority; in OT it's safety and availability, because a compromised controller can cause an explosion or shutdown. OT systems often run for 20 years, use legacy protocols without authentication, and can't easily be patched or rebooted. So defence relies on segmentation, typically following the Purdue model with a DMZ between business and control networks, tight control of remote access, an accurate asset inventory, passive network monitoring, and strict change management. The main standard is IEC 62443. Examples like the Triton malware, which targeted safety systems at a petrochemical plant, and the Colonial Pipeline ransomware show the real-world stakes.",
+   "avoid": "Treating OT like normal IT: suggesting aggressive patching or scanning of live controllers."
+  },
+  {
+   "id": "itq-010",
+   "type": "open",
+   "level": 1,
+   "q": "What is the difference between oil and gas reserves and resources?",
+   "asks": "Basic commercial and subsurface vocabulary.",
+   "points": [
+    "Resources = total estimated hydrocarbons, including those not yet commercial",
+    "Reserves = discovered, commercially recoverable from a given date under defined conditions",
+    "Reserve categories: proved (1P), probable (2P), possible (3P)",
+    "Classification frameworks: SPE-PRMS",
+    "Reserves change with price, technology and approvals"
+   ],
+   "model": "Resources are the total quantities of oil and gas estimated to exist, whether or not they are discovered or commercially recoverable. Reserves are the subset that are discovered, recoverable and commercial from a given date forward, under defined economic conditions and with approved development plans. Reserves are classified by confidence: proved reserves, or 1P, have at least a 90 percent chance of being recovered; proved plus probable, or 2P, about a 50 percent chance; and proved plus probable plus possible, or 3P, about 10 percent. The industry standard is the SPE Petroleum Resources Management System. Importantly, reserves aren't fixed: a higher oil price or new technology can turn resources into reserves. Nigeria, for example, reports around 37 billion barrels of proved oil reserves.",
+   "avoid": "Using the terms interchangeably."
+  },
+  {
+   "id": "itq-011",
+   "type": "open",
+   "level": 2,
+   "q": "What is the difference between primary, secondary and tertiary recovery?",
+   "asks": "Understanding of how fields are produced over their life.",
+   "points": [
+    "Primary: natural reservoir energy (solution gas drive, gas cap, water drive), often 5-30% recovery",
+    "Secondary: water flooding or gas injection to maintain pressure",
+    "Tertiary/EOR: thermal (steam), gas (CO2 miscible), chemical (polymer, surfactant)",
+    "Approximate recovery factors",
+    "Economic and CO2 considerations"
+   ],
+   "model": "Primary recovery uses the reservoir's natural energy to push oil to the wells: expanding dissolved gas, an expanding gas cap, or an active aquifer pushing water in. Depending on the drive, it recovers typically 5 to 30 percent of the oil in place. Secondary recovery adds energy, usually by injecting water below the oil or gas into the cap, to maintain pressure and sweep oil toward producers; this can lift recovery to around 30 to 50 percent. Tertiary recovery, or enhanced oil recovery, changes the oil or rock properties to free more oil: thermal methods like steam flooding for heavy oil, miscible gas injection such as CO2, or chemical floods with polymers and surfactants. EOR is expensive, so it depends on oil price, though CO2 EOR can be combined with carbon storage.",
+   "avoid": "Getting the order wrong or omitting typical recovery factors."
+  },
+  {
+   "id": "itq-012",
+   "type": "open",
+   "level": 1,
+   "q": "What is a blowout preventer (BOP)?",
+   "asks": "Well control equipment knowledge.",
+   "points": [
+    "Large valve assembly on top of the well (wellhead) during drilling",
+    "Seals the well to contain pressure if a kick occurs",
+    "Annular preventer seals around any pipe shape",
+    "Ram types: pipe rams, blind rams, blind shear rams that cut pipe",
+    "Secondary barrier; must be tested regularly; Macondo example"
+   ],
+   "model": "A blowout preventer is a stack of large, high-pressure valves installed on the wellhead during drilling. Its job is to seal the well if formation fluids enter it, so a kick can't become a blowout. The annular preventer, at the top, uses a rubber element that can close around drill pipe of any size or even an open hole. Below it are ram preventers: pipe rams close around a specific pipe size, blind rams seal an empty hole, and blind shear rams can cut through drill pipe and seal the well as a last resort. The BOP is the secondary well barrier after the mud column. It's operated hydraulically from the rig and is pressure-tested regularly. The Macondo disaster showed what happens when a BOP fails to seal.",
+   "avoid": "Saying it is the primary barrier."
+  },
+  {
+   "id": "itq-013",
+   "type": "open",
+   "level": 2,
+   "q": "What drives the price of crude oil?",
+   "asks": "Commercial awareness for both technical and commercial roles.",
+   "points": [
+    "Supply: OPEC+ decisions, US shale, disruptions, inventory levels",
+    "Demand: global economic growth, especially China, seasonal demand",
+    "Geopolitics and risk premium (Middle East, Russia sanctions)",
+    "Financial factors: US dollar, speculation, interest rates",
+    "Benchmarks: Brent, WTI; Nigerian grades like Bonny Light"
+   ],
+   "model": "Crude prices are set by supply and demand, plus expectations about both. On the supply side, OPEC+ production quotas are the biggest lever, alongside US shale output, which responds to prices within months, and disruptions like conflicts, sanctions on Russia or Iran, hurricanes or, in Nigeria, pipeline vandalism. Inventory levels, especially US stock reports, signal whether the market is tight or oversupplied. On the demand side, global growth matters most, particularly China and India, plus seasonal factors like summer driving. Geopolitical risk adds a premium when supply could be threatened. Financial factors matter too: oil is priced in dollars, so a stronger dollar tends to weigh on prices, and traders' positioning amplifies moves. Brent is the main international benchmark; Nigerian grades like Bonny Light are priced relative to it.",
+   "avoid": "Only mentioning one factor, such as OPEC."
+  },
+  {
+   "id": "itq-014",
+   "type": "open",
+   "level": 1,
+   "q": "What is the difference between onshore, shallow water and deepwater operations?",
+   "asks": "Awareness of operating environments, especially relevant in Nigeria.",
+   "points": [
+    "Onshore: land rigs, swamp in the Niger Delta, community and security issues",
+    "Shallow water: jackups, fixed platforms",
+    "Deepwater: beyond about 300-500 m water depth; FPSOs, subsea wells, drillships/semi-submersibles",
+    "Cost, technology and risk differences",
+    "Nigerian examples: Bonga, Egina, Agbami"
+   ],
+   "model": "Onshore operations are on land, including the swamp areas of the Niger Delta. They use land or swamp barges, and costs per well are lower, but there are challenges like security, pipeline theft and community relations. Shallow water, typically less than a few hundred metres, uses jackup rigs that stand on the seabed and fixed production platforms. Deepwater, generally beyond about 300 to 500 metres, needs floating drilling rigs such as semi-submersibles and drillships, subsea wells and floating production, storage and offloading vessels, or FPSOs. It's far more expensive and technically demanding, but fields can be very large and are less exposed to onshore disruption. Nigerian deepwater examples include Shell's Bonga, TotalEnergies' Egina, and Chevron's Agbami. Many IOCs have been selling onshore assets and focusing on deepwater.",
+   "avoid": "Not knowing any Nigerian examples or the typical equipment."
+  },
+  {
+   "id": "itq-015",
+   "type": "open",
+   "level": 2,
+   "q": "What is an FPSO and why are they used?",
+   "asks": "Offshore production knowledge, very relevant to Nigerian deepwater.",
+   "points": [
+    "Floating Production, Storage and Offloading vessel",
+    "Processes well fluids from subsea wells, stores crude in hull",
+    "Offloads to shuttle tankers",
+    "Used where pipelines are impractical (deepwater, remote)",
+    "Moored with turret or spread mooring; examples: Egina, Bonga, Akpo"
+   ],
+   "model": "An FPSO is a Floating Production, Storage and Offloading vessel, essentially a ship-shaped processing plant. Subsea wells send fluids up flexible risers to the FPSO, where topsides facilities separate oil, gas and water, treat the oil to export specification and handle the gas, which is often reinjected, used as fuel or exported. The stabilised crude is stored in the hull, often more than a million barrels, and periodically offloaded to shuttle tankers. FPSOs are used in deepwater or remote locations where building a fixed platform and export pipeline would be too costly. They can also be moved and reused. They're moored either with a turret, allowing the vessel to rotate with the weather, or by spread mooring in calmer waters like the Gulf of Guinea. Egina, with about 2.3 million barrels of storage, is a major Nigerian example.",
+   "avoid": "Describing it as just a storage tanker."
+  },
+  {
+   "id": "itq-016",
+   "type": "open",
+   "level": 2,
+   "q": "What is process safety and how does it differ from personal safety?",
+   "asks": "Understanding major accident hazards, a must for any oil and gas role.",
+   "points": [
+    "Personal (occupational) safety: slips, trips, falls, dropped objects",
+    "Process safety: preventing loss of containment of hazardous substances leading to fires, explosions, toxic releases",
+    "Low-frequency, high-consequence events",
+    "Good personal safety stats don't guarantee process safety (Texas City, Deepwater Horizon)",
+    "Tools: barriers, bow-tie, HAZOP, LOPA, SIS, process safety KPIs (API RP 754)"
+   ],
+   "model": "Personal safety is about protecting individuals from everyday hazards like slips, falls, dropped objects or hand injuries, measured by things like lost-time injury rates. Process safety is about preventing loss of containment of hazardous materials, such as hydrocarbons and toxic gases, that can cause fires, explosions or toxic releases. Process accidents are rare but can kill many people. The key lesson from BP Texas City in 2005 and Deepwater Horizon in 2010 is that excellent personal safety statistics can hide weak process safety. Process safety is managed through barriers, which you can visualise with bow-tie diagrams, hazard studies like HAZOP, safety instrumented systems, mechanical integrity programmes, management of change and leading indicators such as API RP 754 Tier 1 and 2 events.",
+   "avoid": "Treating safety as only PPE and hard hats."
+  },
+  {
+   "id": "itq-017",
+   "type": "open",
+   "level": 2,
+   "q": "What is a HAZOP?",
+   "asks": "Familiarity with a fundamental hazard identification technique.",
+   "points": [
+    "Hazard and Operability study",
+    "Structured, multidisciplinary team review of design (P&IDs)",
+    "Nodes and guidewords (no, more, less, reverse, other than) applied to parameters (flow, pressure, temperature, level)",
+    "Identify causes, consequences, safeguards, recommendations",
+    "Done at design stage and for modifications"
+   ],
+   "model": "A HAZOP, or Hazard and Operability study, is a systematic workshop to find hazards and operating problems in a process design. A multidisciplinary team, typically process, instrument, mechanical and operations engineers with a facilitator, goes through piping and instrumentation diagrams section by section, called nodes. For each node, they apply guidewords like 'no', 'more', 'less', 'reverse' and 'other than' to parameters like flow, pressure, temperature and level. For example, 'more pressure' in a separator: what could cause it, what's the consequence, what safeguards exist, such as a pressure relief valve, and are they adequate? The output is a list of actions to improve the design. HAZOPs are done during design and again when facilities are modified, under management of change. As a programmer I see it as structured edge-case testing for a plant.",
+   "avoid": "Calling it a general risk assessment with no guideword method."
+  },
+  {
+   "id": "itq-018",
+   "type": "open",
+   "level": 1,
+   "q": "What is the difference between crude oil, natural gas and condensate?",
+   "asks": "Basic hydrocarbon types.",
+   "points": [
+    "Crude oil: liquid at surface conditions, mixture of hydrocarbons",
+    "Natural gas: mainly methane; associated vs non-associated",
+    "Condensate: light liquids that condense out of gas at surface",
+    "NGLs: ethane, propane, butane",
+    "API gravity distinguishes light vs heavy"
+   ],
+   "model": "Crude oil is a mixture of hydrocarbons that is liquid at surface conditions. It ranges from light to heavy, measured by API gravity, and from sweet to sour depending on sulphur content. Nigerian crudes like Bonny Light are light and sweet, so they're valued. Natural gas is mostly methane with some ethane, propane, butane and impurities. It can be associated, produced with oil, or non-associated, from gas fields. Condensate is a very light liquid that exists as gas in the reservoir but condenses into liquid when pressure and temperature fall at the surface. Natural gas liquids, ethane, propane and butane, are separated at gas plants and sold separately, for example as LPG. Each has different processing, transport and markets.",
+   "avoid": "Thinking natural gas and LPG are the same."
+  },
+  {
+   "id": "itq-019",
+   "type": "open",
+   "level": 2,
+   "q": "What is API gravity and why does it matter?",
+   "asks": "Crude quality and pricing understanding.",
+   "points": [
+    "Measure of how heavy or light a crude is relative to water",
+    "API = 141.5/SG - 131.5; water = 10°API",
+    "Light crude > about 31°API, heavy < about 22°API",
+    "Lighter crudes yield more high-value products, so higher price",
+    "Sulphur also matters (sweet vs sour); Bonny Light about 33-35°API"
+   ],
+   "model": "API gravity is the American Petroleum Institute's measure of how heavy or light a petroleum liquid is compared with water. It's calculated as 141.5 divided by specific gravity, minus 131.5, so water is 10 degrees API, and anything above 10 floats on water. Light crudes are generally above about 31 degrees, and heavy crudes below about 22 degrees. It matters commercially because light crude yields more high-value products like petrol, jet and diesel with simpler refining, so it usually sells at a premium. Sulphur content matters too: sweet crude has little sulphur, sour crude has more and needs more treatment. Nigeria's Bonny Light, at around 33 to 35 degrees API and low sulphur, typically prices close to or above Brent.",
+   "avoid": "Saying higher API means heavier oil."
+  },
+  {
+   "id": "itq-020",
+   "type": "open",
+   "level": 2,
+   "q": "Describe the main stages in the life of an oil or gas field.",
+   "asks": "Big-picture understanding of the E&P lifecycle.",
+   "points": [
+    "Exploration: licensing, seismic, exploration well",
+    "Appraisal: delineating the discovery, estimating volumes",
+    "Development: concept selection, FID, construction, drilling",
+    "Production: plateau, decline, IOR/EOR",
+    "Decommissioning/abandonment; typical timescales"
+   ],
+   "model": "A field goes through five main stages. Exploration starts with acquiring a licence, then seismic surveys to map the subsurface, followed by an exploration well to test whether hydrocarbons are present. If there's a discovery, appraisal wells and more data define the size and quality of the field. In development, the team selects a concept, such as a platform, FPSO or subsea tie-back, gets a final investment decision, builds facilities and drills production wells. Production typically builds to a plateau, then declines, and operators use infill drilling, water injection or EOR to slow the decline. Finally, when it is no longer economic, wells are plugged and facilities removed in decommissioning. From discovery to first oil can take five to ten years, and production can last decades.",
+   "avoid": "Missing appraisal or decommissioning."
+  },
+  {
+   "id": "itq-021",
+   "type": "open",
+   "level": 2,
+   "q": "What is artificial lift and when is it needed?",
+   "asks": "Production engineering basics.",
+   "points": [
+    "Needed when reservoir pressure can't lift fluids to surface at economic rates",
+    "Gas lift: inject gas to lighten the fluid column",
+    "Electric submersible pumps (ESPs)",
+    "Rod/beam pumps (nodding donkeys), progressive cavity pumps",
+    "Selection depends on rate, depth, gas, sand, offshore vs onshore"
+   ],
+   "model": "Artificial lift adds energy to a well when reservoir pressure alone can't push fluids to the surface at an economic rate, which often happens as fields deplete or water cut increases. The main methods are gas lift, which injects gas into the tubing to lighten the fluid column so the reservoir can push it up; electric submersible pumps, multistage centrifugal pumps installed downhole that handle high rates; rod or beam pumps, the 'nodding donkeys' common onshore for lower-rate wells; and progressive cavity pumps, good for heavy or sandy oil. Selection depends on rate, depth, gas content, sand production, power availability and whether it's offshore. Gas lift is common offshore Nigeria, where gas is available. Data on pump performance is a big area for predictive analytics.",
+   "avoid": "Only naming one method."
+  },
+  {
+   "id": "itq-022",
+   "type": "open",
+   "level": 1,
+   "q": "What is a permit-to-work system?",
+   "asks": "Core safety process knowledge for anyone going to site.",
+   "points": [
+    "Formal written system to control hazardous non-routine work",
+    "Defines the work, hazards, precautions, isolations, people",
+    "Types: hot work, cold work, confined space, electrical",
+    "Authorisation, communication, handover and close-out",
+    "Lessons from Piper Alpha"
+   ],
+   "model": "A permit-to-work is a formal written system for controlling hazardous or non-routine work, such as hot work, confined space entry, electrical work or breaking into process equipment. The permit states exactly what work will be done, where, by whom, the hazards, the precautions and isolations needed, and any gas testing. It's issued by an authorised person, accepted by the person doing the work, and displayed at the worksite. It's crucial for communication between operations and maintenance, especially at shift handover, and the job isn't finished until the permit is formally closed and the equipment handed back safely. The Piper Alpha disaster in 1988 is the classic lesson: a pump with a missing relief valve was restarted because permit information wasn't communicated at shift change, killing 167 people.",
+   "avoid": "Calling it just paperwork or a bureaucratic formality."
+  },
+  {
+   "id": "itq-023",
+   "type": "open",
+   "level": 2,
+   "q": "What is SCADA, and how is it used in oil and gas?",
+   "asks": "Industrial systems knowledge for digital roles.",
+   "points": [
+    "Supervisory Control and Data Acquisition",
+    "Monitors and controls geographically spread assets (pipelines, wellheads)",
+    "Components: RTUs/PLCs, communications, master station, HMI, historian",
+    "Difference from DCS (plant-level)",
+    "Security concerns"
+   ],
+   "model": "SCADA stands for Supervisory Control and Data Acquisition. It's used to monitor and control assets spread over large areas, such as pipelines, remote wellheads, compressor stations and terminals. In the field, remote terminal units or PLCs read sensors like pressures, flow rates and valve positions, and execute local control. They send data via radio, satellite or fibre to a central master station, where operators see it on human-machine interfaces and can send commands, for example opening a valve. Data is stored in a historian for analysis. A DCS, or distributed control system, is similar but used within a single plant, with tighter, faster control loops. For pipelines, SCADA supports leak detection and protecting against theft. Because it's remotely accessible, it needs strong OT security.",
+   "avoid": "Confusing SCADA with a single PLC or a dashboard."
+  },
+  {
+   "id": "itq-024",
+   "type": "open",
+   "level": 3,
+   "q": "What is the difference between a PLC, a DCS and an SIS?",
+   "asks": "Control system architecture understanding for digital/instrumentation roles.",
+   "points": [
+    "PLC: rugged controller for discrete/sequence control",
+    "DCS: plant-wide distributed process control with operator stations",
+    "SIS: independent Safety Instrumented System that takes the plant to a safe state",
+    "SIS rated by SIL (IEC 61508/61511); must be independent of the basic control system",
+    "Example: ESD system"
+   ],
+   "model": "A PLC, or programmable logic controller, is a rugged industrial computer that reads inputs and runs logic to control equipment, often for discrete or sequential tasks like a compressor package or well pad. A DCS, or distributed control system, controls a whole plant: many controllers running continuous process loops for pressure, level, temperature and flow, all integrated with operator consoles and alarms. An SIS, or safety instrumented system, is separate and independent from the control system. Its only job is to detect dangerous conditions and take the plant to a safe state, for example closing shutdown valves on high pressure. SIS functions are designed to a safety integrity level, or SIL, under IEC 61511. Keeping the SIS independent ensures a control system failure or cyber attack doesn't also disable safety.",
+   "avoid": "Saying the SIS is just part of the DCS."
+  },
+  {
+   "id": "itq-025",
+   "type": "open",
+   "level": 1,
+   "q": "What is gas flaring and why is it a problem?",
+   "asks": "Environmental and commercial awareness, especially in Nigeria.",
+   "points": [
+    "Burning of associated gas that can't be used or sold",
+    "Safety flaring vs routine flaring",
+    "Environmental: CO2, methane, black carbon; health impacts on communities",
+    "Economic waste",
+    "Nigeria: Flare Gas Commercialisation Programme, penalties, World Bank Zero Routine Flaring by 2030"
+   ],
+   "model": "Flaring is burning natural gas at oil production sites. Some flaring is for safety, to relieve pressure during upsets or emergencies, which is necessary. The problem is routine flaring, where associated gas produced with oil is burned simply because there's no infrastructure or market for it. It wastes a valuable resource, emits carbon dioxide and, if combustion is incomplete, methane and black carbon, and affects nearby communities' health and environment. Nigeria has historically been one of the world's largest flaring countries, though volumes have fallen. Policy responses include flare penalties, the Nigerian Gas Flare Commercialisation Programme, which auctions flare sites to investors, and the World Bank's Zero Routine Flaring by 2030 initiative. Capturing that gas for power, LPG or CNG is both an environmental and commercial win.",
+   "avoid": "Saying flaring is always avoidable, including safety flaring."
+  },
+  {
+   "id": "itq-026",
+   "type": "open",
+   "level": 2,
+   "q": "Explain what a well completion is.",
+   "asks": "Understanding of how a well is made ready to produce.",
+   "points": [
+    "Completion = equipment installed after drilling to produce safely",
+    "Casing cemented; perforations connect wellbore to reservoir",
+    "Production tubing, packer, subsurface safety valve, wellhead/Christmas tree",
+    "Sand control (gravel packs, screens) and stimulation (acidising, fracking)",
+    "Types: open hole vs cased hole, single vs multiple zones"
+   ],
+   "model": "After a well is drilled and the production casing is cemented in place, the completion turns it into a producing well. Usually, the casing is perforated with shaped charges to create holes through the casing and cement into the reservoir. Production tubing is run inside the casing, with a packer sealing the space between tubing and casing so fluids flow up the tubing. A downhole safety valve can shut the well in an emergency. At the surface, the wellhead and Christmas tree, a set of valves, control flow. In weak sandstones like much of the Niger Delta, sand control such as gravel packs or screens is installed. Some wells need stimulation, like acid treatment or hydraulic fracturing, to improve flow. Completions can be open hole or cased hole, and single or multi-zone.",
+   "avoid": "Confusing completion with drilling or with production."
+  },
+  {
+   "id": "itq-027",
+   "type": "open",
+   "level": 3,
+   "q": "What is the bubble point, and why does it matter in production?",
+   "asks": "Deeper fluid properties understanding (PVT).",
+   "points": [
+    "Pressure at which gas first comes out of solution in oil at a given temperature",
+    "Above it: undersaturated oil; below: free gas forms",
+    "Effects: increasing GOR, reduced oil relative permeability, changed viscosity",
+    "Impacts recovery, separator design, artificial lift",
+    "Determined by PVT lab analysis"
+   ],
+   "model": "The bubble point is the pressure, at a given temperature, at which gas dissolved in oil first starts to come out of solution and form bubbles. Above the bubble point, the oil is undersaturated: all the gas stays dissolved. As reservoir pressure falls below the bubble point, free gas forms in the reservoir. Initially it's trapped, but once it becomes mobile, gas flows more easily than oil, so the producing gas-oil ratio rises, oil rates fall, and recovery can suffer. The remaining oil also becomes more viscous because it has lost its light components. Bubble point is measured from fluid samples in PVT laboratory analysis, and it influences how hard you can produce the field, when to start water injection, and the design of separators and pumps.",
+   "avoid": "Confusing bubble point with boiling point at atmospheric pressure."
+  },
+  {
+   "id": "itq-028",
+   "type": "open",
+   "level": 1,
+   "q": "What is a pipeline pig?",
+   "asks": "Midstream operations and integrity basics.",
+   "points": [
+    "Device sent through a pipeline, pushed by the flow",
+    "Utility pigs clean wax, debris and water",
+    "Intelligent/smart pigs (in-line inspection) detect corrosion, cracks, dents using MFL or ultrasonic",
+    "Launchers and receivers",
+    "Key for pipeline integrity management"
+   ],
+   "model": "A pig is a device inserted into a pipeline and pushed along by the product flow. It's launched from a pig launcher and recovered at a receiver. Utility pigs clean the line by scraping out wax, sand, water and debris, which improves flow and reduces corrosion. Some pigs separate different products in the same line. Intelligent pigs, used for in-line inspection, carry sensors like magnetic flux leakage or ultrasonic tools to measure wall thickness and detect corrosion, cracks or dents along the whole pipeline. The data they generate is analysed to plan repairs and is central to pipeline integrity management. It's a big data problem too: a single inspection run produces terabytes of sensor data.",
+   "avoid": "Not knowing what a smart pig is for."
+  },
+  {
+   "id": "itq-029",
+   "type": "open",
+   "level": 2,
+   "q": "What is corrosion and how is it managed in oil and gas facilities?",
+   "asks": "Integrity management awareness.",
+   "points": [
+    "Electrochemical degradation of metal; CO2 (sweet) and H2S (sour) corrosion, oxygen, microbial",
+    "Consequences: leaks, loss of containment",
+    "Prevention: material selection, coatings, cathodic protection, corrosion inhibitors",
+    "Monitoring: coupons, probes, inspections, pigging, UT",
+    "Risk-based inspection"
+   ],
+   "model": "Corrosion is the gradual electrochemical deterioration of metal, and it's one of the main causes of leaks in oil and gas. Produced fluids often contain water with carbon dioxide, which causes sweet corrosion, or hydrogen sulphide, which causes sour corrosion and can cause cracking. Oxygen and bacteria also contribute. It's managed with layers of protection: choosing suitable materials like corrosion-resistant alloys, applying coatings, using cathodic protection on pipelines and subsea structures, and injecting corrosion inhibitor chemicals. Monitoring is done with corrosion coupons and probes, ultrasonic wall-thickness measurements and intelligent pigging. Most operators use risk-based inspection to focus effort on the highest-risk equipment. It's another area where data analytics helps, by predicting corrosion rates from process conditions.",
+   "avoid": "Only mentioning painting or coating."
+  },
+  {
+   "id": "itq-030",
+   "type": "open",
+   "level": 3,
+   "q": "What is a production sharing contract (PSC) versus a joint venture (JV)?",
+   "asks": "Commercial and fiscal awareness, especially Nigerian context.",
+   "points": [
+    "JV: partners share costs and production in proportion to equity (e.g. NNPC-Shell JV onshore)",
+    "PSC: contractor bears costs and risk; recovers costs from cost oil; profit oil split with the state",
+    "Royalties and taxes",
+    "PSCs common in Nigerian deepwater",
+    "Funding issues (cash calls) in JVs historically"
+   ],
+   "model": "In a joint venture, partners own equity shares in a licence and contribute costs and receive production in proportion to their share. Nigeria's onshore and shallow water fields have historically been JVs between NNPC and IOCs such as Shell, ExxonMobil and TotalEnergies, and the state's struggles to fund its cash calls slowed investment. In a production sharing contract, the contractor, an IOC or independent, pays for exploration and development and carries the risk. If there's production, it first recovers its costs from a share of the oil, called cost oil, and the remaining profit oil is split between the state and the contractor according to agreed terms, plus royalties and taxes. Most Nigerian deepwater fields, like Bonga and Agbami, operate under PSCs, which the PIA and amendments to the deep offshore law have updated.",
+   "avoid": "Not knowing the basic difference in who funds and carries risk."
+  },
+  {
+   "id": "itq-031",
+   "type": "open",
+   "level": 1,
+   "q": "What is the role of a petroleum engineer versus a geologist/geophysicist?",
+   "asks": "Understanding of team roles in E&P.",
+   "points": [
+    "Geologists: rock types, depositional environments, traps, mapping",
+    "Geophysicists: seismic acquisition, processing, interpretation",
+    "Reservoir engineers: volumes, flow, recovery, forecasts",
+    "Drilling/completion engineers: design and deliver wells",
+    "Production engineers: optimise well and facility output; multidisciplinary subsurface team"
+   ],
+   "model": "Geologists and geophysicists find and describe the reservoir. Geophysicists acquire and interpret seismic data to map structures below the surface. Geologists interpret rock types, how they were deposited, and the traps and seals that hold hydrocarbons, using well logs and cores. Petroleum engineers then work out how to get the hydrocarbons out. Reservoir engineers estimate volumes and reserves, model fluid flow, and plan development and recovery. Drilling engineers design and deliver wells safely and cost-effectively. Completion engineers design how the well connects to the reservoir, and production engineers optimise flow from the wells through to the facilities. They work as an integrated subsurface team, and data scientists increasingly support them by integrating seismic, well and production data.",
+   "avoid": "Using 'engineer' and 'geologist' interchangeably."
+  },
+  {
+   "id": "itq-032",
+   "type": "open",
+   "level": 2,
+   "q": "What are the main well logs and what do they tell you?",
+   "asks": "Formation evaluation basics.",
+   "points": [
+    "Gamma ray: shale vs clean sand (lithology)",
+    "Resistivity: hydrocarbons (high) vs saltwater (low)",
+    "Density and neutron: porosity; gas crossover effect",
+    "Sonic: porosity and seismic tie",
+    "Combined to estimate net pay and saturation (Archie's equation)"
+   ],
+   "model": "Well logs are measurements taken along the borehole by tools lowered on wireline or built into the drill string. The gamma ray log measures natural radioactivity: shales are high, clean sands low, so it identifies potential reservoir rock. Resistivity logs measure how well the formation conducts electricity: salty water conducts well, so low resistivity suggests water, while oil and gas are insulators, giving high resistivity. Density and neutron logs estimate porosity, and when plotted together a 'crossover' often indicates gas. The sonic log measures sound speed, which helps with porosity and tying wells to seismic. Petrophysicists combine these, often using Archie's equation, to calculate water saturation, net pay thickness and hydrocarbons in place. Logs are a classic dataset for machine-learning projects like lithology prediction.",
+   "avoid": "Saying logs directly measure oil."
+  },
+  {
+   "id": "itq-033",
+   "type": "open",
+   "level": 2,
+   "q": "What is seismic surveying and how is it used in exploration?",
+   "asks": "Exploration basics.",
+   "points": [
+    "Sound waves generated (air guns offshore, vibroseis/dynamite onshore)",
+    "Reflections from rock layers recorded by hydrophones/geophones",
+    "Processed into 2D/3D images of the subsurface; 4D for monitoring",
+    "Interpreted to identify structures, traps, sometimes direct hydrocarbon indicators",
+    "Heavy computing; AI in interpretation"
+   ],
+   "model": "Seismic surveying uses sound waves to image the rock layers beneath the surface. Offshore, ships tow air guns that release pulses of compressed air, and long streamers of hydrophones record echoes; onshore, vibrator trucks or small explosive charges and geophones are used. The sound reflects off boundaries between rock layers with different properties, and the travel times are recorded. Massive computing power processes these recordings into 2D sections or 3D volumes of the subsurface. Interpreters then map structures and traps such as folds, faults and stratigraphic traps that could hold hydrocarbons, and sometimes see direct hydrocarbon indicators like bright spots. Repeated surveys over time, 4D seismic, track how fluids move during production. It's one of the most compute-intensive areas of the industry, and AI is increasingly used for fault and horizon picking.",
+   "avoid": "Thinking seismic shows oil directly or confusing it with earthquakes."
+  },
+  {
+   "id": "itq-034",
+   "type": "open",
+   "level": 1,
+   "q": "What is a Christmas tree in oil and gas?",
+   "asks": "Basic equipment vocabulary.",
+   "points": [
+    "Assembly of valves, spools and fittings on top of the wellhead",
+    "Controls flow from a producing well (or injection)",
+    "Master valves, wing valves, swab valve, choke",
+    "Surface and subsea trees",
+    "Allows well intervention access and safe shut-in"
+   ],
+   "model": "A Christmas tree is the assembly of valves and fittings mounted on top of the wellhead of a completed well. It controls the flow of oil or gas out of the well, or fluids into an injection well. It typically has one or two master valves for shutting in the well, a wing valve that directs flow to the flowline, a choke to regulate the rate, and a swab valve at the top that gives vertical access for well intervention tools. Some valves are actuated so they can close automatically in an emergency shutdown. Trees can be on the surface, on land or platforms, or on the seabed as subsea trees, controlled remotely from a platform or FPSO. The name comes from its shape, with valves branching off like a tree.",
+   "avoid": "Confusing it with the BOP, which is used during drilling."
+  },
+  {
+   "id": "itq-035",
+   "type": "open",
+   "level": 2,
+   "q": "What is hydraulic fracturing?",
+   "asks": "Unconventional resource knowledge and balanced view of controversies.",
+   "points": [
+    "Pumping fluid at high pressure to create fractures in low-permeability rock",
+    "Proppant (sand) keeps fractures open",
+    "Combined with horizontal drilling for shale",
+    "US shale revolution impact on global supply",
+    "Concerns: water use, induced seismicity, methane; managed by regulation"
+   ],
+   "model": "Hydraulic fracturing, or fracking, means pumping water, sand and a small amount of chemicals into a well at pressures high enough to crack the surrounding rock. The sand, called proppant, holds the fractures open so oil or gas can flow from very low-permeability rock like shale. Combined with long horizontal wells and multi-stage fracturing, it unlocked US shale, which turned the US into the world's largest oil producer and changed global oil markets and OPEC's influence. It's also used in conventional wells to stimulate production. Concerns include water usage and disposal, potential for groundwater contamination if well integrity fails, induced seismicity from wastewater injection, and methane leaks. These are managed through well integrity standards, water recycling and regulation, and some countries ban it.",
+   "avoid": "Being either evangelical or dismissive; ignoring the risks or the impact."
+  },
+  {
+   "id": "itq-036",
+   "type": "open",
+   "level": 1,
+   "q": "What is the difference between Brent and WTI?",
+   "asks": "Market basics.",
+   "points": [
+    "Both are crude oil benchmarks",
+    "Brent: North Sea blend, international benchmark for about two-thirds of traded crude",
+    "WTI: West Texas Intermediate, US benchmark, delivered at Cushing, Oklahoma",
+    "Both light, sweet; WTI slightly lighter/sweeter",
+    "Spread driven by transport, US supply; Nigerian crude priced off Brent"
+   ],
+   "model": "Brent and WTI are the two main crude oil benchmarks that other crudes are priced against. Brent originally came from the Brent field in the North Sea and is now a basket of North Sea grades. It's the global benchmark, used for roughly two-thirds of internationally traded oil, including Nigerian crudes like Bonny Light and Forcados, which trade at a differential to Brent. WTI, West Texas Intermediate, is the US benchmark, with its futures contract delivered at Cushing, Oklahoma. Both are light and sweet; WTI is slightly lighter and lower in sulphur. WTI usually trades a few dollars below Brent because of transport costs to export markets and US supply conditions, and the spread changes with US production and pipeline capacity.",
+   "avoid": "Not knowing which one Nigerian crude is priced against."
+  },
+  {
+   "id": "itq-037",
+   "type": "open",
+   "level": 2,
+   "q": "How does a centrifugal pump work, and what is cavitation?",
+   "asks": "Mechanical basics and a common reliability issue.",
+   "points": [
+    "Impeller spins and adds kinetic energy, casing/volute converts to pressure",
+    "Flow enters at the eye, leaves at the periphery",
+    "Cavitation: local pressure falls below vapour pressure, vapour bubbles collapse violently",
+    "Causes damage, noise, vibration; prevented by sufficient NPSH available vs required",
+    "Common monitoring target for vibration analytics"
+   ],
+   "model": "A centrifugal pump has a rotating impeller inside a casing. Fluid enters at the centre, called the eye, and the spinning vanes throw it outward, increasing its velocity. The volute casing then slows the fluid down and converts that velocity into pressure. Cavitation happens when the pressure at the pump inlet drops below the liquid's vapour pressure, so vapour bubbles form. When they move into the higher-pressure region, they collapse violently, causing noise, vibration, loss of performance and pitting damage to the impeller. To prevent it, the net positive suction head available, which depends on suction pressure, liquid level and temperature, must exceed the pump's NPSH required. Vibration and pressure data can detect cavitation early, which is a good predictive maintenance use case.",
+   "avoid": "Confusing cavitation with air leaks or not mentioning NPSH."
+  },
+  {
+   "id": "itq-038",
+   "type": "open",
+   "level": 2,
+   "q": "What is the energy transition, and what does it mean for oil and gas companies technically?",
+   "asks": "Awareness of the industry's strategic direction from a technical angle.",
+   "points": [
+    "Shift from fossil fuels toward lower-carbon energy to meet climate goals",
+    "Reduce operational emissions: flaring, methane leaks, electrification",
+    "Carbon capture and storage (CCS)",
+    "Growth of gas, LNG, hydrogen, renewables, biofuels in portfolios",
+    "Digital tools for efficiency and emissions monitoring"
+   ],
+   "model": "The energy transition is the shift of the global energy system from mostly fossil fuels toward lower-carbon sources to limit climate change. For oil and gas companies, it means two technical priorities. First, decarbonising their own operations, known as scope 1 and 2 emissions: ending routine flaring, finding and fixing methane leaks with sensors, satellites and drones, electrifying facilities, and improving energy efficiency. Second, building new businesses: carbon capture and storage, where subsurface expertise is directly transferable; hydrogen; biofuels; offshore wind; and more gas, often seen as a bridge fuel. Many companies are doing both while still investing in oil to meet current demand. Digital tools are central, especially emissions measurement and reporting, which is where my data skills could add value.",
+   "avoid": "Saying the industry is dying, or that the transition isn't real."
+  },
+  {
+   "id": "itq-039",
+   "type": "open",
+   "level": 3,
+   "q": "What is carbon capture and storage (CCS), and why are oil companies involved?",
+   "asks": "Transition technology understanding.",
+   "points": [
+    "Capture CO2 from industrial sources or air",
+    "Compress and transport by pipeline or ship",
+    "Inject into deep saline aquifers or depleted fields, monitored long-term",
+    "Oil companies have the subsurface, wells, pipelines and project skills",
+    "Examples: Sleipner, Northern Lights; economics depend on carbon price/incentives"
+   ],
+   "model": "CCS captures carbon dioxide from large sources like power plants, cement works, refineries or gas processing, then compresses and transports it by pipeline or ship, and injects it into deep geological formations such as saline aquifers or depleted oil and gas reservoirs, where it's trapped under impermeable caprock. The site is monitored for decades, for example with 4D seismic. Oil companies are natural players because CCS uses the same skills they already have: understanding reservoirs, drilling and completing wells, building pipelines and managing large projects. Equinor's Sleipner project has stored about a million tonnes a year since 1996, and Northern Lights in Norway, with Shell and TotalEnergies, is a commercial storage hub. The main challenge is economics: CCS needs a carbon price or incentives to make money.",
+   "avoid": "Thinking CCS is just planting trees or claiming it is risk-free."
+  },
+  {
+   "id": "itq-040",
+   "type": "open",
+   "level": 1,
+   "q": "What is the difference between an IOC, an NOC and an indigenous independent in Nigeria?",
+   "asks": "Industry structure awareness.",
+   "points": [
+    "IOC: international oil company, e.g. Shell, ExxonMobil, Chevron, TotalEnergies, Eni",
+    "NOC: state-owned, e.g. NNPC Ltd (commercialised under the PIA), Saudi Aramco",
+    "Indigenous independents: Nigerian-owned E&P companies, e.g. Seplat, Aradel, Oando, Renaissance",
+    "Divestment trend from onshore IOC assets to indigenous companies",
+    "Service companies: SLB, Halliburton, Baker Hughes"
+   ],
+   "model": "An IOC, or international oil company, is a large private, usually publicly listed company operating globally, such as Shell, ExxonMobil, Chevron, TotalEnergies and Eni. An NOC, or national oil company, is state-owned and manages a country's hydrocarbons, like Saudi Aramco or, in Nigeria, NNPC Limited, which became a commercial limited liability company under the Petroleum Industry Act 2021. Indigenous independents are Nigerian-owned exploration and production companies, such as Seplat, Aradel, Oando and Renaissance, the consortium that acquired Shell's onshore Nigerian business. A major trend is IOCs divesting onshore and shallow-water assets to indigenous companies while focusing on deepwater and gas. Alongside them are service companies like SLB, Halliburton and Baker Hughes, which provide drilling, technology and services.",
+   "avoid": "Not knowing the PIA changed NNPC's status."
+  },
+  {
+   "id": "itq-041",
+   "type": "open",
+   "level": 2,
+   "q": "What is digital twin technology and how is it used in oil and gas?",
+   "asks": "Digital-role technical knowledge with realistic expectations.",
+   "points": [
+    "Virtual representation of a physical asset kept updated with real data",
+    "Combines engineering models, 3D models, live sensor data",
+    "Uses: monitoring, simulation, what-if scenarios, maintenance planning, training",
+    "Requires data integration and quality; costs vs value",
+    "Examples: offshore platforms, refinery optimisation"
+   ],
+   "model": "A digital twin is a virtual model of a physical asset, such as a compressor, platform or entire plant, that's continually updated with real operating data. It usually combines engineering data like equipment specifications and P&IDs, a 3D model, and live sensor data from the historian, sometimes with physics-based or machine-learning models. Operators use it to monitor equipment health, simulate 'what if' scenarios such as changing throughput, plan maintenance, optimise production and train staff without going offshore, which reduces cost and exposure to risk. BP, Shell and Equinor have used twins for offshore platforms. The reality is that building one is mostly a data integration challenge: engineering documents are often outdated, and the value comes from solving specific use cases rather than building an impressive 3D model.",
+   "avoid": "Overselling it as a magic solution."
+  },
+  {
+   "id": "itq-042",
+   "type": "open",
+   "level": 3,
+   "q": "What is meant by 'barriers' in well integrity and process safety?",
+   "asks": "Barrier thinking, a core safety concept.",
+   "points": [
+    "Barrier = element that prevents or mitigates hazardous events (hardware or procedure/human)",
+    "Two independent, tested barriers principle in wells (primary and secondary)",
+    "Swiss cheese model: accidents occur when holes line up",
+    "Bow-tie: prevention barriers left, mitigation barriers right",
+    "Barrier health monitoring and verification"
+   ],
+   "model": "A barrier is anything that prevents a hazardous event or limits its consequences. In wells, the principle is at least two independent, tested barrier envelopes between the reservoir and the environment: for example, during drilling, the mud column is the primary barrier and the BOP and casing form the secondary. Barriers can be physical, like valves, casing, gas detectors and fire walls, or procedural and human, like permits and operator response. The Swiss cheese model explains that each barrier has weaknesses, and accidents happen when the holes line up. Bow-tie diagrams show prevention barriers on the left of the hazardous event and mitigation barriers on the right. Modern operators track barrier health continuously, which is a great use of data: knowing in real time which barriers are degraded.",
+   "avoid": "Thinking PPE is the main barrier."
+  },
+  {
+   "id": "itq-043",
+   "type": "open",
+   "level": 3,
+   "q": "What is the role of a control room operator, and how can technology help them?",
+   "asks": "Understanding of operations and human factors.",
+   "points": [
+    "Monitors process via DCS/HMI, responds to alarms, coordinates field operators",
+    "Starts up, shuts down, and keeps the plant in its safe operating envelope",
+    "Alarm flooding and human factors risk (e.g., Texas City, Milford Haven)",
+    "Tech help: alarm rationalisation (EEMUA 191/ISA-18.2), better HMI design, decision support",
+    "Remote operations centres"
+   ],
+   "model": "A control room operator monitors and controls the process through the DCS screens, keeping pressures, levels, temperatures and flows within safe limits. They respond to alarms, coordinate field operators for tasks like valve line-ups, manage start-ups and shutdowns and are often the first line of response in an upset. A key risk is alarm flooding: during the 1994 Milford Haven refinery explosion, operators faced hundreds of alarms in minutes. Technology can help through alarm rationalisation following standards like ISA-18.2 and EEMUA 191, high-performance HMI design that highlights abnormal conditions, advanced process control that keeps the plant steady, and decision support tools that suggest causes. Remote operations centres also let experts support multiple sites. Any tool must be designed with operators, not for them.",
+   "avoid": "Assuming automation can simply replace operators."
+  },
+  {
+   "id": "itq-044",
+   "type": "open",
+   "level": 3,
+   "q": "Explain the gas value chain in Nigeria, from wellhead to power plant.",
+   "asks": "Domestic gas understanding, central to Nigeria's energy policy.",
+   "points": [
+    "Associated and non-associated gas production",
+    "Processing plants remove liquids and impurities (NGLs, LPG)",
+    "Pipelines such as the Escravos-Lagos Pipeline System and AKK",
+    "Customers: power plants, industry (fertiliser, cement), LPG/CNG, NLNG export",
+    "Challenges: pricing, payment issues in power sector, infrastructure, Decade of Gas"
+   ],
+   "model": "Gas is produced either with oil, as associated gas, or from gas fields. It goes to processing plants that remove water, impurities and natural gas liquids, which can be sold as LPG or condensate. Dry gas then flows through transmission pipelines such as the Escravos–Lagos Pipeline System and, under construction, the Ajaokuta–Kaduna–Kano pipeline, to customers. The biggest domestic users are gas-fired power plants, which generate most of Nigeria's grid electricity, followed by industries like fertiliser and cement. Gas is also exported as LNG from Bonny. The key challenges are infrastructure gaps, pipeline vandalism, and payment shortfalls in the power sector, which discourage investment. The government's Decade of Gas initiative and the PIA aim to improve pricing and investment.",
+   "avoid": "Ignoring the domestic market or payment issues."
+  },
+  {
+   "id": "itq-045",
+   "type": "open",
+   "level": 3,
+   "q": "How would you design a system to detect pipeline leaks?",
+   "asks": "Systems thinking and applied tech, a realistic digital-role question.",
+   "points": [
+    "Clarify requirements: product, length, sensitivity, response time, false alarm tolerance",
+    "Methods: mass/volume balance, pressure wave analysis, computational pipeline monitoring (API RP 1130)",
+    "External: fibre optic acoustic sensing, satellite/drone, patrols",
+    "Data pipeline and alerting integrated with SCADA and response procedures",
+    "Security and theft (bunkering) context; testing and tuning"
+   ],
+   "model": "I'd start by clarifying requirements: the product, pipeline length, how small a leak we need to detect, how fast, and how many false alarms operators will tolerate. Then I'd layer methods. Internally, a real-time mass balance compares inflow and outflow; pressure-wave analysis detects the sudden drop when a leak starts and estimates location; and a computational pipeline monitoring model, following API RP 1130, compares measured and modelled pressures. Externally, distributed fibre-optic acoustic sensing along the line detects leaks and also third-party digging or tapping, which matters greatly in Nigeria given crude theft. Satellite, drone and patrol surveillance add coverage. Alarms feed into SCADA with clear operator procedures. I'd test the system with controlled withdrawals to tune sensitivity versus false alarms.",
+   "avoid": "Jumping straight to one machine-learning model with no requirements or physical methods."
+  },
+  {
+   "id": "itq-046",
+   "type": "open",
+   "level": 2,
+   "q": "What is the water cut and why does it matter?",
+   "asks": "Production metrics literacy.",
+   "points": [
+    "Water cut = water rate / total liquid rate",
+    "Rises over field life as water breaks through",
+    "Increases costs: lifting, separation, treatment, disposal",
+    "Can limit production via facility water handling capacity",
+    "Managed through water shutoff, injection management, artificial lift choice"
+   ],
+   "model": "Water cut is the fraction of produced liquid that is water: water rate divided by oil plus water rate. A well producing 300 barrels of water and 700 barrels of oil per day has a 30 percent water cut. Water cut usually rises over a field's life as injected or aquifer water breaks through into producing wells. It matters because water must be lifted, separated, treated and disposed of or reinjected, all of which cost money and energy, and it can cause corrosion and scaling. Facilities have a fixed water-handling capacity, so high water cut can directly limit oil output. Mature fields can produce 90 percent water. Engineers manage it with water shutoff treatments, better injection patterns, and choosing artificial lift that handles high liquid rates.",
+   "avoid": "Defining it as water over oil instead of over total liquid."
+  },
+  {
+   "id": "itq-047",
+   "type": "open",
+   "level": 3,
+   "q": "What are scope 1, 2 and 3 emissions for an oil company?",
+   "asks": "ESG literacy.",
+   "points": [
+    "Scope 1: direct emissions from own operations (flaring, venting, fuel combustion)",
+    "Scope 2: indirect from purchased electricity, steam or heat",
+    "Scope 3: value chain, especially use of sold products (the majority, often around 80-90%)",
+    "Targets and net-zero commitments differ on scope 3",
+    "Measurement and reporting challenges; methane intensity"
+   ],
+   "model": "Scope 1 emissions are direct emissions from sources the company owns or controls, such as flaring, venting, methane leaks and fuel burned in turbines and engines. Scope 2 are indirect emissions from energy the company buys, such as grid electricity or steam. Scope 3 are all other value-chain emissions, and for an oil company the biggest by far is the combustion of the oil and gas it sells, typically around 80 to 90 percent of its total footprint. That's why the debate centres on scope 3: European majors have set some targets covering it, while many US companies focus on scope 1 and 2. Accurate measurement is a real challenge, especially for methane, where satellites and sensors are exposing underreporting, and that's a big data opportunity.",
+   "avoid": "Mixing up scopes or ignoring scope 3's size."
+  },
+  {
+   "id": "itq-048",
+   "type": "open",
+   "level": 1,
+   "q": "What is a barrel of oil equivalent (boe), and how many litres are in a barrel?",
+   "asks": "Basic units fluency.",
+   "points": [
+    "1 barrel = 42 US gallons = about 159 litres",
+    "boe combines oil and gas production on an energy-equivalent basis",
+    "Commonly 6,000 standard cubic feet of gas ≈ 1 boe (about 5.8 MMBtu)",
+    "Used in production and reserves reporting (boe/d)",
+    "Note: energy-equivalent, not value-equivalent"
+   ],
+   "model": "A barrel of oil is 42 US gallons, which is about 159 litres. A barrel of oil equivalent, or boe, lets companies add oil and gas together into one number, based on the energy they contain. The common convention is that about 6,000 standard cubic feet of natural gas contains roughly the same energy as one barrel of oil, about 5.8 million British thermal units. So a company producing 100,000 barrels of oil per day and 600 million standard cubic feet of gas per day reports roughly 200,000 boe per day. It's used in production and reserves reporting. One important caveat: it's energy-equivalent, not value-equivalent. Gas usually sells for much less per unit of energy than oil, so two companies with the same boe can have very different revenues.",
+   "avoid": "Getting the barrel size wrong or assuming boe means equal value."
+  },
+  {
+   "id": "itq-049",
+   "type": "open",
+   "level": 3,
+   "q": "A well's production has dropped 30% in a month. How would you investigate?",
+   "asks": "Structured troubleshooting combining data and engineering logic.",
+   "points": [
+    "Verify the data first (meter, allocation, sensor errors)",
+    "Check surface: choke changes, separator/back pressure, facility constraints, flowline issues",
+    "Check well: artificial lift performance, scale, wax, sand, hydrates, water or gas breakthrough",
+    "Check reservoir: pressure depletion, nearby injection changes",
+    "Use well tests, trends, compare with offset wells; involve engineers; prioritise by value"
+   ],
+   "model": "First, I'd check whether the drop is real: is the meter or sensor working, and has allocation changed? Then I'd work from surface to reservoir. At the surface: has the choke been changed, has separator pressure or flowline back pressure increased, or is there a facility constraint? In the well: is the artificial lift working, for example an ESP drawing lower current, and are there signs of scale, wax, sand or hydrates restricting flow? Has water cut or gas-oil ratio jumped, suggesting breakthrough? At the reservoir: is pressure falling faster than expected, or has a nearby injector been shut in? I'd compare trends with offset wells and request a well test. I'd work with the production engineer throughout, because the data tells you what changed but engineering tells you why.",
+   "avoid": "Jumping to a single cause without verifying data or using a structured approach."
+  },
+  {
+   "id": "itq-050",
+   "type": "open",
+   "level": 2,
+   "q": "What is the role of a service company like SLB, Halliburton or Baker Hughes?",
+   "asks": "Understanding of the industry ecosystem, especially if applying to service companies.",
+   "points": [
+    "Provide technology, equipment and people to operators",
+    "Services: seismic, drilling, directional drilling, wireline logging, cementing, completions, fracturing, production chemicals",
+    "Digital and software products (e.g. Petrel, Delfi, DecisionSpace)",
+    "Business tied to operator capex cycles",
+    "Field engineer careers and rotational work"
+   ],
+   "model": "Service companies provide the specialised technology, equipment and people that operators use to find and produce oil and gas. Operators like Shell or Seplat own the licences and make decisions; service companies do much of the execution. Their services span seismic acquisition and processing, drilling and directional drilling, measurement-while-drilling, wireline logging, cementing, completions, hydraulic fracturing, artificial lift, and production chemicals. They're also major software and digital players: SLB's Petrel and Delfi platforms and Halliburton's DecisionSpace are industry-standard tools, and they're investing heavily in AI and automation. Their business is cyclical, rising and falling with operators' capital spending. Graduate field engineer roles are demanding, with rotations at the wellsite, but give fast hands-on experience.",
+   "avoid": "Assuming service companies own oil fields."
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+  "day": 30,
+  "week": 5,
+  "title": "Capstone: evaluate a field, ace the interview, plan your next 90 days",
+  "theme": "Capstone & Career",
+  "minutes": 75,
+  "mindset": "A professional sees a field as one connected chain - rock, fluids, wells, facilities, money, risk - and can explain the whole chain, with numbers, in two minutes.",
+  "cards": [
+    {
+      "title": "Thinking end to end",
+      "body": "Over 29 days you learned the pieces. Today you join them. Every field evaluation answers the same questions in order: Is there a working petroleum system? How much oil is in place, and how much can we recover? How many wells, producing at what rate? What facilities and export route? What will it cost, and what will we keep after the government's take? What could go wrong? Analogy: buying a house. You check the structure, measure the rooms, price the renovation, arrange the mortgage and list what could go wrong, before you sign."
+    },
+    {
+      "title": "Meet Field A (hypothetical)",
+      "body": "Field A is an invented offshore discovery in about 50 m of water, in a West Africa-style setting. Two appraisal wells show a sandstone reservoir roughly 4 km long and 2.5 km wide with 30 m of net pay (the oil-bearing thickness), 22% porosity and 30% water saturation. The oil is light and sweet, about 35° API, with a formation volume factor of 1.25 (each stock-tank barrel occupies 1.25 barrels underground). A waterflood is planned, so the team assumes a 35% recovery factor. Your task: turn these numbers into a recommendation."
+    },
+    {
+      "title": "From rock to barrels to wells",
+      "body": "Volumetrics: 4,000 m x 2,500 m x 30 m x 0.22 x 0.70 / 1.25 gives about 37 million m3, or about **232 million stock-tank barrels** in place. At 35% recovery, reserves are about **81 million barrels**. A common rule of thumb is to produce roughly 10-15% of reserves per year at plateau: 11 million barrels a year is about **30,000 bbl/d**. If each producer delivers around 3,750 bbl/d, you need 8 producers plus about 4 water injectors to hold up reservoir pressure. Plateau for about 3 years, then decline of around 15% a year."
+    },
+    {
+      "title": "Facilities, costs and the money",
+      "body": "Options: a tie-back to a nearby host platform (cheapest if it has spare capacity), a small platform with an export pipeline, or a leased FPSO. Assume 12 wells at US$50 million each (US$600m) plus US$900m for facilities and subsea: US$1.5 billion capex, or about **US$18.4 per barrel**. Opex is about US$12 per barrel. In our simplified fiscal model (10% royalty, 50% tax on profits, capex written off over 5 years), the field earns an NPV at 10% of about **US$360 million** at US$70 oil, an IRR of about 17%, and breaks even near US$54. Real terms, such as Nigeria's PIA regime, are more complex."
+    },
+    {
+      "title": "Risks and the tornado chart",
+      "body": "Numbers without risks are a sales pitch. List the big uncertainties and test each one. In our model: oil price ±US$20 swings NPV from about -US$90m to +US$790m; 30% lower reserves cuts it to about US$120m; 30% capex overrun to about US$100m; 30% higher opex to about US$270m. Plot these as bars, widest at the top: a **tornado chart**. Then add risks you cannot easily model: security and crude theft, community relations, regulatory delays, HSE. Analogy: a weather forecast that shows the range, not just the most likely temperature."
+    },
+    {
+      "title": "The mock interview: tell it in two minutes",
+      "body": "Interviewers love 'walk me through' questions: \"How would you evaluate this discovery?\" or \"Is this project worth doing?\" Use a simple structure. **Frame**: restate the question and your approach. **Numbers**: volumes, rate, wells, capex, NPV, breakeven, rounded. **Risks**: the top two or three and how to reduce them. **Recommendation**: a clear next step, such as \"proceed to concept select, but drill one more appraisal well first\". Speak in round numbers, state your assumptions, and admit what you do not know. Calm structure beats perfect detail."
+    },
+    {
+      "title": "Your 90-day roadmap",
+      "body": "**Days 1-30**: finish the bonus days (Python toolkit, OT security, interview mastery), practise aptitude tests daily in the **Practice tab** (1,000+ questions and timed mock tests), and rebuild your CV. **Days 31-60**: build one portfolio project on public data (Volve, Sodir FactPages, UK NSTA, NUPRC reports), join SPE or NAPE student or young professional events, and apply to 15-30 well-targeted roles. **Days 61-90**: mock interviews weekly, assessment centre practice, follow-ups, and a log of applications, test scores and feedback. Treat your job search like a project with KPIs."
+    }
+  ],
+  "dives": [
+    {
+      "name": "End-to-end field screening",
+      "analogy": "Like a doctor's full check-up: each test (blood, heart, lungs) is simple, but the diagnosis comes from seeing them together.",
+      "how": [
+        "Geology: confirm source, reservoir, trap and seal; note the biggest subsurface uncertainty (area, net pay, compartments).",
+        "Volumes: compute STOIIP with low, mid and high cases, then apply a recovery factor to get reserves or resources.",
+        "Wells and profile: choose well count and type, plateau rate (about 10-15% of reserves per year) and decline.",
+        "Facilities and export: pick a concept (tie-back, platform, FPSO, onshore plant) and how oil and gas reach market.",
+        "Economics: build yearly cash flow (revenue minus royalty, opex, capex and tax) and compute NPV, IRR and breakeven price.",
+        "Risks and decision: run sensitivities, list non-technical risks, and recommend the next stage-gate action."
+      ],
+      "thinking": "A pro first asks: \"What is the one number that most changes the answer?\" Then they spend time and money reducing that uncertainty, often with an appraisal well, before committing billions at FID.",
+      "risks": "Optimism stacked at every step (high area, high porosity, high recovery, low cost), ignoring the export route or gas disposal, forgetting fiscal terms, and treating mid-case numbers as certain.",
+      "best": "Use ranges, document every assumption, get independent peer review, compare with analogue fields, and present a clear recommendation with the conditions that would change it."
+    },
+    {
+      "name": "Sensitivity analysis and the tornado chart",
+      "analogy": "Like testing a recipe by changing one ingredient at a time (more salt, less sugar) to see which one ruins the dish.",
+      "how": [
+        "Start from the base case NPV (here about US$360m at US$70 oil).",
+        "Move one input at a time to a realistic low and high value: price, reserves, capex, opex, start-up date.",
+        "Record the NPV for each low and high case.",
+        "Sort the inputs by the width of their NPV swing and draw horizontal bars, widest at the top: the tornado.",
+        "Focus effort on the top bars: hedge price, appraise reserves, tighten cost estimates, protect the schedule."
+      ],
+      "thinking": "Pros use the tornado to decide where to spend effort and money. If reserves dominate, another appraisal well may have high value of information; if price dominates, they look at breakeven and resilience at low prices.",
+      "risks": "Choosing unrealistically narrow ranges, ignoring links between inputs (high price often comes with high costs), and forgetting delay, which hurts NPV badly because money arrives later.",
+      "best": "Use ranges based on analogues and history, add a schedule-delay case, and pair the tornado with a few full scenarios (low, base, high) that change linked inputs together."
+    },
+    {
+      "name": "Mock interview talk drill",
+      "analogy": "Like a pilot's checklist: under stress you do not improvise, you follow a practised sequence that you trust.",
+      "how": [
+        "Set a 2-minute timer and record yourself on your phone answering: \"Walk me through how you would evaluate this discovery.\"",
+        "Use Frame, Numbers, Risks, Recommendation. Say round numbers: 230 million barrels in place, about 80 million recoverable, 30,000 bbl/d, US$1.5 billion, NPV about US$360m, breakeven mid-50s.",
+        "Play it back. Count filler words, check that every number has a unit, and check that you ended with a clear recommendation.",
+        "Repeat with a behavioural question (\"Tell me about a time you solved a hard problem\") and an HSE question (\"What does process safety mean to you?\").",
+        "Do it three times this week; then practise with a friend acting as a tough interviewer."
+      ],
+      "thinking": "Interviewers are testing whether you can think clearly, use the vocabulary correctly, stay honest about assumptions and be safe and commercial at the same time. Structure shows all four.",
+      "risks": "Memorising a script word for word, drowning the listener in detail, inventing numbers you cannot defend, and forgetting to mention safety or risks.",
+      "best": "Practise aloud, keep answers to about two minutes, use the interviewer's words, and when unsure say what you would check and how. Bonus Day 33 covers behavioural and case questions in depth."
+    }
+  ],
+  "story": {
+    "title": "Guyana's Liza: discovery to first oil in under five years (2015-2019)",
+    "body": "In May 2015, an ExxonMobil-led group (with Hess and CNOOC) discovered the Liza field in deep water off Guyana, a country with no oil production. Deepwater projects often take close to a decade from discovery to first oil. The partners approved Liza Phase 1 in 2017 and started production in December 2019 through the leased FPSO Liza Destiny, designed for about 120,000 bbl/d. ExxonMobil cited a breakeven of around US$35 per barrel. Later phases reused a standard FPSO design, and Guyana produced more than 600,000 bbl/d in 2024. Lesson: good rock, a simple repeatable concept, fast decisions and clear fiscal terms create enormous value."
+  },
+  "hunt": "A colleague's screening slide for Field A reads: \"STOIIP = 4,000 m x 2,500 m x 50 m (gross thickness) x 0.22 x 6.29 = 692 million barrels. Reserves = 692 million barrels. Cash flow total: US$12 billion, so NPV = US$12 billion. Strongly recommend immediate FID.\" What is the problem?\n\nAnswer: Several errors stack up. Gross thickness was used instead of net pay. Water saturation (x 0.70) and the formation volume factor (/1.25) are missing, inflating in-place volume. Reserves are not STOIIP: a recovery factor (here about 35%) must be applied. Summing cash flows without discounting is not NPV. And no risks or sensitivities are shown. The honest answer is about 232 million barrels in place, about 81 million recoverable, and an NPV in the hundreds of millions, with risks to address before FID.",
+  "lab": {
+    "title": "Evaluate Field A end to end",
+    "goal": "Take a discovery from rock properties to a two-minute investment recommendation, using every skill from the course.",
+    "steps": [
+      "Volumes: compute STOIIP from area 4 km x 2.5 km, net pay 30 m, porosity 22%, water saturation 30%, Bo 1.25 (1 m3 = 6.29 bbl).",
+      "Reserves and profile: apply a 35% recovery factor and set a plateau at about 13-14% of reserves per year; convert to bbl/d and estimate producer count at about 3,750 bbl/d per well.",
+      "Costs: 12 wells at US$50m plus US$900m facilities; compute unit development cost per barrel.",
+      "Per-barrel economics at US$70 oil: subtract 10% royalty, US$12 opex and capex per barrel, then 50% tax.",
+      "Sensitivities: rank price ±US$20, reserves -30%, capex +30% and opex +30% by impact (use the Tech edge script).",
+      "Write and speak a two-minute recommendation using Frame, Numbers, Risks, Recommendation."
+    ],
+    "numbers": [
+      {
+        "label": "STOIIP",
+        "calc": "4,000 x 2,500 x 30 = 300 million m3 x 0.22 x 0.70 / 1.25 = 37.0 million m3 x 6.29 = about 232 million stb",
+        "explain": "Net rock volume times porosity gives pore space; times oil saturation gives oil volume underground; dividing by Bo converts to surface barrels."
+      },
+      {
+        "label": "Reserves, plateau and wells",
+        "calc": "232 x 0.35 = about 81 MMbbl;  11 MMbbl/yr / 365 = about 30,000 bbl/d;  30,000 / 3,750 = 8 producers",
+        "explain": "About 81 million barrels recoverable, produced at about 30,000 bbl/d plateau by 8 producers, supported by about 4 water injectors."
+      },
+      {
+        "label": "Unit development cost",
+        "calc": "(12 x US$50m + US$900m) / 81 MMbbl = US$1,500m / 81 = about US$18.4/bbl",
+        "explain": "Capex per barrel is a quick test of competitiveness: under about US$20/bbl is respectable for an offshore development."
+      },
+      {
+        "label": "After-tax margin per barrel at US$70",
+        "calc": "70 - 7 royalty - 12 opex - 18.4 capex = 32.6 pre-tax;  x 50% after tax = about US$16.3/bbl;  x 81 MMbbl = about US$1.3bn",
+        "explain": "About US$1.3 billion undiscounted. Because most cash arrives years after the capex, the NPV at 10% is much lower: about US$360 million in the model."
+      }
+    ],
+    "answer": "Field A holds about 232 million stb in place and about 81 million barrels of reserves, produced at about 30,000 bbl/d from 8 producers and 4 injectors. Capex is about US$1.5 billion (US$18.4/bbl). At US$70 oil the simplified model gives NPV10 of about US$360m, IRR about 17% and a breakeven near US$54. The tornado shows price as the largest swing, followed by reserves and capex. A sound recommendation: attractive but not robust at low prices, so drill one more appraisal well to firm up reserves (high value of information), get firm quotes on capex, and check tie-back options before FID."
+  },
+  "tech": {
+    "title": "Tech edge: a full-field model in 25 lines",
+    "why": "This is the core of what a planning engineer or petroleum economist does daily in tools like spreadsheets, Petrel-linked workflows and commercial economics software. A programmer who can build a transparent, testable field model, link it to real data (Sodir FactPages, UK NSTA, Texas RRC) and run hundreds of scenarios quickly is valuable in planning, M&A and portfolio teams. A model like this is also an excellent interview portfolio piece.",
+    "lang": "python",
+    "code": "# Hypothetical \"Field A\": volumes -> profile -> cash flow -> NPV/IRR (all money in US$ million)\narea, h, phi, sw, bo, rf = 4000*2500, 30, 0.22, 0.30, 1.25, 0.35   # m2, m, -, -, rb/stb, -\nstoiip = area*h*phi*(1-sw)/bo*6.2898/1e6          # million stock-tank barrels\nreserves = stoiip*rf\ncapex = {0: 500, 1: 700, 2: 300}                  # spend before and at first oil\nplateau, decline, opex_bbl, royalty, tax = 11.0, 0.15, 12, 0.10, 0.50   # MMbbl/yr ~ 30,000 bbl/d\ndef cashflows(price):\n    cfs, left, q = [], reserves, plateau\n    for yr in range(25):\n        prod = 0 if yr < 2 else min(left, q if yr < 5 else q*(1-decline)**(yr-4))\n        left -= prod\n        rev = prod*price; net = rev*(1-royalty) - prod*opex_bbl\n        deduct = sum(capex.values())/5 if 2 <= yr < 7 else 0      # capex written off over 5 years\n        cfs.append(net - max(net - deduct, 0)*tax - capex.get(yr, 0))\n    return cfs\nnpv = lambda cfs, r: sum(c/(1+r)**t for t, c in enumerate(cfs))\ndef irr(cfs, lo=-0.9, hi=1.0):\n    for _ in range(100):\n        mid = (lo+hi)/2; lo, hi = (mid, hi) if npv(cfs, mid) > 0 else (lo, mid)\n    return mid\nprint(f\"STOIIP {stoiip:.0f} MMstb, reserves {reserves:.0f} MMbbl, capex/bbl ${sum(capex.values())/reserves:.1f}\")\nfor p in (50, 70, 90):\n    c = cashflows(p); print(f\"${p}/bbl: NPV10 = ${npv(c, 0.10):,.0f}m, IRR = {irr(c):.0%}\")\nbe = next(p for p in range(20, 150) if npv(cashflows(p), 0.10) > 0)\nprint(f\"Breakeven price (NPV10 = 0): about ${be}/bbl\")",
+    "explain": "The script computes STOIIP and reserves from rock properties, builds a yearly profile (two development years with no production, three years of plateau at about 30,000 bbl/d, then 15% decline, capped at reserves), and calculates after-tax cash flow with royalty, opex, a 50% profit tax and capex written off over five years. It prints NPV10 and IRR at three prices and searches for the breakeven price. Extend it by looping over low/high cases to draw a tornado chart with matplotlib, or by adding a one-year delay to first oil."
+  },
+  "terms": [
+    {
+      "term": "Tornado chart",
+      "def": "A bar chart ranking uncertainties by how much each one swings a result such as NPV, with the widest bar on top.",
+      "use": "\"The tornado chart says reserves matter more than capex, so let's spend on an appraisal well, not on squeezing contractors.\""
+    },
+    {
+      "term": "Unit development cost",
+      "def": "Total development capex divided by the reserves it will produce, in US$ per barrel; a quick measure of capital efficiency.",
+      "use": "\"At about US$18 a barrel, the unit development cost is fine for a shallow-water project.\""
+    },
+    {
+      "term": "Value of information",
+      "def": "How much a piece of data (such as another appraisal well or seismic survey) is worth, based on how much it could improve a decision.",
+      "use": "\"Reserves dominate the uncertainty, so the value of information from one more appraisal well easily covers its cost.\""
+    },
+    {
+      "term": "Elevator pitch",
+      "def": "A short, clear summary (about 30 seconds to 2 minutes) of a project, recommendation or yourself, delivered so a busy listener gets the point.",
+      "use": "\"Give me the elevator pitch: volumes, NPV, biggest risk, and what you want from this committee.\""
+    },
+    {
+      "term": "Portfolio project",
+      "def": "A self-made, shareable piece of work (for example an analysis of public field data) that proves your skills to employers.",
+      "use": "\"Her portfolio project on Sodir production data got her the interview: it showed she understood decline and economics.\""
+    },
+    {
+      "term": "90-day plan",
+      "def": "A concrete plan of goals and actions for the next three months, used both in job hunting and to show an employer how you would start a new role.",
+      "use": "\"At the final interview, she walked the manager through her 90-day plan for the surveillance team.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A screening uses gross thickness, no water saturation and no Bo, and calls the result 'reserves'. What is the overall effect?",
+      "options": [
+        "The volume is roughly right",
+        "The volume is understated",
+        "Reserves are heavily overstated because several factors that reduce volume are missing and no recovery factor is applied",
+        "Only the NPV is affected, not the volumes"
+      ],
+      "answer": 2,
+      "why": "Net pay, oil saturation and Bo all reduce the in-place volume, and recovery factor turns in-place into recoverable. Missing all of them can inflate reserves several times over."
+    },
+    {
+      "q": "The tornado chart for a project shows reserves uncertainty as the widest bar. What is the most sensible next step?",
+      "options": [
+        "Gather more reservoir information, such as an appraisal well, before FID",
+        "Ignore it, because price is always the main risk",
+        "Cut the facilities budget",
+        "Take FID immediately to lock in costs"
+      ],
+      "answer": 0,
+      "why": "When reserves dominate uncertainty, data that narrows the range (appraisal well, better seismic) has high value of information and protects a multi-billion-dollar decision."
+    },
+    {
+      "q": "Field A's undiscounted after-tax cash is about US$1.3 billion, but its NPV10 is about US$360 million. Why the big difference?",
+      "options": [
+        "The model contains an error",
+        "Taxes are applied twice",
+        "Royalty is subtracted after discounting",
+        "Most cash arrives many years after the capex, and discounting reduces the value of later money"
+      ],
+      "answer": 3,
+      "why": "With capex up front and production over 15-20 years, each later dollar is worth much less today at 10% a year. This is why schedule delays also hurt NPV."
+    },
+    {
+      "q": "In a mock interview you are asked to evaluate a discovery but are unsure of the fiscal terms. What should you do?",
+      "options": [
+        "Invent precise terms so you sound confident",
+        "State a simple assumption clearly, show how it affects the answer, and say what you would check",
+        "Refuse to answer without data",
+        "Skip the economics entirely"
+      ],
+      "answer": 1,
+      "why": "Interviewers reward clear, honest assumptions and structured thinking. Inventing facts or freezing both score poorly."
+    },
+    {
+      "q": "Which 90-day job-search plan is strongest?",
+      "options": [
+        "Apply to 300 random jobs with the same CV in week one",
+        "Wait for a graduate programme to be advertised, then start preparing",
+        "Daily timed aptitude practice, one portfolio project on public data, targeted applications with tailored CVs, networking and weekly mock interviews, tracked with numbers",
+        "Focus only on coding skills and ignore industry knowledge"
+      ],
+      "answer": 2,
+      "why": "Combining test practice, evidence of skills, targeted applications and interview rehearsal, and tracking progress, covers every filter in the hiring funnel."
+    }
+  ],
+  "talk": {
+    "scenario": "Mock interview, final round. The panel chair says: \"Here is a discovery: 4 by 2.5 kilometres, 30 metres net pay, 22% porosity, 30% water saturation, Bo 1.25, shallow water. Walk us through how you would evaluate it, in two minutes.\"",
+    "model": "I'd work from rock to money. Volumetrics give about 230 million stock-tank barrels in place; with a waterflood and a 35% recovery factor, roughly 80 million barrels recoverable. Producing about 13% a year at plateau gives around 30,000 barrels a day from about 8 producers and 4 injectors. With about US$1.5 billion of capex, roughly US$18 a barrel, opex near US$12 and simplified fiscal terms, I estimate an NPV at 10% of about US$360 million at US$70 oil, an IRR around 17% and a breakeven in the mid-50s. The biggest swings are oil price and reserves, so before FID I'd recommend another appraisal well, firm cost quotes, a check of tie-back options, and early work on community, security and HSE risks."
+  },
+  "reflect": "Write your personal 90-day roadmap: three targets for each month (for example: mock test score, number of tailored applications, portfolio milestone). Then record yourself giving the two-minute Field A answer and note one thing to improve."
+}

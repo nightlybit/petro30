@@ -1,0 +1,1366 @@
+{
+ "category": "tech-upstream",
+ "title": "Technical: upstream",
+ "group": "Industry",
+ "about": "Upstream technical knowledge used in graduate trainee tests and technical interviews at IOCs, NOCs and service companies: geology, rock and fluid properties, units, exploration, logs, volumetrics and reserves, reservoir engineering, drilling, well control, completions, production and offshore.",
+ "tips": [
+  "Write down the formula before plugging in numbers: P = 0.052 x MW x TVD, STOIIP = 7,758 x A x h x phi x (1 - Sw) / Bo.",
+  "Always use TVD, not measured depth, for hydrostatic pressure.",
+  "Sanity-check units: a cubic metre is bigger than a barrel; 6,000 scf of gas is about 1 boe; M = thousand, MM = million.",
+  "Oil in place is never all recoverable: multiply by a recovery factor, and remember Bo shrinks reservoir barrels to stock-tank barrels.",
+  "If two options look similar, look for the classic mistake (forgot to divide by Bo, forgot to halve two-way time, used Sw instead of 1 - Sw)."
+ ],
+ "seconds": 75,
+ "questions": [
+  {
+   "id": "up-001",
+   "type": "mcq",
+   "level": 1,
+   "q": "Which rock is the most common source rock for oil and gas?",
+   "options": [
+    "Clean quartz sandstone",
+    "Granite",
+    "Rock salt (halite)",
+    "Organic-rich shale"
+   ],
+   "answer": 3,
+   "why": "A source rock is fine-grained rock rich in organic matter (kerogen), usually dark shale or marl laid down in low-oxygen water. Sandstone is a typical reservoir, salt a typical seal, and granite is igneous rock with no organic matter.",
+   "day": 2
+  },
+  {
+   "id": "up-002",
+   "type": "mcq",
+   "level": 1,
+   "q": "In a petroleum system, what is the job of the seal (cap rock)?",
+   "options": [
+    "Stop oil and gas leaking upward out of the trap",
+    "Store the oil and gas in its pore spaces",
+    "Generate oil when it is heated",
+    "Carry oil sideways from the source to the trap"
+   ],
+   "answer": 0,
+   "why": "The seal is a low-permeability layer (shale, salt, tight carbonate) sitting above the reservoir like a lid on a pot. Storing is the reservoir's job, generating is the source rock's job and carrying is the migration pathway's job.",
+   "day": 2
+  },
+  {
+   "id": "up-003",
+   "type": "mcq",
+   "level": 2,
+   "q": "Roughly what temperature range is called the 'oil window', where kerogen generates most of its oil?",
+   "options": [
+    "About 0-30 °C",
+    "About 200-300 °C",
+    "About 60-120 °C",
+    "Above 500 °C"
+   ],
+   "answer": 2,
+   "why": "Kerogen needs gentle cooking over millions of years. Most oil forms at roughly 60-120 °C (typically 2-4 km deep). Colder rock is immature; much hotter rock 'overcooks' the oil into gas (the gas window) and eventually graphite-like residue.",
+   "day": 2
+  },
+  {
+   "id": "up-004",
+   "type": "mcq",
+   "level": 1,
+   "q": "An anticline is:",
+   "options": [
+    "A U-shaped downward fold of rock layers",
+    "An arch-shaped upward fold of rock layers",
+    "A vertical crack along which rocks have moved",
+    "A buried river channel filled with sand"
+   ],
+   "answer": 1,
+   "why": "An anticline is an upside-down bowl; oil and gas, being lighter than water, float up into its crest, making it the classic structural trap. A downward fold is a syncline; a crack with movement is a fault.",
+   "day": 2
+  },
+  {
+   "id": "up-005",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which of these is a stratigraphic trap rather than a structural trap?",
+   "options": [
+    "A sandstone that thins out (pinches out) into surrounding shale",
+    "An anticline sealed by shale",
+    "A tilted fault block sealed against shale",
+    "Reservoir beds bent upward against a rising salt dome"
+   ],
+   "answer": 0,
+   "why": "Stratigraphic traps come from changes in the rock itself (pinch-outs, reefs, unconformities). Anticlines, fault traps and salt-dome traps are created by deformation of the layers, so they are structural.",
+   "day": 2
+  },
+  {
+   "id": "up-006",
+   "type": "mcq",
+   "level": 3,
+   "q": "Which kerogen type is mainly gas-prone, typically formed from land plant (woody) material?",
+   "options": [
+    "Type I",
+    "Type II",
+    "Type IV",
+    "Type III"
+   ],
+   "answer": 3,
+   "why": "Type I (lake algae) and Type II (marine plankton) are oil-prone. Type III, from terrestrial plants and coals, mainly yields gas. Type IV is inert, oxidised material that generates almost nothing.",
+   "day": 2
+  },
+  {
+   "id": "up-007",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which order correctly describes how an oil accumulation forms?",
+   "options": [
+    "Reservoir forms -> organic matter buried -> seal forms -> oil generated in the reservoir",
+    "Oil migrates -> organic matter matures -> trapped -> source rock buried",
+    "Seal forms -> oil matures in the seal -> migrates downward into the reservoir",
+    "Organic matter buried -> matured by heat -> migrates -> trapped in reservoir under a seal"
+   ],
+   "answer": 3,
+   "why": "The petroleum system runs source -> maturation -> migration -> accumulation. Timing matters: the trap and seal must exist before (or while) the oil migrates, or the oil escapes.",
+   "day": 2
+  },
+  {
+   "id": "up-008",
+   "type": "mcq",
+   "level": 3,
+   "q": "In the Niger Delta, the main oil-bearing reservoir sandstones belong to which formation?",
+   "options": [
+    "Akata Formation",
+    "Benin Formation",
+    "Bima Formation",
+    "Agbada Formation"
+   ],
+   "answer": 3,
+   "why": "The Niger Delta has three stacked units: the deep marine Akata shale (main source, often overpressured), the paralic Agbada sand-shale sequence (main reservoirs, trapped by growth faults and rollover anticlines), and the shallow continental Benin sands (mostly fresh water). Bima is an inland Cretaceous sandstone, not a Delta unit.",
+   "day": 2
+  },
+  {
+   "id": "up-009",
+   "type": "mcq",
+   "level": 1,
+   "q": "Porosity is:",
+   "options": [
+    "The ability of a rock to let fluids flow through it",
+    "The fraction of the pore space filled with water",
+    "The fraction of a rock's volume that is pore space",
+    "The weight of rock per unit volume"
+   ],
+   "answer": 2,
+   "why": "Porosity measures storage (how much 'sponge hole' space there is), usually 5-30% in reservoirs. The ability to flow is permeability, the water fraction is water saturation, and weight per volume is density.",
+   "day": 3
+  },
+  {
+   "id": "up-010",
+   "type": "mcq",
+   "level": 1,
+   "q": "In what unit is reservoir permeability usually quoted?",
+   "options": [
+    "Pascals (Pa)",
+    "Porosity units (p.u.)",
+    "Barrels per day (bbl/d)",
+    "Millidarcies (mD)"
+   ],
+   "answer": 3,
+   "why": "Permeability is measured in darcies; reservoir rock is usually tens to thousands of millidarcies, while shale is in nanodarcies. Pascals measure pressure and bbl/d measures flow rate.",
+   "day": 3
+  },
+  {
+   "id": "up-011",
+   "type": "mcq",
+   "level": 1,
+   "q": "A reservoir zone has water saturation 25% and no free gas. What is its oil saturation?",
+   "options": [
+    "25%",
+    "100%",
+    "75%",
+    "Cannot be known without the porosity"
+   ],
+   "answer": 2,
+   "why": "Saturations of all fluids in the pores add up to 100%: So + Sw + Sg = 1. So So = 1 - 0.25 - 0 = 0.75. Porosity tells you how big the pore space is, not how it is shared.",
+   "day": 3
+  },
+  {
+   "id": "up-012",
+   "type": "mcq",
+   "level": 2,
+   "q": "A crude oil has a specific gravity of 0.85 at 60 °F. What is its API gravity (API = 141.5/SG - 131.5)?",
+   "options": [
+    "16.5°",
+    "85.0°",
+    "46.5°",
+    "35.0°"
+   ],
+   "answer": 3,
+   "why": "141.5 / 0.85 = 166.5; 166.5 - 131.5 = 35.0° API, a medium-light crude. Remember the scale runs backwards: lighter oil (lower SG) has a higher API gravity, and water (SG 1.0) is exactly 10° API.",
+   "day": 3
+  },
+  {
+   "id": "up-013",
+   "type": "mcq",
+   "level": 2,
+   "q": "What is the specific gravity of a 40° API crude?",
+   "options": [
+    "0.400",
+    "0.825",
+    "1.213",
+    "0.954"
+   ],
+   "answer": 1,
+   "why": "Rearrange: SG = 141.5 / (API + 131.5) = 141.5 / 171.5 = 0.825. Water is 10° API (SG 1.0), so any oil above 10° API floats on water.",
+   "day": 3
+  },
+  {
+   "id": "up-014",
+   "type": "mcq",
+   "level": 1,
+   "q": "A crude described as 'sour' is one that:",
+   "options": [
+    "Has a high API gravity",
+    "Contains a lot of dissolved gas",
+    "Has a high sulphur content",
+    "Has a high wax content"
+   ],
+   "answer": 2,
+   "why": "Sweet/sour is about sulphur (roughly above 0.5 wt% sulphur is called sour, often with H2S). Sour crude needs more refinery treatment and sells at a discount. Light/heavy is about API gravity, a separate property.",
+   "day": 3
+  },
+  {
+   "id": "up-015",
+   "type": "mcq",
+   "level": 2,
+   "q": "A well produces 10,000 stock-tank barrels of oil per day. The oil formation volume factor Bo is 1.25 rb/STB. How many reservoir barrels per day are being withdrawn from the reservoir?",
+   "options": [
+    "12,500 rb/d",
+    "8,000 rb/d",
+    "10,000 rb/d",
+    "1,250 rb/d"
+   ],
+   "answer": 0,
+   "why": "Bo converts surface barrels to reservoir barrels: oil at reservoir conditions holds dissolved gas and is swollen. Reservoir volume = 10,000 x 1.25 = 12,500 rb/d. Dividing (8,000) is the classic mistake; at the surface the oil shrinks, it does not grow.",
+   "day": 3
+  },
+  {
+   "id": "up-016",
+   "type": "mcq",
+   "level": 2,
+   "q": "What is the bubble point pressure of a reservoir oil?",
+   "options": [
+    "The pressure at which the oil starts to boil at surface conditions",
+    "The highest pressure the reservoir can safely hold",
+    "The pressure at which dissolved gas first starts to come out of solution as the pressure falls",
+    "The pressure at which water first appears in the well"
+   ],
+   "answer": 2,
+   "why": "Above the bubble point the oil is 'undersaturated' with all its gas dissolved, like a sealed soda bottle. Once pressure drops below it, gas bubbles form, which changes flow behaviour and often lowers oil recovery.",
+   "day": 3
+  },
+  {
+   "id": "up-017",
+   "type": "mcq",
+   "level": 3,
+   "q": "In a retrograde gas-condensate reservoir, what happens when the reservoir pressure falls below the dew point?",
+   "options": [
+    "Liquid condensate drops out in the reservoir, and much of it can stay trapped in the rock",
+    "Oil turns into gas, increasing liquid recovery",
+    "Water begins to vaporise into the gas",
+    "The gas becomes heavier and turns into crude oil in the tanks"
+   ],
+   "answer": 0,
+   "why": "Condensate fluids are gas in the reservoir but 'rain out' liquid when pressure drops below the dew point. That liquid wets the rock near the well (condensate banking), cutting gas flow and leaving valuable liquids behind. Operators often cycle gas to keep pressure up.",
+   "day": 3
+  },
+  {
+   "id": "up-018",
+   "type": "mcq",
+   "level": 3,
+   "q": "Relative permeability describes:",
+   "options": [
+    "How easily one fluid flows when other fluids share the pore space, as a fraction of the rock's absolute permeability",
+    "The permeability of one rock compared with a standard sandstone",
+    "The change in permeability with depth",
+    "The permeability measured in the lab compared with the permeability from a well test"
+   ],
+   "answer": 0,
+   "why": "When oil and water share pores, each gets in the other's way. Relative permeability (0 to 1) scales the absolute permeability for each fluid at a given saturation, and it drives how fast water breaks through in a waterflood.",
+   "day": 3
+  },
+  {
+   "id": "up-019",
+   "type": "mcq",
+   "level": 1,
+   "q": "How many US gallons are in one barrel of oil?",
+   "options": [
+    "55",
+    "42",
+    "35",
+    "159"
+   ],
+   "answer": 1,
+   "why": "One oil barrel = 42 US gallons = about 159 litres. The 55-gallon drum is a different container; 159 is the litre figure.",
+   "day": 4
+  },
+  {
+   "id": "up-020",
+   "type": "mcq",
+   "level": 2,
+   "q": "A field produces 100,000 bbl/d. Roughly how much is that in cubic metres per day (1 bbl = 0.159 m³)?",
+   "options": [
+    "About 629,000 m³/d",
+    "About 1,590 m³/d",
+    "About 4,200,000 m³/d",
+    "About 15,899 m³/d"
+   ],
+   "answer": 3,
+   "why": "100,000 x 0.159 = about 15,899 m³/d. Multiplying by 6.29 (the bbl-per-m³ factor) gives 629,000, the reverse conversion. Quick check: a cubic metre is bigger than a barrel, so the number of m³ must be smaller.",
+   "day": 4
+  },
+  {
+   "id": "up-021",
+   "type": "mcq",
+   "level": 2,
+   "q": "Using the common convention 6,000 scf of gas = 1 barrel of oil equivalent (boe), how much is 60 MMscf/d of gas in boe/d?",
+   "options": [
+    "360,000 boe/d",
+    "10,000 boe/d",
+    "1,000 boe/d",
+    "100,000 boe/d"
+   ],
+   "answer": 1,
+   "why": "60 MMscf/d = 60,000,000 scf/d; divided by 6,000 scf/boe = 10,000 boe/d. The 6 Mcf/boe factor is based on heat content (about 5.8 MMBtu per barrel vs about 1 MMBtu per Mcf), not on value.",
+   "day": 4
+  },
+  {
+   "id": "up-022",
+   "type": "mcq",
+   "level": 1,
+   "q": "In gas units, 'Mcf' means:",
+   "options": [
+    "One million cubic feet",
+    "One thousand cubic metres",
+    "One thousand cubic feet",
+    "One million cubic metres"
+   ],
+   "answer": 2,
+   "why": "The oil industry uses Roman numerals: M = thousand, MM = million. So Mcf = 1,000 cubic feet and MMcf = 1 million cubic feet. Bcf = billion and Tcf = trillion.",
+   "day": 4
+  },
+  {
+   "id": "up-023",
+   "type": "mcq",
+   "level": 2,
+   "q": "A reservoir pressure is 5,000 psi. Roughly what is that in bar (1 bar = 14.5 psi)?",
+   "options": [
+    "About 345 bar",
+    "About 72,500 bar",
+    "About 34,500 bar",
+    "About 3,450 bar"
+   ],
+   "answer": 0,
+   "why": "5,000 / 14.5 = about 345 bar. 72,500 comes from multiplying instead of dividing. 34,500 is the value in kPa (5,000 x 6.895), a different unit.",
+   "day": 4
+  },
+  {
+   "id": "up-024",
+   "type": "mcq",
+   "level": 3,
+   "q": "A crude has an API gravity of 33° (SG = 141.5/164.5 = 0.860). About how many barrels are in one metric tonne of it? (1 m³ = 6.29 bbl)",
+   "options": [
+    "About 6.3 bbl",
+    "About 8.6 bbl",
+    "About 7.3 bbl",
+    "About 5.4 bbl"
+   ],
+   "answer": 2,
+   "why": "One tonne = 1,000 kg; volume = 1,000 / 860 kg/m³ = 1.163 m³; x 6.29 = about 7.3 bbl. 6.3 bbl assumes the oil weighs the same as water; 5.4 comes from multiplying by SG instead of dividing. Lighter crudes have more barrels per tonne.",
+   "day": 4
+  },
+  {
+   "id": "up-025",
+   "type": "mcq",
+   "level": 2,
+   "q": "Seismic reflections are produced where there is a change in:",
+   "options": [
+    "Acoustic impedance (rock density x sound velocity)",
+    "Rock age only",
+    "Magnetic field strength",
+    "Rock colour"
+   ],
+   "answer": 0,
+   "why": "Sound echoes back wherever acoustic impedance changes between layers, for example shale over gas-filled sand. Age, colour and magnetism do not create seismic reflections; impedance contrast does.",
+   "day": 7
+  },
+  {
+   "id": "up-026",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which list goes from the broadest exploration concept to the most mature, drill-ready one?",
+   "options": [
+    "Prospect -> lead -> play",
+    "Play -> lead -> prospect",
+    "Lead -> play -> prospect",
+    "Play -> prospect -> lead"
+   ],
+   "answer": 1,
+   "why": "A play is a regional idea (e.g. 'deepwater turbidite sands in this basin'). A lead is a possible trap needing more data. A prospect is a mapped, risked trap ready to drill.",
+   "day": 7
+  },
+  {
+   "id": "up-027",
+   "type": "mcq",
+   "level": 2,
+   "q": "A prospect has these chances: source 0.8, reservoir 0.7, trap 0.6, seal 0.9. What is its geological chance of success?",
+   "options": [
+    "About 75%",
+    "About 30%",
+    "About 60%",
+    "About 3%"
+   ],
+   "answer": 1,
+   "why": "Every element must work, so the probabilities multiply: 0.8 x 0.7 x 0.6 x 0.9 = 0.3024, about 30%. Averaging the numbers (75%) or taking the weakest link (60%) overstates the chance.",
+   "day": 7
+  },
+  {
+   "id": "up-028",
+   "type": "mcq",
+   "level": 2,
+   "q": "A seismic reflector appears at 2.0 seconds two-way time. If the average velocity to it is 2,500 m/s, how deep is it?",
+   "options": [
+    "5,000 m",
+    "1,250 m",
+    "2,500 m",
+    "1,000 m"
+   ],
+   "answer": 2,
+   "why": "Two-way time includes the trip down and back up, so depth = velocity x TWT / 2 = 2,500 x 2.0 / 2 = 2,500 m. Forgetting to halve gives 5,000 m.",
+   "day": 7
+  },
+  {
+   "id": "up-029",
+   "type": "mcq",
+   "level": 3,
+   "q": "A prospect has a 25% chance of success. Success is worth an NPV of US$400 million; a dry hole costs US$60 million. What is its expected monetary value (EMV)?",
+   "options": [
+    "+US$100 million",
+    "+US$55 million",
+    "+US$340 million",
+    "-US$5 million"
+   ],
+   "answer": 1,
+   "why": "EMV = Pc x success value - (1 - Pc) x failure cost = 0.25 x 400 - 0.75 x 60 = 100 - 45 = +US$55 million. 100 ignores the dry-hole risk; 340 subtracts the full dry-hole cost from the full success value.",
+   "day": 7
+  },
+  {
+   "id": "up-030",
+   "type": "mcq",
+   "level": 1,
+   "q": "On a well log, a high gamma ray reading usually indicates:",
+   "options": [
+    "Clean sandstone full of oil",
+    "Shale",
+    "Gas",
+    "Fresh water"
+   ],
+   "answer": 1,
+   "why": "Shales contain radioactive potassium, thorium and uranium in their clays, so gamma ray reads high. Clean sands and limestones read low. Gamma ray is the go-to log for telling shale from reservoir rock.",
+   "day": 8
+  },
+  {
+   "id": "up-031",
+   "type": "mcq",
+   "level": 1,
+   "q": "In a porous sandstone, a high deep-resistivity reading most likely suggests:",
+   "options": [
+    "Hydrocarbons in the pores",
+    "Salty formation water in the pores",
+    "A shale layer",
+    "A washed-out borehole"
+   ],
+   "answer": 0,
+   "why": "Salty water conducts electricity well (low resistivity); oil and gas do not (high resistivity). High resistivity in a porous, low-gamma zone is a classic pay indicator.",
+   "day": 8
+  },
+  {
+   "id": "up-032",
+   "type": "mcq",
+   "level": 3,
+   "q": "Using Archie's equation with a = 1, m = n = 2: Rw = 0.05 ohm-m, porosity = 25%, Rt = 20 ohm-m. What is the water saturation?",
+   "options": [
+    "4%",
+    "80%",
+    "40%",
+    "20%"
+   ],
+   "answer": 3,
+   "why": "Sw = [(a x Rw) / (phi^m x Rt)]^(1/n) = [0.05 / (0.0625 x 20)]^0.5 = (0.04)^0.5 = 0.20. 4% forgets the square root; 80% is the hydrocarbon saturation (1 - Sw), not Sw.",
+   "day": 8
+  },
+  {
+   "id": "up-033",
+   "type": "mcq",
+   "level": 2,
+   "q": "A density log reads 2.32 g/cc in a sandstone (matrix density 2.65 g/cc, fluid density 1.0 g/cc). What is the density porosity?",
+   "options": [
+    "12%",
+    "33%",
+    "88%",
+    "20%"
+   ],
+   "answer": 3,
+   "why": "phi = (matrix - bulk) / (matrix - fluid) = (2.65 - 2.32) / (2.65 - 1.0) = 0.33 / 1.65 = 0.20. The lower the bulk density, the more pore space. 12% uses 2.65 in the denominator alone; 33% forgets to divide.",
+   "day": 8
+  },
+  {
+   "id": "up-034",
+   "type": "mcq",
+   "level": 3,
+   "q": "On a combined neutron-density log in clean sandstone, a 'crossover' with density porosity much higher than neutron porosity usually indicates:",
+   "options": [
+    "Shale",
+    "Heavy oil",
+    "Gas",
+    "Tight, zero-porosity rock"
+   ],
+   "answer": 2,
+   "why": "Gas has low density (pushing density porosity up) and low hydrogen content (pushing neutron porosity down). The two curves cross: the classic gas effect. Shale does the opposite, with neutron reading higher than density.",
+   "day": 8
+  },
+  {
+   "id": "up-035",
+   "type": "mcq",
+   "level": 1,
+   "q": "A reservoir interval is 50 m thick, of which 30 m meets the cut-offs for reservoir quality. What is the net-to-gross ratio?",
+   "options": [
+    "1.7",
+    "0.6",
+    "0.4",
+    "20"
+   ],
+   "answer": 1,
+   "why": "Net-to-gross = net reservoir thickness / gross thickness = 30 / 50 = 0.6. 0.4 is the non-reservoir fraction; 1.7 inverts the ratio.",
+   "day": 8
+  },
+  {
+   "id": "up-036",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which tool or method directly measures formation pressure and can collect a reservoir fluid sample from an open hole?",
+   "options": [
+    "A gamma ray log",
+    "A caliper log",
+    "A mud weight check",
+    "A wireline formation tester (e.g. MDT/RFT-type tools)"
+   ],
+   "answer": 3,
+   "why": "A formation tester pushes a probe against the borehole wall to measure pressure and pull fluid samples. Pressure points at several depths give fluid gradients and contacts. Gamma ray reads radioactivity; a caliper measures hole size.",
+   "day": 8
+  },
+  {
+   "id": "up-037",
+   "type": "mcq",
+   "level": 2,
+   "q": "Area 640 acres, net pay 50 ft, porosity 20%, Sw 30%, Bo 1.2 rb/STB. Using STOIIP = 7,758 x A x h x phi x (1 - Sw) / Bo, what is the STOIIP?",
+   "options": [
+    "About 29.0 MMSTB",
+    "About 34.8 MMSTB",
+    "About 12.4 MMSTB",
+    "About 41.7 MMSTB"
+   ],
+   "answer": 0,
+   "why": "7,758 x 640 x 50 x 0.20 x 0.70 = 34.76 million reservoir bbl; / 1.2 = 29.0 MMSTB. The wrong options come from forgetting Bo (34.8), using Sw instead of (1 - Sw) (12.4), or multiplying by Bo (41.7).",
+   "day": 9
+  },
+  {
+   "id": "up-038",
+   "type": "mcq",
+   "level": 3,
+   "q": "A field covers 2 km x 3 km with 20 m net pay, 25% porosity, 20% Sw and Bo 1.3. Roughly what is the STOIIP in barrels (1 m³ = 6.29 bbl)?",
+   "options": [
+    "About 18.5 million bbl",
+    "About 151 million bbl",
+    "About 116 million bbl",
+    "About 37 million bbl"
+   ],
+   "answer": 2,
+   "why": "Rock volume = 6,000,000 m² x 20 m = 1.2 x 10^8 m³; x 0.25 x 0.8 = 2.4 x 10^7 m³ of oil at reservoir conditions; / 1.3 = 18.46 million m³; x 6.29 = about 116 million stock-tank bbl. 18.5 forgets to convert m³ to bbl; 151 forgets Bo.",
+   "day": 9
+  },
+  {
+   "id": "up-039",
+   "type": "mcq",
+   "level": 1,
+   "q": "A field has a STOIIP of 200 million barrels and an expected recovery factor of 35%. What are its estimated recoverable volumes?",
+   "options": [
+    "130 million barrels",
+    "235 million barrels",
+    "571 million barrels",
+    "70 million barrels"
+   ],
+   "answer": 3,
+   "why": "Recoverable = STOIIP x recovery factor = 200 x 0.35 = 70 MMbbl. Oil in place is never all recoverable; much stays stuck in the rock. 130 is the oil left behind.",
+   "day": 9
+  },
+  {
+   "id": "up-040",
+   "type": "mcq",
+   "level": 2,
+   "q": "In the oilfield STOIIP formula, where does the constant 7,758 come from?",
+   "options": [
+    "It is the number of cubic feet in one barrel",
+    "It converts psi to bar",
+    "It is the number of barrels in one acre-foot",
+    "It is the average US reservoir depth in feet"
+   ],
+   "answer": 2,
+   "why": "One acre = 43,560 ft² and one barrel = 5.615 ft³, so one acre-foot = 43,560 / 5.615 = about 7,758 bbl. That lets you put acres and feet straight into the formula and get barrels.",
+   "day": 9
+  },
+  {
+   "id": "up-041",
+   "type": "mcq",
+   "level": 1,
+   "q": "Under the SPE Petroleum Resources Management System (PRMS), what does '2P' reserves mean?",
+   "options": [
+    "Proved reserves only",
+    "Proved plus probable plus possible reserves",
+    "Twice the proved reserves",
+    "Proved plus probable reserves"
+   ],
+   "answer": 3,
+   "why": "1P = proved; 2P = proved + probable; 3P = proved + probable + possible. 2P is often used as the 'best estimate' in field planning and deals.",
+   "day": 9
+  },
+  {
+   "id": "up-042",
+   "type": "mcq",
+   "level": 2,
+   "q": "When probabilistic methods are used, proved (1P) reserves correspond to a quantity with at least what chance of being equalled or exceeded?",
+   "options": [
+    "50%",
+    "90%",
+    "10%",
+    "100%"
+   ],
+   "answer": 1,
+   "why": "Under PRMS, proved means 'reasonable certainty': at least a 90% probability that actual recovery will equal or exceed the estimate (P90). 2P matches P50 and 3P matches P10.",
+   "day": 9
+  },
+  {
+   "id": "up-043",
+   "type": "mcq",
+   "level": 2,
+   "q": "A discovery has been tested and found oil, but there is no approved development plan or market yet. Under PRMS its volumes are classed as:",
+   "options": [
+    "Proved reserves",
+    "Contingent resources",
+    "Prospective resources",
+    "Probable reserves"
+   ],
+   "answer": 1,
+   "why": "Reserves must be discovered, recoverable, commercial and committed to development. Discovered volumes held back by a contingency (no plan, no market, no approval) are contingent resources. Prospective resources are still undiscovered.",
+   "day": 9
+  },
+  {
+   "id": "up-044",
+   "type": "mcq",
+   "level": 2,
+   "q": "In 2004 Shell was fined by US and UK regulators after it:",
+   "options": [
+    "Caused a major oil spill in the North Sea",
+    "Reclassified a large share of its reported proved reserves as not meeting the 'proved' standard",
+    "Was found to have under-reported its profits",
+    "Lost an offshore platform in a fire"
+   ],
+   "answer": 1,
+   "why": "Shell cut its booked proved reserves by roughly a fifth in 2004 because volumes had been booked as proved without enough certainty. The chairman resigned and the company paid fines to the SEC and FSA. The lesson: reserves classification is a matter of trust and law, not optimism.",
+   "day": 9
+  },
+  {
+   "id": "up-045",
+   "type": "mcq",
+   "level": 2,
+   "q": "A company produced 120 million boe in a year and added 150 million boe of new proved reserves. What is its reserves replacement ratio?",
+   "options": [
+    "80%",
+    "125%",
+    "30%",
+    "270%"
+   ],
+   "answer": 1,
+   "why": "RRR = reserves added / production = 150 / 120 = 125%. Above 100% means the company found or booked more than it produced, so its reserve base grew. 80% inverts the ratio.",
+   "day": 9
+  },
+  {
+   "id": "up-046",
+   "type": "mcq",
+   "level": 3,
+   "q": "Using GIIP = 43,560 x A x h x phi x (1 - Sw) / Bg, with A = 1,000 acres, h = 30 ft, phi = 18%, Sw = 25% and Bg = 0.005 rcf/scf, what is the gas initially in place?",
+   "options": [
+    "About 0.88 MMscf",
+    "About 176 MMscf",
+    "About 11.8 Bcf",
+    "About 35.3 Bcf"
+   ],
+   "answer": 3,
+   "why": "43,560 x 1,000 x 30 x 0.18 x 0.75 = 176.4 million reservoir ft³; / 0.005 = 35,283,600,000 scf = about 35.3 Bcf. Gas expands hugely at the surface, so dividing by a small Bg makes the number much bigger. 176 MMscf forgets Bg; 0.88 MMscf multiplies by it.",
+   "day": 9
+  },
+  {
+   "id": "up-047",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which primary drive mechanism usually gives the LOWEST oil recovery factor?",
+   "options": [
+    "Strong water drive",
+    "Gas-cap drive",
+    "Solution-gas drive",
+    "Combination of water and gas-cap drive"
+   ],
+   "answer": 2,
+   "why": "In solution-gas drive the only energy is gas coming out of the oil, which soon flows ahead of the oil and wastes the pressure, often giving only about 5-30% recovery. A strong aquifer pushing in behind the oil typically recovers much more.",
+   "day": 10
+  },
+  {
+   "id": "up-048",
+   "type": "mcq",
+   "level": 2,
+   "q": "A reservoir at 8,000 ft has a normal pressure gradient of 0.465 psi/ft. What is its expected pore pressure?",
+   "options": [
+    "3,464 psi",
+    "17,204 psi",
+    "3,720 psi",
+    "8,465 psi"
+   ],
+   "answer": 2,
+   "why": "Pressure = gradient x depth = 0.465 x 8,000 = 3,720 psi. 3,464 psi uses the freshwater gradient (0.433); 0.465 psi/ft is typical of salty formation water.",
+   "day": 10
+  },
+  {
+   "id": "up-049",
+   "type": "mcq",
+   "level": 3,
+   "q": "A well declines exponentially with qi = 1,000 bbl/d and a nominal decline D = 0.20 per year. Using q = qi x e^(-Dt), what is the rate after 3 years?",
+   "options": [
+    "400 bbl/d",
+    "512 bbl/d",
+    "About 1,822 bbl/d",
+    "About 549 bbl/d"
+   ],
+   "answer": 3,
+   "why": "q = 1,000 x e^(-0.6) = 548.8 bbl/d. 400 comes from subtracting 20% of the initial rate each year (linear decline); 512 treats 0.20 as an effective annual decline (0.8³); 1,822 uses e^(+0.6).",
+   "day": 10
+  },
+  {
+   "id": "up-050",
+   "type": "mcq",
+   "level": 2,
+   "q": "A well produced 1,000 bbl/d at the start of the year and 800 bbl/d at the end. If the same effective annual decline continues, what will the rate be one year later?",
+   "options": [
+    "600 bbl/d",
+    "640 bbl/d",
+    "800 bbl/d",
+    "500 bbl/d"
+   ],
+   "answer": 1,
+   "why": "The effective decline is (1,000 - 800) / 1,000 = 20% per year. Next year: 800 x 0.8 = 640 bbl/d. Decline compounds like interest, so subtracting a fixed 200 bbl/d (giving 600) is wrong.",
+   "day": 10
+  },
+  {
+   "id": "up-051",
+   "type": "mcq",
+   "level": 3,
+   "q": "In Arps decline-curve analysis, what does a b-factor of 0 represent?",
+   "options": [
+    "Harmonic decline",
+    "Exponential decline",
+    "Hyperbolic decline with very slow flattening",
+    "No decline at all"
+   ],
+   "answer": 1,
+   "why": "Arps: b = 0 is exponential (constant percentage decline), b = 1 is harmonic, and 0 < b < 1 is hyperbolic. Shale wells often fit b values near or above 1 early in life, which can overstate reserves if extrapolated blindly.",
+   "day": 10
+  },
+  {
+   "id": "up-052",
+   "type": "mcq",
+   "level": 2,
+   "q": "A well produces 2,000 bbl/d with reservoir pressure 3,000 psi and flowing bottomhole pressure 2,000 psi. What is its productivity index?",
+   "options": [
+    "0.5 bbl/d/psi",
+    "0.67 bbl/d/psi",
+    "2 bbl/d/psi",
+    "1,000 bbl/d/psi"
+   ],
+   "answer": 2,
+   "why": "PI = q / (Pr - Pwf) = 2,000 / (3,000 - 2,000) = 2 bbl/d per psi of drawdown. 0.67 divides by Pr alone (2,000/3,000); 0.5 inverts the ratio.",
+   "day": 10
+  },
+  {
+   "id": "up-053",
+   "type": "mcq",
+   "level": 2,
+   "q": "A positive skin factor from a well test indicates:",
+   "options": [
+    "Damage near the wellbore that restricts flow",
+    "A stimulated well flowing better than expected",
+    "A gas cap above the oil zone",
+    "A strong aquifer supporting pressure"
+   ],
+   "answer": 0,
+   "why": "Skin measures extra pressure drop around the wellbore. Positive skin means damage (mud invasion, fines, scale); negative skin means stimulation (acid or fractures). Damage can often be fixed by acidizing.",
+   "day": 10
+  },
+  {
+   "id": "up-054",
+   "type": "mcq",
+   "level": 1,
+   "q": "Which rig type would you choose to drill an exploration well in 3,000 m of water?",
+   "options": [
+    "A jackup rig",
+    "A land rig on a barge",
+    "A swamp barge",
+    "A dynamically positioned drillship"
+   ],
+   "answer": 3,
+   "why": "Jackups stand on legs on the seabed and are limited to relatively shallow water (generally up to roughly 150 m). Ultra-deepwater work uses floating drillships or semisubmersibles held in place by thrusters (dynamic positioning). Swamp barges work in shallow inland waters such as the Niger Delta creeks.",
+   "day": 11
+  },
+  {
+   "id": "up-055",
+   "type": "mcq",
+   "level": 1,
+   "q": "What is the hydrostatic pressure at 10,000 ft TVD in a well full of 10 ppg mud? (P = 0.052 x MW x TVD)",
+   "options": [
+    "5,200 psi",
+    "520 psi",
+    "52,000 psi",
+    "1,000 psi"
+   ],
+   "answer": 0,
+   "why": "P = 0.052 x 10 x 10,000 = 5,200 psi. The 0.052 constant converts ppg x ft into psi. 520 psi and 52,000 psi are slips of a factor of ten.",
+   "day": 11
+  },
+  {
+   "id": "up-056",
+   "type": "mcq",
+   "level": 3,
+   "q": "A deviated well has a measured depth of 12,000 ft and a true vertical depth of 10,000 ft. The pore pressure at the bottom is 6,000 psi. What minimum mud weight balances it?",
+   "options": [
+    "About 9.6 ppg",
+    "About 8.3 ppg",
+    "About 13.8 ppg",
+    "About 11.5 ppg"
+   ],
+   "answer": 3,
+   "why": "Hydrostatic pressure depends on vertical height, so use TVD: MW = 6,000 / (0.052 x 10,000) = 11.54 ppg. Using MD gives 9.62 ppg, which would be dangerously underbalanced. In practice a small trip margin is added on top.",
+   "day": 11
+  },
+  {
+   "id": "up-057",
+   "type": "mcq",
+   "level": 2,
+   "q": "A well with MD 12,000 ft and TVD 9,000 ft is full of 11 ppg mud. What is the bottomhole hydrostatic pressure?",
+   "options": [
+    "5,148 psi",
+    "6,864 psi",
+    "4,290 psi",
+    "5,720 psi"
+   ],
+   "answer": 0,
+   "why": "Use TVD: 0.052 x 11 x 9,000 = 5,148 psi. Using MD gives 6,864 psi. A fluid column's pressure depends only on its vertical height, not on the length of a slanted hole.",
+   "day": 11
+  },
+  {
+   "id": "up-058",
+   "type": "mcq",
+   "level": 3,
+   "q": "A leak-off test at a casing shoe at 5,000 ft TVD uses 10 ppg mud and leak-off occurs at a surface pressure of 1,040 psi. What is the equivalent mud weight at leak-off?",
+   "options": [
+    "10.2 ppg",
+    "20.8 ppg",
+    "12.0 ppg",
+    "14.0 ppg"
+   ],
+   "answer": 3,
+   "why": "EMW = MW + P / (0.052 x TVD) = 10 + 1,040 / (0.052 x 5,000) = 10 + 4.0 = 14.0 ppg. This sets the top of the mud weight window for the next section: exceed it and you risk fracturing the formation and losing mud.",
+   "day": 11
+  },
+  {
+   "id": "up-059",
+   "type": "mcq",
+   "level": 3,
+   "q": "Differential sticking of the drill pipe is most likely when:",
+   "options": [
+    "Mud pressure greatly exceeds pore pressure across a permeable zone and the pipe is left stationary",
+    "The well is underbalanced in a shale",
+    "The bit is too sharp",
+    "Mud weight is lower than the pore pressure in a tight rock"
+   ],
+   "answer": 0,
+   "why": "High overbalance against a permeable sand pushes the pipe into the soft mudcake and holds it like a suction cup. Keeping the pipe moving, reducing overbalance and using good mudcake control are the main defences.",
+   "day": 11
+  },
+  {
+   "id": "up-060",
+   "type": "mcq",
+   "level": 1,
+   "q": "In drilling, a 'kick' is:",
+   "options": [
+    "A sudden increase in drilling speed",
+    "A sharp change in well direction",
+    "Bouncing of the drill string on the bit",
+    "An unplanned flow of formation fluid into the wellbore"
+   ],
+   "answer": 3,
+   "why": "A kick happens when formation pressure exceeds the pressure in the wellbore. If it is not detected and controlled it can become a blowout. Fast detection and shutting in the well are the key responses.",
+   "day": 12
+  },
+  {
+   "id": "up-061",
+   "type": "mcq",
+   "level": 1,
+   "q": "Which is a classic warning sign of a kick while drilling?",
+   "options": [
+    "The mud pit level slowly falls",
+    "The rate of penetration slows steadily",
+    "The mud pit level rises unexpectedly",
+    "The mud weight returning is higher than the mud pumped"
+   ],
+   "answer": 2,
+   "why": "If extra fluid enters the well, more mud comes back than is pumped, so the pits gain volume; flow with the pumps off is another sign. A falling pit level points to losses. Gas-cut mud returns lighter, not heavier.",
+   "day": 12
+  },
+  {
+   "id": "up-062",
+   "type": "mcq",
+   "level": 2,
+   "q": "On a blowout preventer (BOP) stack, what do blind shear rams do?",
+   "options": [
+    "Cut through the drill pipe and seal the wellbore completely",
+    "Close around the drill pipe without cutting it",
+    "Seal around any shape of pipe using a rubber element",
+    "Measure the pressure under the BOP"
+   ],
+   "answer": 0,
+   "why": "Pipe rams close around pipe; annular preventers seal around almost any shape; blind shear rams are the last line: they shear the pipe and seal the hole. At Macondo in 2010 the shear rams failed to seal, partly because the pipe was bent off-centre.",
+   "day": 12
+  },
+  {
+   "id": "up-063",
+   "type": "mcq",
+   "level": 3,
+   "q": "After a kick, the shut-in drillpipe pressure is 520 psi. TVD is 10,000 ft and current mud weight is 10 ppg. What kill mud weight is needed?",
+   "options": [
+    "10.5 ppg",
+    "11.0 ppg",
+    "15.2 ppg",
+    "10.05 ppg"
+   ],
+   "answer": 1,
+   "why": "KMW = OMW + SIDPP / (0.052 x TVD) = 10 + 520 / 520 = 11.0 ppg. SIDPP shows how much pressure the current mud is short by, so the new mud must add exactly that much at total depth.",
+   "day": 12
+  },
+  {
+   "id": "up-064",
+   "type": "mcq",
+   "level": 2,
+   "q": "Pulling the drill string out of the hole too fast can cause a kick because:",
+   "options": [
+    "It increases the mud weight",
+    "It fractures the formation",
+    "Swabbing reduces bottomhole pressure",
+    "It raises the equivalent circulating density"
+   ],
+   "answer": 2,
+   "why": "Pulling pipe acts like a piston and sucks (swabs) the well, lowering bottomhole pressure below pore pressure. Running in too fast does the opposite (surging), which can fracture weak rock.",
+   "day": 12
+  },
+  {
+   "id": "up-065",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which factor is widely identified as a key failure in the 2010 Macondo (Deepwater Horizon) blowout?",
+   "options": [
+    "A negative pressure test that showed problems was misread as a success",
+    "The rig was a jackup in water too deep for its legs",
+    "Drilling mud weight was raised too high and fractured the seabed",
+    "The well was drilled into a shale gas reservoir"
+   ],
+   "answer": 0,
+   "why": "Investigations found the bottom cement failed and the crew misinterpreted a negative pressure test, then displaced the riser with seawater, removing a barrier. The BOP also failed to seal. Lesson: test results must be interpreted rigorously and barriers verified.",
+   "day": 12
+  },
+  {
+   "id": "up-066",
+   "type": "mcq",
+   "level": 3,
+   "q": "A well with 12 ppg mud at 10,000 ft TVD has an annular friction pressure loss of 312 psi while circulating. What is the equivalent circulating density (ECD)?",
+   "options": [
+    "11.4 ppg",
+    "12.6 ppg",
+    "12.0 ppg",
+    "15.1 ppg"
+   ],
+   "answer": 1,
+   "why": "ECD = MW + APL / (0.052 x TVD) = 12 + 312 / 520 = 12.6 ppg. When pumping, friction adds pressure at the bottom; when pumps stop, it drops back to 12 ppg. This is why ECD must stay inside the window between pore and fracture pressure.",
+   "day": 12
+  },
+  {
+   "id": "up-067",
+   "type": "mcq",
+   "level": 3,
+   "q": "Total mud losses into a fractured zone can lead to a kick because:",
+   "options": [
+    "Lost mud increases the mud weight in the hole",
+    "The mud level in the well drops, reducing hydrostatic pressure on other exposed zones",
+    "Fractures always contain high-pressure gas",
+    "The BOP opens automatically when losses occur"
+   ],
+   "answer": 1,
+   "why": "If the well loses mud faster than it is pumped, the column shortens and hydrostatic pressure falls. Another permeable zone may then flow. Losses and kicks are linked: this is why the mud weight window is critical.",
+   "day": 12
+  },
+  {
+   "id": "up-068",
+   "type": "mcq",
+   "level": 1,
+   "q": "Why are cased wells perforated?",
+   "options": [
+    "To measure the cement quality",
+    "To make holes through the casing and cement so reservoir fluids can enter the well",
+    "To let drilling mud drain into the reservoir",
+    "To hang the production tubing"
+   ],
+   "answer": 1,
+   "why": "Casing and cement seal the reservoir off. Perforating guns fire shaped charges that punch tunnels through steel and cement into the rock, connecting the reservoir to the well.",
+   "day": 13
+  },
+  {
+   "id": "up-069",
+   "type": "mcq",
+   "level": 1,
+   "q": "What does a production packer do?",
+   "options": [
+    "Seals the annulus between the tubing and the casing",
+    "Holds sand in place in the reservoir",
+    "Measures flow rate at the wellhead",
+    "Connects the wellhead to the flowline"
+   ],
+   "answer": 0,
+   "why": "The packer seals the space between tubing and casing, so fluids flow only up the tubing and the casing is protected from pressure and corrosive fluids. It is part of the well barrier system.",
+   "day": 13
+  },
+  {
+   "id": "up-070",
+   "type": "mcq",
+   "level": 2,
+   "q": "Gravel packs and sand screens are mainly needed in which type of reservoir?",
+   "options": [
+    "Poorly consolidated (weak) sandstones such as many young deltaic sands",
+    "Hard, tight carbonate reservoirs",
+    "Shale gas reservoirs",
+    "Fractured granite basement"
+   ],
+   "answer": 0,
+   "why": "Young, poorly cemented sands (common in the Niger Delta and Gulf of Mexico) can produce sand that erodes chokes and pipework. Gravel packs and screens hold the sand back while letting fluids pass.",
+   "day": 13
+  },
+  {
+   "id": "up-071",
+   "type": "mcq",
+   "level": 2,
+   "q": "Why is a surface-controlled subsurface safety valve (SCSSV) designed to be 'fail-safe closed'?",
+   "options": [
+    "So that it stays open even if the platform is lost",
+    "So that it closes only when an operator presses a button",
+    "So that if control-line pressure is lost, it closes automatically and shuts in the well",
+    "So that it reduces flow gradually to save energy"
+   ],
+   "answer": 2,
+   "why": "Hydraulic pressure holds the valve open; lose that pressure (fire, platform damage, cut line) and a spring closes it. This protects against uncontrolled flow if the surface facilities are destroyed.",
+   "day": 13
+  },
+  {
+   "id": "up-072",
+   "type": "mcq",
+   "level": 3,
+   "q": "Which acid system is typically used for matrix acidizing in a sandstone to remove clay damage?",
+   "options": [
+    "Hydrochloric acid alone",
+    "Acetic acid alone",
+    "A hydrochloric-hydrofluoric acid mixture ('mud acid')",
+    "Sulphuric acid"
+   ],
+   "answer": 2,
+   "why": "Carbonates dissolve readily in HCl alone. Sandstone damage (clays, silica fines) needs hydrofluoric acid, usually mixed with HCl and preceded by an HCl preflush. Sulphuric acid is not used because it forms damaging precipitates.",
+   "day": 13
+  },
+  {
+   "id": "up-073",
+   "type": "mcq",
+   "level": 1,
+   "q": "What is the job of proppant in hydraulic fracturing?",
+   "options": [
+    "Hold the newly created fractures open after pumping stops",
+    "Seal the fractures to prevent water flow",
+    "Dissolve the shale rock",
+    "Lubricate the drill bit"
+   ],
+   "answer": 0,
+   "why": "Proppant (usually sand or ceramic beads) is carried into fractures by the fluid. When pumping stops and the rock closes, the grains prop the cracks open, leaving a highly conductive path for oil and gas.",
+   "day": 14
+  },
+  {
+   "id": "up-074",
+   "type": "mcq",
+   "level": 1,
+   "q": "Why do shale reservoirs need hydraulic fracturing to produce economically?",
+   "options": [
+    "They have no porosity",
+    "They are too shallow to drill",
+    "Their permeability is extremely low, so fluids cannot flow to the well fast enough",
+    "They contain only water"
+   ],
+   "answer": 2,
+   "why": "Shales have nanodarcy-scale permeability, thousands of times tighter than conventional reservoirs. Long horizontal wells with many fracture stages create the contact area needed to get commercial rates.",
+   "day": 14
+  },
+  {
+   "id": "up-075",
+   "type": "mcq",
+   "level": 2,
+   "q": "What production profile is typical of a shale well?",
+   "options": [
+    "High initial rate followed by a steep decline in the first year or two",
+    "Slowly rising rate for ten years",
+    "Flat rate for decades with no decline",
+    "Very low rate at first that increases as the shale heats up"
+   ],
+   "answer": 0,
+   "why": "Fractured shale wells drain the area near the fractures fast, so rates fall steeply early and then flatten. That is why shale operators must keep drilling new wells to hold production steady.",
+   "day": 14
+  },
+  {
+   "id": "up-076",
+   "type": "mcq",
+   "level": 3,
+   "q": "At typical shale depths, hydraulic fractures tend to be vertical because they open perpendicular to:",
+   "options": [
+    "The maximum principal stress, which is usually horizontal",
+    "The direction of the wellbore",
+    "The bedding planes",
+    "The minimum principal stress, which is usually horizontal at depth"
+   ],
+   "answer": 3,
+   "why": "Fractures open against the weakest push. At depth the vertical (overburden) stress is usually largest, so the minimum stress is horizontal and fractures open vertically. Horizontal wells are drilled along the minimum stress direction so fractures form across the wellbore.",
+   "day": 14
+  },
+  {
+   "id": "up-077",
+   "type": "mcq",
+   "level": 2,
+   "q": "How does gas lift help a well produce?",
+   "options": [
+    "Gas pushes oil out of the reservoir rock",
+    "Gas heats the oil to reduce viscosity",
+    "Injected gas lightens the fluid column in the tubing, lowering bottomhole pressure",
+    "Gas spins a turbine pump at the bottom of the well"
+   ],
+   "answer": 2,
+   "why": "Gas injected into the tubing through gas lift valves mixes with the liquid and reduces its density, so the reservoir needs less pressure to push fluid to surface. It is common offshore because it has few moving parts downhole.",
+   "day": 15
+  },
+  {
+   "id": "up-078",
+   "type": "mcq",
+   "level": 1,
+   "q": "A well produces 3,000 bbl/d of liquid, of which 2,100 bbl/d is water. What is the water cut?",
+   "options": [
+    "30%",
+    "233%",
+    "70%",
+    "43%"
+   ],
+   "answer": 2,
+   "why": "Water cut = water / total liquid = 2,100 / 3,000 = 70%. The oil rate is 900 bbl/d. As fields mature, water cut rises and handling water becomes a major cost.",
+   "day": 15
+  },
+  {
+   "id": "up-079",
+   "type": "mcq",
+   "level": 2,
+   "q": "Gas hydrates in subsea flowlines are best described as:",
+   "options": [
+    "Wax crystals that form as oil cools",
+    "Ice-like solids of water and light gas that form at high pressure and low temperature",
+    "Scale deposits from mixed waters",
+    "Bubbles of gas trapped in heavy oil"
+   ],
+   "answer": 1,
+   "why": "Hydrates can block a pipeline completely. They are prevented by keeping fluids warm (insulation), removing water, or injecting inhibitors such as methanol or MEG (glycol). Wax is a different problem caused by cooling waxy crude.",
+   "day": 15
+  },
+  {
+   "id": "up-080",
+   "type": "mcq",
+   "level": 3,
+   "q": "In nodal analysis, the well's operating point is found where:",
+   "options": [
+    "Reservoir pressure equals atmospheric pressure",
+    "The inflow performance (IPR) curve intersects the tubing (vertical lift) performance curve",
+    "The water cut reaches 50%",
+    "The choke is fully open"
+   ],
+   "answer": 1,
+   "why": "The IPR shows what the reservoir can deliver at each bottomhole pressure; the outflow curve shows the bottomhole pressure needed to lift each rate to surface. Where they cross is the rate the system will actually produce, and engineers change tubing, lift or chokes to move it.",
+   "day": 15
+  },
+  {
+   "id": "up-081",
+   "type": "mcq",
+   "level": 3,
+   "q": "Barium sulphate scale in a waterflooded field most often forms when:",
+   "options": [
+    "Oil cools below its wax appearance temperature",
+    "Gas comes out of solution below the bubble point",
+    "Fresh water is injected into a carbonate reservoir",
+    "Injected seawater rich in sulphate mixes with formation water rich in barium"
+   ],
+   "answer": 3,
+   "why": "Seawater contains sulphate; many formation waters contain barium. When they mix in the reservoir or wells, insoluble barium sulphate precipitates. Sulphate removal units and scale inhibitor squeezes are used to prevent it.",
+   "day": 15
+  },
+  {
+   "id": "up-082",
+   "type": "mcq",
+   "level": 1,
+   "q": "Waterflooding is generally classed as:",
+   "options": [
+    "Primary recovery",
+    "Tertiary (enhanced) recovery",
+    "Artificial lift",
+    "Secondary recovery"
+   ],
+   "answer": 3,
+   "why": "Primary recovery uses natural reservoir energy. Secondary recovery adds energy by injecting water or gas to maintain pressure and sweep oil. Tertiary/EOR changes the oil or rock-fluid properties (heat, miscible gas, chemicals).",
+   "day": 16
+  },
+  {
+   "id": "up-083",
+   "type": "mcq",
+   "level": 1,
+   "q": "Why is steam injected into heavy-oil reservoirs?",
+   "options": [
+    "Heat lowers the oil's viscosity so it can flow",
+    "Steam dissolves the reservoir rock",
+    "Steam increases the oil's API gravity permanently by cracking it",
+    "Steam seals off water zones"
+   ],
+   "answer": 0,
+   "why": "Heavy oil can be as thick as treacle. Heating it sharply reduces viscosity, and by Darcy's law flow rises in proportion. Steam flooding and cyclic steam are used in California and Oman, and SAGD in Canadian oil sands.",
+   "day": 16
+  },
+  {
+   "id": "up-084",
+   "type": "mcq",
+   "level": 2,
+   "q": "What is the main purpose of polymer flooding?",
+   "options": [
+    "Thicken the injected water to improve sweep and reduce fingering",
+    "Dissolve the oil into the water",
+    "Heat the reservoir",
+    "Reduce the reservoir pressure"
+   ],
+   "answer": 0,
+   "why": "Thin water tends to finger through viscous oil. Polymer raises the water's viscosity, lowering the mobility ratio so the water front moves more evenly and sweeps more oil.",
+   "day": 16
+  },
+  {
+   "id": "up-085",
+   "type": "mcq",
+   "level": 3,
+   "q": "In a waterflood, a mobility ratio greater than 1 means:",
+   "options": [
+    "Oil moves more easily than water, giving a piston-like sweep",
+    "Water moves more easily than oil, so it tends to finger through and bypass oil",
+    "The reservoir is overpressured",
+    "The injector rate equals the producer rate"
+   ],
+   "answer": 1,
+   "why": "M = (krw/μw) / (kro/μo). If M > 1, the displacing water is more mobile than the oil: unfavourable, with early breakthrough and poor sweep. M <= 1 is favourable.",
+   "day": 16
+  },
+  {
+   "id": "up-086",
+   "type": "mcq",
+   "level": 1,
+   "q": "What does FPSO stand for?",
+   "options": [
+    "Fixed Platform for Subsea Operations",
+    "Floating Pipeline Supply Operation",
+    "Floating Production, Storage and Offloading unit",
+    "Field Pressure Support Operation"
+   ],
+   "answer": 2,
+   "why": "An FPSO is a ship-shaped facility that processes oil, stores it in its hull and offloads it to shuttle tankers. FPSOs suit deepwater or remote fields without export pipelines, such as Bonga off Nigeria and many Brazil pre-salt fields.",
+   "day": 17
+  },
+  {
+   "id": "up-087",
+   "type": "mcq",
+   "level": 2,
+   "q": "Shell's Bonga field offshore Nigeria, which began production in 2005, produces via:",
+   "options": [
+    "A fixed steel jacket in 50 m of water",
+    "An FPSO in roughly 1,000 m of water",
+    "Onshore wells in the swamp",
+    "A tension-leg platform in the Gulf of Guinea shallow shelf"
+   ],
+   "answer": 1,
+   "why": "Bonga was Nigeria's first deepwater development, using subsea wells tied back to an FPSO in about 1,000 m of water. In 2011 a leak during an offloading operation caused the Bonga oil spill.",
+   "day": 17
+  },
+  {
+   "id": "up-088",
+   "type": "mcq",
+   "level": 2,
+   "q": "Brazil's pre-salt fields are so named because:",
+   "options": [
+    "The reservoirs lie beneath a thick layer of salt",
+    "The oil was found before salt was mined there",
+    "The crude contains almost no salt",
+    "Seawater is used before desalination"
+   ],
+   "answer": 0,
+   "why": "In the Santos and Campos basins, carbonate reservoirs sit under salt layers up to about 2 km thick, in deep water. Salt is an excellent seal but distorts seismic imaging and is hard to drill.",
+   "day": 17
+  },
+  {
+   "id": "up-089",
+   "type": "mcq",
+   "level": 1,
+   "q": "Which company discovered the Liza field offshore Guyana in 2015?",
+   "options": [
+    "ExxonMobil",
+    "Saudi Aramco",
+    "Shell",
+    "Petrobras"
+   ],
+   "answer": 0,
+   "why": "ExxonMobil, operating the Stabroek block with partners, discovered Liza in 2015. The Guyana discoveries turned one of South America's smallest economies into a significant oil producer within a few years.",
+   "day": 17
+  },
+  {
+   "id": "up-090",
+   "type": "mcq",
+   "level": 2,
+   "q": "In a subsea production system, the umbilical:",
+   "options": [
+    "Carries produced oil to the FPSO",
+    "Anchors the floating unit to the seabed",
+    "Is the drill pipe used for subsea wells",
+    "Carries hydraulic power, electrical power/signals and chemicals to subsea equipment"
+   ],
+   "answer": 3,
+   "why": "The umbilical is the subsea field's lifeline for control and chemical injection (e.g. hydrate inhibitor). Produced fluids travel through flowlines and risers, and moorings hold the vessel in place.",
+   "day": 17
+  }
+ ]
+}

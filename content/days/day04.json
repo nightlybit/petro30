@@ -1,0 +1,211 @@
+{
+  "day": 4,
+  "week": 1,
+  "title": "Speaking in numbers",
+  "theme": "Units and quick maths",
+  "minutes": 45,
+  "mindset": "In oil and gas, a number without a unit is a rumour: pros check the unit, the rate versus the volume, and the order of magnitude before they believe anything.",
+  "cards": [
+    {
+      "title": "The barrel: the industry's dozen",
+      "body": "Oil is counted in **barrels**, abbreviated **bbl**. One barrel is 42 US gallons, about 159 litres: roughly a bathtub of oil. The size was fixed in Pennsylvania in the 1860s, when oil really was shipped in wooden barrels. Today almost no oil travels in barrels; it moves by pipeline and tanker. The barrel survives as a unit of account, the way \"a dozen\" survives for eggs. Remember the conversion both ways: 1 barrel = 0.159 m³, and 1 m³ = about 6.29 barrels."
+    },
+    {
+      "title": "Rates versus volumes",
+      "body": "Speed is not distance. Production is a **rate**, in barrels per day (**bbl/d** or b/d); reserves are a **volume**, in barrels. Some useful scales: a typical shale well might start at several hundred to over 1,000 bbl/d and then fall fast; the Bonga FPSO offshore Nigeria was built for more than 200,000 bbl/d; in 2024 the USA produced about 13 million bbl/d of crude, and the world used about 102-103 million bbl/d of oil. To turn a daily rate into a yearly volume, multiply by 365."
+    },
+    {
+      "title": "Gas: the squeezable fluid",
+      "body": "Gas is measured by volume, but a balloon of gas shrinks when squeezed and expands when warmed. So the industry quotes gas at agreed **standard conditions** (in the US, 60°F and 14.7 psi, roughly normal air pressure): a **standard cubic foot (scf)**. A cubic foot is about a shoebox, so we use multiples: **Mcf** (thousand), **MMcf** (million), **Bcf** (billion), **Tcf** (trillion). Outside the US, gas is often in cubic metres (1 m³ = 35.3 ft³) and billions of cubic metres (bcm). Nigeria holds roughly 200 Tcf of gas reserves (about, 2024)."
+    },
+    {
+      "title": "The M and MM trap",
+      "body": "In oilfield units, **M means thousand** (from the Roman numeral) and **MM means million** (a thousand thousands). So 5 MMscf/d is five million standard cubic feet per day, and 10 Mbbl means ten thousand barrels. But news and agencies such as the IEA often write \"mb/d\" for **million** barrels per day, and others use k for thousand. The same letter can mean a thousand or a million depending on the writer. Pros always confirm the convention, and good reports spell it out. Get it wrong and you are off by a factor of 1,000."
+    },
+    {
+      "title": "Energy units: MMBtu and friends",
+      "body": "Gas is sold for the energy it delivers, not its volume. The **British thermal unit (Btu)** is the heat needed to warm one pound of water by 1°F, about the energy of a burning match. Gas prices are quoted in US dollars per **MMBtu** (million Btu): US Henry Hub prices averaged roughly US$2-3/MMBtu in 2023-2024. Handy rule: 1 Mcf of typical pipeline gas holds about 1.04 MMBtu, so prices per Mcf and per MMBtu are close. One MMBtu is about 293 kWh of energy."
+    },
+    {
+      "title": "Adding oil and gas: boe and toe",
+      "body": "Companies produce both oil and gas, so they convert gas into **barrels of oil equivalent (boe)** by energy content: by industry convention 6,000 scf (6 Mcf) of gas counts as 1 boe, because a barrel of crude holds about 5.8 MMBtu. Agencies such as the IEA use the **tonne of oil equivalent (toe)**, about 42 gigajoules, roughly 7.3 barrels' worth. Crude itself is also traded in tonnes in Europe and Asia: lighter crudes give more barrels per tonne (around 7.5), heavier ones fewer (around 6.5-7)."
+    },
+    {
+      "title": "Back-of-the-envelope like a pro",
+      "body": "Engineers and traders do quick mental maths constantly: \"Is this deal worth a meeting?\" Round boldly, keep units visible, and check magnitude. Example: 100,000 bbl/d x 365 = about 36.5 million barrels a year; at US$75, that is about US$2.7 billion of revenue. A deepwater well costing US$100 million needs a lot of those barrels to pay back. Rules: write units on every number, convert to one unit system before adding, and ask \"is this plausible?\" If your answer beats Saudi Arabia's output, check again."
+    }
+  ],
+  "dives": [
+    {
+      "name": "Barrel of oil equivalent (boe): adding apples and oranges",
+      "analogy": "Converting gas to boe is like converting different currencies into US dollars to add up a budget. It lets you add them, but the exchange rate you choose (energy) is not the same as what they actually buy (market value).",
+      "how": [
+        "Measure oil and condensate in barrels and gas in standard cubic feet.",
+        "Divide gas volume by 6,000 scf per boe (some companies and countries use slightly different factors, e.g. 5,800 or a metric equivalent).",
+        "Add the oil barrels and the gas boe to report total production in boe/d and total reserves in boe.",
+        "For value, convert gas to MMBtu (about 1.04 per Mcf) and multiply by the gas price, separately from oil."
+      ],
+      "thinking": "A pro reads every boe figure with suspicion: \"What is the oil versus gas split?\" At US$75/bbl oil and US$3/MMBtu gas, one boe of gas (6 Mcf, about 6.2 MMBtu) earns only about US$19, a quarter of a barrel of oil. Two companies with the same boe/d can have very different revenues.",
+      "risks": "Investors overvalue gas-heavy companies if they compare only boe. Mixing conversion factors between companies or countries creates false comparisons. Using 1 boe = 6 Mcf for revenue forecasts can overstate income several times.",
+      "best": "Always report oil, gas and liquids separately alongside boe, state the conversion factor used, and value each stream with its own price."
+    },
+    {
+      "name": "Back-of-the-envelope (Fermi) estimating",
+      "analogy": "Like estimating a restaurant bill before it arrives: round each dish, add them up, and you know instantly whether the waiter's total is wrong.",
+      "how": [
+        "Write down the question and the units of the answer you want (for example US$ per year).",
+        "Round inputs to one or two significant figures (102 million becomes about 100 million).",
+        "Chain conversions so units cancel: bbl/d x days/year x US$/bbl = US$/year.",
+        "Compare the result to a known benchmark (a country's output, a company's revenue) to sanity-check it."
+      ],
+      "thinking": "Pros value fast and roughly right over slow and precisely wrong in early decisions. Interviewers and aptitude tests check exactly this skill: can you estimate under time pressure and spot an absurd figure?",
+      "risks": "Dropping a unit (day versus year, M versus MM) produces errors of 365x or 1,000x. Rounding too aggressively at many steps can stack up. Treating a rough estimate as a final number in a contract or design is dangerous.",
+      "best": "Show units on paper, use rough maths for screening only, then do a detailed calculation with checked data before any real decision."
+    }
+  ],
+  "story": {
+    "title": "The \"Gimli Glider\": a fuel unit error (1983)",
+    "body": "This one is from aviation, but every oil and gas engineer should know it. On 23 July 1983, Air Canada Flight 143, a new Boeing 767, ran out of fuel at about 41,000 feet over Canada. Canada was switching to metric units, and the fuel load had been calculated using a pounds-per-litre factor instead of kilograms per litre. The aircraft took on less than half the fuel needed. The pilots glided it to a disused airbase at Gimli, Manitoba, and everyone survived. Lesson: unit conversions are a safety issue. Write units down, have someone check them independently, and never assume."
+  },
+  "hunt": "A board slide compares two assets: \"Field A produces 20,000 bbl/d of oil. Field B produces 120 MMscf/d of gas, which is 20,000 boe/d. Both fields are the same size, so at US$80 per barrel each brings in US$1.6 million per day.\" What is the problem?\n\nAnswer: boe is an energy conversion, not a value conversion. Field B's gas is about 124,000 MMBtu/d (120,000 Mcf x 1.04). At a gas price of, say, US$3/MMBtu, that earns about US$0.37 million per day, less than a quarter of Field A's US$1.6 million. Gas and oil must be valued with their own prices.",
+  "lab": {
+    "title": "Convert and value a field's output",
+    "goal": "Combine oil and gas into boe, value each stream correctly, and convert tonnes to barrels.",
+    "steps": [
+      "Take a field producing 12,000 bbl/d of oil and 30 MMscf/d of gas.",
+      "Convert gas to boe (divide scf by 6,000) and add to the oil.",
+      "Value oil at US$75/bbl and gas at US$3/MMBtu (1 Mcf = about 1.037 MMBtu).",
+      "Turn the daily revenue into a yearly figure.",
+      "Convert a 1 million tonne cargo programme of 35 API crude into barrels."
+    ],
+    "numbers": [
+      {
+        "label": "Total production in boe/d",
+        "calc": "12,000 + 30,000,000 / 6,000 = 12,000 + 5,000 = 17,000 boe/d",
+        "explain": "Gas makes up about 29% of output when measured by energy."
+      },
+      {
+        "label": "Daily revenue",
+        "calc": "Oil: 12,000 x 75 = US$900,000. Gas: 30,000 Mcf x 1.037 x 3 = US$93,330. Total about US$993,000",
+        "explain": "Gas is 29% of the boe but only about 9% of the money, at these prices."
+      },
+      {
+        "label": "Yearly revenue",
+        "calc": "US$993,330 x 365 = about US$363 million per year",
+        "explain": "Gross revenue before costs, royalties and taxes."
+      },
+      {
+        "label": "Barrels in 1 million tonnes of 35 API crude",
+        "calc": "Specific gravity = 141.5 / (35 + 131.5) = 0.85; barrels per tonne = 6.29 / 0.85 = 7.4; so about 7.4 million bbl",
+        "explain": "A tonne of water is 1 m³ (6.29 bbl). Lighter oil takes more space per tonne, so you get more barrels."
+      }
+    ],
+    "answer": "17,000 boe/d; about US$993,000 per day (only about 9% from gas); about US$363 million a year; about 7.4 million barrels per million tonnes. Key insight: energy equivalence (boe) and money are not the same thing."
+  },
+  "tech": {
+    "title": "Tech edge: a units-safe production calculator",
+    "why": "Unit errors are one of the most common bugs in oil and gas data. Norway's Sodir FactPages report in standard cubic metres, the Texas RRC in barrels and Mcf, and many company systems mix both. Data platforms such as OSDU rely on standard unit-of-measure catalogues for exactly this reason. Programmers who build tidy conversion layers and sanity checks are valued by production engineering, reserves and finance teams, and in roles like petroleum data engineer.",
+    "lang": "python",
+    "code": "BBL_PER_M3 = 6.2898      # 1 cubic metre = 6.2898 barrels\nMMBTU_PER_MCF = 1.037    # typical pipeline gas (EIA average, varies by gas)\nSCF_PER_BOE = 6000       # industry energy convention: 6 Mcf of gas ~ 1 boe\n\ndef boe(oil_bbl=0.0, gas_scf=0.0):\n    return oil_bbl + gas_scf / SCF_PER_BOE\n\ndef bbl_per_tonne(api):\n    sg = 141.5 / (api + 131.5)          # API gravity back to specific gravity\n    return BBL_PER_M3 / sg              # a tonne of water is 1 m3; oil is lighter\n\noil_bpd, gas_mmscfd = 12_000, 30        # a mid-sized field\noil_price, gas_price = 75.0, 3.0        # US$/bbl and US$/MMBtu (assumptions)\n\ntotal = boe(oil_bpd, gas_mmscfd * 1e6)\noil_rev = oil_bpd * oil_price\ngas_rev = gas_mmscfd * 1000 * MMBTU_PER_MCF * gas_price\nprint(f\"Output: {total:,.0f} boe/d, gas is {100*(total-oil_bpd)/total:.0f}% of boe\")\nprint(f\"Revenue: ${oil_rev+gas_rev:,.0f}/d, gas is {100*gas_rev/(oil_rev+gas_rev):.0f}% of money\")\nprint(f\"Per year: ${(oil_rev+gas_rev)*365/1e6:,.0f} million\")\nprint(f\"1 tonne of 34.5 API crude = {bbl_per_tonne(34.5):.2f} bbl\")",
+    "explain": "Constants hold the key conversion factors. `boe` combines oil and gas by energy; `bbl_per_tonne` converts API gravity back to specific gravity and then to barrels per tonne. The script values each stream with its own price, showing gas is 29% of the boe but only 9% of the revenue. Extend it: add a dictionary of units with conversion factors to metric (Sm³), and raise an error if someone adds numbers with different units."
+  },
+  "terms": [
+    {
+      "term": "Barrel (bbl)",
+      "def": "The standard unit of oil volume: 42 US gallons, about 159 litres or 0.159 m³.",
+      "use": "\"The field has about 300 million bbl of recoverable oil.\""
+    },
+    {
+      "term": "bbl/d",
+      "def": "Barrels per day: the standard unit for production rates. Also written b/d or bpd.",
+      "use": "\"The new wells added 15,000 bbl/d, bringing the field back to plateau.\""
+    },
+    {
+      "term": "Standard cubic foot (scf)",
+      "def": "A cubic foot of gas measured at agreed standard conditions (in the US, 60°F and 14.7 psi), so volumes can be compared fairly.",
+      "use": "\"The well tested at 25 million scf per day.\""
+    },
+    {
+      "term": "Mcf",
+      "def": "One thousand standard cubic feet of gas (M = thousand). MMcf is a million; Bcf a billion; Tcf a trillion.",
+      "use": "\"US gas is often quoted per Mcf, which is close to per MMBtu.\""
+    },
+    {
+      "term": "MMBtu",
+      "def": "One million British thermal units: the main energy unit for pricing natural gas. 1 Mcf of typical gas holds about 1.04 MMBtu.",
+      "use": "\"Henry Hub was around three dollars per MMBtu, so the gas barely covers costs.\""
+    },
+    {
+      "term": "Barrel of oil equivalent (boe)",
+      "def": "A way to add gas to oil by energy content: usually 6,000 scf of gas = 1 boe.",
+      "use": "\"We produce 80,000 boe/d, but two-thirds of that is gas, so revenue is lower than it sounds.\""
+    },
+    {
+      "term": "Tonne of oil equivalent (toe)",
+      "def": "An energy unit used by agencies such as the IEA: the energy in one tonne of crude oil, about 42 gigajoules or roughly 7.3 barrels.",
+      "use": "\"The national energy balance is reported in million toe.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "A headline says \"OPEC+ agrees to cut output by 2 mb/d\". What does that most likely mean?",
+      "options": [
+        "2,000 barrels per day",
+        "2 thousand barrels in total",
+        "2 billion barrels in total",
+        "2 million barrels per day"
+      ],
+      "answer": 3,
+      "why": "News and agencies use mb/d for million barrels per day. Note that in oilfield usage M can mean thousand, so always check the writer's convention."
+    },
+    {
+      "q": "A gas field produces 60 MMscf/d. Roughly how many boe/d is that, using 6,000 scf per boe?",
+      "options": [
+        "10,000 boe/d",
+        "60,000 boe/d",
+        "360,000 boe/d",
+        "1,000 boe/d"
+      ],
+      "answer": 0,
+      "why": "60,000,000 scf / 6,000 scf per boe = 10,000 boe/d."
+    },
+    {
+      "q": "Two companies both produce 100,000 boe/d. Company X is 80% oil; Company Y is 80% gas. With oil at US$75/bbl and gas at US$3/MMBtu, what is most likely?",
+      "options": [
+        "Both have the same revenue",
+        "Company Y earns more, because gas is cleaner",
+        "Company X earns much more, because boe reflects energy, not market value",
+        "It cannot be compared at all"
+      ],
+      "answer": 2,
+      "why": "One boe of gas (6 Mcf, about 6.2 MMBtu) earns about US$19 at US$3/MMBtu, versus US$75 for a barrel of oil. The oil-weighted company has far higher revenue."
+    },
+    {
+      "q": "A field produces 50,000 bbl/d. At US$70/bbl, what is its approximate gross revenue per year?",
+      "options": [
+        "US$3.5 million",
+        "US$1.3 billion",
+        "US$25.6 billion",
+        "US$128 million"
+      ],
+      "answer": 1,
+      "why": "50,000 x 70 = US$3.5 million per day; x 365 = about US$1.28 billion per year."
+    },
+    {
+      "q": "Compared with a tonne of light crude, a tonne of heavy crude contains:",
+      "options": [
+        "More barrels, because heavy oil is denser",
+        "Exactly the same number of barrels",
+        "Fewer barrels, because heavy oil is denser and takes less space per tonne",
+        "It depends only on the sulphur content"
+      ],
+      "answer": 2,
+      "why": "Barrels per tonne = 6.29 / specific gravity. Denser (heavier) crude means a higher specific gravity, so fewer barrels in each tonne."
+    }
+  ],
+  "talk": {
+    "scenario": "In an assessment centre, an interviewer gives you a quick-fire question: \"A field makes 80,000 barrels a day. Roughly what is that worth in a year at US$70 a barrel, and what would you check next?\"",
+    "model": "80,000 bbl/d times US$70 is about US$5.6 million per day, and times 365 that is roughly US$2 billion a year in gross revenue. Before using that number I would check three things. First, whether the 80,000 is oil only or boe including gas, because gas is worth much less per boe. Second, whether that rate is sustained or will decline over the year. Third, what comes off the top: royalties, taxes and operating costs, since gross revenue is not profit."
+  },
+  "reflect": "Write down five conversion facts from today from memory (for example 1 bbl = 159 L). Then describe a time in your tech work when a unit or format mismatch caused a bug, and how you would prevent the same thing in an oilfield database."
+}

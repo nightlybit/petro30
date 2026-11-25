@@ -1,0 +1,175 @@
+{
+  "id": "final-interview-panel",
+  "title": "The final interview panel",
+  "area": "Career",
+  "after": 33,
+  "days": [
+    33,
+    30,
+    29
+  ],
+  "minutes": 8,
+  "role": "You are the final-round candidate for a graduate production engineering and data role at an oil and gas operator. You come from a programming background.",
+  "setting": "2pm, a meeting room on the operator's 9th floor. Across the table: Mrs Adeyemi, HR business partner; Dr Okafor, production engineering lead; and Mr Hughes, operations manager, who has 25 years offshore. You have 45 minutes. Two candidates remain for one role. You've done the reading, practised your stories and slept reasonably well. Dr Okafor smiles, Mr Hughes doesn't, and Mrs Adeyemi opens her notebook.",
+  "start": "n1",
+  "nodes": {
+    "n1": {
+      "title": "'Tell us about yourself'",
+      "text": "Mrs Adeyemi starts: 'Tell us about yourself, and why oil and gas, coming from software?' This is the question you'll be judged on for the next 44 minutes, whether anyone admits it or not. You notice Mr Hughes has your CV in front of him, with something underlined.",
+      "choices": [
+        {
+          "label": "Be honest: the industry pays well, offers stability, and you want a strong career.",
+          "next": "n2",
+          "points": 3,
+          "feedback": "Honest, and pay matters to everyone, but it gives the panel no reason to pick you over the other candidate. Show interest in the work itself: the problems, the scale, what you'd contribute."
+        },
+        {
+          "label": "Walk them through your full CV from secondary school onward, so they have the complete picture.",
+          "next": "n2",
+          "points": 2,
+          "feedback": "They have your CV. A long chronological tour loses the panel and hides your best points. Pick the thread that explains why you're here and where you're going."
+        },
+        {
+          "label": "A 90-second story: your background, the specific thing that drew you to the industry, what you've done to learn it, and how your skills fit this role.",
+          "next": "n2",
+          "points": 10,
+          "feedback": "Strong. A short, structured answer that links your past to their need shows communication skills and real motivation. Specifics, like a dataset you analysed or a field you studied, are far more convincing than enthusiasm alone."
+        }
+      ]
+    },
+    "n2": {
+      "title": "The technical question",
+      "text": "Dr Okafor leans forward: 'Let's get technical. An oil well's production drops 30% overnight. No alarms went off, and the operators haven't reported anything unusual. Walk me through how you'd investigate.' He picks up his pen. You can tell he's less interested in the answer than in your method.",
+      "choices": [
+        {
+          "label": "Propose building a machine learning model on the well's sensor data to predict the cause.",
+          "next": "n3",
+          "points": 4,
+          "feedback": "Your data skills are valuable, but the panel wants to know you understand the physical system first. Data tools work best after you've framed the engineering problem. Mention them as a second step, not the first."
+        },
+        {
+          "label": "Structure it: first check the data is real (meters, test), then work from surface to reservoir: choke and separator, artificial lift, wellbore issues like scale, sand or water, then reservoir. Talk to the operators early, and keep safety in mind.",
+          "next": "n3",
+          "points": 10,
+          "feedback": "This is how production engineers think: rule out the measurement, then go from the cheapest, most likely causes at surface down to the reservoir. Mentioning operators shows you know the best data often walks around in coveralls."
+        },
+        {
+          "label": "Say it's probably reservoir depletion, and explain decline curves in detail.",
+          "next": "n3",
+          "points": 3,
+          "feedback": "Depletion is gradual; a 30% overnight drop almost always has a sudden cause, such as a choke change, lift failure, blockage or a meter fault. Jumping to one answer without a method is what the question is designed to catch."
+        }
+      ]
+    },
+    "n3": {
+      "title": "Mr Hughes's question",
+      "text": "Mr Hughes speaks for the first time: 'Tell me about a time you made a real mistake at work or in a project.' His face gives nothing away. You have a genuine example: you once pushed code that broke a client's reporting for a day.",
+      "choices": [
+        {
+          "label": "Use STAR: the situation, your task, what you did wrong, how you owned it and fixed it, and the process change you made so it couldn't happen again.",
+          "next": "n4",
+          "points": 10,
+          "feedback": "Exactly what an operations manager wants. In this industry, people who own mistakes and fix systems are trusted; people who hide them are dangerous. The process change at the end is what turns a mistake into a strength."
+        },
+        {
+          "label": "Give a safe answer: 'My biggest mistake is that I work too hard and take on too much.'",
+          "next": "n4",
+          "points": 2,
+          "feedback": "Experienced interviewers have heard this a thousand times and read it as evasion. Mr Hughes is testing whether you'll be honest when things go wrong offshore. A disguised boast fails that test."
+        },
+        {
+          "label": "Explain the bug, but make clear it was mostly due to a teammate's unclear requirements.",
+          "next": "n3b",
+          "points": 1,
+          "feedback": "Even if others contributed, leading with blame is a red flag. Safety cultures depend on people saying 'I got this wrong'. Mention context briefly, but own your part."
+        }
+      ]
+    },
+    "n3b": {
+      "title": "The follow-up",
+      "text": "Mr Hughes doesn't move. 'I see. So, looking back, what would you personally do differently?' Dr Okafor stops writing. You realise this follow-up is the real question, and that the panel is watching how you handle being pushed on your answer.",
+      "choices": [
+        {
+          "label": "Stand firm: 'Not much, to be honest. With clearer requirements it wouldn't have happened.'",
+          "next": "end-bad",
+          "points": 0,
+          "feedback": "Doubling down on blame, when given a clear second chance, is the answer operations managers fear most. Offshore, people who can't admit mistakes repeat them, and others pay for it."
+        },
+        {
+          "label": "Pause, then own it: 'Honestly, I should have tested against the client's real data and asked when the requirements were unclear. I now do both, every time.'",
+          "next": "n4",
+          "points": 6,
+          "feedback": "Good recovery. Correcting yourself under pressure is itself a sign of integrity, and panels notice it. You lost some ground with the first answer, but showing you can reflect honestly wins much of it back."
+        }
+      ]
+    },
+    "n4": {
+      "title": "Commercial awareness",
+      "text": "Mrs Adeyemi turns a page: 'What's one big development in the oil and gas industry right now, and how might it affect a company like ours?' You've been reading the Industry Pulse briefings and the trade press for weeks. The trick is choosing what to say, and how deep to go.",
+      "choices": [
+        {
+          "label": "Pick one current development you've actually followed, such as OPEC+ supply policy or IOC asset sales in Nigeria, explain it briefly, then give two concrete effects on the company with some nuance.",
+          "next": "n5",
+          "points": 10,
+          "feedback": "This shows you read the news like a professional: you connect events to budgets, production and people. One topic with real implications beats five headlines. Being able to say 'it depends on...' shows maturity."
+        },
+        {
+          "label": "List four or five recent headlines to show you're well read.",
+          "next": "n5",
+          "points": 5,
+          "feedback": "Being informed is good, but a list without analysis doesn't show commercial thinking. The question asks 'how might it affect us?' Answer that part."
+        },
+        {
+          "label": "Say the big story is that oil is dying and renewables will soon replace it, so companies must pivot fast.",
+          "next": "n5",
+          "points": 2,
+          "feedback": "The transition is real and worth discussing, but 'oil is dying soon' ignores how energy demand actually evolves, and it's an odd message to give an oil producer you want to join. A nuanced view, with oil and gas alongside a gradual transition, lands far better."
+        }
+      ]
+    },
+    "n5": {
+      "title": "'Any questions for us?'",
+      "text": "Forty minutes gone. Dr Okafor closes his folder: 'We've got a few minutes left. Do you have any questions for us?' Mr Hughes glances at his watch. This is the last impression you'll leave, and the panel will discuss you as soon as the door closes.",
+      "choices": [
+        {
+          "label": "Ask about the promotion timeline, annual leave and whether remote work is possible.",
+          "next": "end-ok",
+          "points": 4,
+          "feedback": "Reasonable things to know, but asked here they signal you're focused on what you get rather than what you'll contribute. Save terms and conditions for the offer conversation with HR."
+        },
+        {
+          "label": "Ask two thoughtful questions: what success looks like in the first year, and what the team's biggest current challenge is where data could help.",
+          "next": "end-best",
+          "points": 10,
+          "feedback": "Great close. These questions show you're already thinking about doing the job well, and they invite the panel to picture you in it. Listen to the answers carefully; they also tell you whether this is the right place for you."
+        },
+        {
+          "label": "'No, thank you. I think you've covered everything.'",
+          "next": "end-ok",
+          "points": 2,
+          "feedback": "Polite but a missed opportunity. Panels often read 'no questions' as low curiosity. Always prepare two or three questions about the role, the team or the challenges they face."
+        }
+      ]
+    },
+    "end-best": {
+      "end": "best",
+      "title": "'We'd like to offer you the role'",
+      "text": "Two days later Mrs Adeyemi calls with an offer. She shares the panel's notes: 'clear, structured technical thinking', 'owned a real mistake and fixed the system', 'genuine commercial awareness', 'asked the questions a good engineer would ask'. Mr Hughes, it turns out, argued hardest for you: in his words, 'Someone who admits mistakes is someone I'd trust on a platform.' Your onboarding includes six months in the field before the data team. You say yes.",
+      "choices": []
+    },
+    "end-ok": {
+      "end": "ok",
+      "title": "Close, but not quite",
+      "text": "The panel liked parts of your interview, but the other candidate edged it. Mrs Adeyemi's feedback is kind and specific: some answers lacked structure or specific examples, and your close didn't leave a strong final impression. She adds that they'd like to keep your CV for a similar role opening in six months. You take notes, rehearse your weakest answers, and apply again.",
+      "choices": []
+    },
+    "end-bad": {
+      "end": "bad",
+      "title": "A polite no",
+      "text": "The rejection email is brief. When you ask for feedback, HR mentions concerns about honesty when discussing mistakes, an unstructured technical answer and limited understanding of the business. It's a hard read. But each of those can be fixed with practice: STAR stories, a method for technical questions, and reading the industry news with a 'so what for this company?' lens.",
+      "choices": []
+    }
+  },
+  "debrief": "Interviews in oil and gas test three things: can you think in a structured way about physical systems, can you be trusted when things go wrong, and do you understand the business you're joining. Prepare a short, specific story of why you're here. For technical questions, show a method: check the data, then work from the simplest and most likely causes outward. For behavioural questions, use STAR and own your mistakes, because safety culture depends on it. For commercial awareness, pick one current topic and explain its consequences. Finish with questions that show you're already thinking about the job. Calm structure beats clever improvisation.",
+  "real": "Competency-based and behavioural interviews using the STAR method (Situation, Task, Action, Result) are standard in oil and gas hiring, alongside technical questions and HSE-focused questions about honesty, mistakes and stop-work authority. Panels typically include HR, a technical lead and a line manager. Commercial awareness, meaning the ability to link industry news to a company's performance, is routinely assessed for graduate and early-career roles."
+}

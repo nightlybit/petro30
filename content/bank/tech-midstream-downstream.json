@@ -1,0 +1,916 @@
+{
+ "category": "tech-midstream-downstream",
+ "title": "Technical: midstream & downstream",
+ "group": "Industry",
+ "about": "Technical knowledge of what happens after the wellhead, as tested by oil companies, gas/LNG operators, refiners and traders: surface facilities, pipelines, gas processing and LNG, refining, products and petrochemicals, storage and trading basics.",
+ "tips": [
+  "Picture the flow: well -> separator -> treatment -> pipeline/storage -> gas plant, LNG or refinery -> products -> market.",
+  "In distillation questions, light and low-boiling goes up, heavy and high-boiling goes down.",
+  "Match each refinery unit to one job: FCC/hydrocracker crack, reformer raises octane, hydrotreater removes sulphur, coker eats residue.",
+  "For tank and pipe volumes use pi x r² x length, then convert m³ to barrels (x 6.29).",
+  "Contango = later prices higher (store oil); backwardation = nearer prices higher (sell now)."
+ ],
+ "seconds": 70,
+ "questions": [
+  {
+   "id": "dn-001",
+   "type": "mcq",
+   "level": 1,
+   "q": "A three-phase production separator separates the well stream into:",
+   "options": [
+    "Crude, diesel and gasoline",
+    "Gas, oil and water",
+    "Methane, ethane and propane",
+    "Sand, salt and wax"
+   ],
+   "answer": 1,
+   "why": "A separator is a large vessel where the well stream slows down and gravity does the work: gas rises, water (densest liquid) sinks, and oil sits in between. Splitting crude into fuels happens later, in a refinery.",
+   "day": 18
+  },
+  {
+   "id": "dn-002",
+   "type": "mcq",
+   "level": 2,
+   "q": "A separator holds 100 bbl of liquid and processes 14,400 bbl/d of liquid. What is the liquid retention time?",
+   "options": [
+    "144 minutes",
+    "1 minute",
+    "10 minutes",
+    "100 minutes"
+   ],
+   "answer": 2,
+   "why": "14,400 bbl/d / 1,440 minutes per day = 10 bbl/min. Retention time = volume / flow = 100 / 10 = 10 minutes. Longer retention gives droplets more time to separate.",
+   "day": 18
+  },
+  {
+   "id": "dn-003",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which combination is commonly used to break a stable oil-water emulsion in a production facility?",
+   "options": [
+    "Heat, demulsifier chemicals and electrostatic coalescers",
+    "Cooling, adding salt and higher pressure",
+    "Adding more gas and reducing temperature",
+    "Filtering through sand screens"
+   ],
+   "answer": 0,
+   "why": "Emulsions are tiny water droplets locked in oil. Heat lowers oil viscosity, demulsifiers weaken the film around droplets, and an electric field makes droplets merge (coalesce) so they drop out by gravity.",
+   "day": 18
+  },
+  {
+   "id": "dn-004",
+   "type": "mcq",
+   "level": 2,
+   "q": "For crude oil sold from a production facility, BS&W (basic sediment and water) is typically required to be:",
+   "options": [
+    "At least 10%",
+    "Exactly equal to the field's water cut",
+    "Very low, typically around 0.5% or less",
+    "Above 50% so the oil flows easily"
+   ],
+   "answer": 2,
+   "why": "Buyers and pipelines pay for oil, not water, and water causes corrosion and refinery problems. Export crude is usually treated to around 0.5% BS&W or lower, along with a salt limit.",
+   "day": 18
+  },
+  {
+   "id": "dn-005",
+   "type": "mcq",
+   "level": 1,
+   "q": "Why is venting gas generally considered worse for the climate than flaring it?",
+   "options": [
+    "Flaring removes all emissions completely",
+    "Venting releases more CO2 than flaring",
+    "Flared gas is turned back into oil",
+    "Venting releases methane, a much stronger greenhouse gas than the CO2 produced by flaring"
+   ],
+   "answer": 3,
+   "why": "Flaring burns methane into CO2 and water. Venting releases methane directly, which traps far more heat per tonne than CO2, especially over the first 20 years. Both waste a valuable resource; routine flaring reduction is a major industry goal.",
+   "day": 18
+  },
+  {
+   "id": "dn-006",
+   "type": "mcq",
+   "level": 2,
+   "q": "Triethylene glycol (TEG) contactors on gas facilities are used to:",
+   "options": [
+    "Remove water vapour from natural gas",
+    "Remove H2S from natural gas",
+    "Add odour to natural gas",
+    "Separate propane from butane"
+   ],
+   "answer": 0,
+   "why": "Water in gas causes hydrates and corrosion. In a TEG contactor, glycol absorbs water from the gas; the rich glycol is then heated to drive off the water and reused. H2S is removed by amine units instead.",
+   "day": 18
+  },
+  {
+   "id": "dn-007",
+   "type": "mcq",
+   "level": 3,
+   "q": "Why is crude oil 'stabilised' before it is stored or shipped?",
+   "options": [
+    "To add chemicals that stop it from freezing",
+    "To remove light components so its vapour pressure is low enough for safe storage and transport",
+    "To remove sulphur so it can be sold as sweet crude",
+    "To increase its viscosity for pumping"
+   ],
+   "answer": 1,
+   "why": "Live crude contains dissolved light ends (methane to butane) that flash off at atmospheric pressure, creating vapour, fire risk and losses. Stabilisation (staged flashing, heating, stripping) cuts the vapour pressure (RVP/TVP) to a safe specification.",
+   "day": 18
+  },
+  {
+   "id": "dn-008",
+   "type": "mcq",
+   "level": 2,
+   "q": "A hydrocyclone on a produced-water system works by:",
+   "options": [
+    "Boiling the water to evaporate the oil",
+    "Filtering the water through activated carbon",
+    "Spinning the water so the lighter oil droplets move to the centre and are removed",
+    "Adding bacteria that eat the oil"
+   ],
+   "answer": 2,
+   "why": "Hydrocyclones use the water's own pressure to create a fast swirl. Centrifugal force throws the denser water outward and pushes lighter oil droplets to the core, where they leave through a reject outlet. Clean water can then be reinjected or discharged within regulatory limits.",
+   "day": 18
+  },
+  {
+   "id": "dn-009",
+   "type": "mcq",
+   "level": 3,
+   "q": "Seawater for injection into a reservoir is usually deaerated and often sulphate-reduced. Why?",
+   "options": [
+    "To make the water heavier so it sinks into the aquifer",
+    "To reduce its viscosity below that of oil",
+    "To meet drinking water standards for the crew",
+    "Oxygen causes corrosion, and sulphate can form scale and feed bacteria that sour the reservoir"
+   ],
+   "answer": 3,
+   "why": "Dissolved oxygen corrodes pipework and wells. Sulphate reacts with barium/strontium in formation water to form scale and can feed sulphate-reducing bacteria that generate H2S (reservoir souring). Treating the water first avoids expensive problems later.",
+   "day": 18
+  },
+  {
+   "id": "dn-010",
+   "type": "mcq",
+   "level": 1,
+   "q": "What is 'pigging' a pipeline?",
+   "options": [
+    "Illegally tapping a pipeline to steal oil",
+    "Burying a pipeline below the seabed",
+    "Testing a pipeline with water at high pressure",
+    "Sending a device through the pipe to clean or inspect it"
+   ],
+   "answer": 3,
+   "why": "A pig is a plug-like device pushed along by the flow. Cleaning pigs scrape wax, water and debris; 'intelligent' pigs carry sensors that measure wall thickness and find corrosion or dents.",
+   "day": 19
+  },
+  {
+   "id": "dn-011",
+   "type": "mcq",
+   "level": 2,
+   "q": "What does an in-line inspection (intelligent) pig mainly detect?",
+   "options": [
+    "The price of the oil in the pipe",
+    "The flow rate at the customer's meter",
+    "Gas composition at the outlet",
+    "Metal loss from corrosion, dents and cracks in the pipe wall"
+   ],
+   "answer": 3,
+   "why": "Intelligent pigs use magnetic flux leakage or ultrasonics to map wall thinning, dents and cracks along the whole pipeline. Integrity engineers use the data to plan repairs before a leak happens.",
+   "day": 19
+  },
+  {
+   "id": "dn-012",
+   "type": "mcq",
+   "level": 2,
+   "q": "How does cathodic protection protect a buried steel pipeline?",
+   "options": [
+    "It makes the pipeline the cathode of an electrical circuit so the steel does not corrode",
+    "It coats the pipe with a layer of copper",
+    "It heats the pipe to keep moisture away",
+    "It injects chemicals into the oil to neutralise acids"
+   ],
+   "answer": 0,
+   "why": "Corrosion is an electrochemical reaction where steel acts as the anode and loses metal. Sacrificial anodes (e.g. zinc, aluminium, magnesium) or an impressed current make the pipeline the cathode, so the anodes corrode instead. It works alongside the external coating.",
+   "day": 19
+  },
+  {
+   "id": "dn-013",
+   "type": "mcq",
+   "level": 3,
+   "q": "Roughly how much liquid fills 100 km of pipeline with a 24-inch internal diameter? (1 m³ = 6.29 bbl)",
+   "options": [
+    "About 29,000 bbl",
+    "About 184,000 bbl",
+    "About 734,000 bbl",
+    "About 18,000 bbl"
+   ],
+   "answer": 1,
+   "why": "Radius = 12 in = 0.3048 m; area = pi x 0.3048² = 0.292 m²; x 100,000 m = 29,186 m³; x 6.29 = about 183,576 bbl (the oilfield shortcut ID²/1,029.4 = 0.56 bbl/ft gives the same). 29,000 forgets to convert m³ to barrels; 734,000 uses the diameter instead of the radius.",
+   "day": 19
+  },
+  {
+   "id": "dn-014",
+   "type": "mcq",
+   "level": 2,
+   "q": "Before a new pipeline enters service, it is hydrotested. What does that involve?",
+   "options": [
+    "Running oil through it at low pressure for a month",
+    "Filling it with water and pressurising it above its maximum operating pressure to prove strength and tightness",
+    "Measuring the water table along the route",
+    "Inspecting it with drones from the air"
+   ],
+   "answer": 1,
+   "why": "Water is used because it is nearly incompressible: if the pipe fails during the test, little energy is released compared with a gas test. Holding pressure above the maximum allowable operating pressure proves the pipe and welds before hydrocarbons are introduced.",
+   "day": 19
+  },
+  {
+   "id": "dn-015",
+   "type": "mcq",
+   "level": 2,
+   "q": "A pipeline control room's mass-balance leak detection system raises an alarm when:",
+   "options": [
+    "The pipeline pressure is exactly constant",
+    "The oil price changes suddenly",
+    "The volume measured going in is consistently more than the volume measured coming out, after allowing for linepack changes",
+    "A pig is launched"
+   ],
+   "answer": 2,
+   "why": "Computational monitoring compares metered inflow and outflow, correcting for pressure and temperature changes that alter how much fluid the line holds. A persistent imbalance means product is going somewhere it should not.",
+   "day": 19
+  },
+  {
+   "id": "dn-016",
+   "type": "mcq",
+   "level": 1,
+   "q": "In May 2021, Colonial Pipeline in the USA shut down its fuel pipeline system for several days because of:",
+   "options": [
+    "A hurricane that destroyed its pumps",
+    "A ransomware attack on its IT systems",
+    "A major rupture and oil spill",
+    "A strike by pipeline operators"
+   ],
+   "answer": 1,
+   "why": "Hackers infected Colonial's business IT network with ransomware. Out of caution the company shut down the pipeline, which supplies a large share of fuel to the US East Coast, causing panic buying. It showed how IT security affects physical energy supply.",
+   "day": 19
+  },
+  {
+   "id": "dn-017",
+   "type": "mcq",
+   "level": 1,
+   "q": "In the Niger Delta, crude oil theft often involves:",
+   "options": [
+    "Hacking the export terminals' computers",
+    "Stealing oil directly from offshore reservoirs",
+    "Diverting LNG tankers at sea",
+    "Illegal 'hot taps' drilled into pipelines such as the Trans Niger Pipeline"
+   ],
+   "answer": 3,
+   "why": "Thieves connect illegal taps to pipelines and move the crude by boat to illegal refineries or to tankers. Besides lost revenue, it causes spills, fires and forces operators to shut lines, a long-running issue for Nigerian production.",
+   "day": 19
+  },
+  {
+   "id": "dn-018",
+   "type": "mcq",
+   "level": 3,
+   "q": "In a multi-product pipeline that ships batches of gasoline and diesel back to back, what is 'transmix'?",
+   "options": [
+    "A chemical additive that keeps the batches apart",
+    "The pig used to clean the line",
+    "A blend sold at a premium",
+    "The mixed product at the interface between batches, which must be reprocessed or downgraded"
+   ],
+   "answer": 3,
+   "why": "Where two batches meet, some mixing is unavoidable. That interface material meets neither product's specification, so it is cut into a separate tank and sent for reprocessing. Careful batch sequencing keeps it small.",
+   "day": 19
+  },
+  {
+   "id": "dn-019",
+   "type": "mcq",
+   "level": 2,
+   "q": "Why are floating-roof tanks used for crude oil and gasoline storage?",
+   "options": [
+    "They hold more liquid than fixed-roof tanks of the same size",
+    "They keep the liquid warm",
+    "The roof rests on the liquid, minimising vapour space and evaporation losses",
+    "They allow rainwater to mix with the oil"
+   ],
+   "answer": 2,
+   "why": "A fixed roof leaves a vapour space that 'breathes' out hydrocarbons as temperature changes. A floating roof moves up and down with the liquid, cutting emissions, losses and fire risk.",
+   "day": 19
+  },
+  {
+   "id": "dn-020",
+   "type": "mcq",
+   "level": 1,
+   "q": "What is the purpose of a bund (dike) around a tank farm?",
+   "options": [
+    "To support the tank roof",
+    "To keep people from seeing the tanks",
+    "To contain any spilled liquid if a tank leaks or fails",
+    "To heat the tanks in winter"
+   ],
+   "answer": 2,
+   "why": "Bunds are secondary containment: a wall or embankment sized to hold the contents of the largest tank (plus a margin), stopping a spill from spreading into the environment or to other equipment.",
+   "day": 19
+  },
+  {
+   "id": "dn-021",
+   "type": "mcq",
+   "level": 2,
+   "q": "A cylindrical tank is 50 m in diameter and 20 m high. Roughly what is its capacity in barrels? (1 m³ = 6.29 bbl)",
+   "options": [
+    "About 39,000 bbl",
+    "About 988,000 bbl",
+    "About 247,000 bbl",
+    "About 6,200 bbl"
+   ],
+   "answer": 2,
+   "why": "Volume = pi x r² x h = pi x 25² x 20 = 39,270 m³; x 6.29 = about 247,000 bbl. 39,000 forgets the m³-to-bbl conversion; 988,000 uses the diameter as the radius.",
+   "day": 19
+  },
+  {
+   "id": "dn-022",
+   "type": "mcq",
+   "level": 1,
+   "q": "To what temperature is natural gas cooled to become LNG at atmospheric pressure?",
+   "options": [
+    "About -20 °C",
+    "About -162 °C",
+    "About 0 °C",
+    "About -273 °C"
+   ],
+   "answer": 1,
+   "why": "Methane condenses at about -162 °C at atmospheric pressure. -273 °C is absolute zero. The deep cold is why LNG needs special cryogenic tanks and ships.",
+   "day": 20
+  },
+  {
+   "id": "dn-023",
+   "type": "mcq",
+   "level": 1,
+   "q": "Liquefying natural gas shrinks its volume by roughly how many times?",
+   "options": [
+    "About 600 times",
+    "About 6 times",
+    "About 60 times",
+    "About 6,000 times"
+   ],
+   "answer": 0,
+   "why": "LNG takes up about 1/600th of the volume of the same gas at atmospheric conditions. That is what makes shipping gas across oceans economical where pipelines are not.",
+   "day": 20
+  },
+  {
+   "id": "dn-024",
+   "type": "mcq",
+   "level": 1,
+   "q": "LPG (liquefied petroleum gas) used for cooking is mainly:",
+   "options": [
+    "Methane and ethane",
+    "Propane and butane",
+    "Pentane and hexane",
+    "Hydrogen and methane"
+   ],
+   "answer": 1,
+   "why": "Propane and butane liquefy under modest pressure at normal temperatures, so they can be stored in cylinders. Methane needs extreme cooling (LNG) or very high pressure (CNG) instead.",
+   "day": 20
+  },
+  {
+   "id": "dn-025",
+   "type": "mcq",
+   "level": 2,
+   "q": "In LNG terminology, a 'train' is:",
+   "options": [
+    "A complete liquefaction processing unit within an LNG plant",
+    "A line of LNG carriers waiting to load",
+    "A rail tanker used to carry LNG",
+    "A pipeline linking two LNG plants"
+   ],
+   "answer": 0,
+   "why": "An LNG plant is built from one or more parallel trains, each with gas treatment, refrigeration and liquefaction. Capacity is quoted in million tonnes per annum (mtpa) per train; Nigeria LNG on Bonny Island and Qatar's plants have several trains.",
+   "day": 20
+  },
+  {
+   "id": "dn-026",
+   "type": "mcq",
+   "level": 1,
+   "q": "Where is the Nigeria LNG (NLNG) plant located?",
+   "options": [
+    "Lekki, Lagos State",
+    "Warri, Delta State",
+    "Kaduna, Kaduna State",
+    "Bonny Island, Rivers State"
+   ],
+   "answer": 3,
+   "why": "NLNG's liquefaction trains are on Bonny Island in the Niger Delta. Lekki hosts the Dangote refinery; Warri and Kaduna host NNPC refineries.",
+   "day": 20
+  },
+  {
+   "id": "dn-027",
+   "type": "mcq",
+   "level": 2,
+   "q": "What is an FSRU?",
+   "options": [
+    "A Floating Separation and Refining Unit for crude",
+    "A Floating Storage and Regasification Unit that turns LNG back into gas at an import location",
+    "A fixed subsea riser unit",
+    "A fuel supply rail unit"
+   ],
+   "answer": 1,
+   "why": "An FSRU is a ship-like terminal that stores LNG and warms it back to gas for the local grid. It can be installed far faster and cheaper than an onshore import terminal, which is why several European countries used them after 2022.",
+   "day": 20
+  },
+  {
+   "id": "dn-028",
+   "type": "mcq",
+   "level": 2,
+   "q": "A field delivers 100 MMscf/d of gas with a heating value of 1,037 Btu/scf. How much energy is that in MMBtu per day?",
+   "options": [
+    "About 96,432 MMBtu/d",
+    "About 103.7 MMBtu/d",
+    "About 103,700 MMBtu/d",
+    "About 1,037,000,000 MMBtu/d"
+   ],
+   "answer": 2,
+   "why": "Energy = 100,000,000 scf x 1,037 Btu = 1.037 x 10^11 Btu = 103,700 MMBtu/d. Gas is sold by energy (MMBtu), so a richer gas earns more per cubic foot. Dividing gives 96,432, the wrong direction.",
+   "day": 20
+  },
+  {
+   "id": "dn-029",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which of these is a major natural gas price benchmark in Europe?",
+   "options": [
+    "Henry Hub (Louisiana)",
+    "Dated Brent",
+    "WTI Cushing",
+    "TTF (Title Transfer Facility, Netherlands)"
+   ],
+   "answer": 3,
+   "why": "TTF is Europe's leading gas trading hub; Henry Hub is the US benchmark; Brent and WTI are crude oil benchmarks. Asian LNG is often priced against the JKM assessment or oil-linked contracts.",
+   "day": 20
+  },
+  {
+   "id": "dn-030",
+   "type": "mcq",
+   "level": 2,
+   "q": "Amine units in a gas processing plant are used to:",
+   "options": [
+    "Remove acid gases (H2S and CO2) from natural gas",
+    "Remove water vapour from gas",
+    "Liquefy methane",
+    "Add odorant to gas"
+   ],
+   "answer": 0,
+   "why": "Gas 'sweetening' uses amine solutions that absorb H2S and CO2; the amine is regenerated by heating. H2S is toxic and corrosive and CO2 must be removed before liquefaction because it would freeze.",
+   "day": 20
+  },
+  {
+   "id": "dn-031",
+   "type": "mcq",
+   "level": 3,
+   "q": "Why is the hydrocarbon dew point of sales gas controlled before it enters a transmission pipeline?",
+   "options": [
+    "To make the gas burn with a blue flame",
+    "To increase the methane content above 100%",
+    "To raise the gas's water content",
+    "To stop heavier hydrocarbons condensing into liquid in the pipeline as it cools"
+   ],
+   "answer": 3,
+   "why": "If heavier components such as pentanes stay in the gas, they can condense as the gas cools and drops in pressure, creating liquid slugs that damage equipment and reduce capacity. Processing removes them, and they are sold as valuable NGLs.",
+   "day": 20
+  },
+  {
+   "id": "dn-032",
+   "type": "mcq",
+   "level": 3,
+   "q": "The Wobbe index of a fuel gas is used to judge:",
+   "options": [
+    "How much water vapour the gas contains",
+    "The gas's tendency to form hydrates",
+    "Whether different gases can be swapped without changing how burners perform",
+    "The pipeline's maximum pressure"
+   ],
+   "answer": 2,
+   "why": "Wobbe index = higher heating value / square root of relative density. Gases with the same Wobbe index deliver the same heat through a given burner, so grid operators specify a Wobbe range to keep appliances safe.",
+   "day": 20
+  },
+  {
+   "id": "dn-033",
+   "type": "mcq",
+   "level": 1,
+   "q": "In an atmospheric distillation column, which product is drawn off nearest the top?",
+   "options": [
+    "Diesel",
+    "Kerosene",
+    "LPG and light naphtha",
+    "Atmospheric residue"
+   ],
+   "answer": 2,
+   "why": "Top to bottom: gases/LPG, naphtha, kerosene, diesel (gas oil), and residue at the bottom. The lightest, lowest-boiling products leave at the top.",
+   "day": 21
+  },
+  {
+   "id": "dn-034",
+   "type": "mcq",
+   "level": 2,
+   "q": "Why is atmospheric residue distilled further under vacuum?",
+   "options": [
+    "Lower pressure lowers boiling points, so heavy oils can be separated without heating them so much that they crack",
+    "Vacuum removes the sulphur",
+    "Vacuum turns the residue into gasoline directly",
+    "To cool the residue for storage"
+   ],
+   "answer": 0,
+   "why": "Heavy molecules would need temperatures above roughly 370-400 °C to boil at atmospheric pressure, at which point they start to break down (crack) and foul equipment. Under vacuum, they boil at lower temperatures, yielding vacuum gas oil for conversion units.",
+   "day": 21
+  },
+  {
+   "id": "dn-035",
+   "type": "mcq",
+   "level": 2,
+   "q": "What is the main job of a fluid catalytic cracker (FCC)?",
+   "options": [
+    "Remove sulphur from diesel using hydrogen",
+    "Combine small molecules into larger ones",
+    "Separate crude by boiling point",
+    "Break heavy gas oil molecules into lighter products, especially gasoline"
+   ],
+   "answer": 3,
+   "why": "The FCC uses a hot powdered catalyst to crack heavy vacuum gas oil into gasoline, LPG and light olefins. It is the main gasoline-making conversion unit in many refineries.",
+   "day": 21
+  },
+  {
+   "id": "dn-036",
+   "type": "mcq",
+   "level": 1,
+   "q": "Hydrotreating units in a refinery are mainly used to:",
+   "options": [
+    "Remove sulphur and other impurities using hydrogen",
+    "Boost the octane of naphtha",
+    "Make asphalt",
+    "Cool crude before storage"
+   ],
+   "answer": 0,
+   "why": "Hydrotreaters react fuel streams with hydrogen over a catalyst, turning sulphur into H2S (later recovered as elemental sulphur). They are essential for meeting low-sulphur fuel specifications.",
+   "day": 21
+  },
+  {
+   "id": "dn-037",
+   "type": "mcq",
+   "level": 2,
+   "q": "Catalytic reforming converts low-octane naphtha into high-octane reformate. What valuable by-product does it produce?",
+   "options": [
+    "Hydrogen",
+    "Sulphur",
+    "Petroleum coke",
+    "Asphalt"
+   ],
+   "answer": 0,
+   "why": "Reforming rearranges naphtha molecules into aromatics and branched molecules, releasing hydrogen. That hydrogen feeds the refinery's hydrotreaters and hydrocrackers.",
+   "day": 21
+  },
+  {
+   "id": "dn-038",
+   "type": "mcq",
+   "level": 2,
+   "q": "Which unit converts heavy vacuum residue into lighter products and solid petroleum coke?",
+   "options": [
+    "Catalytic reformer",
+    "Alkylation unit",
+    "Amine unit",
+    "Coker"
+   ],
+   "answer": 3,
+   "why": "A coker (e.g. a delayed coker) thermally cracks the 'bottom of the barrel' at high temperature. Lighter liquids are sent to other units and the leftover carbon is petcoke, used as fuel or for anodes.",
+   "day": 21
+  },
+  {
+   "id": "dn-039",
+   "type": "mcq",
+   "level": 3,
+   "q": "What does an alkylation unit do?",
+   "options": [
+    "Splits heavy residue into coke and gas",
+    "Removes nitrogen from diesel",
+    "Converts methane into hydrogen",
+    "Combines isobutane with light olefins to make a high-octane gasoline blending component"
+   ],
+   "answer": 3,
+   "why": "Alkylation joins small molecules (isobutane plus propylene/butylene) using a strong acid catalyst to make alkylate: high octane, low sulphur and no aromatics, ideal for premium gasoline.",
+   "day": 21
+  },
+  {
+   "id": "dn-040",
+   "type": "mcq",
+   "level": 3,
+   "q": "The Nelson Complexity Index of a refinery measures:",
+   "options": [
+    "The number of crude grades it has processed",
+    "How much secondary conversion and upgrading capacity it has relative to its crude distillation capacity",
+    "Its safety record",
+    "The percentage of its output that is exported"
+   ],
+   "answer": 1,
+   "why": "A simple topping refinery (distillation only) scores about 1. Adding crackers, cokers, reformers and hydrotreaters raises the index. Complex refineries can process cheaper heavy/sour crudes and make more high-value light products.",
+   "day": 21
+  },
+  {
+   "id": "dn-041",
+   "type": "mcq",
+   "level": 3,
+   "q": "Crude costs US$80/bbl, gasoline sells for US$100/bbl and diesel for US$110/bbl. What is the 3-2-1 crack spread?",
+   "options": [
+    "US$25.00/bbl",
+    "US$130.00/bbl",
+    "US$70.00/bbl",
+    "About US$23.33/bbl"
+   ],
+   "answer": 3,
+   "why": "A 3-2-1 spread assumes 3 bbl crude make 2 bbl gasoline and 1 bbl diesel: (2 x 100 + 1 x 110 - 3 x 80) / 3 = 70 / 3 = US$23.33 per barrel of crude. A simple average of the product prices minus crude gives 25.00, which ignores the 2:1 weighting.",
+   "day": 21
+  },
+  {
+   "id": "dn-042",
+   "type": "mcq",
+   "level": 1,
+   "q": "The Dangote refinery in Lekki, Nigeria, is designed to process about how much crude per day?",
+   "options": [
+    "About 650,000 barrels",
+    "About 65,000 barrels",
+    "About 6.5 million barrels",
+    "About 6,500 barrels"
+   ],
+   "answer": 0,
+   "why": "Dangote's refinery was designed for about 650,000 bbl/d, making it one of the world's largest single-train refineries. Started up in 2024, it aims to reduce Nigeria's dependence on imported fuels.",
+   "day": 21
+  },
+  {
+   "id": "dn-043",
+   "type": "mcq",
+   "level": 1,
+   "q": "A gasoline's octane rating measures its:",
+   "options": [
+    "Energy content per litre",
+    "Sulphur content",
+    "Ignition quality in diesel engines",
+    "Resistance to knocking (premature ignition) in an engine"
+   ],
+   "answer": 3,
+   "why": "Higher octane fuel resists auto-igniting under compression, allowing higher-compression engines. It is not more energy. The diesel equivalent measure, cetane, is the opposite: diesel should ignite easily.",
+   "day": 22
+  },
+  {
+   "id": "dn-044",
+   "type": "mcq",
+   "level": 2,
+   "q": "Cetane number describes:",
+   "options": [
+    "How much sulphur diesel contains",
+    "Gasoline's resistance to knock",
+    "How readily diesel fuel ignites under compression",
+    "The flash point of kerosene"
+   ],
+   "answer": 2,
+   "why": "Diesel engines have no spark plug: fuel ignites from compression heat. A higher cetane number means shorter ignition delay and smoother combustion. Paraffinic molecules have high cetane, aromatics low.",
+   "day": 22
+  },
+  {
+   "id": "dn-045",
+   "type": "mcq",
+   "level": 2,
+   "q": "Ethane is a preferred feedstock for steam crackers because it gives a high yield of:",
+   "options": [
+    "Diesel",
+    "Ethylene",
+    "Bitumen",
+    "Sulphur"
+   ],
+   "answer": 1,
+   "why": "Steam cracking breaks ethane (or naphtha) at very high temperature. Ethane gives mostly ethylene, the building block for polyethylene, PVC and many other chemicals. Naphtha cracking gives more co-products such as propylene and aromatics.",
+   "day": 22
+  },
+  {
+   "id": "dn-046",
+   "type": "mcq",
+   "level": 1,
+   "q": "Polyethylene, the most widely produced plastic, is made from:",
+   "options": [
+    "Ethylene",
+    "Methane",
+    "Bitumen",
+    "Sulphuric acid"
+   ],
+   "answer": 0,
+   "why": "Ethylene molecules are linked into long chains (polymerised) to make polyethylene for films, bags, bottles and pipes. This is how gas and crude feed the plastics value chain.",
+   "day": 22
+  },
+  {
+   "id": "dn-047",
+   "type": "mcq",
+   "level": 2,
+   "q": "From 1 January 2020, the IMO limited the sulphur content of marine fuel used outside emission control areas to:",
+   "options": [
+    "3.50%",
+    "0.10%",
+    "0.50%",
+    "5.00%"
+   ],
+   "answer": 2,
+   "why": "IMO 2020 cut the global cap from 3.50% to 0.50% m/m sulphur; stricter Emission Control Areas already required 0.10%. Ships switched to low-sulphur fuel oil or fitted scrubbers, shifting refinery margins.",
+   "day": 22
+  },
+  {
+   "id": "dn-048",
+   "type": "mcq",
+   "level": 2,
+   "q": "The flash point of a fuel is:",
+   "options": [
+    "The temperature at which it freezes",
+    "The temperature at which it boils",
+    "The lowest temperature at which it gives off enough vapour to ignite when exposed to a flame",
+    "The temperature at which it ignites without any flame"
+   ],
+   "answer": 2,
+   "why": "Flash point tells you how easily a liquid forms a flammable vapour, so it decides handling and storage rules. Gasoline flashes far below room temperature; diesel's flash point is well above it. Ignition without a flame is the autoignition temperature.",
+   "day": 22
+  },
+  {
+   "id": "dn-049",
+   "type": "mcq",
+   "level": 3,
+   "q": "Aromatics such as benzene, toluene and xylenes (BTX) are mainly obtained from:",
+   "options": [
+    "Vacuum residue",
+    "Catalytic reformate and naphtha steam-cracker by-products",
+    "Amine units",
+    "Produced water"
+   ],
+   "answer": 1,
+   "why": "Reforming creates aromatic rings from naphtha, and naphtha cracking produces aromatic-rich pyrolysis gasoline. BTX is extracted from these streams for plastics, fibres (e.g. polyester from paraxylene) and solvents.",
+   "day": 22
+  },
+  {
+   "id": "dn-050",
+   "type": "mcq",
+   "level": 3,
+   "q": "Why do gasoline specifications limit Reid vapour pressure (RVP), especially in summer?",
+   "options": [
+    "High vapour pressure causes evaporative emissions and vapour lock in hot weather",
+    "High vapour pressure lowers the octane rating to zero",
+    "Low vapour pressure causes engines to knock",
+    "RVP limits are only about sulphur content"
+   ],
+   "answer": 0,
+   "why": "Gasoline with many light components evaporates easily, adding smog-forming emissions and causing vapour lock in hot conditions. Refiners blend less butane into summer grades; winter grades can carry more to help cold starting.",
+   "day": 22
+  },
+  {
+   "id": "dn-051",
+   "type": "mcq",
+   "level": 2,
+   "q": "Most of the US Strategic Petroleum Reserve is stored in:",
+   "options": [
+    "Floating tankers in the Atlantic",
+    "Steel tank farms in Oklahoma",
+    "Depleted oil fields in Alaska",
+    "Underground salt caverns on the Gulf Coast"
+   ],
+   "answer": 3,
+   "why": "The SPR holds crude in large caverns dissolved out of salt domes in Texas and Louisiana. Salt is impermeable and cheap to mine with water, and the sites are near refineries and ports. Governments release stocks during supply emergencies.",
+   "day": 23
+  },
+  {
+   "id": "dn-052",
+   "type": "mcq",
+   "level": 1,
+   "q": "WTI crude futures traded on NYMEX are physically delivered at:",
+   "options": [
+    "Cushing, Oklahoma",
+    "Bonny, Nigeria",
+    "Rotterdam, Netherlands",
+    "Sullom Voe, Shetland"
+   ],
+   "answer": 0,
+   "why": "Cushing is a huge pipeline and storage hub, which is why its storage levels matter for WTI prices. Brent is a North Sea benchmark; Rotterdam is Europe's refining and trading hub.",
+   "day": 23
+  },
+  {
+   "id": "dn-053",
+   "type": "mcq",
+   "level": 1,
+   "q": "A futures market is in 'contango' when:",
+   "options": [
+    "Prices for later delivery are lower than for earlier delivery",
+    "Prices for later delivery are higher than for earlier delivery",
+    "The market is closed for trading",
+    "Spot and futures prices are always identical"
+   ],
+   "answer": 1,
+   "why": "Contango usually signals a well-supplied market: buyers pay more for oil later, which rewards those who store oil now. The opposite, with near prices above later ones, is backwardation.",
+   "day": 23
+  },
+  {
+   "id": "dn-054",
+   "type": "mcq",
+   "level": 2,
+   "q": "A steep backwardation in oil futures usually signals:",
+   "options": [
+    "An oversupplied market with storage filling up",
+    "A market where storage is very profitable",
+    "A tight market where buyers pay a premium for immediate barrels",
+    "That OPEC+ has increased output"
+   ],
+   "answer": 2,
+   "why": "In backwardation the nearest contracts are priced above later ones, so holding oil in storage loses money and barrels are pulled into immediate use. It reflects strong demand or short supply.",
+   "day": 23
+  },
+  {
+   "id": "dn-055",
+   "type": "mcq",
+   "level": 1,
+   "q": "In April 2020 the front-month WTI futures contract settled below zero mainly because:",
+   "options": [
+    "Demand collapsed during the COVID-19 lockdowns and storage at Cushing was nearly full as the contract expired",
+    "OPEC+ stopped all production",
+    "A pipeline explosion cut off supply",
+    "The US dollar became worthless"
+   ],
+   "answer": 0,
+   "why": "Holders of the expiring May contract had to take physical delivery at Cushing but had nowhere to store the oil, so some paid buyers to take it. It showed that futures are tied to physical delivery and storage.",
+   "day": 23
+  },
+  {
+   "id": "dn-056",
+   "type": "mcq",
+   "level": 2,
+   "q": "An oil producer worried about falling prices wants to hedge next year's production with futures. What should it do?",
+   "options": [
+    "Buy (go long) futures contracts now",
+    "Sell (go short) futures contracts now",
+    "Do nothing until prices fall",
+    "Buy more physical crude now"
+   ],
+   "answer": 1,
+   "why": "Selling futures locks in today's forward price. If prices fall, the gain on the short futures offsets the lower price on physical sales. Buyers such as airlines hedge the other way, by buying futures.",
+   "day": 23
+  },
+  {
+   "id": "dn-057",
+   "type": "mcq",
+   "level": 3,
+   "q": "A trader sells 10 NYMEX WTI futures contracts (1,000 bbl each) at US$80/bbl and later buys them back at US$75/bbl. What is the profit or loss, ignoring fees?",
+   "options": [
+    "A profit of US$50,000",
+    "A loss of US$50,000",
+    "A profit of US$5,000",
+    "A profit of US$500,000"
+   ],
+   "answer": 0,
+   "why": "Selling high and buying back lower is a profit: US$5/bbl x 1,000 bbl x 10 contracts = US$50,000. Forgetting the contract size gives tiny numbers; counting the 10 contracts twice gives 500,000.",
+   "day": 23
+  },
+  {
+   "id": "dn-058",
+   "type": "mcq",
+   "level": 2,
+   "q": "Nigerian Bonny Light crude is usually priced:",
+   "options": [
+    "As a fixed government price that never changes",
+    "As a differential (premium or discount) to Dated Brent",
+    "Against Henry Hub gas prices",
+    "Against the price of gold"
+   ],
+   "answer": 1,
+   "why": "Most physical crudes are priced off a benchmark plus or minus a differential that reflects quality (API, sulphur), location and demand. Light sweet grades like Bonny Light have often traded at a premium to Dated Brent.",
+   "day": 23
+  },
+  {
+   "id": "dn-059",
+   "type": "mcq",
+   "level": 3,
+   "q": "Under an FOB (Free On Board) crude sale, who normally arranges and pays for the ocean freight?",
+   "options": [
+    "The seller",
+    "The buyer",
+    "The loading terminal operator",
+    "The national regulator"
+   ],
+   "answer": 1,
+   "why": "Under FOB, the seller delivers the cargo on board at the loading port, and risk passes to the buyer there; the buyer charters the tanker. Under CIF (Cost, Insurance and Freight), the seller pays freight and insurance to the destination.",
+   "day": 23
+  },
+  {
+   "id": "dn-060",
+   "type": "mcq",
+   "level": 3,
+   "q": "Spot crude is US$70/bbl and the 6-month future is US$74/bbl. Storage costs US$0.50/bbl per month. Ignoring financing, what profit per barrel can a trader lock in by buying spot, storing and selling the future?",
+   "options": [
+    "About US$4.00/bbl",
+    "About US$3.50/bbl",
+    "About US$1.00/bbl",
+    "A loss of about US$2.00/bbl"
+   ],
+   "answer": 2,
+   "why": "Contango gain = 74 - 70 = US$4; storage = 6 x 0.50 = US$3; net = US$1.00/bbl. US$4 ignores storage; US$3.50 counts only one month of storage. This 'cash-and-carry' trade is why deep contango fills tanks and even floating storage.",
+   "day": 23
+  }
+ ]
+}

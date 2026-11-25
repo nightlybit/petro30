@@ -1,0 +1,210 @@
+{
+  "day": 20,
+  "week": 4,
+  "title": "Natural gas & LNG: shipping energy as a frozen liquid",
+  "theme": "Gas & LNG",
+  "minutes": 45,
+  "mindset": "Gas is hard to move and needs a buyer before it is worth anything - so gas projects are built around infrastructure and long contracts, not just reservoirs.",
+  "cards": [
+    {
+      "title": "Why gas is different from oil",
+      "body": "Oil is a liquid you can put in a tank, a truck or any tanker and sell almost anywhere. Gas is bulky: at normal pressure, the energy in one barrel of oil needs roughly 5,800 cubic feet of gas. So gas must go by pipeline or be chilled into a liquid. That makes gas **regional**: prices differ hugely between the US, Europe and Asia. Think of oil as cash you can spend anywhere, and gas as a gift card that only works where the infrastructure exists."
+    },
+    {
+      "title": "The gas value chain",
+      "body": "Gas travels: **wellhead -> processing plant -> pipeline or LNG plant -> distribution -> customer**. Processing strips out water, CO2, hydrogen sulphide and the heavier liquids (**NGLs** such as propane and butane, valuable on their own). What's left is mainly methane, called **sales gas** or dry gas. Big customers are power plants, industry (fertiliser, steel, cement), homes for heating and cooking, and petrochemical plants. Gas is sold by energy content in **MMBtu** (million British thermal units), not by volume."
+    },
+    {
+      "title": "Liquefaction: shrinking gas 600 times",
+      "body": "**LNG (liquefied natural gas)** is natural gas cooled to about -162 °C, where it becomes a liquid taking up about 1/600th of its gas volume - like squeezing a duvet into a vacuum bag. Liquefaction happens in huge refrigeration units called **trains**; a large train makes about 4-8 million tonnes per annum (**MTPA**). LNG plants are among the most expensive industrial projects on Earth, often US$10-30+ billion, so they are only built with long-term buyers signed up first."
+    },
+    {
+      "title": "Shipping and regasification",
+      "body": "LNG is carried in insulated tankers, typically about 170,000-180,000 m3, at atmospheric pressure. A little LNG warms and evaporates each day (**boil-off gas**, around 0.1% per day), often burned as ship fuel. At the importing terminal, LNG is warmed back into gas (**regasification**) and sent into pipelines. Many newer importers - Germany after 2022, Egypt, Pakistan - use an **FSRU**, a floating storage and regasification ship moored at a port, which is cheaper and much faster than building an onshore terminal."
+    },
+    {
+      "title": "Who's who: Qatar, the US, Australia and NLNG",
+      "body": "In 2023, global LNG trade was about 400 million tonnes, led by the **United States**, **Australia** and **Qatar** - each exporting roughly 80 MTPA; the US became the top exporter in 2023. Qatar's North Field expansions aim to lift capacity from about 77 MTPA to well over 100 MTPA by around 2030. **Nigeria LNG (NLNG)** on Bonny Island, owned by NNPC (49%), Shell (25.6%), TotalEnergies (15%) and Eni (10.4%), has six trains and about 22 MTPA of capacity; Train 7 is being built to raise it toward 30 MTPA."
+    },
+    {
+      "title": "Gas prices are regional",
+      "body": "Three benchmarks matter. **Henry Hub** (Louisiana) prices US pipeline gas; **TTF** (Netherlands) prices European gas; **JKM** prices LNG delivered to Japan and Korea. They can diverge wildly: in August 2022, after Russian pipeline supply to Europe collapsed, TTF briefly topped €300/MWh (roughly US$90/MMBtu), while Henry Hub was under US$10. Much LNG is still sold on long-term contracts indexed to oil (e.g. a percentage of Brent) or to Henry Hub plus a fixed fee."
+    },
+    {
+      "title": "Gas-to-power and Nigeria's gas opportunity",
+      "body": "Nigeria holds about 200+ trillion cubic feet (Tcf) of proven gas reserves (around 209 Tcf in 2023 figures) - Africa's largest - yet millions lack reliable electricity. Most Nigerian grid power comes from gas-fired plants, which often run below capacity because of gas supply shortfalls, pipeline vandalism and unpaid bills along the power chain. Government policy (the 'Decade of Gas' from 2021) pushes domestic use: gas-to-power, fertiliser, LPG for cooking, CNG for vehicles, and pipelines like **AKK** (Ajaokuta-Kaduna-Kano)."
+    }
+  ],
+  "dives": [
+    {
+      "name": "An LNG train (liquefaction)",
+      "analogy": "A giant, industrial-scale freezer: like your fridge compressor, but pushing refrigerants through heat exchangers the size of buildings to chill gas to -162 °C.",
+      "how": [
+        "Feed gas is cleaned: CO2, hydrogen sulphide, water and mercury are removed (they would freeze or damage aluminium equipment).",
+        "Heavier hydrocarbons (propane, butane, condensate) are extracted and sold separately.",
+        "The gas is cooled in stages by refrigerant loops driven by large gas turbines and compressors (common designs include propane-precooled mixed refrigerant).",
+        "The liquid is stored in insulated tanks at near-atmospheric pressure, then pumped onto ships at the jetty."
+      ],
+      "thinking": "A pro looks first at **feed gas security** (enough reserves for 20+ years), **offtake contracts** (who buys, at what price formula), and **unit cost** (US$ per tonne per annum of capacity). Adding a train to an existing site (brownfield) is far cheaper than a new site.",
+      "risks": "Feed gas shortages (NLNG has run below capacity partly due to supply interruptions from pipeline vandalism), cost overruns (several Australian projects in the 2010s), and fires or explosions from leaks of extremely cold, flammable fluids.",
+      "best": "Secure gas reserves and long-term buyers before FID, expand in phases with standard train designs, and treat process safety and cryogenic hazards as top priorities."
+    },
+    {
+      "name": "LNG contracts: long-term vs spot",
+      "analogy": "Like a phone contract versus pay-as-you-go: long-term contracts give both sides certainty; spot cargoes give flexibility but price risk.",
+      "how": [
+        "Long-term **sale and purchase agreements (SPAs)** run 15-25 years and finance the plant.",
+        "Many include **take-or-pay**: the buyer pays for a minimum volume even if it doesn't take it.",
+        "Prices are indexed: e.g. 12-14% of Brent (an 'oil slope'), or 115% of Henry Hub plus a fixed liquefaction fee for US LNG.",
+        "Spare cargoes are traded on the **spot** market, priced off JKM or TTF."
+      ],
+      "thinking": "Pros ask: what happens to this contract in a price spike or a crash? Who carries volume risk (take-or-pay) and price risk (index)? Destination flexibility (can the buyer resell the cargo?) is increasingly valuable.",
+      "risks": "Sellers failing to deliver (force majeure), buyers stuck paying for gas they cannot use, and contract disputes ending in arbitration when spot and contract prices diverge.",
+      "best": "Diversify: mix long-term and spot exposure, mix indexes, and build in price-review clauses and destination flexibility."
+    }
+  ],
+  "story": {
+    "title": "Freeport LNG explosion, Texas, 2022",
+    "body": "On 8 June 2022 an explosion and fire hit the Freeport LNG export terminal in Quintana, Texas. Investigations found that a section of pipe was isolated with LNG trapped inside; as it warmed, pressure rose until the pipe burst, releasing gas that ignited. No one was killed, but the plant - about 15-20% of US LNG export capacity at the time - was shut for roughly eight months, in the middle of Europe's gas crisis. Lessons: procedures for isolating cryogenic lines, pressure relief, and recognising that one plant outage can move global gas prices."
+  },
+  "hunt": "An investor pitch: 'We will build a 4 MTPA LNG plant onshore for US$6 billion. Feed gas will come from fields operated by third parties - talks are ongoing. We plan to sell all cargoes on the spot market to capture high prices like those in 2022, so no long-term contracts are needed. FID next quarter.' What is the problem?\n\nAnswer: Two fatal gaps. First, there is no secured feed gas: an LNG plant needs 20+ years of gas reserves under contract before FID. Second, financing a multi-billion-dollar plant on spot sales assumes 2022-type prices last - but those were a crisis spike. Lenders require long-term SPAs, often with take-or-pay, to repay debt. Without gas supply and buyers locked in, this project is not bankable.",
+  "lab": {
+    "title": "From a tanker of LNG to dollars",
+    "goal": "Convert an LNG cargo into tonnes, energy and money, and compare gas with oil.",
+    "steps": [
+      "Convert a 174,000 m3 cargo into tonnes using LNG density.",
+      "Convert tonnes into MMBtu.",
+      "Value the cargo at an illustrative price.",
+      "Compare with the same energy as oil."
+    ],
+    "numbers": [
+      {
+        "label": "Cargo mass",
+        "calc": "174,000 m3 x 0.45 t/m3 = about 78,000 tonnes",
+        "explain": "LNG is lighter than water - about 0.45 tonnes per m3."
+      },
+      {
+        "label": "Cargo energy",
+        "calc": "78,000 t x 52 MMBtu/t = about 4.1 million MMBtu",
+        "explain": "One tonne of LNG holds about 52 MMBtu, a common rule of thumb."
+      },
+      {
+        "label": "Cargo value at US$11/MMBtu",
+        "calc": "4.1 million x 11 = about US$45 million",
+        "explain": "A single cargo is worth tens of millions of dollars - and in the 2022 crisis, some were worth well over US$100 million."
+      },
+      {
+        "label": "Same energy as oil",
+        "calc": "4.1 million MMBtu / 5.8 MMBtu per bbl = about 700,000 barrels of oil equivalent",
+        "explain": "One LNG tanker carries about as much energy as a third of a very large crude carrier (VLCC, about 2 million barrels)."
+      }
+    ],
+    "answer": "A standard cargo is about 78,000 t, roughly 4 million MMBtu, worth about US$45 million at US$11/MMBtu, equal in energy to about 700,000 boe. Remember: LNG is priced per MMBtu, and the US$/MMBtu-to-US$/bbl conversion is about 5.8."
+  },
+  "tech": {
+    "title": "Tech edge: LNG cargo value and netback",
+    "why": "LNG traders, shipping analysts and commercial teams constantly ask 'where should this cargo go?' - comparing delivered prices minus costs (netback) across Europe and Asia. Programmers build cargo-tracking tools using ship position (AIS) data, netback calculators and dashboards fed by public data from GIIGNL annual reports, the IEA and the US EIA. Python plus a feel for MMBtu maths is a real edge in gas trading and analytics roles.",
+    "lang": "python",
+    "code": "# Value of one LNG cargo and a simple US-to-Europe netback\ncargo_m3 = 174_000          # common modern LNG carrier size (m3 of liquid)\ndensity_t_per_m3 = 0.45     # LNG is about 0.42-0.47 t/m3\nmmbtu_per_tonne = 52        # rule of thumb energy content\nboil_off_pct = 0.1 * 12     # about 0.1%/day x 12-day voyage\n\ntonnes = cargo_m3 * density_t_per_m3\ndelivered_mmbtu = tonnes * mmbtu_per_tonne * (1 - boil_off_pct / 100)\n\nhub_price = 3.0        # US$/MMBtu feed gas (illustrative)\nliquefaction = 2.5     # tolling fee US$/MMBtu\nshipping = 1.0         # US$/MMBtu\nregas = 0.5            # US$/MMBtu\neurope_price = 11.0    # US$/MMBtu sale price (illustrative)\n\ncost = hub_price * 1.15 + liquefaction + shipping + regas   # 115% of hub, a common formula\nmargin = europe_price - cost\nprint(f\"Cargo: {tonnes:,.0f} t, {delivered_mmbtu/1e6:.2f} million MMBtu delivered\")\nprint(f\"Cargo value at ${europe_price}/MMBtu: ${delivered_mmbtu*europe_price/1e6:,.1f} million\")\nprint(f\"Delivered cost ${cost:.2f}/MMBtu -> margin ${margin:.2f}/MMBtu, \"\n      f\"${margin*delivered_mmbtu/1e6:,.1f} million per cargo\")",
+    "explain": "The code turns a cargo volume into tonnes and delivered MMBtu (after boil-off), then compares a US-style cost stack (115% of Henry Hub + liquefaction fee + shipping + regas) with a European sale price. Extend it with a dictionary of destinations, each with its own price and shipping cost, and pick the destination with the highest margin - that is the core of cargo optimisation."
+  },
+  "terms": [
+    {
+      "term": "LNG train",
+      "def": "One complete liquefaction unit in an LNG plant; plants grow by adding trains.",
+      "use": "NLNG's Train 7 adds capacity on the same site, so the cost per tonne is lower than a greenfield plant."
+    },
+    {
+      "term": "MTPA",
+      "def": "Million tonnes per annum: the standard unit for LNG plant capacity and trade volumes.",
+      "use": "It's a 4.5 MTPA train - roughly 60-70 cargoes a year."
+    },
+    {
+      "term": "Boil-off gas",
+      "def": "LNG that warms and evaporates during storage or shipping, typically around 0.1% of the cargo per day.",
+      "use": "On a long voyage to Asia, boil-off eats into the delivered volume, so the shipping cost is higher than it looks."
+    },
+    {
+      "term": "FSRU",
+      "def": "Floating storage and regasification unit: a ship that stores LNG and turns it back into gas at a port, instead of an onshore terminal.",
+      "use": "Germany chartered FSRUs in 2022 because they could be in place in months, not years."
+    },
+    {
+      "term": "Henry Hub",
+      "def": "The main US natural gas price benchmark, set at a pipeline hub in Louisiana and quoted in US$/MMBtu.",
+      "use": "The contract is 115% of Henry Hub plus a US$2.50 fee, so our cost moves with US gas prices."
+    },
+    {
+      "term": "Take-or-pay",
+      "def": "A contract clause where the buyer must pay for a minimum volume even if it does not take delivery.",
+      "use": "Take-or-pay protects the seller's cash flow, which is what the banks need to finance the plant."
+    },
+    {
+      "term": "Sales gas",
+      "def": "Processed natural gas, mainly methane, that meets pipeline specifications and is ready to sell.",
+      "use": "After removing NGLs and CO2, we deliver about 85% of the raw stream as sales gas."
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why are natural gas prices so different between the US, Europe and Asia, while oil prices are similar worldwide?",
+      "options": [
+        "Gas is chemically different in each region",
+        "Gas is costly to move, needing pipelines or LNG chains, so regional markets are only partly connected",
+        "Governments set all gas prices",
+        "Oil is cheaper to produce than gas"
+      ],
+      "answer": 1,
+      "why": "Because moving gas requires expensive fixed infrastructure, arbitrage between regions is limited, so regional benchmarks like Henry Hub, TTF and JKM can diverge."
+    },
+    {
+      "q": "Why do LNG developers usually sign long-term contracts before taking FID?",
+      "options": [
+        "Lenders need predictable revenue to finance a multi-billion-dollar plant",
+        "Spot LNG is illegal in most countries",
+        "LNG cannot be stored",
+        "Long-term contracts always give the highest price"
+      ],
+      "answer": 0,
+      "why": "LNG plants cost billions; banks lend against long-term SPAs (often take-or-pay), not hopes of high spot prices."
+    },
+    {
+      "q": "A country needs gas imports within 12 months. Which option fits best?",
+      "options": [
+        "Build a new onshore liquefaction plant",
+        "Build a 2,000 km pipeline",
+        "Charter an FSRU",
+        "Drill exploration wells"
+      ],
+      "answer": 2,
+      "why": "An FSRU can be moored and connected in months, which is why Germany, Egypt and others used them for fast imports."
+    },
+    {
+      "q": "NLNG sometimes runs below its ~22 MTPA capacity. What is the most likely root cause?",
+      "options": [
+        "Lack of buyers for LNG worldwide",
+        "LNG cannot be shipped from Africa",
+        "Too many trains",
+        "Feed gas supply interruptions, including from pipeline vandalism"
+      ],
+      "answer": 3,
+      "why": "An LNG plant is only as good as its feed gas; disruption to upstream supply has repeatedly limited NLNG's output."
+    },
+    {
+      "q": "What happens to LNG volume when it is regasified?",
+      "options": [
+        "It expands about 600 times back into gas",
+        "It stays the same",
+        "It shrinks about 600 times",
+        "It turns into crude oil"
+      ],
+      "answer": 0,
+      "why": "Liquefaction shrinks gas to about 1/600th of its volume; regasification reverses that."
+    }
+  ],
+  "talk": {
+    "scenario": "A manager at a gas company asks you: 'Should Nigeria export more LNG or use more gas at home?'",
+    "model": "It's not either-or, but the economics differ. LNG exports through NLNG earn hard currency on long-term contracts, and Train 7 expands that at relatively low brownfield cost. Domestic gas-to-power has huge social and economic value, but projects fail if the power chain can't pay for gas or pipelines are vandalised. I'd argue for both, but the domestic push only works if pricing is cost-reflective and payment security is fixed - otherwise producers will keep prioritising export."
+  },
+  "reflect": "Why do you think a country with about 200 Tcf of gas still struggles with electricity? List three links in the gas-to-power chain that could break."
+}

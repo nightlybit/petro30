@@ -1,0 +1,206 @@
+{
+  "day": 18,
+  "week": 3,
+  "title": "Surface facilities: from messy mix to sellable crude",
+  "theme": "Surface Facilities",
+  "minutes": 45,
+  "mindset": "A well does not produce oil - it produces a hot, pressurised mix of oil, gas, water and sand; the money is made only after facilities split it into products that meet a spec.",
+  "cards": [
+    {
+      "title": "What comes out of a well",
+      "body": "Open a well and out comes a hot, foamy, high-pressure mixture: crude oil, natural gas, salty water, sometimes sand, CO2 and H2S. None of it can be sold as it is - a refinery will reject wet crude, and a gas pipeline will reject wet, sour gas. **Surface facilities** (on a platform, FPSO or onshore 'flow station') separate and clean each stream, like a kitchen sorting a delivery into fridge, freezer and bin. In the Niger Delta these onshore plants are called flow stations; elsewhere they may be called gathering centres or gas-oil separation plants (GOSPs), as in Saudi Arabia."
+    },
+    {
+      "title": "Separators: letting gravity do the work",
+      "body": "The heart of a facility is the **separator**: a large pressure vessel where the mixture slows down and sits for a few minutes. Gas rises to the top, water sinks to the bottom and oil floats in between - like a bottle of salad dressing left to settle. A **three-phase separator** has separate outlets for gas, oil and water. Plants usually use several stages at falling pressure (for example high, medium and low pressure) so gas comes out gently and more liquid stays as oil. The key design number is **retention time** - often about 3-10 minutes, longer for heavy oil."
+    },
+    {
+      "title": "Oil treating: getting the water out",
+      "body": "Oil and water often form an **emulsion** - tiny water droplets trapped in oil, like mayonnaise. Heat, demulsifier chemicals and electrostatic coalescers (electric fields that make droplets merge) break it. Buyers set a spec: **BS&W** (basic sediment and water) is often limited to about 0.5% or less, along with limits on salt and vapour pressure. Crude is also 'stabilised' - light components removed - so it does not boil off in tankers and storage. Off-spec crude is sold at a discount or rejected, so treating directly protects revenue."
+    },
+    {
+      "title": "Gas and water treatment",
+      "body": "Separated gas still carries water vapour and may hold H2S and CO2. Before export it is compressed, dried (often with glycol, a liquid that soaks up water like a desiccant sachet) and, if sour, sweetened (Day 20 covers gas processing). Water goes to a **produced water** system: hydrocyclones spin out oil droplets and flotation units float the rest off with gas bubbles. Treated water is reinjected into the reservoir or discharged to sea under strict limits - the North Sea OSPAR standard is an average of 30 milligrams of oil per litre."
+    },
+    {
+      "title": "Water: the industry's biggest product",
+      "body": "By volume, the oil industry produces more water than oil - commonly estimated at around three barrels of water for every barrel of oil worldwide. **Water cut** - the share of water in the produced liquid - rises as fields age; 90% is common in mature fields. A field producing 20,000 b/d of oil at 90% water cut must handle 200,000 b/d of liquid. That is why old fields often hit facility limits on water rather than oil, and why produced-water handling is a large part of operating cost - and of environmental risk when systems fail."
+    },
+    {
+      "title": "Flaring and venting",
+      "body": "Gas that cannot be used, sold or reinjected is often burned in a **flare** - the tall flame at oil sites - or released unburned (**venting**). Flaring is essential for safety: it safely disposes of gas during emergencies and upsets. But **routine flaring**, burning gas simply because there is no pipeline or market, wastes energy and emits CO2. Venting is worse for climate because methane traps far more heat than CO2. The World Bank estimated global flaring at about 140-150 billion cubic metres a year in the early 2020s, enough to supply a large country's gas demand."
+    }
+  ],
+  "dives": [
+    {
+      "name": "A production separator train",
+      "analogy": "Like a series of sieves and settling tanks in a gold-panning operation: each stage removes a bit more of what you do not want.",
+      "how": [
+        "Well fluids arrive through a manifold and chokes into the high-pressure (HP) separator, where most gas is flashed off.",
+        "Liquids pass to lower-pressure stages; more gas comes out at each step and is compressed back up to export pressure.",
+        "Oil goes to heaters, electrostatic treaters and stabilisers until it meets the BS&W, salt and vapour-pressure spec, then to storage and export metering.",
+        "Water goes to the produced-water train; gas goes to compression, dehydration, fuel, export, reinjection or gas lift."
+      ],
+      "thinking": "Facilities engineers think in bottlenecks: 'Which piece of kit limits the plant today - oil, gas or water handling?' The bottleneck shifts over field life: early on it is often gas or oil capacity, later water. They watch level controls and alarms closely, because a separator that overfills sends liquid into gas lines (liquid carry-over) and one that runs dry sends gas into liquid lines (gas blow-by) - both can damage equipment downstream.",
+      "risks": "Level-control failures, overpressure (protected by relief valves and the flare), foaming and emulsion upsets, sand filling vessels, corrosion and H2S exposure. Overfilling and loss of containment are classic process safety hazards (Day 25).",
+      "best": "Design margins for future water, multiple independent protection layers (alarms, trips, relief valves), regular sand removal, chemical injection matched to the fluids, and continuous monitoring of key specs."
+    },
+    {
+      "name": "Ending routine flaring",
+      "analogy": "Like a restaurant throwing away leftover food every night - it is easier than finding a buyer, but it is waste that someone eventually pays for.",
+      "how": [
+        "Measure first: meter flares, and use satellite data (such as NOAA's VIIRS sensors, used by the World Bank) to check reported volumes.",
+        "Find a use: reinject gas for pressure support, use it as fuel or for gas lift, send it to a gas plant, power plant, LNG or LPG project.",
+        "Fix the commercial gap: pipelines, gas pricing and third-party access often matter more than technology.",
+        "Back it with rules: flare permits, fines or carbon taxes and verified reporting."
+      ],
+      "thinking": "Pros ask 'Why is this gas flared - safety, technical or commercial?' Safety flaring stays. For routine flaring, they compare the value of the gas plus avoided penalties with the cost of capture. They know that small, remote flares are the hardest: too little gas to justify a pipeline, so modular solutions like compressed natural gas or small power units are used.",
+      "risks": "Unlit or poorly burning flares releasing raw methane, 'flare reductions' achieved by venting instead, under-reported volumes, and gas projects stalled by pricing disputes or security problems (in the Niger Delta, pipeline vandalism has disrupted gas supply).",
+      "best": "Commit to the World Bank's Zero Routine Flaring by 2030 initiative, plan gas use before FID (Norway has allowed flaring essentially only for safety reasons since its first fields in the early 1970s), measure flares directly and keep flare pilots lit with high combustion efficiency."
+    }
+  ],
+  "story": {
+    "title": "Nigeria's long fight against gas flaring (1979-2016)",
+    "body": "For decades, associated gas from Niger Delta oil fields was flared because there were few pipelines or buyers, leaving communities near roaring flares day and night. Nigeria's Associated Gas Re-injection Act of 1979 set a deadline to end flaring by 1984; it and later deadlines were repeatedly missed. In 2005, in Gbemre v Shell, a Nigerian Federal High Court ruled that flaring in the claimant's community violated constitutional rights to life and dignity. Projects such as NLNG (Day 20) and domestic gas plants have since cut flared volumes substantially, and in 2016 the government launched the Nigerian Gas Flare Commercialisation Programme to auction flare gas to investors. Lesson: ending flaring needs markets and infrastructure, not just deadlines."
+  },
+  "hunt": "Monthly report, onshore field: 'Great result - reported flaring is down 60%. To save pilot fuel we turned off the igniter on the low-pressure flare; LP separator gas now goes up the cold vent instead. Total gas released is unchanged.' What is the problem?\n\nAnswer: The site has not cut emissions - it has switched from **flaring** to **venting**. Burning turns methane into CO2; venting releases raw methane, which traps roughly 28-30 times more heat than CO2 over 100 years (about 80 times over 20 years). Climate impact has risen sharply. A large cold vent can also create a flammable, or toxic if H2S is present, gas cloud. Relight the flare and capture or use the gas.",
+  "lab": {
+    "title": "Plant numbers for an ageing field",
+    "goal": "Work out how water cut drives facility load, size a separator's liquid volume and put a price and carbon number on flaring.",
+    "steps": [
+      "Split total liquid into oil and water using water cut.",
+      "Calculate the separator liquid volume needed for a given retention time.",
+      "Calculate how much oil is discharged with treated water.",
+      "Value the flared gas and estimate its CO2 (see the tech edge)."
+    ],
+    "numbers": [
+      {
+        "label": "Oil and water from water cut",
+        "calc": "100,000 b/d liquid x 75% water cut = 75,000 b/d water and 25,000 b/d oil",
+        "explain": "The plant handles four barrels of liquid for every barrel of oil sold - water treatment dominates the facility."
+      },
+      {
+        "label": "Separator liquid volume",
+        "calc": "100,000 b/d / 1,440 minutes per day = about 69 bbl/min x 3 minutes retention = about 210 bbl",
+        "explain": "The separator must hold about 210 barrels (about 33 m3) of liquid in its liquid section, plus space for gas - which is why separators on big plants are huge."
+      },
+      {
+        "label": "Oil discharged with water",
+        "calc": "75,000 b/d x 0.159 m3/bbl = about 11,900 m3/d x 30 g/m3 (30 mg/l) = about 360 kg of oil per day",
+        "explain": "Even within a 30 mg/l limit, a big field discharges over 100 tonnes of dispersed oil a year - why reinjection is often preferred."
+      },
+      {
+        "label": "Value of flared gas",
+        "calc": "10 MMscf/d x 1.037 MMBtu/Mcf x US$3/MMBtu x 365 = about US$11 million per year; CO2 about 0.053 t/MMBtu = about 200,000 t/yr",
+        "explain": "A modest flare burns about US$11 million of energy and emits roughly 200,000 tonnes of CO2 a year - plus methane if combustion is incomplete."
+      }
+    ],
+    "answer": "25,000 b/d oil and 75,000 b/d water; about 210 bbl of separator liquid volume for 3 minutes retention; roughly 360 kg/d of oil discharged even at 30 mg/l; and about US$11 million and 200,000 t of CO2 per year from a 10 MMscf/d flare. Facilities in mature fields are really water-and-gas handling businesses that happen to produce oil."
+  },
+  "tech": {
+    "title": "Tech edge: put a number on a flare",
+    "why": "Flaring and methane are now tracked by regulators, investors and satellites (the World Bank's Global Gas Flaring Tracker uses VIIRS satellite data). Operators need emissions accounting, flare metering analytics and methane dashboards; ESG reporting teams, environmental engineers and emissions-monitoring start-ups hire people who can turn meter and sensor data into credible numbers.",
+    "lang": "python",
+    "code": "# Flare economics and emissions for one oil field (round numbers)\nflared_mcf_per_day = 10_000      # 10 MMscf/d sent to the flare\nmmbtu_per_mcf = 1.037            # typical heating value of natural gas\ngas_price = 3.0                  # US$/MMBtu a local buyer might pay\nco2_t_per_mmbtu = 0.0531         # tonnes CO2 per MMBtu burned (US EPA factor)\nmethane_slip = 0.02              # 2% of gas escapes unburned from a poor flare\nch4_t_per_mcf = 0.0192           # tonnes of methane in 1 Mcf (approx.)\ngwp100 = 28                      # methane warming vs CO2 over 100 years (IPCC AR5)\n\nenergy = flared_mcf_per_day * mmbtu_per_mcf * 365\nlost_value = energy * gas_price\nco2 = energy * co2_t_per_mmbtu * (1 - methane_slip)\nch4 = flared_mcf_per_day * 365 * methane_slip * ch4_t_per_mcf\nprint(f\"Gas burned per year: {flared_mcf_per_day * 365 / 1e6:.2f} Bcf\")\nprint(f\"Value lost: US${lost_value / 1e6:.1f} million per year\")\nprint(f\"CO2 from burning: {co2 / 1e3:,.0f} thousand tonnes\")\nprint(f\"Unburned methane: {ch4:,.0f} t = {ch4 * gwp100 / 1e3:,.0f} kt CO2e\")\nfor slip in (0.0, 0.02, 0.08):\n    extra = flared_mcf_per_day * 365 * slip * ch4_t_per_mcf * gwp100\n    print(f\"  methane slip {slip:4.0%}: +{extra / 1e3:,.0f} kt CO2e per year\")",
+    "explain": "The script converts a daily flare rate into annual energy, lost value at a local gas price, CO2 from combustion using the US EPA factor of about 53 kg CO2 per MMBtu, and the extra climate impact of unburned methane at different 'slip' rates using a 100-year warming factor of 28. It shows why a poorly lit flare can add a large share to the footprint. Extend it by reading monthly flare volumes per site from a CSV, comparing with satellite estimates, or adding a 20-year warming factor (about 80) for methane."
+  },
+  "terms": [
+    {
+      "term": "Three-phase separator",
+      "def": "A pressure vessel that lets well fluids settle so gas, oil and water separate by gravity and leave through different outlets.",
+      "use": "\"The three-phase separator is carrying oil over into the water outlet - check the interface level controller.\""
+    },
+    {
+      "term": "Water cut",
+      "def": "The percentage of water in the total liquid a well or field produces.",
+      "use": "\"At 92% water cut, every extra barrel of oil means eleven barrels of water through the plant.\""
+    },
+    {
+      "term": "Produced water",
+      "def": "Water that comes out of the reservoir along with oil and gas, which must be treated and reinjected or safely discharged.",
+      "use": "\"Produced water capacity is our bottleneck, so new wells mean shutting in high-water-cut wells.\""
+    },
+    {
+      "term": "Emulsion",
+      "def": "A stable mixture of tiny droplets of one liquid (usually water) dispersed in another (oil) that must be broken with heat, chemicals or electric fields.",
+      "use": "\"We switched demulsifier and the emulsion broke - BS&W is back under spec.\""
+    },
+    {
+      "term": "BS&W",
+      "def": "Basic sediment and water: the share of water and solids left in crude oil, a key sales specification (often limited to about 0.5%).",
+      "use": "\"The cargo came in at 1.2% BS&W, so the buyer is claiming a price deduction.\""
+    },
+    {
+      "term": "Gas flaring",
+      "def": "Burning unwanted gas in an open flame at an oil or gas site, either for safety or because the gas cannot be used or sold (routine flaring).",
+      "use": "\"Routine gas flaring at this flow station must end before the new licence terms kick in.\""
+    },
+    {
+      "term": "Venting",
+      "def": "Releasing gas, mostly methane, directly into the air without burning it - worse for climate than flaring.",
+      "use": "\"Venting looks invisible, but in CO2-equivalent it's our biggest emission source.\""
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why do production plants separate fluids in several stages at falling pressure instead of one big drop to atmospheric pressure?",
+      "options": [
+        "It is cheaper to build one vessel",
+        "Gradual pressure reduction keeps more light components in the oil, increasing sellable liquid and stabilising it",
+        "Regulators require exactly three stages",
+        "It makes the gas wetter"
+      ],
+      "answer": 1,
+      "why": "Staged separation flashes gas more gently, keeping intermediate components in the oil and producing more stock-tank barrels."
+    },
+    {
+      "q": "A mature field's oil output is flat but its plant is at maximum capacity. What is the most likely limiting system?",
+      "options": [
+        "Oil export pumps",
+        "The helipad",
+        "Produced-water handling, because water cut keeps rising",
+        "Crew accommodation"
+      ],
+      "answer": 2,
+      "why": "As water cut rises, total liquid grows even if oil is flat; water treatment usually becomes the bottleneck."
+    },
+    {
+      "q": "A buyer complains that a cargo is 1.5% BS&W against a 0.5% spec. What should the facility team check first?",
+      "options": [
+        "Emulsion treating: heater temperature, demulsifier dosing and electrostatic treater performance",
+        "The oil price",
+        "The flare pilot",
+        "The gas compressor speed"
+      ],
+      "answer": 0,
+      "why": "High BS&W means water is staying in the oil - an emulsion-treating problem."
+    },
+    {
+      "q": "A site 'cuts flaring' by sending the same gas to a cold vent. What has happened to its climate impact?",
+      "options": [
+        "It fell, because there is no flame",
+        "It stayed the same",
+        "It does not matter because the gas volume is the same",
+        "It increased, because unburned methane traps far more heat than the CO2 from burning it"
+      ],
+      "answer": 3,
+      "why": "Methane is a much stronger greenhouse gas than CO2; venting replaces CO2 with raw methane."
+    },
+    {
+      "q": "Which approach most effectively ends routine flaring in a region like the Niger Delta?",
+      "options": [
+        "Setting a new deadline",
+        "Creating gas offtake: pipelines, gas plants, power or LNG projects, with pricing and rules that make capture pay",
+        "Making flare stacks taller",
+        "Switching flares to venting"
+      ],
+      "answer": 1,
+      "why": "Missed deadlines since 1979 show rules alone are not enough; markets and infrastructure give the gas a value."
+    }
+  ],
+  "talk": {
+    "scenario": "A journalist at an energy conference asks you: 'Why do oil companies still flare gas - isn't it just waste?'",
+    "model": "Some flaring is a safety system: during emergencies or plant upsets, burning gas is far safer than letting it build up. Routine flaring is different - it happens when associated gas has no pipeline, plant or buyer, and it is a waste of energy and a source of CO2. The fix is usually commercial and infrastructure work: gathering lines, gas processing, power or LNG projects and fair gas pricing, as Nigeria has tried with NLNG and its Gas Flare Commercialisation Programme. And replacing flaring with venting would be worse, because methane traps much more heat than CO2."
+  },
+  "reflect": "Explain to a non-engineer friend why a 20-year-old oil field might be called 'a water business that also sells oil'."
+}

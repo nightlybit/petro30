@@ -1,0 +1,816 @@
+{
+ "category": "interview-motivation-commercial",
+ "title": "Motivation & commercial awareness",
+ "group": "Interview",
+ "about": "Questions about why you want this industry and company, your views on the energy transition, current affairs (oil price, OPEC+, Nigeria's PIA), HSE values, and case or estimation questions used to test commercial thinking.",
+ "tips": [
+  "Research the company: recent results, projects, values and news. Replace example facts in model answers with real, current ones.",
+  "For career-change questions, frame the move as running towards oil & gas, with evidence of preparation.",
+  "Give balanced views on the energy transition: acknowledge climate concerns and energy demand.",
+  "For estimation questions, state assumptions, show steps aloud and sanity-check the answer.",
+  "Always end with 2-3 thoughtful questions for the panel."
+ ],
+ "seconds": 120,
+ "questions": [
+  {
+   "id": "imc-001",
+   "type": "open",
+   "level": 1,
+   "q": "Tell me about yourself.",
+   "asks": "A concise, relevant pitch that explains your move from tech to oil & gas and why you fit this role.",
+   "points": [
+    "Present: who you are and core skills (60-90 seconds total)",
+    "Past: 1-2 relevant achievements with evidence",
+    "Bridge: why you are moving into oil & gas, framed positively",
+    "Future: why this role and company",
+    "Avoids life story and irrelevant detail"
+   ],
+   "model": "I'm a software developer with a computer science degree and two years' experience building data pipelines and web applications, most recently at a fintech company, where I automated reporting that saved the operations team about 15 hours a week. What I enjoy most is using data to solve operational problems, and over the past year I've realised the biggest opportunities for that are in energy. So I've invested seriously in the move: I completed a structured programme on the oil and gas value chain, studied HSE and process safety basics, and built a Python decline-curve tool and a dashboard of Nigerian production data, which I've reviewed with practising engineers. I'm now looking for a role where I can combine my technical skills with learning the industry properly, and your graduate programme, with its rotations across operations and digital, is exactly that.",
+   "avoid": "Reciting your CV chronologically or apologising for not having an oil & gas background."
+  },
+  {
+   "id": "imc-002",
+   "type": "open",
+   "level": 1,
+   "q": "Why do you want to work in oil and gas?",
+   "asks": "Genuine, informed motivation, not just money.",
+   "points": [
+    "Specific reasons beyond salary",
+    "Understanding of the industry's importance and challenges",
+    "Link to your skills and what excites you (scale, engineering, data)",
+    "Evidence you've researched and prepared",
+    "Long-term commitment, including the energy transition"
+   ],
+   "model": "Three reasons. First, impact: oil and gas still supplies over half of the world's energy, and in Nigeria it funds much of the government budget and powers most of the grid through gas, so doing this industry well matters enormously. Second, the problems are fascinating: you're managing complex physical systems, from reservoirs kilometres underground to offshore plants, where data, automation and security have real-world consequences, not just clicks on a website. Third, it's at a turning point. The industry needs to cut emissions, end routine flaring and digitalise, and people who understand both technology and operations will shape that. I've tested this interest seriously, by studying the value chain, building small projects with production data and speaking to engineers, and it's only grown stronger.",
+   "avoid": "Saying 'because it pays well' or giving a generic answer that could apply to any industry."
+  },
+  {
+   "id": "imc-003",
+   "type": "open",
+   "level": 2,
+   "q": "Why do you want to work for us specifically?",
+   "asks": "Whether you have researched the company and can match yourself to it.",
+   "points": [
+    "Specific facts about the company (assets, strategy, values, recent news)",
+    "Why those appeal to you personally",
+    "Link to the role and programme structure",
+    "Cultural fit and values (e.g. safety)",
+    "Avoids flattery without content"
+   ],
+   "model": "I've looked closely at three things. First, your strategy: you've been growing your gas business and domestic supply, which I think is the most important part of Nigeria's energy future, both for power and as a transition fuel. Second, your approach to digital: I read about your remote monitoring centre and predictive maintenance programme, and that's exactly where I want to apply my data skills. Third, your graduate programme: the rotations across operations, engineering and digital mean I'd learn the business from the field up rather than staying in an office silo, which I think is essential for someone coming from tech. I also spoke with one of your current graduates, who told me how seriously safety is taken from day one, and that culture matters to me.",
+   "avoid": "Generic praise ('you're a big, successful company') that shows no research. Replace the examples with real ones for the company."
+  },
+  {
+   "id": "imc-004",
+   "type": "open",
+   "level": 1,
+   "q": "Where do you see yourself in five years?",
+   "asks": "Ambition, realism and commitment to the company.",
+   "points": [
+    "Realistic progression within the company",
+    "Shows desire to build depth and expertise",
+    "Links to the company's needs",
+    "Commitment, not using the job as a stepping stone",
+    "Flexibility"
+   ],
+   "model": "In five years, I'd like to be a trusted professional who understands both the technology and the operations, someone engineers come to when they want to use data to solve a real problem. Concretely, I'd hope to have completed the graduate programme, worked at least one field or plant assignment so I understand operations first-hand, and taken ownership of meaningful projects, for example a predictive maintenance or emissions monitoring solution in production. I'd also like to have earned relevant certifications and started mentoring newer graduates. I'm flexible about the exact title, because the programme will show me where I add the most value, but I want to grow here and build a long-term career in the industry.",
+   "avoid": "Saying 'in your job', being vague, or naming a different company or industry."
+  },
+  {
+   "id": "imc-005",
+   "type": "open",
+   "level": 2,
+   "q": "What are your views on the energy transition, and what does it mean for oil and gas?",
+   "asks": "A balanced, informed view; not denial and not doom.",
+   "points": [
+    "Acknowledges climate change and the need to reduce emissions",
+    "Recognises continuing oil and gas demand, especially in developing economies",
+    "Role of gas as a transition fuel and energy access in Africa",
+    "What companies are doing: emissions reduction, CCS, renewables, diversification",
+    "Your own role and enthusiasm"
+   ],
+   "model": "I see the transition as real and necessary, but gradual and different by region. Climate change requires deep emissions cuts, and the industry must reduce its own footprint: ending routine flaring, eliminating methane leaks and electrifying operations. At the same time, oil and gas still provide most of the world's energy, and demand will continue for decades, especially in Africa, where hundreds of millions of people lack reliable electricity. For Nigeria, gas is a sensible transition fuel: it can replace diesel generators and firewood and support industry, while renewables grow. Companies are responding differently: some European majors are investing in renewables, others focus on lower-carbon oil and gas plus CCS. For me, that's exciting: emissions measurement and efficiency are data problems, and I want to help solve them.",
+   "avoid": "Either dismissing climate concerns or saying oil and gas has no future (to an oil company)."
+  },
+  {
+   "id": "imc-006",
+   "type": "open",
+   "level": 2,
+   "q": "What do you know about the Petroleum Industry Act (PIA) 2021?",
+   "asks": "Commercial awareness of Nigeria's industry framework.",
+   "points": [
+    "Signed in August 2021 after nearly two decades of attempts (PIB)",
+    "Restructured regulators: NUPRC (upstream) and NMDPRA (midstream/downstream)",
+    "NNPC became NNPC Limited, a commercial company",
+    "Host Community Development Trusts funded by 3% of operating expenditure",
+    "New fiscal terms to attract investment, gas focus, Frontier Exploration Fund; implementation challenges"
+   ],
+   "model": "The PIA was signed in August 2021 after almost two decades of attempts to pass a Petroleum Industry Bill. It overhauled governance, regulation and fiscal terms. It created two regulators: the Nigerian Upstream Petroleum Regulatory Commission, NUPRC, and the Nigerian Midstream and Downstream Petroleum Regulatory Authority, NMDPRA. It converted NNPC into NNPC Limited, a commercial company expected to operate profitably. It introduced Host Community Development Trusts, funded by companies contributing 3 percent of their annual operating expenditure, to give oil-producing communities a direct stake. It also revised fiscal terms, including a hydrocarbon tax and new royalty structures, created a Frontier Exploration Fund, and placed a strong emphasis on gas. Its success depends on implementation, security and policy stability, but it has supported new investment and asset deals.",
+   "avoid": "Not knowing the regulators or the host community provisions."
+  },
+  {
+   "id": "imc-007",
+   "type": "open",
+   "level": 2,
+   "q": "What is OPEC+ and how does it affect the oil market?",
+   "asks": "Understanding of global supply management.",
+   "points": [
+    "OPEC founded 1960; OPEC+ formed 2016 with Russia and others",
+    "Sets production quotas to influence prices",
+    "Spare capacity concentrated in Saudi Arabia, UAE",
+    "Compliance and quota issues; Nigeria's quota and underproduction",
+    "Tension with market share and US shale"
+   ],
+   "model": "OPEC, founded in 1960, is a group of oil-exporting countries, including Nigeria, which joined in 1971. In 2016 it formed OPEC+ with ten other producers, most importantly Russia, to coordinate output. Together they produce a large share of the world's oil. OPEC+ sets production targets for members to balance the market, cutting supply when prices are weak, as in 2020 during COVID, and raising output when they want market share or prices are high. Its power comes from spare capacity, mostly held by Saudi Arabia and the UAE. Its challenges include members overproducing, internal disagreements and competition from non-OPEC supply like US shale, Guyana and Brazil. Nigeria has often produced below its quota because of crude theft and underinvestment, so its challenge is production capacity more than quotas.",
+   "avoid": "Thinking OPEC directly sets the price."
+  },
+  {
+   "id": "imc-008",
+   "type": "open",
+   "level": 2,
+   "q": "Why is natural gas described as a transition fuel?",
+   "asks": "Understanding gas's role in energy and climate strategy.",
+   "points": [
+    "Burning gas emits roughly half the CO2 of coal for power, and less than oil",
+    "Flexible backup for intermittent renewables",
+    "Methane leakage can undermine the benefit",
+    "Africa and Nigeria context: energy access, replacing diesel and biomass; Decade of Gas",
+    "Infrastructure lock-in risk debate"
+   ],
+   "model": "Natural gas is called a transition fuel because it's the cleanest fossil fuel to burn: for power generation, it produces roughly half the carbon dioxide of coal, and far fewer local pollutants like sulphur dioxide and particulates. It's also flexible: gas plants can ramp up and down quickly to back up solar and wind when they're not producing. For countries like Nigeria, gas can replace diesel generators, kerosene and firewood, improving health and energy access. That's the logic behind Nigeria's Decade of Gas initiative. The important caveat is methane: if leaks and venting aren't controlled, methane's strong warming effect can erase much of the benefit. There's also debate about locking in gas infrastructure for decades. So the case depends on low leakage and a long-term plan.",
+   "avoid": "Ignoring methane leakage or saying gas is zero-carbon."
+  },
+  {
+   "id": "imc-009",
+   "type": "open",
+   "level": 1,
+   "q": "Do you have any questions for us?",
+   "asks": "Curiosity and preparation; your questions reveal your priorities.",
+   "points": [
+    "Always have 2-3 thoughtful questions ready",
+    "Ask about the role, team, development, challenges, culture",
+    "Show research (refer to strategy or news)",
+    "Avoid questions on salary/holidays in early rounds",
+    "Avoid questions easily answered by the website"
+   ],
+   "model": "Yes, thank you, I have a few. First, what does a successful first year look like for graduates in this programme, and how is performance assessed? Second, I read about your plans to expand gas supply to the domestic market. What are the biggest operational or technical challenges you see in delivering that, and where might a graduate contribute? Third, how do digital and operations teams work together day to day? I'm interested in how new tools get adopted in the field. And finally, from your own experience, what do you enjoy most about working here? I'd also appreciate knowing the next steps in the process.",
+   "avoid": "Saying 'No, I think you've covered everything' or asking about pay and leave in a first interview."
+  },
+  {
+   "id": "imc-010",
+   "type": "open",
+   "level": 2,
+   "q": "What are your salary expectations?",
+   "asks": "Whether you've researched the market and can negotiate professionally.",
+   "points": [
+    "Researched market ranges for the role and location",
+    "Gives a reasonable range or defers to the programme's structure",
+    "Emphasises total package and development",
+    "Shows flexibility without underselling",
+    "Professional tone"
+   ],
+   "model": "For a graduate programme, I understand salaries are usually set by grade, and I'm comfortable with that structure. Based on my research into similar graduate and entry-level roles in the industry, I'd expect a package in line with the market for companies of your size, and I'd like to understand the full package, including allowances, training and any rotational or field benefits. For me, the most important factors are the development opportunities, the quality of training and the chance to build a long-term career. If you can share the range for this position, I'm happy to discuss it. I'm confident we can agree on something fair.",
+   "avoid": "Naming a number with no research, or saying 'I'll take anything'."
+  },
+  {
+   "id": "imc-011",
+   "type": "open",
+   "level": 1,
+   "q": "What is your greatest weakness?",
+   "asks": "Self-awareness and a commitment to improvement.",
+   "points": [
+    "A real, relevant but not fatal weakness",
+    "Evidence you recognise its impact",
+    "Concrete steps taken to improve",
+    "Progress shown",
+    "Avoids clichés ('perfectionist', 'work too hard')"
+   ],
+   "model": "My main weakness has been limited domain knowledge of oil and gas operations, because my experience so far is in software. I recognise that in this industry, a tech solution without operational understanding can be useless or even unsafe. So over the past year I've been closing that gap deliberately: I completed a structured industry programme, studied HSE and process safety, built small projects with real production data, and asked engineers to critique my work. I still have a lot to learn, especially about field operations, which is one reason a graduate programme with field rotations appeals to me. A second, smaller weakness is that I used to say yes to too many things; I now prioritise explicitly and push back politely when needed.",
+   "avoid": "Choosing a fake weakness or one fatal to the job (e.g. 'I ignore rules')."
+  },
+  {
+   "id": "imc-012",
+   "type": "open",
+   "level": 1,
+   "q": "What are your greatest strengths?",
+   "asks": "Whether your strengths match the role and you can back them with evidence.",
+   "points": [
+    "2-3 strengths relevant to the job",
+    "Evidence for each",
+    "Link to how they help the company",
+    "Confident but not arrogant",
+    "Includes a team/people strength"
+   ],
+   "model": "My first strength is solving problems with data: at my last job, I automated a reporting process that saved 15 hours a week, and I've built a decline-curve analysis tool in Python using public production data. Second, I learn fast and systematically, which matters because I'm entering a new industry; I learned Kubernetes in two weeks at my internship and have spent the last year building solid oil and gas knowledge. Third, I communicate well with non-technical people: I've taught data skills to NGO staff and presented findings to senior managers. Together, those mean I can bridge the gap between engineers and digital teams, which is exactly where I think many digital projects in this industry succeed or fail.",
+   "avoid": "Listing adjectives without evidence."
+  },
+  {
+   "id": "imc-013",
+   "type": "open",
+   "level": 2,
+   "q": "How does the oil price affect an oil company and its employees?",
+   "asks": "Commercial awareness of cyclicality.",
+   "points": [
+    "Revenue and profits move with price; upstream most exposed",
+    "Capex and hiring cut in downturns (2014-16, 2020)",
+    "Downstream margins can benefit from lower crude prices",
+    "Companies use breakeven costs, hedging, cost discipline",
+    "Personal resilience and value of efficiency/digital in downturns"
+   ],
+   "model": "For upstream companies, revenue is directly linked to the oil price, so a fall from 80 to 60 dollars a barrel can cut cash flow sharply, while costs are largely fixed in the short term. Companies respond by cutting capital spending, delaying projects, and in deep downturns, like 2015 to 2016 and 2020, reducing hiring and staff. Refiners and downstream businesses can sometimes benefit from cheaper crude, because their margin is the difference between product and crude prices. To survive cycles, companies focus on lowering their breakeven cost per barrel, keeping strong balance sheets and sometimes hedging. For employees, it means the industry can be cyclical. But it also means efficiency matters greatly, and digital and data skills that cut costs and downtime are valuable in any price environment.",
+   "avoid": "Saying higher oil prices are always good for everyone."
+  },
+  {
+   "id": "imc-014",
+   "type": "open",
+   "level": 2,
+   "q": "What is happening in the Nigerian oil and gas industry right now?",
+   "asks": "Current affairs awareness; you follow the news.",
+   "points": [
+    "IOC divestment of onshore/shallow assets to indigenous companies (e.g. Shell to Renaissance, ExxonMobil to Seplat)",
+    "Efforts to raise crude output and fight theft/pipeline vandalism",
+    "Dangote refinery and changes to fuel supply; fuel subsidy removal (2023)",
+    "Gas development: Decade of Gas, AKK pipeline, NLNG Train 7, CNG",
+    "PIA implementation, licensing rounds, deepwater FIDs; give a source"
+   ],
+   "model": "Several big themes stand out. First, the ownership shift: IOCs have been selling onshore and shallow-water assets to Nigerian companies, such as Shell's onshore business to the Renaissance consortium and ExxonMobil's shallow-water assets to Seplat, while focusing on deepwater and gas. Second, production: the government and NNPC are trying to raise crude output by tackling theft and pipeline vandalism, with improvement but still below OPEC quota levels at times. Third, downstream changes: the removal of the petrol subsidy in 2023 and the Dangote refinery's start-up are reshaping fuel supply and imports. Fourth, gas: the Decade of Gas, NLNG Train 7 and the push for CNG vehicles. I follow this through NUPRC releases, BusinessDay and industry newsletters, and I'd check the latest figures before an interview.",
+   "avoid": "Having no recent news or stating outdated facts confidently."
+  },
+  {
+   "id": "imc-015",
+   "type": "open",
+   "level": 2,
+   "q": "How would you explain the difference between revenue, profit and cash flow for an oil project?",
+   "asks": "Basic commercial and financial literacy.",
+   "points": [
+    "Revenue = production x price",
+    "Profit = revenue minus costs (opex, depreciation, royalties, taxes)",
+    "Cash flow = actual cash in and out; capex hits cash flow upfront",
+    "Project evaluation uses discounted cash flow: NPV, IRR, payback",
+    "Example with numbers"
+   ],
+   "model": "Revenue is simply production multiplied by price: 10,000 barrels a day at 70 dollars is 700,000 dollars a day. Profit subtracts all costs: operating costs, royalties and taxes, and depreciation, which spreads the cost of the original investment over the field's life. Cash flow tracks actual cash in and out. The big difference is capital expenditure: building the field might cost a billion dollars upfront, a huge negative cash flow years before any revenue, even though accounting profit spreads that cost out. That's why oil projects are evaluated with discounted cash flow: you forecast yearly cash flows, discount them for the time value of money and risk, and calculate net present value, internal rate of return and payback period. A project is attractive if NPV is positive at the company's discount rate.",
+   "avoid": "Using profit and cash flow interchangeably."
+  },
+  {
+   "id": "imc-016",
+   "type": "open",
+   "level": 2,
+   "q": "What do you think are the biggest challenges facing the oil and gas industry?",
+   "asks": "Strategic awareness and balanced thinking.",
+   "points": [
+    "Energy transition and investor/ESG pressure",
+    "Price volatility and capital discipline",
+    "Talent and skills, especially digital",
+    "Security and geopolitical risks; in Nigeria: theft, vandalism, community relations",
+    "Cost, emissions and safety; offer how you could contribute"
+   ],
+   "model": "I see four big challenges. First, the energy transition: companies must keep supplying energy reliably and profitably while cutting emissions and convincing investors they have a long-term plan. Second, volatility: price swings driven by OPEC+, geopolitics and demand make long-term investment decisions very hard. Third, talent: many experienced engineers are retiring, and the industry is competing with tech companies for digital talent. Fourth, in Nigeria specifically, security and the operating environment: crude theft, pipeline vandalism, community relations and regulatory stability. Underlying all of these is the need to keep costs and emissions down while never compromising safety. I think digital tools such as remote monitoring, predictive maintenance and emissions measurement help with several of these, which is where I'd like to contribute.",
+   "avoid": "Listing problems without balance or without connecting to the company."
+  },
+  {
+   "id": "imc-017",
+   "type": "open",
+   "level": 1,
+   "q": "How do you feel about working in remote locations or on rotation (e.g. offshore, 28/28)?",
+   "asks": "Realistic expectations and willingness for field work.",
+   "points": [
+    "Honest enthusiasm and willingness",
+    "Understanding of what rotation involves (long shifts, time away, safety rules)",
+    "Evidence of coping with demanding environments",
+    "Personal arrangements considered",
+    "Sees value of field experience"
+   ],
+   "model": "I'm genuinely open to it, and I think it's important for someone in my position. Working at a site or offshore is the best way to understand how operations really work, which will make me far better at any digital or engineering work later. I understand what it involves: 12-hour shifts, time away from family, strict safety rules, offshore survival training like BOSIET, and living in close quarters with a crew. I did my national youth service in a remote rural posting with limited power and connectivity, and I adapted well. I've discussed rotational work with my family, and they're supportive. I'd see it as a valuable part of my development, not just something to tolerate.",
+   "avoid": "Hesitating or showing you haven't considered what rotation involves."
+  },
+  {
+   "id": "imc-018",
+   "type": "open",
+   "level": 2,
+   "q": "What does HSE mean to you?",
+   "asks": "Genuine safety values, not slogans.",
+   "points": [
+    "Health, Safety and Environment as a personal value, not just rules",
+    "Everyone's responsibility; stop-work authority",
+    "Process safety as well as personal safety",
+    "Reporting near misses and learning culture",
+    "Personal example"
+   ],
+   "model": "HSE means everyone goes home safe, every day, and that we don't harm the communities or environment we work in. It's not a department; it's how you do every task. For me, that means following procedures like permit-to-work, using stop-work authority if something looks unsafe regardless of seniority, and reporting near misses so the organisation learns before someone gets hurt. I also understand the difference between personal safety, like slips and falls, and process safety, preventing fires, explosions and major releases, which is where incidents like Piper Alpha and Deepwater Horizon came from. In my own work, I've applied that mindset to software: always testing before deploying, and speaking up when I saw a risk. In this industry the stakes are lives, so I take it very seriously.",
+   "avoid": "Reciting 'safety first' without showing understanding or behaviour."
+  },
+  {
+   "id": "imc-019",
+   "type": "open",
+   "level": 2,
+   "q": "What would you do in your first 90 days in this role?",
+   "asks": "Planning, humility and initiative.",
+   "points": [
+    "Learn: people, operations, systems, safety rules",
+    "Build relationships with team and stakeholders",
+    "Understand priorities and expectations with your manager",
+    "Deliver early small wins",
+    "Ask questions and seek feedback"
+   ],
+   "model": "In the first month, I'd focus on learning: completing all safety inductions properly, understanding how the business and my team work, meeting key colleagues in operations and engineering, and agreeing with my manager what success looks like. I'd ask lots of questions and keep notes. In the second month, I'd start contributing on real tasks, ideally spending time at a site to see operations first-hand, and look for a small, useful problem I could help solve, such as automating a manual report. By the third month, I'd aim to have delivered that small win, have a clearer view of where I can add the most value, and ask my manager for formal feedback. The overall approach is: learn first, earn trust, then add value.",
+   "avoid": "Promising to transform the company immediately."
+  },
+  {
+   "id": "imc-020",
+   "type": "open",
+   "level": 3,
+   "q": "Should Nigeria prioritise crude oil exports, local refining, or gas development?",
+   "asks": "Structured commercial reasoning on a complex national issue.",
+   "points": [
+    "Frames trade-offs: foreign exchange, energy security, jobs, value addition, emissions",
+    "Crude exports earn FX quickly but expose economy to price swings",
+    "Local refining reduces import bills and adds value (Dangote, NNPC refineries)",
+    "Gas: domestic power, industry, LPG/CNG, LNG exports; large reserves",
+    "Balanced conclusion with criteria"
+   ],
+   "model": "I don't think it has to be either-or, but I'd weigh three criteria: foreign exchange, energy security and long-term value. Crude exports generate most of Nigeria's foreign exchange quickly, so raising output by tackling theft and attracting investment remains essential. Local refining reduces the huge cost of importing fuel and keeps more value in the economy; Dangote's refinery shows it's achievable, though crude supply and pricing arrangements matter. Gas has the strongest long-term case: Nigeria has more gas than oil in energy terms, and using it for power, fertiliser, LPG and CNG addresses the electricity shortage, while LNG earns export revenue in a lower-carbon world. If forced to prioritise, I'd say gas development for domestic use, because reliable power unlocks the rest of the economy.",
+   "avoid": "Giving an opinion with no structure or ignoring trade-offs."
+  },
+  {
+   "id": "imc-021",
+   "type": "open",
+   "level": 3,
+   "q": "Estimate how many fuel stations there are in Lagos.",
+   "asks": "Structured estimation (market-sizing) under uncertainty.",
+   "points": [
+    "States assumptions clearly",
+    "Breaks into logical steps (demand-side or supply-side)",
+    "Uses reasonable numbers and rounding",
+    "Sanity-checks the answer",
+    "Comfortable with ambiguity"
+   ],
+   "model": "I'll estimate from demand. Lagos has roughly 15 to 20 million people; I'll use 20 million. Assume around 1 vehicle per 10 people including commercial vehicles and okadas, so about 2 million vehicles. If an average vehicle fills up twice a week, that's 4 million fill-ups a week, or about 570,000 a day. A busy station with 8 pumps might serve 100 fill-ups per pump per day, around 800 a day, but many are smaller; say an average of 400 a day. 570,000 divided by 400 is about 1,400 stations. Sanity check: Lagos covers about 1,200 square kilometres, so that's roughly one per square kilometre, which feels plausible given dense stations along major roads. So I'd estimate 1,000 to 2,000 stations.",
+   "avoid": "Refusing to guess or giving a number without showing the logic."
+  },
+  {
+   "id": "imc-022",
+   "type": "open",
+   "level": 2,
+   "q": "If oil prices fell 30% tomorrow, what would you expect a company like ours to do?",
+   "asks": "Commercial thinking applied to a scenario.",
+   "points": [
+    "Immediate: review cash flow, budgets, hedges",
+    "Cut or defer discretionary capex, prioritise low-cost barrels",
+    "Push cost efficiency, renegotiate contracts",
+    "Protect safety-critical spending and integrity",
+    "Opportunities: acquisitions, digital efficiency"
+   ],
+   "model": "First, I'd expect leadership to reassess cash flow and the budget at the new price, checking which projects still meet their return hurdles and what hedges are in place. Discretionary spending and higher-cost projects not yet sanctioned would likely be deferred, while low-cost, quick-payback activities such as well workovers and debottlenecking would be prioritised. There would be a strong push on costs: renegotiating service contracts, which suppliers often accept in downturns, and finding efficiencies through digital tools and better maintenance planning. Importantly, a well-run company protects safety-critical maintenance and asset integrity, because cutting those creates bigger risks later. A strong balance sheet could also make it a buyer of good assets at lower prices. Overall, the focus shifts to resilience and cost per barrel.",
+   "avoid": "Suggesting cutting safety or maintenance indiscriminately."
+  },
+  {
+   "id": "imc-023",
+   "type": "open",
+   "level": 1,
+   "q": "Why should we hire you over candidates with a petroleum engineering degree?",
+   "asks": "Confidence in your unique value as a career-changer.",
+   "points": [
+    "Acknowledge the strength of engineering graduates",
+    "Your differentiators: digital skills, work experience, problem-solving",
+    "Proof you have learned the industry basics",
+    "Industry needs digital talent and diverse teams",
+    "Willingness to keep learning"
+   ],
+   "model": "Petroleum engineering graduates bring deeper theory, and I respect that. What I offer is different and complementary. The industry's biggest opportunities now involve data, automation and digital tools, and I've already delivered real software and data projects professionally, such as automating reporting that saved 15 hours a week. I've also done the work to understand the industry: I've studied the value chain, safety and the Nigerian context, and built projects with production data that I've reviewed with engineers. I bring work experience: I've worked in teams, with deadlines and stakeholders. And I've proven I learn new fields quickly. I'd add a different perspective to your graduate cohort while working hard to deepen my technical knowledge.",
+   "avoid": "Criticising engineering graduates or downplaying the need to learn."
+  },
+  {
+   "id": "imc-024",
+   "type": "open",
+   "level": 2,
+   "q": "What do you know about our company's recent performance or projects?",
+   "asks": "Depth of company research.",
+   "points": [
+    "Specific recent facts: results, production, projects, deals, strategy",
+    "Sources referenced (annual report, results, press releases)",
+    "Understanding of what the facts mean",
+    "Link to your interest or contribution",
+    "Thoughtful question or opinion"
+   ],
+   "model": "From your latest results and press releases, three things stood out. Production rose year on year, helped by new wells and improved uptime on your main facilities, and you've been focused on reducing unit operating costs. You've also been investing in gas processing capacity to supply the domestic market, which fits the national gas agenda and gives you a more stable revenue stream. And you've published emissions targets, including reducing routine flaring. What interests me most is how you achieved the uptime improvements. If that involved better monitoring or maintenance planning, it's exactly the kind of work I'd like to contribute to. Could you tell me more about how digital teams supported that?",
+   "avoid": "Generic statements. Before the interview, replace the examples above with real, current facts about the actual company."
+  },
+  {
+   "id": "imc-025",
+   "type": "open",
+   "level": 2,
+   "q": "How is crude oil theft affecting Nigeria, and what can be done?",
+   "asks": "Awareness of a major Nigerian operating issue and solution thinking.",
+   "points": [
+    "Scale: theft and vandalism cut production and revenue; Trans-Niger Pipeline shutdowns",
+    "Impacts: lost revenue, environmental damage from illegal refining, force majeure",
+    "Causes: poverty, unemployment, weak enforcement, complicity",
+    "Solutions: security, surveillance technology, community engagement, alternative evacuation routes",
+    "Role of technology: pipeline monitoring, metering"
+   ],
+   "model": "Crude theft and pipeline vandalism have been among Nigeria's biggest problems, costing billions of dollars in lost revenue and at times forcing operators to shut major pipelines like the Trans-Niger Pipeline and declare force majeure. That's been a major reason Nigeria has struggled to meet its OPEC quota. Illegal refining also causes serious pollution and health damage in the Niger Delta. The causes include poverty and unemployment, weak enforcement, and complicity by some insiders. Solutions need to combine security, better surveillance technology like fibre-optic and drone monitoring and accurate metering, community engagement and job creation, and alternative evacuation routes such as barges or new pipelines. Technology helps, but it doesn't work without enforcement and community buy-in.",
+   "avoid": "Blaming communities simplistically or ignoring technology and governance."
+  },
+  {
+   "id": "imc-026",
+   "type": "open",
+   "level": 1,
+   "q": "What motivates you?",
+   "asks": "Whether your drivers fit the role and culture.",
+   "points": [
+    "Authentic motivators with examples",
+    "Relevance to the role (solving problems, learning, impact)",
+    "Mix of personal growth and team/impact",
+    "Not mainly money or status",
+    "Consistency with rest of story"
+   ],
+   "model": "I'm motivated by solving real problems that make a tangible difference. In my last role, the most satisfying moment wasn't launching a feature; it was seeing the operations team leave on time because a report I automated used to keep them late. I'm also motivated by learning; I enjoy the feeling of going from not understanding something to being able to explain it, which is a big part of why moving into oil and gas excites me. And I'm motivated by working with good people towards a shared goal. In this industry those three come together: complex problems, endless learning and teams where everyone relies on each other, including for safety.",
+   "avoid": "Saying money or a vague 'challenges'."
+  },
+  {
+   "id": "imc-027",
+   "type": "open",
+   "level": 2,
+   "q": "Why are you leaving tech? Won't you get bored or go back?",
+   "asks": "Commitment and credibility of the career change.",
+   "points": [
+    "Frames move positively (running towards, not away)",
+    "Evidence of serious investment in the change",
+    "Explains how tech skills remain useful",
+    "Addresses retention concern directly",
+    "Long-term plan in the industry"
+   ],
+   "model": "I'm not leaving tech skills behind; I'm taking them to where I think they matter more. In software, I often built products whose impact was small. In energy, the same skills can help keep a plant running safely or cut emissions. I've tested this decision carefully rather than jumping on impulse: I spent a year learning the industry, building projects with production data, and talking to engineers, and my interest grew. I also know the industry is cyclical and that field work can be demanding, and I'm committed regardless. I see myself building a long career here, combining operations knowledge with digital skills, which is a rare combination. Going back to pure software would actually be the less interesting option for me.",
+   "avoid": "Badmouthing tech or sounding unsure."
+  },
+  {
+   "id": "imc-028",
+   "type": "open",
+   "level": 3,
+   "q": "Should oil companies keep investing in new oil and gas projects given climate goals?",
+   "asks": "Ability to discuss a controversial issue maturely.",
+   "points": [
+    "Acknowledge different perspectives (IEA net-zero scenario vs demand outlooks)",
+    "Natural decline means investment is needed to meet current demand",
+    "Distinguish low-cost, low-emission barrels from high-cost, high-emission ones",
+    "Energy security and development needs (Africa)",
+    "Your reasoned conclusion"
+   ],
+   "model": "It's a genuinely contested question. The IEA's net-zero pathway suggested no new long-lead oil and gas fields would be needed if the world rapidly cut demand. But demand hasn't fallen that fast, and existing fields decline naturally, often 5 to 8 percent a year without investment, so underinvestment can cause price spikes and energy insecurity, as we saw in 2022. My view is that some new investment is needed, but it should prioritise low-cost, low-emission barrels, with flaring and methane minimised, shorter payback periods and projects that support energy access, such as gas for domestic power in Africa. At the same time, companies should invest in lower-carbon businesses and be transparent with investors. The question isn't whether to invest, but which projects and how responsibly.",
+   "avoid": "Taking an extreme position or refusing to give a view."
+  },
+  {
+   "id": "imc-029",
+   "type": "open",
+   "level": 2,
+   "q": "What is local content, and why does it matter in Nigeria?",
+   "asks": "Knowledge of the Nigerian Content policy.",
+   "points": [
+    "Nigerian Oil and Gas Industry Content Development Act 2010",
+    "NCDMB oversees; targets for Nigerian participation in services, manufacturing, jobs",
+    "Goals: capacity building, jobs, retaining value in-country",
+    "Examples: fabrication yards, Egina FPSO integration in Lagos, indigenous service companies",
+    "Challenges: cost, capability; relevance to graduate hiring"
+   ],
+   "model": "Local content means maximising the participation of Nigerian people, companies and materials in the oil and gas industry, rather than importing everything. It's governed by the Nigerian Oil and Gas Industry Content Development Act of 2010 and overseen by the Nigerian Content Development and Monitoring Board, NCDMB. The Act sets minimum Nigerian content levels for services such as engineering, fabrication and insurance, requires Nigerian employment and training plans, and gives preference to Nigerian companies. Successes include more Nigerian-owned service firms and fabrication, such as integration of parts of the Egina FPSO in Lagos. Challenges include higher costs and capacity gaps in some specialised areas. For me, it's relevant because graduate programmes and training are partly how companies build that national capacity.",
+   "avoid": "Not knowing NCDMB or the 2010 Act."
+  },
+  {
+   "id": "imc-030",
+   "type": "open",
+   "level": 2,
+   "q": "How do you keep up to date with the oil and gas industry?",
+   "asks": "Genuine ongoing interest and good sources.",
+   "points": [
+    "Specific, credible sources (news, reports, regulators)",
+    "Mix of global and Nigerian",
+    "Active engagement (LinkedIn, events, professional bodies like SPE)",
+    "Recent example of something learned",
+    "Habit/routine"
+   ],
+   "model": "I have a routine. Daily, I skim Reuters energy news and a Nigerian business source like BusinessDay or Nairametrics. Weekly, I read the OPEC and IEA summaries when they come out, and I check NUPRC and NNPC announcements for Nigerian production and policy news. I follow industry leaders and companies on LinkedIn, and I've joined the Society of Petroleum Engineers as a student or young professional member, which gives access to papers and events. Recently I learned from an SPE article how operators use machine learning to optimise gas lift, which directly links to my skills. I also watch company results presentations, because they show what management really prioritises.",
+   "avoid": "Naming no specific sources or only social media."
+  },
+  {
+   "id": "imc-031",
+   "type": "open",
+   "level": 3,
+   "q": "A competitor has just made a major discovery near our acreage. What does it mean for us?",
+   "asks": "Strategic and commercial reasoning.",
+   "points": [
+    "Positive geological signal (de-risks the play)",
+    "Potential infrastructure sharing, tie-back, unitisation if the reservoir crosses boundaries",
+    "Competition for services, rigs, people",
+    "Possible partnerships or M&A",
+    "Actions: review data, accelerate exploration, engage early"
+   ],
+   "model": "It's mainly good news, with some things to manage. Geologically, it de-risks the play: it proves hydrocarbons are present, the source rock has worked and the trap model may apply to our acreage, which could raise the value of our prospects. Commercially, it could create opportunities to share infrastructure, such as processing facilities or export pipelines, reducing development costs for both companies. If the reservoir extends across the licence boundary, we'd need to discuss unitisation. It could also increase competition for rigs, services and people locally. I'd recommend reviewing our subsurface data in light of the discovery, considering accelerating our exploration programme and engaging the competitor early about possible cooperation.",
+   "avoid": "Seeing it only as a threat."
+  },
+  {
+   "id": "imc-032",
+   "type": "open",
+   "level": 1,
+   "q": "What do you know about our company's values, and which matters most to you?",
+   "asks": "Cultural fit and research.",
+   "points": [
+    "Accurately names the company's stated values",
+    "Picks one and explains why personally",
+    "Example of living that value",
+    "Link to role",
+    "Authenticity"
+   ],
+   "model": "Your stated core values include safety, integrity, respect for people and excellence. The one that matters most to me is integrity, because it underpins the others: safety only works if people report honestly, including their own mistakes and near misses. In my work, I've shown it by flagging my own reporting error to my manager the same day I spotted it, even though nobody else had noticed, and by refusing to use leaked data during a hackathon. In this industry, integrity means accurate data, honest reporting to regulators and communities, and zero tolerance for bribery. I'd want to work somewhere it's genuinely lived, not just written on a wall, and that's what your employees told me when I spoke to them.",
+   "avoid": "Getting the values wrong. Check the actual company's published values and adjust."
+  },
+  {
+   "id": "imc-033",
+   "type": "open",
+   "level": 2,
+   "q": "How do you think AI and digital technology will change oil and gas over the next ten years?",
+   "asks": "Vision and realism about digital transformation, key for tech career-changers.",
+   "points": [
+    "Concrete use cases: predictive maintenance, production optimisation, seismic interpretation, drilling automation, emissions monitoring",
+    "Remote operations and robotics reducing people at risk",
+    "Generative AI for engineering knowledge and documents",
+    "Barriers: data quality, legacy systems, OT security, change management",
+    "Your contribution"
+   ],
+   "model": "I think the biggest changes will be in operations and subsurface work. Predictive maintenance and production optimisation will become standard, with fewer unplanned shutdowns. More facilities will be operated from remote centres, with robots and drones doing routine inspections, which also reduces people's exposure to hazards. In the subsurface, AI is already speeding up seismic interpretation and well planning, and drilling is becoming more automated. Methane and emissions monitoring with sensors and satellites will become routine. Generative AI will help engineers search decades of reports and procedures quickly. The barriers are less about algorithms and more about data quality, legacy systems, OT security and getting people to trust the tools. That's where I want to work: making digital tools that operators actually use.",
+   "avoid": "Hype without realism, or ignoring safety and security."
+  },
+  {
+   "id": "imc-034",
+   "type": "open",
+   "level": 3,
+   "q": "Describe the current state of the global LNG market.",
+   "asks": "Gas market awareness.",
+   "points": [
+    "Demand growth in Asia and Europe since 2022 (replacing Russian pipeline gas)",
+    "Major suppliers: Qatar, US, Australia; Nigeria a mid-sized exporter",
+    "New capacity wave (US, Qatar North Field expansion) from mid-2020s",
+    "Contracts: long-term vs spot; price benchmarks (JKM, TTF, Henry Hub)",
+    "Implications for Nigeria and NLNG Train 7"
+   ],
+   "model": "The LNG market has been transformed since 2022, when Europe replaced much of its Russian pipeline gas with LNG, pushing prices to record highs before they eased. The largest exporters are the US, Qatar and Australia; Nigeria, through NLNG at Bonny, is a significant but smaller exporter that has sometimes underdelivered because of feed gas supply problems. A wave of new capacity, especially from the US and Qatar's North Field expansion, is coming online over the second half of the 2020s, which many analysts expect to loosen the market and lower prices. Asia remains the main long-term demand growth region. Pricing mixes long-term oil-linked contracts with spot benchmarks like TTF in Europe and JKM in Asia. For Nigeria, Train 7 and reliable feed gas are key to staying competitive.",
+   "avoid": "Not knowing major players or the 2022 shift."
+  },
+  {
+   "id": "imc-035",
+   "type": "open",
+   "level": 1,
+   "q": "What would your previous manager or colleagues say about you?",
+   "asks": "Self-awareness and consistency with references.",
+   "points": [
+    "2-3 traits with evidence or quotes",
+    "Includes a development point honestly",
+    "Consistent with references",
+    "Relevant to the role",
+    "Genuine"
+   ],
+   "model": "I think my last manager would say I'm reliable and that I take ownership: in my performance review she wrote that I 'make problems disappear rather than passing them on', referring to the reporting automation I built. Colleagues would say I'm approachable and explain technical things clearly; I was often the person non-technical staff came to for help with data. On the development side, my manager encouraged me to delegate more and speak up earlier in big meetings rather than raising concerns afterwards, which I've been working on. I'm happy for you to contact her for a reference.",
+   "avoid": "Being overly modest or claiming everyone thinks you're perfect."
+  },
+  {
+   "id": "imc-036",
+   "type": "open",
+   "level": 3,
+   "q": "What is the difference between a national oil company and an IOC in how they make decisions?",
+   "asks": "Understanding stakeholder and strategic differences.",
+   "points": [
+    "NOCs: state objectives (revenue, jobs, energy security, local content), political oversight",
+    "IOCs: shareholder returns, portfolio choices globally, ESG investor pressure",
+    "NNPC Ltd now commercial under PIA, aiming for profitability and potential IPO",
+    "Implications for partnerships and JVs",
+    "Balanced view"
+   ],
+   "model": "IOCs answer mainly to shareholders. They compare projects across a global portfolio and invest where returns are best for the risk, under pressure from investors on climate and capital discipline. That's partly why many IOCs have sold Nigerian onshore assets. NOCs serve the state, so alongside profit they pursue national objectives: government revenue, energy security, jobs, local content and sometimes subsidised domestic supply. That can mean more political influence over decisions and funding constraints. Nigeria is changing this: under the PIA, NNPC became NNPC Limited, a commercial company expected to run profitably and pay dividends, with talk of a future public listing. In joint ventures, these differences matter, for example in funding cash calls and agreeing work programmes. Both models have strengths.",
+   "avoid": "Stereotyping NOCs as incompetent."
+  },
+  {
+   "id": "imc-037",
+   "type": "open",
+   "level": 2,
+   "q": "How would you handle being asked to work on fossil fuel projects if friends criticise the industry?",
+   "asks": "Conviction and maturity about the industry's role.",
+   "points": [
+    "Respects critics' concerns",
+    "Clear personal reasoning for working in the industry",
+    "Energy demand and access argument",
+    "Role of insiders in improving the industry",
+    "Calm, confident tone"
+   ],
+   "model": "I'd take their concerns seriously, because climate change is real. But I'd explain my reasoning: the world, and especially Nigeria, still depends on oil and gas for most of its energy, and demand won't vanish overnight. The question is how responsibly it's produced and how fast the industry decarbonises. I'd rather be inside, helping to cut flaring, detect methane leaks and improve efficiency, than criticise from outside. Many of the skills needed for the transition, like subsurface knowledge for carbon storage and digital monitoring, are being built in this industry. I'd also point out that reliable, affordable energy is essential for development and lifting people out of poverty. I'm comfortable defending my choice and open to good-faith debate.",
+   "avoid": "Being defensive or dismissive of climate concerns."
+  },
+  {
+   "id": "imc-038",
+   "type": "open",
+   "level": 3,
+   "q": "You are given $1 billion to invest in Nigeria's energy sector. Where would you put it?",
+   "asks": "Strategic thinking and prioritisation with justification.",
+   "points": [
+    "Clear objective and criteria (return, impact, risk)",
+    "Allocation across options with reasons",
+    "Considers gas, power, midstream infrastructure, renewables",
+    "Addresses risks (security, payment, regulation)",
+    "Concise conclusion"
+   ],
+   "model": "I'd set my objective as strong financial returns while improving energy access, with manageable risk. I'd put the largest share, about 40 percent, into gas processing and pipeline infrastructure connecting stranded and flared gas to domestic users. Midstream infrastructure earns fee-based returns and addresses the biggest bottleneck. About 25 percent would go into gas-to-industry and LPG/CNG distribution, where demand is growing after subsidy removal. About 20 percent would fund distributed solar plus storage for commercial and industrial customers, who pay reliably and currently rely on diesel. The remaining 15 percent would fund upgrading existing upstream assets with quick-payback workovers and anti-theft metering. The key risks are payment defaults and security, so I'd prefer creditworthy industrial customers and partner with experienced local operators.",
+   "avoid": "Spreading money with no criteria or ignoring risk."
+  },
+  {
+   "id": "imc-039",
+   "type": "open",
+   "level": 1,
+   "q": "Why did you choose your degree, and how is it relevant to this role?",
+   "asks": "Self-awareness and ability to connect your background to the role.",
+   "points": [
+    "Genuine reason for degree choice",
+    "Transferable skills (analytical, programming, problem-solving)",
+    "Specific relevant modules or projects",
+    "Bridge to oil & gas needs",
+    "Confidence, not apology"
+   ],
+   "model": "I chose computer science because I loved solving logical problems and building things that work. The degree gave me strong foundations in programming, data structures, statistics and systems thinking, plus team projects with real deadlines. Several parts are directly relevant here. My data analysis and machine learning modules apply to production and maintenance data; my networks and security modules are relevant to OT security; and my final-year project on sensor data anomaly detection is close to condition monitoring in a plant. Oil and gas is increasingly data-driven, so the degree is a strong base. What I lacked was industry knowledge, which I've been building deliberately through study, projects and talking to engineers.",
+   "avoid": "Apologising for your degree being 'irrelevant'."
+  },
+  {
+   "id": "imc-040",
+   "type": "open",
+   "level": 3,
+   "q": "What do you understand by 'capital discipline' in oil and gas?",
+   "asks": "Commercial vocabulary used by investors and executives.",
+   "points": [
+    "Spending only on projects that meet return thresholds",
+    "Lessons from overspending before the 2014 price crash",
+    "Prioritising shareholder returns (dividends, buybacks) and lower debt",
+    "Lower breakevens; shorter-cycle projects",
+    "Effect on growth and supply"
+   ],
+   "model": "Capital discipline means a company only invests in projects that clearly meet its return hurdles at conservative oil prices, rather than chasing production growth for its own sake. Before 2014, many companies spent heavily on expensive megaprojects assuming 100-dollar oil, and when prices crashed, they were left with debt and poor returns. Since then, investors have demanded discipline: lower breakeven costs, shorter payback projects, stronger balance sheets and more cash returned to shareholders through dividends and buybacks. US shale companies, for example, shifted from growth at any cost to returning cash. The trade-off is slower supply growth, which can contribute to higher prices. For employees, it means projects need strong economic cases, and efficiency improvements are valued.",
+   "avoid": "Thinking it simply means cutting costs."
+  },
+  {
+   "id": "imc-041",
+   "type": "open",
+   "level": 1,
+   "q": "How would you describe our industry to a 10-year-old?",
+   "asks": "Communication skills and clarity of understanding.",
+   "points": [
+    "Simple language and relatable analogy",
+    "Covers finding, producing, transporting, refining, using",
+    "Mentions safety and environment",
+    "Engaging and accurate",
+    "Brief"
+   ],
+   "model": "Millions of years ago, tiny sea plants and animals died and were buried under layers of mud and sand. Over a very long time, heat and pressure turned them into oil and gas, trapped in tiny holes inside rocks deep underground, a bit like water in a sponge. Our job is to find where they're hiding, using sound waves like a giant ultrasound scan, then drill a very deep hole to bring them up. We clean them and send them through big pipes or ships to factories called refineries, which turn the oil into petrol for cars, fuel for planes, and materials for things like plastic toys. Gas helps make electricity for your lights. It's important to do it safely and to protect nature while we do it.",
+   "avoid": "Using jargon or being inaccurate."
+  },
+  {
+   "id": "imc-042",
+   "type": "open",
+   "level": 3,
+   "q": "A field is producing 20,000 barrels per day at $70/bbl with operating costs of $15/bbl and a 20% royalty. Roughly what is its daily margin before tax?",
+   "asks": "Quick commercial numeracy and structured thinking.",
+   "points": [
+    "Revenue = 20,000 x 70 = $1.4 million/day",
+    "Royalty = 20% of revenue = $280,000/day",
+    "Opex = 20,000 x 15 = $300,000/day",
+    "Margin = $820,000/day before tax (about $41/bbl)",
+    "Mentions what's missing (tax, depreciation, capex, transport)"
+   ],
+   "model": "Revenue is 20,000 barrels times 70 dollars, which is 1.4 million dollars per day. A 20 percent royalty on revenue is 280,000 dollars. Operating costs are 20,000 times 15 dollars, which is 300,000 dollars. So the margin before tax is 1.4 million minus 280,000 minus 300,000, which equals 820,000 dollars a day, or about 41 dollars per barrel. Over a year, that's roughly 300 million dollars. I'd point out what's not included: income or hydrocarbon taxes, transport and terminal costs, depreciation of the capital invested, and any cost recovery or profit-sharing terms under a PSC, which could change the company's share significantly. I'd also note this is sensitive to price: every 10 dollars per barrel change is about 160,000 dollars a day after royalty.",
+   "avoid": "Forgetting that royalty is on revenue or not stating assumptions."
+  },
+  {
+   "id": "imc-043",
+   "type": "open",
+   "level": 3,
+   "q": "What are the main risks of working in Nigeria's oil and gas sector, and how do companies manage them?",
+   "asks": "Realistic awareness of the operating environment.",
+   "points": [
+    "Security: kidnapping, militancy, theft",
+    "Community relations and social licence; host community trusts",
+    "Regulatory and fiscal changes; FX and payment risks",
+    "Environmental liabilities (spills, legacy pollution)",
+    "Mitigations: security protocols, community engagement, journey management, compliance"
+   ],
+   "model": "The main risks are security, community relations, regulatory and financial, and environmental. Security risks include kidnapping, militancy and crude theft, managed through security protocols, journey management, restricted movement and, offshore, reduced exposure. Community relations are vital: disputes can shut operations, so companies invest in engagement, local employment and, under the PIA, host community development trusts. Regulatory and financial risks include policy changes, foreign exchange shortages and payment delays, managed through contracts, hedging and engagement with regulators. Environmental risks include spills and legacy pollution, which are costly and damage trust, managed through integrity programmes and spill response. For employees, it means following security procedures strictly and respecting communities. Companies that manage these well can do very well in Nigeria.",
+   "avoid": "Being alarmist, or ignoring risks altogether."
+  },
+  {
+   "id": "imc-044",
+   "type": "open",
+   "level": 1,
+   "q": "Are you applying to other companies?",
+   "asks": "Honesty and commitment.",
+   "points": [
+    "Honest yes, framed professionally",
+    "Consistent focus (energy roles)",
+    "Explains why this company is a top choice",
+    "No disclosure of confidential details",
+    "Positive tone"
+   ],
+   "model": "Yes, I'm applying to a small number of graduate programmes, all in energy, which shows I'm committed to this industry rather than applying everywhere. I'm at different stages with a couple of them. But this role is one of my top choices because of your focus on gas and digital operations and the structure of your graduate programme, which includes field rotations. If I received an offer from you, I'd be very keen to accept, and I'd keep you informed if my situation changed so we can work around timelines.",
+   "avoid": "Lying that you're not applying anywhere else, or listing every company you've applied to."
+  },
+  {
+   "id": "imc-045",
+   "type": "open",
+   "level": 2,
+   "q": "What is the role of the regulator (NUPRC/NMDPRA) and why does it matter to an operator?",
+   "asks": "Regulatory awareness under the PIA.",
+   "points": [
+    "NUPRC regulates upstream: licensing, production monitoring, royalties, reserves, HSE, decommissioning",
+    "NMDPRA regulates midstream/downstream: pipelines, refineries, gas, product distribution, pricing frameworks",
+    "Operators need permits, approvals, reporting compliance",
+    "Non-compliance leads to fines and loss of licence",
+    "Good relations and transparency are commercial advantages"
+   ],
+   "model": "Under the PIA, the Nigerian Upstream Petroleum Regulatory Commission, NUPRC, regulates upstream activities: awarding licences and leases, approving field development plans, monitoring production and reserves, collecting royalties, enforcing HSE and decommissioning obligations. The Nigerian Midstream and Downstream Petroleum Regulatory Authority, NMDPRA, regulates pipelines, gas processing, refineries, storage and distribution of products, and gas supply obligations. For an operator, regulators matter because almost everything needs their approval or reporting, from drilling a well to flaring gas. Non-compliance can mean fines, delays or even losing a licence. Companies that maintain accurate data, report transparently and build good working relationships with regulators get approvals more smoothly, which directly affects schedules and costs.",
+   "avoid": "Mentioning only the old DPR and not the PIA bodies."
+  },
+  {
+   "id": "imc-046",
+   "type": "open",
+   "level": 3,
+   "q": "Our CEO says we want to be net zero by 2050. Is that realistic for an oil and gas company?",
+   "asks": "Critical, balanced thinking on corporate climate commitments.",
+   "points": [
+    "Clarify scope: operational (scope 1 and 2) vs including products (scope 3)",
+    "Scope 1 and 2 net zero is achievable: flaring, methane, electrification, offsets",
+    "Scope 3 net zero implies major portfolio change",
+    "Interim targets and credibility (capex alignment)",
+    "Balanced conclusion"
+   ],
+   "model": "It depends on what the target covers. If it's scope 1 and 2, emissions from our own operations and purchased energy, it's very achievable: eliminating routine flaring, cutting methane leaks to near zero, electrifying facilities with grid or renewable power, improving efficiency and offsetting or capturing the residual emissions. If it includes scope 3, the emissions from customers burning our products, which are the vast majority, then it would require a fundamental shift in the portfolio towards lower-carbon energy, or large-scale carbon capture. Credibility comes from interim targets for 2030, capital spending that matches the goal, and transparent measurement. So I'd say operational net zero is realistic with commitment and investment, while full scope 3 net zero is a much harder strategic transformation.",
+   "avoid": "Simply agreeing or dismissing it without examining scope."
+  },
+  {
+   "id": "imc-047",
+   "type": "open",
+   "level": 2,
+   "q": "How has the removal of the petrol subsidy in Nigeria affected the industry?",
+   "asks": "Downstream and macroeconomic awareness.",
+   "points": [
+    "Announced May 2023; pump prices rose sharply",
+    "Reduced fiscal burden on government/NNPC",
+    "Encouraged private importers and local refining (Dangote)",
+    "Demand response and inflation; social impact",
+    "Push for CNG and alternative fuels"
+   ],
+   "model": "The removal of the petrol subsidy, announced in May 2023, was one of the biggest changes in the downstream sector in decades. Pump prices rose several times over, which, along with currency devaluation, contributed to high inflation and real hardship for many households. For the industry, it ended a system where NNPC was effectively the sole importer, paying huge subsidy costs, and opened the market to private importers and local refiners like the Dangote refinery, which started producing petrol in 2024. It also made smuggling to neighbouring countries less profitable. Fuel demand fell somewhat, and the government promoted CNG as a cheaper alternative for vehicles. Long-term, it should support investment in refining and distribution, but the social impact has been significant.",
+   "avoid": "Treating it purely positively or negatively."
+  },
+  {
+   "id": "imc-048",
+   "type": "open",
+   "level": 2,
+   "q": "What questions would you ask to understand whether a digital project in an oil company will succeed?",
+   "asks": "Practical judgement about digital transformation for tech candidates.",
+   "points": [
+    "What business problem and value (barrels, hours, safety)?",
+    "Who are the users, and were they involved?",
+    "Is the data available, good quality and accessible securely?",
+    "How does it fit existing workflows and systems; OT security?",
+    "Who owns it after go-live; how is success measured?"
+   ],
+   "model": "I'd ask five questions. First, what business problem does it solve, and how will we measure value: barrels, downtime hours, safety exposure or cost? Second, who will use it, and were operators or engineers involved in designing it, or is it being pushed onto them? Third, is the data available and good enough, and can we access it securely, especially if it comes from control systems? Fourth, how does it fit existing workflows and systems: does it create alerts in tools people already use, or yet another screen? Fifth, who owns and maintains it after launch, and is there a budget for that? In my experience, digital projects fail more often from unclear value, poor adoption or weak data than from bad algorithms.",
+   "avoid": "Focusing only on technology choice."
+  },
+  {
+   "id": "imc-049",
+   "type": "open",
+   "level": 1,
+   "q": "Is there anything you'd like to add before we finish?",
+   "asks": "A final chance to reinforce your fit and enthusiasm.",
+   "points": [
+    "Thank the panel",
+    "Concise summary of why you fit (2-3 points)",
+    "Address any gap or point you missed earlier",
+    "Express genuine enthusiasm",
+    "Short (30-45 seconds)"
+   ],
+   "model": "Yes, briefly, thank you. I'd like to reiterate why I think I'm a strong fit. I bring proven data and software skills that I've applied to real operational problems, and I've worked hard over the past year to build a genuine understanding of oil and gas, including safety and the Nigerian context. I learn fast, work well in teams, and take safety and integrity seriously. Earlier, I didn't mention that I've completed a first aid and basic HSE course, which I think is relevant. I'm very enthusiastic about this programme and your company's direction in gas and digital operations. Thank you for your time; I've really enjoyed the conversation and learned a lot from it.",
+   "avoid": "Saying 'no' or launching into a long repeat of your CV."
+  },
+  {
+   "id": "imc-050",
+   "type": "open",
+   "level": 3,
+   "q": "How many barrels of crude oil would it take to fill an Olympic swimming pool, and what would it be worth?",
+   "asks": "Estimation, unit conversion and commercial numeracy under pressure.",
+   "points": [
+    "Pool volume: 50 x 25 x 2 m = 2,500 m³ (minimum depth)",
+    "1 barrel ≈ 0.159 m³, so ≈ 15,700 barrels",
+    "Value at stated price (e.g. $70/bbl ≈ $1.1 million)",
+    "States assumptions and sanity checks",
+    "Optional: link to daily production figures"
+   ],
+   "model": "An Olympic pool is 50 metres long and 25 metres wide; I'll assume 2 metres deep, so its volume is 2,500 cubic metres. One barrel is about 159 litres, or 0.159 cubic metres, so one cubic metre is about 6.3 barrels. 2,500 times 6.3 gives roughly 15,700 barrels. At 70 dollars a barrel, that's about 1.1 million dollars. As a sanity check: Nigeria produces roughly 1.5 million barrels a day, so it fills about 95 Olympic pools of oil every day, which helps me picture the scale of the industry. If the pool were deeper, say 3 metres, the answer would rise by half to about 23,600 barrels.",
+   "avoid": "Panicking or not stating assumptions."
+  }
+ ]
+}

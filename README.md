@@ -11,6 +11,10 @@ and **get hired**: pass aptitude tests and win interviews. Tech skills appear as
 Starts the server at login and adds **Petro30** to your app menu. To try without installing:
 `python3 server.py` then open http://localhost:8740. (Cyber30 keeps port 8730; both can run together.)
 
+## Use it on the web
+The same app is hosted as a static site on Vercel (deploys automatically from `main`). Progress is saved in your
+browser; cloud sync works when a `web/config.js` is present (see Cloud sync below).
+
 ## What's inside
 - **Path**: 30 days + 3 bonus lessons, in 2–4-minute steps: mindset → micro-lessons → deep dives (how it works,
   how a pro thinks, what goes wrong, best practice) → real-world story → spot-the-problem → desk exercise with real
